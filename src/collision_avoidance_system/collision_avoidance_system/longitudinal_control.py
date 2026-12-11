@@ -23,7 +23,9 @@ class LongitudinalControl:
         elif overspeed > 0.25:
             desired = -min(0.38, (overspeed - 0.25) * 0.18)
         else:
-            desired = min(0.38, raw_throttle)
+            # Small launches, with enough pedal travel to maintain the cruise speed.
+            throttle_limit = min(0.85, 0.28 + 0.025 * speed)
+            desired = min(throttle_limit, raw_throttle)
 
         # Limit pedal changes per simulated second. Coast between pedals.
         elapsed = min(0.2, max(0.0, elapsed))
