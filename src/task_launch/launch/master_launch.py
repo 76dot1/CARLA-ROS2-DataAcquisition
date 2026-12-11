@@ -21,7 +21,7 @@ def generate_launch_description():
         os.path.dirname(os.path.realpath(__file__)))))
     fallback_repo = os.path.join(
         os.environ.get("CARLA_PROJECT_ROOT",
-                       os.path.join(home_dir, "CARLA", "CARLA_PROJECT_MIGRATE")),
+                       os.path.join(home_dir, "carla_project")),
         "carla_ros2_ws/src/CARLA-ROS2-DataAcquisition")
     repo_root = detected_repo if os.path.exists(
         os.path.join(detected_repo, "car_definition_file.json")) else fallback_repo
@@ -57,6 +57,7 @@ def generate_launch_description():
             'role_name': 'hero',
             'town': LaunchConfiguration('town'),
             'timeout': '120',
+            'fixed_delta_seconds': os.environ.get('CARLA_FIXED_DELTA', '0.05'),
         }.items()
     )
 

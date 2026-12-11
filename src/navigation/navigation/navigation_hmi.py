@@ -13,16 +13,12 @@ class CarlaMapPublisher(Node):
         # Connect to CARLA
         self.client = carla.Client('localhost', 2000)
         self.client.set_timeout(10.0)
-        self.world = self.client.get_world()
-        self.map = self.world.get_map()
+        self.map = None
         
         #enable speed command 
         self.declare_parameter('enable_spd_cmd', True)
         self.enable_spd_cmd = self.get_parameter('enable_spd_cmd').get_parameter_value().bool_value
         
-        # Generate waypoints every 2 meters
-        self.waypoints = self.map.generate_waypoints(0.7)
-
         self.publisher_ = self.create_publisher(MarkerArray, 'carla_road_network', 10)
         # ika-rwth-aachen/carla-ros-bridge v0.9.16 waypoint publisher subscribes to
         # /carla/<role>/goal (the old ttgamage fork used /carla/<role>/goal_pose)
@@ -32,7 +28,7 @@ class CarlaMapPublisher(Node):
         
         self.control_speed_publisher = self.create_publisher(Float64, '/carla/hero/speed_command',qos_profile)
         self.timer = self.create_timer(1.0, self.timer_callback)
-        self.markers = self.create_markers(self.waypoints)
+        self.markers = MarkerArray()
 
         self.init_pose_subscriber = self.create_subscription(
             PoseWithCovarianceStamped,
@@ -85,7 +81,7 @@ class CarlaMapPublisher(Node):
     def timer_callback(self):
         try:
             world_map = self.client.get_world().get_map()
-            if world_map.name != self.map.name:
+            if self.map is None or world_map.name != self.map.name:
                 # town can change after we connected, rebuild the markers
                 self.map = world_map
                 self.waypoints = self.map.generate_waypoints(0.7)

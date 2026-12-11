@@ -42,7 +42,11 @@ def main():
             vehicles = list(world.get_actors().filter('vehicle.*'))
             break
         time.sleep(1.0)
-    npcs = [v for v in vehicles if v.attributes.get('role_name') != 'hero']
+    npcs = [
+        v for v in vehicles
+        if v.attributes.get('role_name') != 'hero'
+        and not v.attributes.get('role_name', '').startswith('parked_')
+    ]
     heroes = [v for v in vehicles if v.attributes.get('role_name') == 'hero']
     if args.limit > 0 and heroes:
         ref = heroes[0].get_transform().location

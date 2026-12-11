@@ -11,7 +11,8 @@ import sys
 
 class SarroundMonitor():
     
-   def __init__(self,speed_limit):
+   def __init__(self, speed_limit, show_detection=False):
+        self.show_detection = show_detection
         #list of objects to be avoided colliding with.
         car=(0,0,142)
         truck = (0, 0, 70)
@@ -28,28 +29,18 @@ class SarroundMonitor():
         self.spd_at_full_zone=speed_limit
         self.img_scale =0.7      
         
-        p_bl= (320,720)
-        p_br= (960,720)
-        p_tl= (630,400)
-        p_tr= (650,400)
-    
-        #first set degfult zone , can be used to configure zone based on image size
-        self.set_mone_zone()
-
-
-   def set_mone_zone(self,ytop=400,ybot=720,xbl=320,xbr=960,xtl=630,xtr=650):
-        
+   def set_monitor_zone(self, width, height):
+        scale_x = width / 1280
+        scale_y = height / 768
         self.zone_point = (
-            int(ytop*self.img_scale),
-            int(ybot*self.img_scale),
-        
-            int(xbl*self.img_scale),
-            int(xbr*self.img_scale),
-        
-            int(xtl*self.img_scale),
-            int(xtr*self.img_scale),
+            round(400 * scale_y),
+            round(720 * scale_y),
+            round(320 * scale_x),
+            round(960 * scale_x),
+            round(630 * scale_x),
+            round(650 * scale_x),
         )
-        
+
    def update_zone_area(self,percent=10):    
         
         ytop,ybot,xbl,xbr,xtl,xtr = self.zone_point
@@ -213,11 +204,13 @@ class SarroundMonitor():
         if imgseg is None:
             return 
         imgrgb = cv2.resize(imgrgb, None, fx=self.img_scale, fy=self.img_scale, interpolation=cv2.INTER_LINEAR)
-        imgdep = cv2.resize(imgdep, None, fx=self.img_scale, fy=self.img_scale, interpolation=cv2.INTER_LINEAR)
-        imgseg = cv2.resize(imgseg, None, fx=self.img_scale, fy=self.img_scale, interpolation=cv2.INTER_LINEAR)
+        imgdep = cv2.resize(imgdep, None, fx=self.img_scale, fy=self.img_scale, interpolation=cv2.INTER_NEAREST)
+        imgseg = cv2.resize(imgseg, None, fx=self.img_scale, fy=self.img_scale, interpolation=cv2.INTER_NEAREST)
         
         precentage=int(min(100.0,max(10,(spd/self.spd_at_full_zone)*100.0)))
         
+        height, width = imgseg.shape[:2]
+        self.set_monitor_zone(width, height)
         self.update_zone_area(percent=precentage)
         
         stopping_distance = self.predict_stopping_distance(spd)
@@ -226,7 +219,8 @@ class SarroundMonitor():
         mask=self.get_near_obj(imgdep,distance=stopping_distance)
         stat,object_in_col_zone, img_f= self.is_object_in_danger_zone(imgseg,mask,imgrgb) 
 
-        self.Alert(stat,object_in_col_zone, imgrgb,int(spd))
+        if self.show_detection:
+            self.Alert(stat, object_in_col_zone, imgrgb, int(spd))
         
         #self.Alert(stat,object_in_col_zone, imgrgb,int(spd))
         return stat , object_in_col_zone
