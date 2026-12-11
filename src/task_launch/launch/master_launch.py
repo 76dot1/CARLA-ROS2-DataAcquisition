@@ -1,4 +1,5 @@
 from launch import LaunchDescription
+from launch.conditions import IfCondition
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch_ros.actions import Node
 from launch.actions import DeclareLaunchArgument, ExecuteProcess, IncludeLaunchDescription
@@ -57,6 +58,7 @@ def generate_launch_description():
             'role_name': 'hero',
             'town': LaunchConfiguration('town'),
             'timeout': '120',
+            'register_all_sensors': LaunchConfiguration('register_all_sensors'),
             'fixed_delta_seconds': os.environ.get('CARLA_FIXED_DELTA', '0.05'),
         }.items()
     )
@@ -65,6 +67,7 @@ def generate_launch_description():
         PythonLaunchDescriptionSource(
              os.path.join(wp_pkg_launch_dir,'carla_waypoint_publisher.launch.py')
         ),
+        condition=IfCondition(LaunchConfiguration('use_bridge_route')),
         launch_arguments={
             'role_name': 'hero',
         }.items()
@@ -79,6 +82,14 @@ def generate_launch_description():
     actions = [
         declare_objects_file_arg,
         declare_town_arg,
+        DeclareLaunchArgument(
+            'register_all_sensors', default_value='false',
+            description='Also bridge sensors spawned outside the ROS actor service'
+        ),
+        DeclareLaunchArgument(
+            'use_bridge_route', default_value='true',
+            description='Publish the bridge route. Disable when a driving tool supplies the path.'
+        ),
         ego_vehicle_launch,
         way_point_launch,
         control_navig_launch
