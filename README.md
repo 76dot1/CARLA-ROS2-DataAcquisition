@@ -90,6 +90,14 @@ start the CARLA Traffic Manager by default. Set `TRAFFIC_LIMIT` to change that:
 
 (`scripts/traffic_autopilot.py` can still be run standalone, e.g. with the per-node startup.)
 
+### Signal timing and ride comfort
+
+The controller caps each intersection's scheduled phase sequence at 40 simulated
+seconds. Normal acceleration and braking ramp with the simulator clock, so the
+pedal rate is independent of how fast the simulation is displayed. The red-light
+approach slows down before the line. Pedestrian emergency braking takes priority
+over the comfort limits.
+
 ### One-run Town01 course
 
 Start a fresh lab session with `bash tools/start.sh`. After

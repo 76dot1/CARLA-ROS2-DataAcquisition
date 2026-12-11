@@ -10,7 +10,12 @@ def generate_launch_description():
             namespace='SELF_DRIVE_stack',
             # ika-rwth-aachen bridge defaults role_name to 'ego_vehicle';
             # this project's vehicle is spawned as 'hero'
-            parameters=[{'role_name': 'hero'}],
+            parameters=[{
+                'role_name': 'hero',
+                'Ki_longitudinal': 0.0,
+                'Kd_longitudinal': 0.0,
+            }],
+            remappings=[('/carla/hero/vehicle_control_cmd', '/carla/hero/planner_control_cmd')],
             output='screen'
         ),
         Node(

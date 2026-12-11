@@ -56,7 +56,9 @@ Run the [Ubuntu 24.04 setup](README.md#ubuntu-2404-setup) first. Open each Bash 
 
     ```bash
     source tools/env.sh
-    ros2 run carla_ad_agent local_planner --ros-args -p role_name:=hero
+    ros2 run carla_ad_agent local_planner --ros-args -p role_name:=hero \
+        -p Ki_longitudinal:=0.0 -p Kd_longitudinal:=0.0 \
+        -r /carla/hero/vehicle_control_cmd:=/carla/hero/planner_control_cmd
     ```
 
 ### 5. ⚙️ Use **collsion avoidance system** to monitor and avoid frontal collision.
