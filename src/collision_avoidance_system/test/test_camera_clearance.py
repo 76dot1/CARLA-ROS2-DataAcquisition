@@ -100,3 +100,107 @@ def test_wall_in_swept_path_and_wall_beside_the_lane():
     tags.fill(0)
     tags[0, 48] = 3
     assert math.isinf(scan().structure)
+
+
+def test_stopped_queue_requires_confirmed_motion_and_follows_beyond_signal():
+    from collision_avoidance_system.queue_camera import StoppedQueue
+    q = StoppedQueue()
+    for i, gap in enumerate((4.3, 4.32, 4.8, 4.3)):
+        q.update(gap, i*.2, 'red')
+        assert q.wait_gap == 4.3 and not q.following
+    q.update(4.31, .8, 'green')
+    assert q.limit == 0.
+    q.update(4.61, 1., 'green')
+    q.interrupt()
+    q.update(4.62, 2., 'green')
+    assert not q.following
+    q.update(4.79, 2.2, 'red')
+    assert q.limit == 0.
+    q.update(4.90, 2.4, None)
+    assert q.limit == 0.
+    q.update(5.08, 2.6, 'green')
+    assert q.following and q.launching and q.limit > 0.
+    q.update(4.21, 2.8, 'green')
+    assert q.limit == 0.
+    for i in range(10):
+        q.update(math.inf, 3+i*.1, 'green')
+    assert q.limit == 0.
+
+
+def test_depth_ranges_broad_center_surface_without_labels_or_map():
+    from collision_avoidance_system.queue_camera import depth_ranges
+    h,w = 384,640
+    rr,cc = np.indices((h,w))
+    floor = np.minimum(1000., 2*(w/2)/np.maximum(.01,rr-(h-1)/2))
+    def box(lateral, span):
+        d = floor.copy()
+        z = 2 - (rr-(h-1)/2)*5/(w/2)
+        x = (cc-(w-1)/2)*5/(w/2)
+        d[(abs(x-lateral) < span/2) & (z > .3) & (z < 1.3)] = 5.
+        return d
+    assert depth_ranges(box(0.,1.6))[0] == pytest.approx(5.)
+    assert depth_ranges(box(3.,1.6))[0] == math.inf
+    assert depth_ranges(box(0.,.25)) == (math.inf, 5.)
+    assert depth_ranges(floor) == (math.inf, math.inf)
+    assert depth_ranges(floor*0) == (None, None)
+
+
+def test_queue_does_not_treat_a_distant_replacement_as_lead_motion():
+    from collision_avoidance_system.queue_camera import StoppedQueue
+    q = StoppedQueue()
+    for i,d in enumerate((4.25, 4.25, 20., 20., 20.)):
+        q.update(d, i*.1, 'red' if i<2 else 'green')
+    assert q.limit == 0.
+
+
+def test_queue_departure_releases_stationary_brake_and_ramps_accelerator():
+    from collision_avoidance_system.queue_camera import StoppedQueue
+    q = StoppedQueue()
+    q.update(4.3, 0., 'red')
+    assert q.pedals(6.) == (0., 1.)
+    for t,d in ((.1, 4.6), (.2, 4.9), (.3, 5.1)):
+        q.update(d, t, 'green')
+    throttle, brake = q.pedals(4.)
+    assert 0. < throttle < .05 and brake == 0.
+    assert q.pedals(0.) == (0., 1.)
+
+
+def test_queue_holds_for_foreground_obstacle_even_with_green_and_receding_lead():
+    from collision_avoidance_system.queue_camera import StoppedQueue
+    q = StoppedQueue()
+    q.update(4.2, 0., 'red', 4.1)
+    q.update(4.6, .1, 'green', 2.8)
+    q.update(4.9, .2, 'green', 2.8)
+    assert q.controls_launch and q.blocked and q.limit == 0.
+    q.update(5.1, .3, 'green', 5.)
+    assert q.launching and q.limit > 0.
+    q.update(5.4, .4, 'red', 5.3)
+    assert q.limit == 0.
+    q.interrupt()
+    assert q.limit == 0.
+
+
+def test_straight_queue_controller_does_not_query_map_or_semantic_clearance():
+    from types import SimpleNamespace
+    from unittest.mock import Mock
+    from collision_avoidance_system.collision_monitor_control import CollisionMonitorControl
+    from collision_avoidance_system.queue_camera import QueueCamera
+    q = QueueCamera()
+    q.poll = lambda: None
+    q.update(4.3, 0., 'red', 4.2)
+    forbidden = Mock(side_effect=AssertionError('non-camera queue perception'))
+    node = SimpleNamespace(queue=q, spd=0., speed_limit=25., right_turn=None, left_signals=SimpleNamespace(active=None),
+                           route_changed=False, check_red_light=forbidden, camera_speed=forbidden,
+                           turn_speed_limit=lambda: 25., ego=None, red_light=True, turning=False,
+                           ego_xy=None, stopped=True, aeb_active=False, yield_limit_until=0.,
+                           get_logger=Mock(), control_speed_publisher=Mock())
+    CollisionMonitorControl.timer_callback(node)
+    assert node.desired_speed == 0.
+    q.update(4.32, .1, 'green', 4.2)
+    CollisionMonitorControl.timer_callback(node)
+    assert node.desired_speed == 0.
+    q.update(4.65, .2, 'green', 4.5)
+    q.update(4.9, .3, 'green', 4.8)
+    CollisionMonitorControl.timer_callback(node)
+    assert 0 < node.desired_speed <= 6.
+    forbidden.assert_not_called()

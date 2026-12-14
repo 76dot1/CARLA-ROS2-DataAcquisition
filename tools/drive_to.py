@@ -143,6 +143,9 @@ def obstacle_merge(source, direction, count, cameras, snap, forward_gap, events)
 
 
 def drive(client, goal=None, random_events=True, course=None):
+    if goal is None and course is None:
+        from demo_sensor_course import drive_rviz
+        return drive_rviz(client,events=random_events)
     world = client.get_world()
     world.wait_for_tick(10)
     road = world.get_map()
@@ -199,7 +202,10 @@ def drive(client, goal=None, random_events=True, course=None):
         if goal is None:
             from route_picker import RoutePicker
             publish_path(pub, [])
-            picker = RoutePicker(node, road, planner, world, ego)
+            signal_positions = []
+            if display:
+                signal_positions.extend(display.signal_positions)
+            picker = RoutePicker(node, road, planner, world, ego, signal_positions)
             viewer = picker.open(resources)
         else:
             goal_lane = road.get_waypoint(goal)

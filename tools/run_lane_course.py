@@ -52,6 +52,8 @@ class Demo:
         speed = snap.find(ego.id).get_velocity().length()
         if self.crossing and not self.released:
             for light, _, line in events.network.stops_for(lane):
+                if light.yield_only:
+                    continue
                 gap = stop_line_gap(pose, ego.bounding_box, line)
                 aspect = light.phase(now)
                 if -.5 <= gap < 8 and speed < .2 and aspect.through == RED and not aspect.left:

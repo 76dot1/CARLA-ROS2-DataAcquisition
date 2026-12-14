@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import carla
 from nav_msgs.msg import Path as RoutePath
 from route_messages import publish_path
-from geometry_msgs.msg import Point, PoseStamped, PoseWithCovarianceStamped
+from geometry_msgs.msg import Point, PointStamped, PoseStamped, PoseWithCovarianceStamped
 from directed_route import LaneSamples, forward_route, lane_at_pose, nearby_lanes, select_connected_route
 from rclpy.qos import QoSProfile, DurabilityPolicy
 from visualization_msgs.msg import Marker, MarkerArray
@@ -64,8 +64,9 @@ def centerline_marker(road, samples, spacing):
 
 
 class RoutePicker:
-    def __init__(self, node, road, planner, world, ego):
+    def __init__(self, node, road, planner, world, ego, signal_positions=(), *, current_pose=None):
         self.node, self.planner = node, planner
+        self.current_pose = current_pose
         self.road = road
         self.world, self.ego = world, ego
         spacing = 1.5
@@ -88,12 +89,46 @@ class RoutePicker:
         roads.color.g = roads.color.a = 1.0
         roads.points = [Point(x=tf.location.x, y=-tf.location.y, z=tf.location.z)
                         for tf, _ in self.points]
-        self.road_display.publish(MarkerArray(markers=[roads, centerline_marker(road, self.points, spacing)]))
+        lights = Marker()
+        lights.header.frame_id = 'map'
+        lights.ns = 'signal_heads'
+        lights.type = Marker.SPHERE_LIST
+        lights.pose.orientation.w = 1.
+        lights.scale.x = lights.scale.y = lights.scale.z = 2.8
+        lights.color.g, lights.color.b, lights.color.a = .8, 1., 1.
+        lights.points = [Point(x=p.x, y=-p.y, z=p.z) for p in signal_positions]
+        markers = [roads, centerline_marker(road, self.points, spacing)]
+        if lights.points:
+            markers.append(lights)
+        self.road_display.publish(MarkerArray(markers=markers))
         self.selection = node.create_publisher(MarkerArray, '/destination_driver/selection', 1)
         node.create_subscription(PoseWithCovarianceStamped, '/destination_driver/start',
                                  lambda msg: self.select(msg.header, msg.pose.pose, True), 1)
         node.create_subscription(PoseStamped, '/destination_driver/goal',
                                  lambda msg: self.select(msg.header, msg.pose, False), 1)
+        node.create_subscription(PointStamped, '/clicked_point', self.inspect_point, 1)
+
+    def inspect_point(self, msg):
+        if msg.header.frame_id != 'map':
+            return
+        p = msg.point
+        pin = Marker()
+        pin.header.frame_id, pin.ns = 'map', 'inspection'
+        pin.type = Marker.SPHERE
+        pin.pose.position = Point(x=p.x, y=p.y, z=p.z + .3)
+        pin.pose.orientation.w = 1.
+        pin.scale.x = pin.scale.y = pin.scale.z = 1.4
+        pin.color.r, pin.color.b, pin.color.a = 1., .8, 1.
+        label = Marker()
+        label.header.frame_id, label.ns, label.id = 'map', 'inspection', 1
+        label.type = Marker.TEXT_VIEW_FACING
+        label.pose.position = Point(x=p.x, y=p.y + 4., z=p.z + 2.)
+        label.pose.orientation.w = 1.
+        label.scale.z = 4.
+        label.color.r = label.color.g = label.color.b = label.color.a = 1.
+        label.text = f'{self.road.name.rsplit("/", 1)[-1]}  CARLA X={p.x:.1f} Y={-p.y:.1f}'
+        self.selection.publish(MarkerArray(markers=[pin, label]))
+        self.node.get_logger().info(label.text)
 
     def config(self):
         base = Path(__file__).resolve().parents[1] / 'carla_selfdrive.rviz'
@@ -169,7 +204,10 @@ class RoutePicker:
             self.mark(p, 'Select the start lane again first', False)
             return
         if self.start is None:
-            tf = self.ego.get_transform()
+            tf = self.current_pose() if self.current_pose else self.ego.get_transform()
+            if tf is None:
+                self.mark(p,'Waiting for GNSS and compass, or select a start lane',True)
+                return
             lane = lane_at_pose(self.road, tf, (wp for _, wp in self.lanes.near(tf.location)))
             if lane is None:
                 self.mark(p, 'Select a driving-lane start', True)
@@ -191,6 +229,13 @@ class RoutePicker:
                 f'({p.x:.1f}, {-p.y:.1f}) in RViz map coordinates')
             return
         start_lane, best, route = selection
+        if getattr(self,'current_pose',None):
+            from course_route import prepare_right_entries
+            try:
+                route=prepare_right_entries(route,self.planner)
+            except ValueError as exc:
+                self.mark(p,str(exc),False)
+                return
         start, end = start_lane.transform.location, best.transform.location
         for actor in self.world.get_actors() if self.start is not None else ():
             if actor.id != self.ego.id and actor.type_id.startswith(('vehicle.', 'walker.pedestrian.')):

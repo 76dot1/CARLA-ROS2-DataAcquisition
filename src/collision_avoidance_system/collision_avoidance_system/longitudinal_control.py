@@ -29,7 +29,7 @@ class LongitudinalControl:
     def __init__(self):
         self.effort = 0.0
 
-    def step(self, raw_throttle, raw_brake, speed, target, elapsed, emergency=False, signal_approach=False):
+    def step(self, raw_throttle, raw_brake, speed, target, elapsed, emergency=False, signal_approach=False, stop_gap=None, seeking_line=False):
         if emergency:
             self.effort = -1.0
             return 0.0, 1.0
@@ -56,6 +56,19 @@ class LongitudinalControl:
         rate = 0.38 if desired > self.effort else braking_rate
         limit = rate * elapsed
         self.effort += max(-limit, min(limit, desired - self.effort))
+        if seeking_line and raw_brake == 0. and target > 0.:
+            # While rolling toward a distant stripe, release the pedal as speed
+            # converges. A negative effort held through the slew ramp can stop
+            # the car completely before the planner requests throttle again.
+            self.effort = max(self.effort, -min(.09, .05 * max(0., overspeed)))
+        if stop_gap is not None and speed > .5:
+            # A late restrictive aspect can require more braking than the
+            # comfort ramp can deliver. Scope the extra pedal to this hold.
+            required_deceleration = (speed / 3.6)**2 / (2 * max(.05, stop_gap - STOP_LINE_MARGIN))
+            if required_deceleration > 1.5:
+                extra_brake = min(1., (required_deceleration - 1.5) / 3.5)
+                self.effort = min(0., self.effort)
+                return 0., max(-self.effort, extra_brake)
         return max(0.0, self.effort), max(0.0, -self.effort)
 
 

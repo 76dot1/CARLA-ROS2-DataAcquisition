@@ -63,6 +63,14 @@ Run the [Ubuntu 24.04 setup](README.md#ubuntu-2404-setup) first. Open each Bash 
 
 ### 5. ⚙️ Use **collsion avoidance system** to monitor and avoid frontal collision.
 1.  We will be using the **collision_avoidance_system**  for monitoring and controlling the vehicle to avoid frontal crash with vehicl and pedestrians.
+    For a manual launch, start the intersection lamps in a separate terminal.
+    The ego reads their state through its front RGB camera.
+
+    ```bash
+    source tools/env.sh
+    python3 -m collision_avoidance_system.signal_environment
+    ```
+
     To initiate the collision_monitor_control, please run the following command from a new terminal (terminal 5) as follows:
 
     ```bash

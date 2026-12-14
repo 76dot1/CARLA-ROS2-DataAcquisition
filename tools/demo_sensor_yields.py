@@ -8,32 +8,42 @@ import rclpy
 from agents.navigation.global_route_planner import GlobalRoutePlanner
 from agents.navigation.local_planner import RoadOption
 from collision_avoidance_system.signal_timing import JunctionSignals
-from directed_route import route_from_lane, trace_lanes
+from collision_avoidance_system.lane_geometry import lane_walk, pose_key
+from directed_route import route_from_lane
+from junction_movements import movements, through_feeders
 from drive_to import drive, lane_ahead
 
 
-def turn_fixture(road, planner, signals):
-    for approach in signals.approaches:
-        if not approach.yield_only or approach.native:
+def turn_fixtures(road, signals):
+    """Return one outer-lane right turn with through traffic per unsigned merge."""
+    moves = sorted((m for m in movements(road, signals) if m.name.endswith('-unsigned-right')),
+                   key=lambda m: pose_key(m.approach))
+    fixtures = {}
+    for move in moves:
+        junction = move.inside[0].get_junction()
+        if junction.id in fixtures:
             continue
-        lane = approach.lanes_left_to_right[-1][0]
-        junction = lane.next(1)[0].get_junction()
-        if not junction:
-            continue
+        end = move.inside[-1]
         edges = junction.get_waypoints(carla.LaneType.Driving)
-        for entry, end in edges:
-            if entry.transform.location.distance(lane.transform.location) > 1:
-                continue
-            for cross, exit_lane in edges:
-                if (exit_lane.transform.location.distance(end.transform.location) > 1
-                        or cross.transform.get_forward_vector().dot(exit_lane.transform.get_forward_vector()) < .95):
-                    continue
-                start = lane.previous(7)[0]
-                goal = end.next(18)[0]
-                route = trace_lanes(planner, start, goal)
-                if route and cross.previous(25):
-                    return start, goal, route, cross, end
-    raise RuntimeError('No unsigned right-turn merge on this map')
+        cross = next((lane for lane in through_feeders(edges, end) if lane.previous(25)), None)
+        if cross is None:
+            continue
+        prefix = list(reversed(list(lane_walk(move.approach, 8, backward=True))))
+        suffix = list(lane_walk(move.departure, 18))
+        if len(prefix) < 8 or len(suffix) < 10:
+            continue
+        route = ([(w, RoadOption.LANEFOLLOW) for w in prefix] +
+                 [(w, RoadOption.RIGHT) for w in move.inside] +
+                 [(w, RoadOption.LANEFOLLOW) for w in suffix])
+        fixtures[junction.id] = prefix[0], suffix[-1], route, cross, end
+    return list(fixtures.values())
+
+
+def turn_fixture(road, planner, signals, *, site=0):
+    fixtures = turn_fixtures(road, signals)
+    if not 0 <= site < len(fixtures):
+        raise RuntimeError(f'No unsigned right-turn merge at index {site} ({len(fixtures)} available)')
+    return fixtures[site]
 
 
 def merge_fixture(road, planner, side, occupied):

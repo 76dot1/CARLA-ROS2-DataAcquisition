@@ -1,6 +1,7 @@
 """Lane-level junction signals driven by the CARLA episode clock."""
 from dataclasses import dataclass, field
 from functools import cached_property, lru_cache
+from math import cos, hypot, radians, sin
 from typing import NamedTuple
 
 import carla
@@ -8,7 +9,9 @@ import carla
 from .lane_geometry import LaneIndex, coincides, lane_walk, pose_key
 from .lane_guidance import LaneGuidance, connector_direction
 from .longitudinal_control import intersection_stop_pose, painted_lines
+from .native_signal_visibility import native_signal_part_ids
 from .signal_mount import SignalSites
+from .world_signal import draw_signal, lens_centers
 
 GREEN = carla.TrafficLightState.Green
 YELLOW = carla.TrafficLightState.Yellow
@@ -25,6 +28,7 @@ STOP = Aspect(RED)
 THROUGH_YELLOW_SECONDS = 6
 YELLOW_PHASE = (THROUGH_YELLOW_SECONDS, Aspect(YELLOW))
 LEFT_CLEARANCE = (2, Aspect(RED, red_amber=True))
+FRONT_SIGNAL_COS = cos(radians(25))
 
 # Durations are in CARLA episode seconds, in display order for one approach.
 PHASES = {
@@ -82,10 +86,11 @@ class Approach:
     offset: float = 0.
     movements: dict = field(default_factory=dict)
     protected_slots: tuple | None = None
+    unsignalized_junction: bool = False
 
     @property
     def yield_only(self):
-        return (not self.native and bool(self.movements)
+        return self.unsignalized_junction or (not self.native and bool(self.movements)
                 and all(exits == {'right'} for exits in self.movements.values()))
 
     @property
@@ -96,10 +101,16 @@ class Approach:
     def has_straight(self):
         return any('straight' in exits for exits in self.movements.values())
 
-    def faces_driver(self, eye, head):
+    def is_ahead_of(self, vehicle_pose, head):
+        """Check the head's bearing and the orientation of its incoming traffic."""
         _, line = self.lanes_left_to_right[-1]
-        direction = head - eye
-        return direction.dot(line.get_forward_vector()) > .55 * direction.length()
+        yaw = radians(vehicle_pose.rotation.yaw)
+        if cos(yaw - radians(line.rotation.yaw)) < FRONT_SIGNAL_COS:
+            return False
+        dx = head.x - vehicle_pose.location.x
+        dy = head.y - vehicle_pose.location.y
+        distance = hypot(dx, dy)
+        return distance > 0 and dx * cos(yaw) + dy * sin(yaw) >= distance * FRONT_SIGNAL_COS
 
     def phase(self, now):
         aspect = phase_at(now, self.axis, self.axes, self.offset, self.plan,
@@ -132,10 +143,10 @@ class JunctionSignals:
         for wp in lane_walk(lane, 12, 2.):
             self.stop_index.add(wp, index)
 
-    def __init__(self, world, road):
+    def __init__(self, world, road, *, survey_lines=True):
         self.world = world
         self.road = road
-        markings = painted_lines(road)
+        markings = painted_lines(road) if survey_lines else None
         self.stop_index = LaneIndex()
         self.stops = []
         self.approaches = []
@@ -174,7 +185,7 @@ class JunctionSignals:
                     index = next((i for i, (known, _) in approach.lanes.items()
                                   if coincides(lane.transform, known.transform, 3.)), None)
                     if index is None:
-                        line = intersection_stop_pose(lane, road, markings)
+                        line = intersection_stop_pose(lane, road, markings) if survey_lines else lane.transform
                         index = len(self.stops)
                         approach.lanes[index] = lane, line
                         self.stops.append((approach, lane, line))
@@ -203,13 +214,15 @@ class JunctionSignals:
                     if not paired:
                         approach.axis, approach.axes = index, len(entrances)
             if entrances:
+                has_left_turn = any(a.has_left for a in entrances)
                 protected_slots = tuple(any(a.axis == axis and a.has_left for a in entrances)
                                         for axis in range(entrances[0].axes))
                 for approach in entrances:
                     approach.protected_slots = protected_slots
+                    approach.unsignalized_junction = not has_left_turn
 
         for light in world.get_actors().filter('traffic.traffic_light'):
-            for stop in light.get_stop_waypoints() or light.get_affected_lane_waypoints():
+            for stop in ((light.get_stop_waypoints() if survey_lines else ()) or light.get_affected_lane_waypoints()):
                 nearby = self.stops_for(stop)
                 if nearby:
                     approach, _, _ = min(nearby, key=lambda row: row[1].transform.location.distance(stop.transform.location))
@@ -217,61 +230,62 @@ class JunctionSignals:
                     self.by_native[light.id] = approach
                     self.native[light.id] = light
 
+        self.disabled_states = {}
+        self.hidden_parts = []
+
     @cached_property
     def virtual(self):
-        approaches = [a for a in self.approaches if not a.native and not a.yield_only]
+        approaches = [a for a in self.approaches if not a.yield_only]
         if not approaches:
             return []
         sites = SignalSites(self.road)
         return [(a, sites.mount(a.lanes_left_to_right)) for a in approaches]
 
-    def draw_nearby(self, location, now):
+    @cached_property
+    def faces(self):
+        return {a: lens_centers(a.lanes_left_to_right[-1][1], head)
+                for a, (_, _, head) in self.virtual}
+
+    def signal_face(self, approach):
+        """Surveyed lens centers in R/Y/left/G order, independent of lamp states."""
+        return self.faces.get(approach)
+
+    def draw_nearby(self, vehicle_pose, now):
         if now < self.next_draw:
             return
-        self.next_draw = now + .4
+        self.next_draw = now + .15
         if self.guidance is None:
             self.guidance = LaneGuidance(self.approaches)
+        location = vehicle_pose.location
         self.guidance.draw_nearby(self.world.debug, location, now)
-        steel = carla.Color(102, 103, 99)
-        dim = carla.Color(40, 40, 40)
-        for approach, (pole, mast, head) in self.virtual:
-            if location.distance(head) > 85:
+        for approach, mount in self.virtual:
+            head = mount[2]
+            if (location.distance(head) > 100
+                    or not approach.is_ahead_of(vehicle_pose, head)):
                 continue
-            _, line = approach.lanes_left_to_right[-1]
-            right = line.get_right_vector()
-            state, arrow, red_amber = approach.phase(now)
-            def rod(start, end, width, color):
-                self.world.debug.draw_line(start, end, thickness=width, color=color, life_time=.43)
-            if pole is not None:
-                rod(pole, mast, .09, steel)
-                rod(mast, head, .09, steel)
-            rod(head - right*.81, head + right*.81, .22, dim)
-            if not approach.faces_driver(location, head):
-                continue
-            face = head - line.get_forward_vector()*.20
-            for offset, lit, color in ((-.60, state == RED, carla.Color(245, 25, 22)),
-                                       (-.20, state == YELLOW or red_amber, carla.Color(255, 180, 18)),
-                                       (.60, state == GREEN, carla.Color(18, 250, 65))):
-                if offset == .60 and not approach.has_straight:
-                    continue
-                self.world.debug.draw_point(face + right*offset, size=.15,
-                                            color=color if lit else dim, life_time=.43)
-            if arrow:
-                center = face + right*.20
-                tip = center - right*.14
-                green = carla.Color(18, 250, 65)
-                rod(center + right*.15, tip, .055, green)
-                for z in (-.10, .10):
-                    rod(tip, center + carla.Location(z=z), .055, green)
+            # All signal phases change on integral episode seconds. Limit
+            # primitive lifetime at a transition so an old green cannot linger.
+            aspect = approach.phase(now)
+            lifetime = .65
+            following_second = int(now) + 1
+            if following_second - now < lifetime and approach.phase(following_second) != aspect:
+                lifetime = max(.001, following_second - now)
+                self.next_draw = min(self.next_draw, following_second)
+            draw_signal(self.world.debug, approach.lanes_left_to_right[-1][1], mount, aspect, lifetime)
 
     def apply(self, now):
         if self.was_frozen is None and self.native:
             self.was_frozen = next(iter(self.native.values())).is_frozen()
             self.world.freeze_all_traffic_lights(True)
+            self.disabled_states = {light.id: light.get_state() for light in self.native.values()}
+            self.hidden_parts = list(native_signal_part_ids(self.world, self.native.values()))
+            if self.hidden_parts:
+                self.world.enable_environment_objects(self.hidden_parts, False)
         # Revoke greens before opening another approach.
         changes = []
         for key, light in self.native.items():
-            state = self.by_native[key].phase(now).through
+            approach = self.by_native[key]
+            state = carla.TrafficLightState.Off if approach.unsignalized_junction else approach.phase(now).through
             if self.previous.get(key) != state:
                 changes.append((key, light, state))
         for key, light, state in sorted(changes, key=lambda item: item[2] == GREEN):
@@ -280,5 +294,10 @@ class JunctionSignals:
 
     def close(self):
         if self.was_frozen is not None:
+            if self.hidden_parts:
+                self.world.enable_environment_objects(self.hidden_parts, True)
+            for light in self.native.values():
+                if light.id in self.disabled_states:
+                    light.set_state(self.disabled_states[light.id])
             self.world.freeze_all_traffic_lights(self.was_frozen)
             self.was_frozen = None

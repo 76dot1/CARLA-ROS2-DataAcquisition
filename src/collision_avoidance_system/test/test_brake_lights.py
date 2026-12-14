@@ -91,6 +91,7 @@ def test_standstill_holds_pedal_and_moving_emergency_keeps_hazards_after_stop():
     node = SimpleNamespace(
         speed_samples=deque(), speed_limit=25., stopped=False, aeb_active=False,
         last_emergency_time=float('-inf'), pedestrian_braking=False, apply_lights=Mock(),
+        queue=SimpleNamespace(poll=lambda: None, following=False, launching=False, controls_launch=False, wait_gap=None, limit=float("inf")),
         check_red_light=lambda: False, red_light=False, turn_speed_limit=lambda: 25.,
         camera_speed=lambda: (25., True), ego=None, left_signals=None, turning=False,
         get_logger=Mock(), control_speed_publisher=Mock(), yield_limit_until=0.,
@@ -136,3 +137,29 @@ def test_standstill_holds_pedal_and_moving_emergency_keeps_hazards_after_stop():
     assert node.desired_speed == 0.
     tick(158, .15)
     assert not node.stopped and node.aeb_active
+
+
+def test_propulsion_clears_emergency_latch_even_if_supervisor_is_stale():
+    node=SimpleNamespace(speed_samples=deque(),aeb_active=True,pedestrian_braking=False,
+                         last_emergency_time=9.8,apply_lights=Mock())
+    msg=SimpleNamespace(velocity=3.,control=SimpleNamespace(brake=0.,throttle=.25),
+                        header=SimpleNamespace(stamp=SimpleNamespace(sec=10,nanosec=0)))
+    CollisionMonitorControl.vehicle_speed_callback(node,msg)
+    node.apply_lights.assert_called_with(0.,False)
+
+
+def test_external_driver_owns_pedals_and_turn_lamps_together():
+    node=SimpleNamespace(external_control=False,apply_lights=Mock(),speed_samples=deque())
+    CollisionMonitorControl.override_callback(node,SimpleNamespace(data=True))
+    CollisionMonitorControl.indicator_callback(node,SimpleNamespace(data=LEFT|RIGHT))
+    CollisionMonitorControl.external_command_callback(node,SimpleNamespace(brake=1.))
+    node.apply_lights.assert_called_with(1.,False)
+    CollisionMonitorControl.indicator_callback(node,SimpleNamespace(data=RIGHT))
+    assert node.indicator_bits==RIGHT
+    CollisionMonitorControl.external_command_callback(node,SimpleNamespace(brake=0.))
+    node.apply_lights.assert_called_with(0.,False)
+    node.apply_lights.reset_mock()
+    CollisionMonitorControl.vehicle_speed_callback(node,None)
+    node.apply_lights.assert_not_called()
+    CollisionMonitorControl.override_callback(node,SimpleNamespace(data=False))
+    assert node.indicator_bits==0 and not node.external_control

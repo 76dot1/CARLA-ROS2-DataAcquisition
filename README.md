@@ -8,6 +8,41 @@ Originally based on [asujaykk/Self-Driving-Car-CARLA-ROS2](https://github.com/as
 migrated from CARLA 0.9.15 to 0.9.16 with the ROS bridge switched to the
 [ika-rwth-aachen fork](https://github.com/ika-rwth-aachen/carla-ros-bridge).
 
+## RViz에서 경로를 고르는 센서 기반 자율주행
+
+출발지와 목적지를 RViz에서 정하면 자차가 연결된 차로를 따라 주행하고 목적지에서 정차합니다. 출발 전에 지도에서 경로, 회전 방향, 차로 연결을 결정합니다. 주행 중에는 자차 GNSS와 IMU로 위치와 방향을 추정하고, 전방 RGB와 차체에 장착한 깊이 카메라로 신호와 장애물을 관측합니다. NPC의 정답 좌표·속도나 신호 시간표는 이 RViz 주행기의 인지 입력에 들어가지 않습니다. CARLA는 센서 영상 생성, 주변 교통 구성, 차량 제어 명령 실행과 결과 측정을 담당합니다.
+
+| 상황 | 자차의 동작 |
+|---|---|
+| 직진과 신호 대기 | 일반 주행 목표 속도는 최대 25km/h입니다. 전방 RGB에서 신호와 흰 정지선을 찾고, 빨간불에 정지선이나 앞차 앞에서 멈춥니다. 초록불에도 앞차가 서 있으면 기다리고, 간격이 열리면 출발합니다. |
+| 좌회전 | 경로의 좌회전 진입 차로를 따라 방향지시등을 켭니다. 보호 좌회전에서는 RGB 영상의 좌회전 화살표를 확인합니다. 빨간 원형등과 좌회전 화살표가 동시에 켜져도 화살표를 판독하며, 회전 경로에 장애물이 남으면 제동합니다. |
+| 우회전 | 우측 차로에서 미리 우깜을 켭니다. 왼쪽에서 진출 차로로 합류할 수 있으면 회전 중에도 왼쪽 깊이 영상으로 접근 차량을 확인합니다. 본선에서 유일한 진입로를 따라 지선으로 빠지는 삼거리에서는 약 12km/h를 목표로 회전하면서 왼쪽 가장자리와 실제 회전 경로를 살핍니다. 시야가 가려지거나 물체가 들어오면 기다립니다. |
+| 좌우 차선변경 | 경로에 필요한 차선변경을 준비하며 목표 차로 앞뒤의 여유 거리와 거리 변화를 측정합니다. 뒤차가 빠르게 접근하면 현재 차로를 유지합니다. 합류 도중 위험해지면 차체가 경계선을 완전히 벗어나기 전에 원래 차로의 여유도 확인해 복귀하고, 간격이 생기면 다시 시도합니다. |
+| 보행자와 등화 | 깊이 영상에서 보행자 크기의 물체가 차도 쪽으로 접근하거나 주행 경로에 들어오는지 추적합니다. 급박하면 제동하고 주행 중 긴급제동에는 비상등을 켭니다. 이미 멈춘 상태에서 보행자가 지나가면 정지를 유지합니다. 브레이크등과 방향지시등은 함께 작동합니다. |
+| 주변 교통과 도착 | 경로에 맞는 장소에 배경 차량, 횡단 보행자, 차선변경 시 접근하는 뒤차, 합류로의 교차 차량을 배치합니다. 등장 가능한 상황은 선택한 경로의 구조와 길이에 따라 달라집니다. 도착하면 브레이크를 유지하고 목표점 오차·속도·접촉 횟수를 출력합니다. |
+
+### 다른 컴퓨터에서 같은 주행 모드 실행하기
+
+검증 환경은 **Ubuntu 24.04 x86-64, ROS 2 Jazzy, Python 3.12, CARLA 0.9.16, Town05_Opt**입니다. 아래 Ubuntu 설치 절차로 ROS와 시뮬레이터를 준비한 뒤 두 터미널을 사용하세요. 첫 터미널의 CARLA와 ROS 프로세스는 주행 동안 열어 둡니다.
+
+```bash
+git clone https://github.com/76dot1/CARLA-ROS2-DataAcquisition.git
+cd CARLA-ROS2-DataAcquisition
+bash tools/setup.sh
+bash tools/start_lane_course.sh
+```
+
+첫 터미널에 `All objects spawned`가 뜨면 두 번째 터미널에서 같은 저장소 디렉터리로 이동합니다.
+
+```bash
+source tools/env.sh
+python3 tools/drive_to.py
+```
+
+RViz에서 **2D Pose Estimate**로 출발 차로를 누르고 진행 방향으로 드래그합니다. **2D Goal Pose**로 도착 차로와 방향을 같은 방식으로 정합니다. 빨간 경로가 표시되면 주행이 시작됩니다. 도착 여부는 터미널의 `RVIZ ARRIVED`에서 확인합니다. 이 모드는 영상을 녹화하지 않습니다.
+
+최근 Town05 삼거리 검증에서는 같은 99개 경로점에서 진입 전 우깜 점등, 빈 우회전 구간 약 12km/h 통과, 이후 보행자 제동과 재출발을 확인했습니다. 이 주행의 최종 목표점 오차는 0.23m, 속도는 0.00km/h, 접촉은 0회였습니다. 다른 장비나 다른 경로에서 재검증할 때도 이 값들을 주행별로 비교할 수 있습니다.
+
 ## What runs
 
 | Component | What it does |
@@ -103,10 +138,28 @@ Each entrance shows its left arrow only when an incoming driving lane connects
 to a left exit. Approaches served together share a clock. If neither can turn
 left, the controller omits their protected-left interval and keeps two seconds
 of all-red clearance after yellow.
-Only the through color is sent to native CARLA actors. The chase view shows
-all four lenses. Entrances without native actors have world-positioned heads
-and stop lines used by the ego driver. CARLA Traffic Manager recognizes native
-actors. Normal acceleration and braking ramp with the simulator clock, so the
+The junction environment runs the lamps. It sends the through color to native
+CARLA actors for background traffic and renders horizontal heads in the world.
+The ego reads the original `rgb_front` camera frames directly. The ROS bridge
+publishes the same exposures on `/carla/hero/rgb_front/image`. The detector searches the image for a horizontal four-lamp housing above
+the forward driving corridor, using its outline, apparent size and position
+relative to the camera axis and horizon. It decodes the four slots only when
+a single candidate fits. It does not receive world coordinates or camera pose.
+Map topology identifies the upcoming regulated approach. Ego braking ranges
+the nearest continuous white transverse stripe in front RGB using the level
+2 m camera calibration. It confirms the stripe across exposures and uses ego
+odometry to track it once it passes below the hood. Without a usable line
+estimate the restrictive signal holds the brake. For through traffic, amber
+requests a stop while the front bumper is at or before the near edge of the
+paint. Once the bumper crosses that edge, the ego clears that approach even
+if the light turns amber or red. Obstacle braking remains active. The ego controller loads
+approach geometry without surveying the map's painted stop lines. At the two
+Town05 approaches with a zebra crossing and no continuous stop bar, the
+intersection environment renders a white bar across the incoming lanes.
+Their installation coordinates stay in the environment process.
+An unreadable or stale image withholds permission at the stop line. A green
+through lamp or left arrow requires confirmation in two distinct exposures.
+Normal acceleration and braking ramp with the simulator clock, so the
 pedal rate is independent of how fast the simulation is displayed. The red-light
 approach slows down before the line. Pedestrian emergency braking takes priority
 over the comfort limits.
@@ -188,6 +241,34 @@ An arrow pointing right in the default map view means east (+X). A click
 that publishes the same orientation also selects east. Where lanes overlap,
 the picker compares the lanes at both endpoints and prefers a connected
 through route when both arrows point toward the destination.
+
+To review signals in this RViz window, zoom in on a junction. Cyan dots
+show the signal heads from the chase view when that camera is available.
+Choose **Publish Point** and click a dot or a nearby green lane. A pink
+pin marks the clicked location. The map label and driver terminal show the
+map name and CARLA X/Y in metres, already converted from RViz coordinates.
+Each click replaces the previous pin. To report a signal issue, send the
+label and the direction you approached from. Picking a point leaves the
+route and vehicle controls alone.
+
+Junctions with no legal left turn from any entrance operate without signals.
+The scenery uses the map to place an inverted yield triangle and a blue
+supplemental plate facing each unsigned approach. During an RViz drive, the
+car identifies this sign in successive front RGB frames. To go straight it
+checks its front and both side depth views throughout the crossing. A visible
+signal takes precedence on approach, and the car keeps waiting if that head
+is later obscured. On right turns the left depth cameras monitor the joining
+lane. If they repeatedly observe a continuous stationary barrier across its
+extension, they check the visible space up to the barrier and keep watching
+for approaching traffic and pedestrians as the car turns. Run
+`python3 tools/demo_unsigned_turns.py` with the lane-course stack to see
+each available unsignalized turn followed by a protected left where available.
+To watch cross traffic at both unsigned merges, run
+`python3 tools/demo_right_turn_stream.py --all-sites`. Each approach gets
+one to four cars, with a fresh interval of 3.5–9.5 simulation seconds between
+spawns. Each NPC follows the through lane and brakes downstream. The demo
+checks the ego and each NPC for contact.
+
 The red line shows the active path. Choose a new goal during a drive to
 reroute from the vehicle's current position, or after arrival to drive again.
 To change the starting point as well, use **2D Pose Estimate** first. The
@@ -196,38 +277,55 @@ chosen lane. To drive from the current vehicle position to CARLA coordinates
 in metres, use `python3 tools/drive_to.py X Y --z Z`. Run one route publisher at a time.
 This mode uses the map topology and current traffic. On a planned right turn,
 the ego can pass its approach light on red when the turn path is clear.
-It yields to vehicles and pedestrians whose projected motion crosses that path. On a planned left turn,
-the arrow authorizes the ego's entry while the through signal stays red.
-The car checks for vehicles and pedestrians and enters once the path has been
-clear for two simulated seconds. In the third-person view, one compact signal head for the current approach shows four horizontal
-lenses (red, amber, left arrow, through green). The highlighted face stays at its
-signal head's world position, and the forward camera and mirrors keep their
-original fields of view. The Town05 demonstration runner remains a separate scenario.
+It yields to vehicles and pedestrians whose projected motion crosses that path.
+On a protected left, the forward RGB camera must see the green arrow. A pair
+of front-left cameras captures synchronized semantic labels and depth. The
+controller projects those pixels onto the planned curve using ego odometry and
+waits if a vehicle or pedestrian occupies or approaches the swept path, or if
+the camera cannot confirm visibility. Entry requires the arrow and two simulated
+seconds of clear observations. The camera keeps checking during the turn.
+With the lane-course stack running and the interactive route publisher closed,
+`python3 tools/demo_protected_left.py` demonstrates a remaining vehicle and
+a crossing pedestrian in successive runs without recording images.
+The front and chase cameras see the same signal in the world. The horizontal
+slots are red, amber, left arrow and through green, in that order.
+With the interactive route publisher closed, run
+`python3 tools/check_rgb_signals.py straight --site virtual` or
+`python3 tools/check_rgb_signals.py left --site native` (add `--show` for live front RGB detection) to verify a full stop,
+permitted entry and the correct exit against the raw RGB stream in Town05_Opt.
+Add `--measure-paint` to measure the bumper-to-paint gap independently with
+a downward RGB camera during the test. The measurement is never sent to the driver.
+
+With the lane-course stack, **LEFT CROSS TRAFFIC** in the right margin of the
+driving window shows an unmirrored view from the front-left corner of the car.
+The RGB camera looks 74° left and updates every 0.2 seconds of simulation time.
+The right-turn controller still uses its depth cameras to decide when to yield.
 
 On junction approaches, white pavement arrows and separate overhead lane-use signs
 show the exits connected to each incoming lane. Both use the same connector
-headings. The controller draws nearby markings in the CARLA world, so they
+headings. The junction environment draws nearby markings in the CARLA world, so they
 appear in RGB camera images, including the chase view.
 
 RViz displays the selected route through to the goal. While the ego checks a gap,
 the local controller follows the current lane and reserves room to merge before
 the junction. Once the vehicle changes lanes it rejoins the selected route.
 
-During destination driving, the front semantic and depth cameras measure
-vehicle and pedestrian surfaces against the planned path and the width of
-the ego vehicle. A nearby parked car outside this path can be passed at low
-speed. For a stationary car blocking the path, the driver checks lane-change
-permissions and opens two low-resolution depth cameras on the candidate side.
-It checks the visible gap and rear closing speed throughout the maneuver.
-Pedestrians crossing the path take priority.
-The driver matches visible pedestrian positions across camera frames to estimate
-whether their motion intersects the route as the ego approaches. A close
-intrusion can trigger emergency braking on its first observation. Emergency braking
-activates both hazard lamps. Hard braking for a camera-detected pedestrian also
-activates them when ordinary yielding causes the stop. The lamps hold for four
-simulated seconds after hard braking ends, then restore the current turn request.
-For left and right turns, the car signals up to 200 m before the junction measured
-along the route. If another junction comes first, the signal starts after its exit.
+The RViz driver freezes the selected directed path before departure. Onboard GNSS
+and compass measurements locate the ego on that path. The forward RGB camera
+reads the traffic signal and painted stop line. Depth cameras measure occupied
+space in the driving corridor. A crossing pedestrian triggers braking when it
+enters that corridor. Both indicators can illuminate for up to three simulated
+seconds during emergency braking and clear when propulsion resumes.
+
+Before and during a right turn, the driver checks the left-side depth views
+for approaching traffic. During a lane change it measures front and rear
+bumper clearance in the destination lane and estimates closing speed from
+successive depth exposures. Before the car clears the divider, a closing rear
+vehicle can cancel the merge. The driver checks the space in the original lane
+before steering back. Once the whole car is in the destination lane, it stays
+there. If the following junction needs another lane change, the driver first
+finishes the turn and clears the exit. At the selected destination it holds the brake.
+The terminal reports the camera decisions, arrival distance and measured speed.
 
 To repeat the clearance trials, start the Town05 lane-course stack and run
 `python3 tools/drive_to.py --no-random-events` after sourcing `tools/env.sh`.
@@ -240,17 +338,13 @@ contacts and remove their actors afterward. To run a subset, supply case
 names such as `center boxed walker`. Normal RViz driving uses
 `python3 tools/drive_to.py` with route traffic enabled.
 
-The lab RViz driver adds up to four moving cars along the selected route or
-its parallel lanes. Their free-flow target is 21–25 km/h. They follow the
-junction signals and slow for other traffic. The driver refills empty slots
-ahead as the ego moves and removes its actors when the route changes or ends.
+The RViz scene keeps up to two background vehicles near the route. A legal
+lane-change approach with sufficient room can receive an accelerating rear
+vehicle. A right turn that merges with a connected through lane can receive
+cross traffic. A pedestrian crossing is placed on suitable pavement clear
+of planned turns and lane changes. The simulator stages the actors and
+independently checks the result. The ego controller receives the preplanned
+path and onboard sensor observations. It treats an obstructed view as a
+reason to wait at the merge.
 
-A fifth slot is reserved for a passing vehicle. The driver chooses a random
-point on a planned lane-change approach with enough road to pass and merge.
-The rear vehicle starts 18–24 m behind in the target lane and accelerates
-as traffic permits. Actual gaps and closing speeds govern the ego's response.
-The ego continues in its lane, checks for two continuous seconds of clearance,
-then merges and keeps checking traffic. A route event counts as complete only
-after an observed yield, pass and subsequent merge. Routes without a suitable
-lane change or sufficient room can finish without this event.
 Use `--no-random-events` to disable the extra route traffic and pedestrian.

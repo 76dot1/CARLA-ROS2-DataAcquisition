@@ -37,6 +37,25 @@ def approaching_overlap(actor, other):
     return True
 
 
+def npc_turn_occupied(traffic, npc_id, turn, first_point=0):
+    """Predict crossing traffic for a scenario NPC following its scripted route."""
+    for other in traffic:
+        if other.id == npc_id or not other.is_alive:
+            continue
+        position = other.get_location()
+        velocity = other.get_velocity()
+        if position.distance(turn.line.location) > 45 + 6 * velocity.length():
+            continue
+        clearance = 1.5 + other.bounding_box.extent.y + other.bounding_box.extent.x
+        speed2 = velocity.x**2 + velocity.y**2
+        for point in turn.movement[first_point:]:
+            delta = point - position
+            t = min(6, max(0, (delta.x*velocity.x + delta.y*velocity.y) / speed2)) if speed2 else 0
+            if point.distance(position + velocity*t) < clearance:
+                return True
+    return False
+
+
 def bend_limits(path, cruise):
     """Cap lateral acceleration through bends and brake on the approach (km/h)."""
     limits = [cruise] * len(path)
@@ -370,7 +389,14 @@ class RouteTraffic:
                           f'{actor.get_velocity().length()*3.6:.1f} km/h', flush=True)
             if actor is self.rear:
                 speed = min(speed, self.rear_limits[idx])
-            limit = min(speed, turns.update(self.world,actor,idx,now,lambda msg:None))
+            def inspect_npc_turn(turn, first_point):
+                if not turns.entered and npc_turn_occupied(traffic, actor.id, turn, first_point):
+                    return 'traffic'
+                return 'clear'
+
+            limit = min(speed, turns.update(tf, actor.bounding_box, idx, now,
+                                            lambda msg: None, inspect_npc_turn,
+                                            lambda light: light.phase(now).left))
             lane = self.road.get_waypoint(tf.location)
             right = turns.right_turn_at(idx)
             for signal, _, line in self.network.stops_for(lane):
@@ -380,7 +406,7 @@ class RouteTraffic:
                 if gap < -.3 or (turns.active and signal in turns.active.lights):
                     continue
                 if right and signal in right.lights:
-                    if turns.occupied(self.world,actor,right):
+                    if npc_turn_occupied(traffic, actor.id, right):
                         limit = min(limit,approach_speed(gap))
                     continue
                 if signal.yield_only:

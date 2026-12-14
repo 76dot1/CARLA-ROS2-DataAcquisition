@@ -3,6 +3,7 @@ from itertools import groupby
 import math
 import os
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import Mock
 
 import carla
@@ -14,6 +15,60 @@ from collision_avoidance_system.signal_timing import (
 
 
 MAPS = Path(os.environ.get('CARLA_ROOT', '')) / 'CarlaUE4/Content/Carla/Maps/OpenDrive'
+
+
+def test_removed_signal_hides_only_parts_of_its_own_assembly():
+    from collision_avoidance_system.native_signal_visibility import native_signal_part_ids
+
+    anchor = carla.Transform(carla.Location(x=8.))
+    other = carla.Transform(carla.Location(x=10.))
+    def part(index, name, pose):
+        return SimpleNamespace(id=index, name=name, transform=pose)
+
+    objects = {
+        carla.CityObjectLabel.TrafficLight: [part(1, 'A_TrafficLight_0', anchor),
+                                            part(2, 'B_TrafficLight_0', other)],
+        carla.CityObjectLabel.Poles: [part(3, 'A_Poles_1', anchor), part(4, 'Street_Poles_1', anchor),
+                                     part(5, 'B_Poles_1', other)],
+    }
+    world = SimpleNamespace(get_environment_objects=objects.__getitem__)
+    light = SimpleNamespace(get_transform=lambda: anchor)
+    assert native_signal_part_ids(world, [light]) == {1, 3}
+
+
+def test_native_and_virtual_approaches_use_the_same_four_lens_geometry():
+    from collision_avoidance_system.signal_timing import Approach
+    from collision_avoidance_system.world_signal import LENS_PITCH
+
+    line = carla.Transform()
+    lane = SimpleNamespace(transform=line)
+    def approach(index, native):
+        return Approach(index, 1, lanes={0: (lane, line)}, native=native,
+                        movements={0: {'straight', 'left'}})
+
+    net = JunctionSignals.__new__(JunctionSignals)
+    native, virtual, unsigned = approach(0, {10: object()}), approach(1, {}), approach(2, {})
+    net.virtual = [(a, (None, None, carla.Location(x=20, z=5))) for a in (native, virtual)]
+    for a in (native, virtual):
+        a.phase = Mock(side_effect=AssertionError('Geometry must not read the aspect'))
+        red, amber, arrow, green = net.signal_face(a)
+        assert red.y < amber.y < arrow.y < green.y
+        assert amber.y - red.y == pytest.approx(LENS_PITCH)
+    assert net.signal_face(unsigned) is None
+
+
+def test_cantilever_ends_at_housing_edge_before_the_inactive_lenses():
+    from collision_avoidance_system.signal_timing import STOP
+    from collision_avoidance_system.world_signal import draw_signal, lens_centers
+
+    debug = Mock()
+    line = carla.Transform()
+    head, mast, pole = (carla.Location(20, 0, 5), carla.Location(20, 4, 5),
+                        carla.Location(20, 4, 0))
+    draw_signal(debug, line, (pole, mast, head), STOP, .3)
+    support = [call for call in debug.draw_line.call_args_list if call.args[0] == mast]
+    assert len(support) == 1
+    assert support[0].args[1].y > lens_centers(line, head)[-1].y
 
 
 @pytest.mark.parametrize('path', sorted(MAPS.glob('*.xodr')), ids=lambda p: getattr(p, 'stem', ''))
@@ -47,11 +102,13 @@ def test_virtual_signal_poles_clear_driving_lanes(path):
     world = Mock()
     world.get_actors.return_value.filter.return_value = []
     net = JunctionSignals(world, road)
-    # Exercise every approach, even those normally served by a native signal.
-    assert net.virtual
     displayed = {a for a, _ in net.virtual}
+    junctions_with_left = {a.junction for a in net.approaches
+                           if any('left' in exits for exits in a.movements.values())}
     for a in net.approaches:
-        assert (a in displayed) == any(exits != {'right'} for exits in a.movements.values())
+        eligible = a.junction in junctions_with_left and any(
+            exits != {'right'} for exits in a.movements.values())
+        assert (a in displayed) == eligible
     for approach, (foot, mast, head) in net.virtual:
         assert foot is not None and mast.z == pytest.approx(head.z)
         assert mast.z - foot.z > 4
@@ -101,8 +158,9 @@ def test_t_junction_near_west_edge_keeps_direct_left():
     assert len({wp.junction_id for wp, _ in route if wp.is_junction}) == 1
 
 
-def test_right_only_t_entrance_yields_to_approaching_main_road_vehicle():
+def test_background_npc_yields_to_main_road_vehicle_at_right_only_t_entrance():
     from collision_avoidance_system.left_turn_signal import LeftTurnSignals
+    from route_traffic import npc_turn_occupied
 
     path = MAPS / 'Town05_Opt.xodr'
     if not path.exists():
@@ -131,10 +189,8 @@ def test_right_only_t_entrance_yields_to_approaching_main_road_vehicle():
               and a.transform.get_forward_vector().dot(b.transform.get_forward_vector()) > .95)
     actor = Mock(id=2, type_id='vehicle.test')
     actor.bounding_box.extent = carla.Vector3D(2.2, 1., .8)
-    world.get_actors.return_value = [actor]
     actor.get_location.return_value = entry.transform.location
     actor.get_velocity.return_value = entry.transform.get_forward_vector()*7
-    ego = Mock(id=1)
-    assert turns.occupied(world, ego, turn)
+    assert npc_turn_occupied([actor], 1, turn)
     actor.get_location.return_value = route[-1].next(15)[0].transform.location
-    assert not turns.occupied(world, ego, turn)
+    assert not npc_turn_occupied([actor], 1, turn)

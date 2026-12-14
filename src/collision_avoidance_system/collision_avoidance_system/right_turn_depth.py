@@ -192,7 +192,7 @@ class RightTurnDepth:
             sensor.listen(frames.append)
         return True
 
-    def limit(self, world, road, ego, turn, odometry, now):
+    def limit(self, world, road, ego, turn, odometry, now, line_gap=None):
         if turn is None:
             if self.key is not None or self.sensors:
                 self.close()
@@ -200,13 +200,13 @@ class RightTurnDepth:
         if not odometry:
             return 0.
         _, latest = odometry[-1]
-        gap = stop_line_gap(latest, ego.bounding_box, turn.line)
+        gap = (line_gap(turn.key[0]) if line_gap else stop_line_gap(latest, ego.bounding_box, turn.line))
         if self.key != turn.key:
             self.close()
             self.key = turn.key
-        if gap > 28.:
+        if gap is not None and gap > 28.:
             return math.inf
-        hold = approach_speed(gap)
+        hold = approach_speed(gap) if gap is not None else 0.
         if self.strips is None:
             self.strips = conflict_strips(road, turn)
         if self.strips is None:
@@ -228,7 +228,12 @@ class RightTurnDepth:
         edge_gap = min(distance for _, distance in pending)
         # If the view becomes uncertain while turning, brake before the edge.
         # These caps are km/h. Leave enough distance to stop on the next image.
-        hold = min(hold, approach_speed(edge_gap))
+        if gap is None:
+            # An unmarked entrance still has a crossing traffic boundary.
+            # Creep only to the edge observable to the cross-traffic cameras.
+            hold = min(4., approach_speed(edge_gap))
+        else:
+            hold = min(hold, approach_speed(edge_gap))
         peek_speed = min(4., max(1.4, 1.6 * max(0., edge_gap)))
         if not self.sensors and not self.open(world, ego):
             self.status = 'waiting for depth cameras'
@@ -272,7 +277,7 @@ class RightTurnDepth:
             elif self.clear_since is None:
                 self.clear_since = captured
         if self.clear_since is None or stamp-self.clear_since < .7:
-            if gap <= 1. and self.at_line_since is None:
+            if (gap is None or gap <= 1.) and self.at_line_since is None:
                 self.at_line_since = now
             if (self.status == 'view obstructed' and self.at_line_since is not None
                     and now-self.at_line_since > .7):
@@ -286,4 +291,4 @@ class RightTurnDepth:
         if all(strip.entered for strip in self.strips):
             self.status = 'entered'
             return math.inf
-        return peek_speed if gap < 3. else min(approach_speed(gap) + 3., 12.)
+        return peek_speed if gap is None or gap < 3. else min(approach_speed(gap) + 3., 12.)

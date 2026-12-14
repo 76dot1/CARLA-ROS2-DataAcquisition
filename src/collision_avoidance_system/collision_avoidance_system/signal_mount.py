@@ -5,8 +5,6 @@ from math import cos, floor, radians, sin
 
 import carla
 
-from .lane_geometry import lane_walk
-
 
 class SignalSites:
     STEP = 1.0
@@ -34,22 +32,6 @@ class SignalSites:
                 return False
         lane = self.road.get_waypoint(foot, project_to_road=False, lane_type=carla.LaneType.Driving)
         return lane is None or not -2 < lane.transform.location.z-foot.z < self.HEIGHT+1
-
-    def foot_sites(self, lane, line, side, head):
-        # Start at the stop line and follow the actual approach back around a bend.
-        samples = list(lane_walk(lane, 26, 2, backward=True))
-        first = min(range(len(samples)), key=lambda i: samples[i].transform.location.distance(line.location))
-        sites = []
-        for wp in samples[first:first+8]:
-            tf = wp.transform
-            for setback in (2., 3., 4.5, 6., 9., 12., 16.):
-                foot = tf.location + tf.get_right_vector() * (side * (wp.lane_width/2 + setback))
-                sites.append((foot.distance(head), foot))
-        for _, foot in sorted(sites, key=lambda item: item[0]):
-            sidewalk = self.road.get_waypoint(foot, False, carla.LaneType.Sidewalk)
-            if sidewalk and abs(sidewalk.transform.location.z-foot.z) < 1:
-                foot.z = sidewalk.transform.location.z
-            yield foot
 
     def mount(self, lanes_left_to_right):
         lane, line = lanes_left_to_right[-1]
@@ -84,9 +66,14 @@ class SignalSites:
                                 return cantilever(foot)
             break
 
-        head = center + forward*6 + carla.Vector3D(z=self.HEIGHT)
-        for lane_line, side in ((lanes_left_to_right[-1], 1), (lanes_left_to_right[0], -1)):
-            for foot in self.foot_sites(*lane_line, side, head):
-                if self.clear(foot):
-                    return cantilever(foot)
+        # Maps without a labelled far-side sidewalk still need a head that
+        # remains visible to a forward camera when stopped at the painted line.
+        for ahead in (16., 22., 28., 34., 40.):
+            for side in (1, -1):
+                edge_lane, edge = lanes_left_to_right[-1 if side == 1 else 0]
+                for setback in (3., 5., 7., 10., 14., 18., 22.):
+                    foot = edge.location + forward * ahead + right * (side * (edge_lane.lane_width/2 + setback))
+                    if self.clear(foot):
+                        return cantilever(foot)
+        head = center + forward * 16. + carla.Vector3D(z=self.HEIGHT)
         return None, None, head

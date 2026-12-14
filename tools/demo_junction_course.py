@@ -1,10 +1,8 @@
 """Plan and drive a single itinerary covering four-way and T-junction movements."""
 from collections import Counter
 from contextlib import ExitStack
-from dataclasses import dataclass
 from heapq import heappush, heappop
 import math
-import random
 
 from merge_event import select_sites
 from demo_right_turn_stream import TrafficStream
@@ -18,7 +16,7 @@ from rcl_interfaces.msg import Log
 
 from check_pedestrian_course import walk
 from collision_avoidance_system.lane_geometry import lane_walk, coincides
-from collision_avoidance_system.lane_guidance import connector_direction
+from junction_movements import movements
 from collision_avoidance_system.signal_timing import JunctionSignals
 from drive_to import drive
 from turn_entry import adjacent_driving
@@ -27,46 +25,7 @@ REQUIRED = ('4-straight', '4-left', '4-right', '3-unsigned-right')
 FOLLOW = RoadOption.LANEFOLLOW
 
 
-@dataclass
-class Movement:
-    name: str
-    inside: list
-    approach: object
-    departure: object
-    action: RoadOption
-
-
-def movements(road, signals):
-    junctions = {p.junction_id: p.get_junction() for edge in road.get_topology() for p in edge if p.is_junction}
-    result = []
-    for junction in junctions.values():
-        edges = junction.get_waypoints(carla.LaneType.Driving)
-        bearings = []
-        for a,b in edges:
-            for yaw in (a.transform.rotation.yaw+180, b.transform.rotation.yaw):
-                if all(abs((yaw-other+180)%360-180)>48 for other in bearings):
-                    bearings.append(yaw)
-        for a,b in edges:
-            before, after = a.previous(.5), b.next(.5)
-            if len(before)!=1 or len(after)!=1 or before[0].is_junction or after[0].is_junction:
-                continue
-            entry, exit_lane = before[0], after[0]
-            direction = connector_direction(entry.transform.rotation.yaw,exit_lane.transform.rotation.yaw)
-            if direction=='uturn':
-                continue
-            if direction in ('left','right') and (adjacent_driving(entry,direction) or adjacent_driving(exit_lane,direction)):
-                continue
-            approaches = [ap for ap,stop,_ in signals.stops_for(entry) if coincides(stop.transform,entry.transform,2)]
-            if not approaches:
-                continue
-            unsigned = approaches[0].yield_only and direction=='right'
-            name = f'{len(bearings)}-' + ('unsigned-' if unsigned else '') + direction
-            action = {'left':RoadOption.LEFT,'right':RoadOption.RIGHT,'straight':RoadOption.STRAIGHT}[direction]
-            result.append(Movement(name,[a]+list(a.next_until_lane_end(1.))+[b],entry,exit_lane,action))
-    return result
-
-
-def road_links(moves):
+def road_links(moves, merge_runway=48):
     links = [[] for _ in moves]
     for i, move in enumerate(moves):
         block = list(lane_walk(move.departure,500))
@@ -78,7 +37,7 @@ def road_links(moves):
             for count in range(1,4):
                 # Reserve enough straight pavement both to merge and to settle.
                 mark = 12 if count==1 else 44
-                if len(current)<mark+48 or not all(w.lane_change & flag for w in current[mark:mark+28]):
+                if len(current)<mark+merge_runway or not all(w.lane_change & flag for w in current[mark:mark+28]):
                     break
                 source = current[mark]
                 if not adjacent_driving(source,direction):
@@ -95,12 +54,32 @@ def road_links(moves):
     return links
 
 
-def plan(road, signals):
+def plan(road, signals, *, variety_rng=None):
     moves = movements(road,signals)
     print('Available movements',dict(Counter(m.name for m in moves)),flush=True)
-    links = road_links(moves)
+    links = road_links(moves, merge_runway=90 if variety_rng else 48)
     def bit(move):
         return 1<<REQUIRED.index(move.name) if move.name in REQUIRED else 0
+    # Scenario planning only. Two copies of the same CHANGELANE action
+    # describe the source and destination of one change.
+    left_bit = 1 << len(REQUIRED)
+    right_bit = left_bit << 1 if variety_rng is not None else left_bit
+    required_mask = (left_bit - 1) | left_bit | right_bit
+
+    def change_bits(path):
+        bits = 0
+        if not any(action in (RoadOption.CHANGELANELEFT, RoadOption.CHANGELANERIGHT) for _, action in path):
+            return bits
+        for site in select_sites(path):
+            actions = [action for _, action in path[site.first:site.last+1]
+                       if action in (RoadOption.CHANGELANELEFT, RoadOption.CHANGELANERIGHT)]
+            if actions:
+                bits |= left_bit if actions[0] == RoadOption.CHANGELANELEFT else right_bit
+        return bits
+
+    options = [[(j, weight * (variety_rng.uniform(.75, 1.35) if variety_rng else 1.),
+                 path, change_bits(path)) for j, weight, path in successors]
+               for successors in links]
     frontier, costs, parent = [],{},{}
     starts = {}
     for i, m in enumerate(moves):
@@ -129,7 +108,7 @@ def plan(road, signals):
         if not select_sites(entry):
             continue
         starts[i] = entry
-        state = (i,bit(m) | (1<<len(REQUIRED)))
+        state = (i,bit(m) | (left_bit if left else right_bit))
         costs[state] = len(m.inside)
         heappush(frontier,(costs[state],state))
     while frontier:
@@ -137,12 +116,11 @@ def plan(road, signals):
         if cost!=costs[state]:
             continue
         i,mask = state
-        if mask == (2<<len(REQUIRED))-1 and len(list(lane_walk(moves[i].departure,18)))>=19:
+        if mask == required_mask and len(list(lane_walk(moves[i].departure,18)))>=19:
             break
-        for j,weight,path in links[i]:
+        for j,weight,path,merge_bit in options[i]:
             if moves[j].name in ('3-left', '3-right'):
                 continue
-            merge_bit = (1<<len(REQUIRED)) if any(a in (RoadOption.CHANGELANELEFT,RoadOption.CHANGELANERIGHT) for _,a in path) and select_sites(path) else 0
             nxt=(j,mask|bit(moves[j])|merge_bit)
             if cost+weight < costs.get(nxt,math.inf):
                 parent[nxt]=state,path
@@ -165,6 +143,25 @@ def plan(road, signals):
         checks.append((begin,len(route)-1,move))
     route.extend((w,FOLLOW) for w in lane_walk(parts[0][1].departure,18))
     return route, checks
+
+
+def make_cross_traffic(world,road,route,first,last,unsigned,resources, *, approach_trigger=None,trial_timeout=180.):
+    """Build independent NPC staging and scoring for the outgoing traffic lane."""
+    signals = JunctionSignals(world,road)
+    turns = LeftTurnSignals(road,{})
+    turns.set_route([wp.transform.location for wp,_ in route[max(0,first-10):last+12]],signals.stops)
+    turn = turns.right_turn_at(0)
+    edges = unsigned.inside[0].get_junction().get_waypoints(carla.LaneType.Driving)
+    pair = next(((a,b) for a,b in edges if b.transform.location.distance(unsigned.inside[-1].transform.location)<2.
+                 and a.transform.get_forward_vector().dot(b.transform.get_forward_vector())>.95),None)
+    strips=conflict_strips(road,turn) if turn is not None else None
+    if pair is None or not strips:
+        print(f'No through feeder enters the selected outbound lane at route sample {first}',flush=True)
+        return None
+    entry,exit_lane=pair
+    fixture = unsigned.approach,route[-1][0],route,entry,exit_lane
+    return TrafficStream(world,fixture,resources,strips[0].boundary,
+                         approach_trigger=approach_trigger,trial_timeout=trial_timeout)
 
 
 class Course:
@@ -214,7 +211,8 @@ class Course:
                     self.visited.add(move.name)
                     self.completed+=1
         # The actor is controlled only by the scenario. Ego uses the normal camera pipeline.
-        if self.stream_begin-8 <= idx <= self.stream_end+16:
+        if (self.stream_begin-8 <= idx <= self.stream_end+16 or
+                (self.stream.begin is not None and self.stream.cleared_count < self.stream.count)):
             self.stream.observe(snap, ego, events)
         lane=self.route[self.pedestrian_index][0]
         tf=lane.transform
@@ -248,9 +246,9 @@ class Course:
         if (not set(REQUIRED).issubset(self.visited) or self.completed!=len(self.checks)
                 or not (self.observed and self.stopped and self.walked) or self.contacts):
             raise RuntimeError(f'Incomplete course: {self.visited}, pedestrian stop={self.stopped}, contacts={self.contacts}')
-        if not events.completed or not self.stream.waited or self.stream.entry_passes != self.stream.count:
-            raise RuntimeError(f'Traffic verification: merge={events.completed}, waited={self.stream.waited}, '
-                               f'cars passed before entry={self.stream.entry_passes}/{self.stream.count}')
+        self.stream.verify_traffic()
+        if not events.completed:
+            raise RuntimeError('Lane change not verified')
         self.end_verified=True
 
 
@@ -270,16 +268,7 @@ def main():
         course=Course(route,checks,world,resources,node)
         unsigned = course.unsigned
         first, last = course.stream_begin, course.stream_end
-        signals = JunctionSignals(world,road)
-        turns = LeftTurnSignals(road,{})
-        turns.set_route(course.points[first-10:last+12],signals.stops)
-        turn = turns.right_turn_at(0)
-        edges = unsigned.inside[0].get_junction().get_waypoints(carla.LaneType.Driving)
-        entry, exit_lane = next((a,b) for a,b in edges if b.transform.location.distance(unsigned.inside[-1].transform.location)<1
-                                and a.transform.get_forward_vector().dot(b.transform.get_forward_vector())>.95)
-        fixture = unsigned.approach,route[-1][0],route,entry,exit_lane
-        course.stream = TrafficStream(world,fixture,resources,conflict_strips(road,turn)[0].boundary,
-                                      count=random.randint(2,4), interval=random.uniform(6.5,7.5))
+        course.stream = make_cross_traffic(world,road,route,first,last,unsigned,resources)
         print(f'Unsigned approach: {course.stream.count} cross-traffic vehicles',flush=True)
         def report(message):
             if 'Front camera: pedestrian emergency' in message.msg:
@@ -305,4 +294,5 @@ def main():
 
 
 if __name__=='__main__':
-    main()
+    from demo_sensor_course import main as sensor_course
+    sensor_course()

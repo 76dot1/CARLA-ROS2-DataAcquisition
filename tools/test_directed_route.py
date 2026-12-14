@@ -249,31 +249,19 @@ def test_recover_an_aligned_connector_when_nearest_lane_crosses_it():
     assert lane_at_pose(road, pose, (wp for _, wp in samples.near(pose.location))) is along
 
 
-def test_native_head_uses_the_aspect_at_exposure_when_actor_state_has_advanced():
-    import numpy as np
+def test_chase_view_preserves_captured_signal_pixels():
+    from array import array
     from types import SimpleNamespace
-    from collision_avoidance_system.signal_timing import Approach
-    from traffic_heads import NativeHead, TrafficHeads
 
-    camera = Mock(attributes={'fov': '90'})
-    camera.get_transform.return_value = carla.Transform()
-    camera.parent.get_location.return_value = carla.Location()
-    head = NativeHead(Mock(), carla.Location(x=20.), [])
-    approach = Approach(-1, 1, axes=2, plan='general', movements={0: {'straight', 'left'}})
-    # A late frame may be rendered while the native head is already green.
-    head.light.get_state.return_value = carla.TrafficLightState.Green
-    heads = TrafficHeads.__new__(TrafficHeads)
-    heads.road, heads.world = Mock(), Mock()
-    heads.world.cast_ray.return_value = []
-    heads.camera, heads.ego, heads.fov = camera, camera.parent, 90.
-    heads.virtual, heads.heads = [], [head]
-    heads.network = SimpleNamespace(by_native={head.light.id: approach},
-                                    stops_for=lambda lane: [(approach, None, None)])
-    red, amber, green = (45, 47, 255), (16, 172, 255), (76, 255, 45)
-    for stamp, enabled in ((59.9, (True, False, True)), (60., (True, True, False)),
-                           (61.9, (True, True, False)), (62., (True, False, False))):
-        scene = np.zeros((480, 640, 4), dtype=np.uint8)
-        heads.render(scene, stamp)
-        lit = tuple(tuple(scene[240, 320 + round(k * 3), :3]) == color
-                    for k, color in zip((-3.9, -1.3, 1.3), (red, amber, green)))
-        assert lit == enabled
+    import numpy as np
+    from sensor_msgs.msg import Image
+    from signal_view import SignalView
+
+    view = SimpleNamespace(output=Mock(), mirrors={}, cross_left=None)
+    source = np.random.default_rng(7).integers(0, 256, (480, 640, 4), dtype=np.uint8)
+    image = Image(width=640, height=480, encoding='bgra8', step=2560,
+                  data=array('B', source.tobytes()))
+    SignalView.display(view, image)
+    (result,), _ = view.output.publish.call_args
+    actual = np.frombuffer(result.data, np.uint8).reshape(600, 800, 4)
+    np.testing.assert_array_equal(actual[:480, :640], source)

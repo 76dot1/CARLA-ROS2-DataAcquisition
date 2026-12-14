@@ -37,6 +37,8 @@ WHITE = carla.Color(8, 8, 8)
 BLUE = carla.Color(0, 0, 1)
 STEEL = carla.Color(0, 0, 0)
 UP = carla.Vector3D(z=1.)
+# Keep lane-use boards vertically clear of the sightline to the 5.4 m heads.
+SIGN_HEIGHT = 7.5
 
 
 @dataclass
@@ -63,7 +65,7 @@ def build_display(approach):
         right = sign.get_right_vector()
         forward = sign.get_forward_vector()
         width = min(2.55, samples[line + distance].lane_width * .84)
-        center = sign.location + UP * 5.85
+        center = sign.location + UP * SIGN_HEIGHT
         mounts.append((center, right, samples[line + distance].lane_width, sign.location))
         # Thin overlapping blue strips form an opaque board in the RGB scene.
         for i in range(10):
@@ -100,7 +102,7 @@ def build_display(approach):
     inner = mounts[0][0]
     outer, right, width, ground = mounts[-1]
     foot = ground + right*(width/2 + .85)
-    top = foot + UP*6.74
+    top = foot + UP*(SIGN_HEIGHT+.89)
     strokes.extend([(foot, top, .15, STEEL), (top, outer+UP*.89, .12, STEEL)])
     for a, b in zip(mounts, mounts[1:]):
         strokes.append((a[0]+UP*.89, b[0]+UP*.89, .12, STEEL))

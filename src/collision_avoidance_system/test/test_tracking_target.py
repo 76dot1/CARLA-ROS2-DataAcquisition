@@ -25,9 +25,10 @@ def test_connected_merge_path_can_steer_without_waiting_for_another_odom_tick():
     from geometry_msgs.msg import PoseStamped
     from nav_msgs.msg import Path
     from collision_avoidance_system.collision_monitor_control import CollisionMonitorControl
+    from collision_avoidance_system.queue_camera import QueueCamera
     from collision_avoidance_system.longitudinal_control import LongitudinalControl
 
-    node = SimpleNamespace(ego_xy=(35., 0.), heading=0., odometry_time=12., path_odom_stamp=0.,
+    node = SimpleNamespace(queue=QueueCamera(), signal_camera=None, ego_xy=(35., 0.), heading=0., odometry_time=12., path_odom_stamp=0.,
                            path_xy=[(34., 0.), (36., 0.)], speed_limit=25., turn_speed=12.,
                            people=SimpleNamespace(tracks=[]), steer=.04, desired_speed=20., spd=18.,
                            control_time=11.9, stopped=False, aeb_active=False, red_light=False, junction_braking=False,

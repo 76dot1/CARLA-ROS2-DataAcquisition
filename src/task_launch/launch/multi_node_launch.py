@@ -1,8 +1,13 @@
+import sys
+
 from launch import LaunchDescription
+from launch.actions import ExecuteProcess
 from launch_ros.actions import Node
 
 def generate_launch_description():
     return LaunchDescription([
+        ExecuteProcess(cmd=[sys.executable, '-m', 'collision_avoidance_system.signal_environment'],
+                       output='screen'),
         Node(
             package='carla_ad_agent',
             executable='local_planner',

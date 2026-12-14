@@ -5,12 +5,13 @@ from collections import deque
 from geometry_msgs.msg import PointStamped
 from sensor_msgs.msg import Image
 from collision_avoidance_system.camera_clearance import observe
+from collision_avoidance_system.queue_camera import QueueCamera
 from collision_avoidance_system.pedestrian_tracking import PedestrianTracker
 from collision_avoidance_system.path_tracking import tracking_target
-from cv_bridge import CvBridge
+from cv_bridge import CvBridge, CvBridgeError
 from carla_msgs.msg import CarlaEgoVehicleControl, CarlaEgoVehicleStatus
 
-from rclpy.qos import QoSProfile, DurabilityPolicy
+from rclpy.qos import QoSProfile, DurabilityPolicy, ReliabilityPolicy
 from std_msgs.msg import Float64, Bool, UInt8
 from nav_msgs.msg import Path, Odometry
 
@@ -20,14 +21,18 @@ import math
 import time
 import carla
 from collision_avoidance_system.longitudinal_control import (
-    LongitudinalControl, approach_speed, interpolate_route_speed, painted_lines, stop_line_gap, turn_speed_profile,
+    LongitudinalControl, approach_speed, interpolate_route_speed, turn_speed_profile,
 )
 from collision_avoidance_system.left_turn_signal import LeftTurnSignals
+from collision_avoidance_system.left_turn_camera import LeftTurnCamera
+from collision_avoidance_system.stop_line_camera import StopLineCamera
+from collision_avoidance_system.front_signal import FrontSignalCamera
 from collision_avoidance_system.right_turn_depth import RightTurnDepth
 from carla_common.transforms import ros_pose_to_carla_transform
 from collision_avoidance_system.sarround_monitor import SarroundMonitor
-from collision_avoidance_system.signal_timing import JunctionSignals, RED, YELLOW
+from collision_avoidance_system.signal_timing import JunctionSignals
 
+LINE_SEARCH_KMH = 6.0
 BRAKE_LIGHT = int(carla.VehicleLightState.Brake)
 TURN_LIGHTS = int(carla.VehicleLightState.LeftBlinker) | int(carla.VehicleLightState.RightBlinker)
 
@@ -42,6 +47,13 @@ class CollisionMonitorControl(Node):
         self.create_subscription(UInt8, '/carla/hero/indicator_request', self.indicator_callback,
                                  QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL))
         
+        self.external_control = False
+        self.external_brake = 0.
+        self.create_subscription(Bool, '/carla/hero/vehicle_control_manual_override',
+                                 self.override_callback, QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL))
+        self.create_subscription(CarlaEgoVehicleControl, '/carla/hero/vehicle_control_cmd_manual',
+                                 self.external_command_callback, 1)
+
         #create speed command publisher
         qos_profile = QoSProfile(depth=10,durability=DurabilityPolicy.TRANSIENT_LOCAL)
         self.control_speed_publisher = self.create_publisher(Float64, '/carla/hero/speed_command',qos_profile)
@@ -62,10 +74,11 @@ class CollisionMonitorControl(Node):
             10
         )        
 
-        #create subscriber for rgb_front_sensor imager
+        self.signal_camera = None
+        self.last_signal_report = None
         if show_detection:
-            self.subscription_rgb = self.create_subscription(
-                Image, '/carla/hero/rgb_front/image', self.image_callback_rgb, 1)
+            self.create_subscription(Image, '/carla/hero/rgb_front/image', self.image_callback_rgb,
+                                     QoSProfile(depth=1, reliability=ReliabilityPolicy.BEST_EFFORT))
 
         self.front_sensors = []
         self.images = [deque(maxlen=8), deque(maxlen=8)]
@@ -77,12 +90,15 @@ class CollisionMonitorControl(Node):
         self.stopped = False
         self.applied_brake = 0.
         self.people = PedestrianTracker()
+        self.queue = QueueCamera()
+        camera_qos = QoSProfile(depth=2, reliability=ReliabilityPolicy.BEST_EFFORT)
+        self.create_subscription(Image, '/carla/hero/rgb_front/image', lambda msg: self.queue.rgb.append(msg), camera_qos)
+        self.create_subscription(Image, '/carla/hero/depth_front_normal/image', lambda msg: self.queue.depth.append(msg), camera_qos)
         self.anchor = None
         self.blocked_since = 0.
         self.obstacle_pub = self.create_publisher(PointStamped, '/destination_driver/obstacle', 1)
         self.obstacle_mode = None
 
-        #--- added: traffic light (GT from CARLA) ---
         self.carla_world = None
         self.ego = None
         self.red_light = False
@@ -92,6 +108,8 @@ class CollisionMonitorControl(Node):
         self.signals = None
         self.left_limit = math.inf
         self.left_signals = None
+        self.left_camera = LeftTurnCamera()
+        self.left_camera_status = None
         self.junction_braking = False
         self.right_turn = None
         self.right_depth = RightTurnDepth()
@@ -101,7 +119,12 @@ class CollisionMonitorControl(Node):
         self.route_changed = True
         self.signal_stops = []
         self.holding_signal = None
-        self.signal_stop_pose = None
+        self.cleared_signal = None
+        self.signal_gap = None
+        self.signal_search = None
+        self.search_started = 0.
+        self.search_entry_speed = 0.
+        self.signal_speed = 0.
         self.aeb_active = False
         self.last_emergency_time = -math.inf
         self.indicators_before_emergency = None
@@ -140,6 +163,12 @@ class CollisionMonitorControl(Node):
         self.yield_limit_until = time.monotonic() + 1.0 if msg.data else 0.0
 
     def path_callback(self, msg):
+        if not msg.poses:
+            self.queue.reset()
+            self.signal_search = None
+            self.cleared_signal = None
+            if self.signal_camera is not None:
+                self.line_camera.reset()
         self.anchor = None
         # A start can relocate the car. Wait for fresh odometry on initial
         # acquisition, but track a connected replacement immediately in motion.
@@ -174,6 +203,9 @@ class CollisionMonitorControl(Node):
         self.turn_odometry.append((self.odometry_time, ros_pose_to_carla_transform(msg.pose.pose)))
 
     def close_cameras(self):
+        if self.signal_camera is not None:
+            self.signal_camera.close()
+            self.signal_camera = None
         for sensor in self.front_sensors:
             if sensor.is_alive and sensor.is_listening:
                 sensor.stop()
@@ -244,14 +276,19 @@ class CollisionMonitorControl(Node):
                 mode = 'pedestrian outside conflict path'
             if obs.roadside:
                 limit, mode = 9., 'passing roadside object'
+            in_left_turn = False
             if math.isfinite(obs.vehicle):
-                # Leave enough space to change lanes while monitoring a stationary obstruction.
-                position = self.ego.get_location()
-                lane = self.carla_map.get_waypoint(position)
-                surface = carla.Location(obs.surface[0], -obs.surface[1], position.z)
-                queued = lane and self.signals.near_stop_line(lane, surface)
-                reserve = 3.0 if queued else 16.0
-                limit = min(limit, approach_speed(obs.vehicle - reserve))
+                turn = self.left_signals.active
+                if turn is not None:
+                    surface = carla.Location(obs.surface[0], -obs.surface[1], ego_z)
+                    in_left_turn = any(point.distance(surface) <= box.extent.y + 1.5
+                                       for point in turn.movement)
+                # A closer or off-axis hazard still gets its own safety limit.
+                # The queue range and release permission come from the image pair.
+                other_vehicle = obs.vehicle + 1.2 < self.queue.distance
+                if not self.queue.active or other_vehicle:
+                    reserve = 3.0 if in_left_turn or self.queue.active else 16.0
+                    limit = min(limit, approach_speed(obs.vehicle - reserve))
                 mode = 'vehicle in path'
             if math.isfinite(obs.structure):
                 limit = min(limit, approach_speed(obs.structure - 3.))
@@ -260,7 +297,7 @@ class CollisionMonitorControl(Node):
                 self.pedestrian_braking = person_emergency or person_limit < self.spd
                 limit = min(limit, person_limit)
                 mode = 'pedestrian emergency' if person_emergency else 'yielding to pedestrian'
-            if obs.surface is None or person_gap < 28:
+            if obs.surface is None or person_gap < 28 or in_left_turn or self.queue.active:
                 self.anchor = None
             elif self.anchor is None or math.dist(self.anchor, obs.surface) > .9:
                 self.anchor, self.blocked_since = obs.surface, self.image_time
@@ -285,6 +322,8 @@ class CollisionMonitorControl(Node):
         return min(self.camera_limits), self.camera_emergency
 
     def planner_control_callback(self, command):
+        if getattr(self, "external_control", False):
+            return
         if self.spd is None or self.odometry_time is None:
             return
         elapsed = 0.05 if self.control_time is None else self.odometry_time - self.control_time
@@ -302,14 +341,23 @@ class CollisionMonitorControl(Node):
             return
         self.path_idx, desired = target
         self.path_acquired = True
-        if self.stopped and self.desired_speed == 0. and not self.aeb_active:
+        if self.queue.controls_launch:
+            target_speed = 0. if self.aeb_active else self.desired_speed
+            command.throttle, command.brake = self.queue.pedals(target_speed)
+            self.longitudinal.effort = command.throttle - command.brake
+        elif self.stopped and self.desired_speed == 0. and not self.aeb_active:
             command.throttle = 0.
             command.brake = max(command.brake, .35)
             self.longitudinal.effort = -command.brake
         else:
             command.throttle, command.brake = self.longitudinal.step(
                 command.throttle, command.brake, self.spd, self.desired_speed, elapsed,
-                emergency=self.aeb_active, signal_approach=self.red_light or self.junction_braking)
+                emergency=self.aeb_active, signal_approach=self.red_light or self.junction_braking,
+                stop_gap=self.signal_gap if self.red_light else None,
+                seeking_line=(self.red_light and self.signal_search is not None
+                              and self.signal_search is self.holding_signal
+                              and self.desired_speed == self.signal_speed
+                              and self.signal_speed >= LINE_SEARCH_KMH))
         change = 1.6 * max(0.0, min(.2, elapsed))
         self.steer += max(-change, min(change, desired - self.steer))
         command.steer = self.steer
@@ -319,6 +367,35 @@ class CollisionMonitorControl(Node):
         if self.ego_xy is None or not self.path_xy:
             return self.speed_limit
         return interpolate_route_speed(self.ego_xy, self.path_xy, self.path_speeds, self.path_idx)
+
+    def inspect_left(self, turn, first_point):
+        try:
+            status = self.left_camera.status_for(self.carla_world, self.ego, turn, first_point,
+                                                 self.turn_odometry, self.signal_time)
+        except RuntimeError as exc:
+            self.left_camera.close()
+            self.get_logger().warning(f'Left turn camera unavailable: {exc}', throttle_duration_sec=3.)
+            status = 'waiting for camera'
+        if self.left_camera_status != status:
+            self.get_logger().info(f'Left turn camera: {status}')
+        self.left_camera_status = status
+        return status
+
+    def measured_gap(self, junction):
+        return self.line_camera.gap(junction, self.signal_camera.frames, self.turn_odometry, self.signal_time)
+
+    def read_signal(self, light):
+        reading = self.signal_camera.observe(self.signal_time)
+        report = (light, reading)
+        if self.last_signal_report != report:
+            label = str(reading) if reading is not None else f'unreadable ({self.signal_camera.reason})'
+            self.get_logger().info(f'Front RGB signal: {label}')
+            self.last_signal_report = report
+        return reading
+
+    def has_left_arrow(self, light):
+        reading = self.read_signal(light)
+        return reading is not None and reading.left
 
     def check_red_light(self):
         try:
@@ -331,46 +408,60 @@ class CollisionMonitorControl(Node):
                 self.carla_client.set_timeout(2.0)
                 world = self.carla_client.get_world()
                 world.wait_for_tick(2.0)
-                ego = next((cam.parent for cam in world.get_actors().filter('sensor.camera.rgb')
-                            if cam.attributes.get('role_name') == 'rgb_front' and cam.parent
-                            and cam.parent.attributes.get('role_name') == 'hero'), None)
-                if ego is None:
+                camera = next((cam for cam in world.get_actors().filter('sensor.camera.rgb')
+                               if cam.attributes.get('role_name') == 'rgb_front' and cam.parent
+                               and cam.parent.attributes.get('role_name') == 'hero'), None)
+                if camera is None:
                     return False
+                ego = camera.parent
+                self.signal_camera = FrontSignalCamera(camera)
+                self.line_camera = StopLineCamera(float(camera.attributes['fov']),
+                                                  ego.bounding_box.location.x + ego.bounding_box.extent.x)
                 self.carla_world = world
                 self.ego = ego
                 self.carla_map = world.get_map()
-                self.signals = JunctionSignals(self.carla_world, self.carla_map)
-                self.left_signals = LeftTurnSignals(self.carla_map, painted_lines(self.carla_map))
+                self.signals = JunctionSignals(self.carla_world, self.carla_map, survey_lines=False)
+                self.left_signals = LeftTurnSignals(self.carla_map, None)
                 self.signal_stops = self.signals.stops
                 self.route_changed = True
                 self.get_logger().info(f'Junction signals ready: {len(self.signals.approaches)} approaches, '
                                        f'{len(self.signals.native)} native lights')
             now = self.carla_world.get_snapshot().timestamp.elapsed_seconds
             self.signal_time = now
-            self.signals.apply(now)
-            self.signals.draw_nearby(self.ego.get_location(), now)
             if self.spd is None:
                 return False
             if self.route_changed:
                 self.left_signals.set_route(self.route_positions, self.signal_stops)
                 self.route_changed = False
             self.right_turn = self.left_signals.right_turn_at(self.path_idx)
+            transform = self.ego.get_transform()
             if self.right_turn:
                 self.left_signals.active = None
                 self.left_limit = math.inf
             else:
-                self.left_limit = self.left_signals.update(self.carla_world, self.ego, self.path_idx,
-                                                           now, self.get_logger().info)
+                self.left_limit = self.left_signals.update(transform, self.ego.bounding_box, self.path_idx,
+                                                           now, self.get_logger().info, self.inspect_left,
+                                                           self.has_left_arrow, self.measured_gap)
+            if self.left_signals.active is None and self.left_camera_status is not None:
+                self.left_camera.close()
+                self.left_camera_status = None
             # A turn uses its own movement signal. A red through lamp on the
             # same approach must never re-latch the straight-ahead brake.
             exempt = set(self.right_turn.lights if self.right_turn else ())
             if self.left_signals.active:
                 exempt.update(self.left_signals.active.lights)
-            previous_stop = self.holding_signal
+            # Remember passage for this approach even if the lamp or the
+            # tracked line disappears for a frame in the intersection.
+            if self.cleared_signal is not None:
+                _, crossing_pose = self.cleared_signal
+                travel = transform.location - crossing_pose.location
+                if travel.length() > 40. or travel.dot(crossing_pose.get_forward_vector()) < -1.:
+                    self.cleared_signal = None
             self.holding_signal = None
-            self.signal_stop_pose = None
-            transform = self.ego.get_transform()
+            previous_gap = self.signal_gap
+            self.signal_gap = None
             lane = self.carla_map.get_waypoint(transform.location)
+            candidates = []
             if lane is not None:
                 stopping_distance = max(32.0, (self.spd / 3.6) ** 2 / 1.5 + 18.0)
                 forward = transform.get_forward_vector()
@@ -391,56 +482,125 @@ class CollisionMonitorControl(Node):
                         math.hypot(x - stop_pose.location.x, y + stop_pose.location.y) < 1.8
                         for x, y in route
                     )
-                    state = light.phase(now).through
-                    gap = stop_line_gap(transform, self.ego.bounding_box, stop_pose)
-                    stop_on_yellow = state == YELLOW and (light is previous_stop or gap > (self.spd / 3.6)**2 / 4 + 1)
-                    if (same_lane or on_route) and gap >= -.3 and (state == RED or stop_on_yellow):
+                    if same_lane or on_route:
+                        candidates.append((distance, light))
+                if candidates:
+                    distance, light = min(candidates, key=lambda candidate: candidate[0])
+                    if self.cleared_signal is not None and self.cleared_signal[0] is light:
+                        return False
+                    gap = self.measured_gap(light)
+                    if gap is not None and gap < 0.:
+                        self.cleared_signal = light, transform
+                        return False
+                    reading = self.read_signal(light)
+                    if reading is None or reading.through in ('red', 'amber'):
                         self.holding_signal = light
-                        self.signal_stop_pose = stop_pose
+                        self.signal_gap = gap
+                        self.signal_speed = approach_speed(gap) if gap is not None else 0.
+                        if reading is not None and reading.through == 'amber':
+                            self.signal_search = None
+                        # Keep searching under the restrictive aspect if the housing
+                        # becomes ambiguous but the RGB camera is still delivering images.
+                        # Never infer permission to cross from a previous reading.
+                        frames = tuple(self.signal_camera.frames)
+                        live_image = any(0. <= now - image.timestamp <= .45 for image in frames)
+                        search_red = reading is not None and reading.through == 'red'
+                        if gap is None and (search_red or (self.signal_search is light and live_image)):
+                            # Search only with fresh odometry.
+                            # The junction entrance bounds blind travel. It is not a paint measurement.
+                            if self.turn_odometry and abs(now - self.turn_odometry[-1][0]) <= .65:
+                                bumper = self.ego.bounding_box.location.x + self.ego.bounding_box.extent.x
+                                self.signal_speed = approach_speed(distance - bumper - 1.)
+                                if self.signal_search is not light:
+                                    self.search_started, self.search_entry_speed = now, self.spd
+                                    self.get_logger().info(f'Red: searching for RGB stop line, entrance {distance:.1f} m')
+                                self.signal_search = light
+                        if self.signal_search is light:
+                            # Decelerate into the crawl at 0.5 m/s² instead of giving
+                            # the planner a step from cruising speed to walking speed.
+                            elapsed = max(0., now - self.search_started)
+                            crawl = max(LINE_SEARCH_KMH, self.search_entry_speed - 1.8 * elapsed)
+                            self.signal_speed = min(crawl, self.signal_speed)
+                        if gap is not None and previous_gap is None:
+                            self.get_logger().info(f'RGB stop line acquired: bumper gap {gap:.2f} m')
                         return True
 
+            self.signal_search = None
+            # Keep the optical anchor through brief approach-association gaps
+            # while the paint is below the hood.
+            if not self.right_turn and self.left_signals.active is None and not candidates:
+                last_pose = self.line_camera.last_pose
+                if last_pose is not None and transform.location.distance(last_pose) > 4.:
+                    self.line_camera.reset()
             return False
         except RuntimeError:
+            self.left_camera.close()
+            self.left_camera_status = None
+            self.left_limit = 0.
             self.right_depth.close()
             self.close_cameras()
             self.ego = None
             self.carla_world = None
-            if self.signals:
-                try:
-                    self.signals.close()
-                except RuntimeError:
-                    pass
+            self.last_signal_report = None
             self.signals = None
+            self.signal_search = None
+            self.cleared_signal = None
             self.holding_signal = None
-            self.signal_stop_pose = None
+            self.signal_gap = None
             return False
 
     #call back for timer
     def timer_callback(self,):
+        if getattr(self, "external_control", False):
+            if self.ego is None:
+                self.check_red_light()  # Establish the output vehicle handle.
+            return
         turn_limit = self.turn_speed_limit()
-        self.right_turn = None
-        red = self.check_red_light()
+        was_following = self.queue.following
+        was_waiting = self.queue.wait_gap is not None
+        self.queue.poll()
+        optical_launch = self.queue.controls_launch
+        if (optical_launch and self.left_signals is not None and not self.route_changed
+                and self.left_signals.active is None and self.right_turn is None):
+            # On a through route no simulator signal or map lookup is needed
+            # while the image pair owns the stopped-queue manoeuvre.
+            self.signal_gap = None
+            self.signal_speed = 0.
+            red = not self.queue.green_visible
+        else:
+            self.right_turn = None
+            red = self.check_red_light()
         if self.spd is not None:
-            limit, collision_possible = self.camera_speed()
+            if self.queue.wait_gap is not None and not was_waiting:
+                self.get_logger().info(f'RGB/depth queue hold: lens range={self.queue.distance:.2f} m')
+            if self.queue.following and not was_following:
+                self.get_logger().info(f'RGB green and receding depth surface: lens range={self.queue.distance:.2f} m, '
+                                       f'exposure={self.queue.last_stamp:.2f}')
+            if optical_launch:
+                # The standstill/restart command and close-quarters obstacle veto
+                # use the camera pair, including fresh optical green permission.
+                limit = min(6., self.queue.limit)
+                collision_possible = self.queue.blocked
+                self.pedestrian_braking = self.queue.blocked
+                self.anchor = None
+            else:
+                limit, collision_possible = self.camera_speed()
+                limit = min(limit, self.queue.limit)
             speed_msg = Float64()
             speed_msg.data = min(limit, self.speed_limit, self.spd+10)
             #--- added: red traffic light -> stop ---
             if red != self.red_light:
                 self.red_light = red
-                self.get_logger().info('RED LIGHT: STOP' if red else 'GREEN LIGHT: GO')
+                self.get_logger().info('Through signal hold applied' if red else 'Through signal hold released')
             if red:
-                limit = 0.0
-                if self.signal_stop_pose is not None:
-                    gap = stop_line_gap(self.ego.get_transform(), self.ego.bounding_box, self.signal_stop_pose)
-                    limit = approach_speed(gap)
-                speed_msg.data = min(speed_msg.data, limit)
+                speed_msg.data = min(speed_msg.data, self.signal_speed)
 
             #--- added: slow down only for turns on the route ---
             if self.ego is not None and self.left_signals is not None:
                 prior = self.right_depth.status
                 try:
                     right_limit = self.right_depth.limit(self.carla_world, self.carla_map, self.ego, self.right_turn,
-                                                         self.turn_odometry, self.signal_time)
+                                                         self.turn_odometry, self.signal_time, self.measured_gap)
                 except RuntimeError as exc:
                     self.right_depth.close()
                     right_limit = 0. if self.right_turn else math.inf
@@ -474,10 +634,32 @@ class CollisionMonitorControl(Node):
             self.desired_speed = speed_msg.data
             self.control_speed_publisher.publish(speed_msg)
 
+    def override_callback(self, msg):
+        if self.external_control == msg.data:
+            return
+        self.external_control = msg.data
+        self.aeb_active = self.pedestrian_braking = False
+        self.last_emergency_time = -math.inf
+        self.indicators_before_emergency = None
+        self.speed_samples.clear()
+        self.spd = None
+        self.external_brake = 0.
+        self.indicator_bits = 0
+        self.apply_lights(0., False)
+
+    def external_command_callback(self, msg):
+        if self.external_control:
+            self.external_brake = msg.brake
+            self.apply_lights(msg.brake, False)
+
     def indicator_callback(self, msg):
         self.indicator_bits = msg.data
+        if self.external_control:
+            self.apply_lights(self.external_brake, False)
 
     def vehicle_speed_callback(self,msg):
+        if getattr(self, "external_control", False):
+            return
         speed_mps = msg.velocity #speed in m/s
         speed_kph = speed_mps * 3.6  # speed in km/h
         self.spd = speed_kph
@@ -504,7 +686,11 @@ class CollisionMonitorControl(Node):
         hard_yield = (self.pedestrian_braking and msg.control.brake > 0.
                       and (previous_speed > .5 or speed_mps > .5)
                       and (msg.control.brake >= .65 or deceleration >= 2.5))
-        if not self.stopped and (self.aeb_active or hard_yield):
+        if msg.control.brake <= 0. and getattr(msg.control, 'throttle', 0.) > .02:
+            # Propulsion has resumed. A previous AEB latch must not renew
+            # its emergency lights during normal or manually commanded travel.
+            self.last_emergency_time = -math.inf
+        elif not self.stopped and ((self.aeb_active and msg.control.brake > 0.) or hard_yield):
             self.last_emergency_time = now
         self.applied_brake = msg.control.brake
         self.apply_lights(self.applied_brake, 0 <= now - self.last_emergency_time < 4.)
@@ -532,15 +718,11 @@ class CollisionMonitorControl(Node):
             except RuntimeError as exc:
                 self.get_logger().warning(f'Unable to update vehicle lights: {exc}', throttle_duration_sec=5.)
 
-    #call back for rgb sensor 
-    def image_callback_rgb(self,msg):
+    def image_callback_rgb(self, msg):
         try:
-            cv_img = self.cvbridge.imgmsg_to_cv2(msg,desired_encoding='bgr8')
-            #cv2.imshow('rgb image',cv_img)
-            #cv2.waitKey(1)
-            self.img_rgb = cv_img
-        except Exception  as e:
-            print('error reading image'+str(e))
+            self.img_rgb = self.cvbridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
+        except (CvBridgeError, ValueError, RuntimeError, cv2.error) as exc:
+            self.get_logger().warning(f'Cannot decode front RGB image: {exc}', throttle_duration_sec=2.)
 
 
 def main(args=None):
@@ -551,10 +733,9 @@ def main(args=None):
     except KeyboardInterrupt:
         pass
     finally:
+        node.left_camera.close()
         node.right_depth.close()
         node.close_cameras()
-        if node.signals:
-            node.signals.close()
         node.destroy_node()
         rclpy.try_shutdown()
         cv2.destroyAllWindows()
