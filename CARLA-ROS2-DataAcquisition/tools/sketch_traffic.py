@@ -40,6 +40,7 @@ class Traffic:
         self.tracks = {}
         self.events = {}
         self.last_draw = {}
+        self.poses = {}
         self.contacts = set()
         self.crossing_end = 0.
         self.station = mode == "station"
@@ -93,6 +94,7 @@ class Traffic:
             delta = path[min(idx+4,len(path)-1)]-path[max(0,idx-4)]
             angle = math.atan2(delta[1],delta[0])
             center = path[idx]
+            self.poses[key] = (center, angle)
             if np.linalg.norm(center-position)<14 and overlaps(position,yaw,center,angle):
                 self.contacts.add(key)
             if debug is None or np.linalg.norm(center-position)>150:

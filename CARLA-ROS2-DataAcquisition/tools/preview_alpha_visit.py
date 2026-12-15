@@ -17,6 +17,8 @@ from collision_avoidance_system.sketch_plaza import Plaza
 from collision_avoidance_system.sketch_markings import SketchMarkings
 from preview_sketch_grass import grass_image
 from sketch_hangar import shade_hangar
+from sketch_hazards import (Hazards, LidarPerception, PULL_OFFSET,
+                            can_pull_over, night_weather)
 
 
 def resample(points):
@@ -134,7 +136,18 @@ def main():
     parser.add_argument("--mode",choices=("station","landing"),default="landing")
     parser.add_argument("--second",type=int,choices=(2,4))
     parser.add_argument("--alpha2-delta3", action="store_true")
+    parser.add_argument("--click", action="store_true",
+                        help="Minimap clicks place a crossing jet (L), an oncoming jet (R) or a pedestrian (M)")
+    parser.add_argument("--lidar", action="store_true",
+                        help="Add a ray-cast LiDAR, size-based classes and pull-over for oncoming jets")
+    parser.add_argument("--night", action="store_true", help="Night lighting with headlights")
+    parser.add_argument("--encounters", action="store_true",
+                        help="Do not wait for the reserved crossing window at the shared junction")
+    parser.add_argument("--scenario", action="store_true",
+                        help="Scripted hazards (oncoming jet, crossing jet, pedestrian); implies --lidar")
     args = parser.parse_args()
+    if args.scenario:
+        args.lidar = True
     mixed = args.alpha2_delta3
     if mixed and args.second:
         parser.error("Choose either --alpha2-delta3 or --second")
@@ -178,10 +191,12 @@ def main():
         limits = np.minimum(limits, 3.25 + .17*np.maximum(0.,abs(arc_length-arc_length[visit])-22))
     for i in range(len(limits)-2,-1,-1):
         limits[i] = min(limits[i],math.sqrt(limits[i+1]**2+2*.4*1.2))
+    can_pull = can_pull_over(town,route) if args.lidar else np.zeros(len(route),bool)
     origin = town.transform_to_geolocation(carla.Location())
     scale = np.array([100/town.transform_to_geolocation(carla.Location(100,0,0)).longitude,
                       100/town.transform_to_geolocation(carla.Location(0,100,0)).latitude])
     original = world.get_settings()
+    original_weather = world.get_weather()
     settings = world.get_settings()
     settings.synchronous_mode = True
     settings.fixed_delta_seconds = .08
@@ -206,11 +221,24 @@ def main():
         spawn('sensor.other.gnss',carla.Transform(),car).listen(fixes.append)
         spawn('sensor.other.imu',carla.Transform(),car).listen(imu.append)
         spawn('sensor.other.collision',carla.Transform(),car).listen(hits.append)
+        lidar = hazards = None
+        ground_z = town.get_waypoint(carla.Location(float(route[0][0]),float(route[0][1]),0.)).transform.location.z
+        lights = carla.VehicleLightState
+        base_lights = (lights.LowBeam | lights.Position) if args.night else lights.NONE
+        if args.night:
+            night_weather(world)
+            car.set_light_state(lights(base_lights))
+        if args.lidar:
+            lidar = LidarPerception(spawn,car)
         pygame.init()
         screen = pygame.display.set_mode((800,480))
         pygame.display.set_caption(title)
         font = pygame.font.Font(None,26)
         clock = pygame.time.Clock()
+        if args.click or args.scenario:
+            hazards = Hazards(world,town,route,headings,actors,ground_z,args.lidar)
+            if args.scenario:
+                hazards.scenario(can_pull,visits)
         lifetime = len(route)*.4/3+120
         draw_ground_cover(world.debug,lifetime)
         draw_layout(world.debug,layout,lifetime,keyed=True)
@@ -229,14 +257,23 @@ def main():
         pedal = 0.
         last_steer = 0.
         sightings = 0
+        offset = offset_target = 0.
+        pull = 'LANE'
+        last_large = -10.
+        hold_since = 0.
+        lidar_was = False
+        seen_l = None
         def fix(g):
             return np.array([g.longitude-origin.longitude,g.latitude-origin.latitude])*scale
         while True:
             clock.tick(30 if mixed else 13)
             world.tick(10.)
+            events = pygame.event.get()
             if any(e.type==pygame.QUIT or (e.type==pygame.KEYDOWN and e.key==pygame.K_ESCAPE)
-                   for e in pygame.event.get()):
+                   for e in events):
                 break
+            if hazards is not None:
+                hazards.handle(events)
             if not display or not front or len(fixes)<6 or not imu:
                 continue
             frame = display.pop()
@@ -249,8 +286,11 @@ def main():
             speed = np.linalg.norm(pos-fix(earlier))/max(.01,g.timestamp-earlier.timestamp)
             yaw = imu[-1].compass-math.pi/2
             index += int(np.argmin(np.linalg.norm(route[index:index+32]-pos,axis=1)))
-            error = np.linalg.norm(route[index]-pos)
+            normal = np.array([-math.sin(headings[index]), math.cos(headings[index])])
+            error = np.linalg.norm(route[index]+offset*normal-pos)
             parked = traffic.update(world.debug,t,pos,yaw)
+            if hazards is not None:
+                hazards.update(world.debug,t,pos,yaw)
             if hold is not None and t-hold>=3 and stage<2:
                 stage += 1
                 hold = None
@@ -270,12 +310,60 @@ def main():
                     seen = True
             stale = g.timestamp-front[-1].timestamp>.6
             time_left = traffic.crossing_end - t
-            approach = index <= stop_line and time_left > 0
+            approach = not args.encounters and index <= stop_line and time_left > 0
             line_gap = (stop_line-index)*.4
             forward = np.array([math.cos(headings[index]), math.sin(headings[index])])
             progress = arc_length[index] + np.dot(pos-route[index],forward)
             gap = arc_length[goal]-progress
-            blocked = stale or t<blocked_until
+            # LiDAR: obstacles in the swept corridor, size classes, pull-over state.
+            lidar_stop = lidar_brake = False
+            lidar_cap = 99.
+            decision = ''
+            if lidar is not None:
+                ahead = np.arange(index, min(len(route), index+int(40/.4)))
+                normals = np.column_stack([-np.sin(headings[ahead]), np.cos(headings[ahead])])
+                drawn = list(traffic.poses.values()) + (hazards.jet_poses() if hazards is not None else [])
+                seen_l = lidar.update(pos, yaw, route[ahead]+offset*normals,
+                                      arc_length[ahead]-arc_length[index], max(0., min(38., gap+1.)),
+                                      jets=drawn)
+                if on_apron:
+                    lidar_brake = seen_l['stop'] < 1.5
+                else:
+                    lidar_brake = seen_l['stop'] < 2. + speed*speed/8.
+                    # Wait well back from anything moving across the path.
+                    lidar_stop = seen_l['stop'] < 4. or (seen_l['stop_moving'] and seen_l['stop'] < 20.)
+                    lidar_cap = math.sqrt(4.*max(0., seen_l['stop']-3.5))
+                if seen_l['large_near']:
+                    last_large = t
+                if pull == 'LANE' and seen_l['oncoming'] is not None:
+                    if can_pull[index] and not on_apron:
+                        pull, offset_target = 'PULL', PULL_OFFSET
+                        print('LiDAR oncoming JET', round(seen_l['oncoming'],1), 'm -> PULL OVER', round(t,1), flush=True)
+                    else:
+                        lidar_cap = min(lidar_cap, 2.)
+                if pull == 'PULL' and offset > PULL_OFFSET-.15:
+                    pull, hold_since = 'HOLD', t
+                    print('HOLD at the edge, hazards on', round(t,1), flush=True)
+                if pull == 'HOLD' and (t-last_large > 2. or t-hold_since > 25.):
+                    pull, offset_target = 'RETURN', 0.
+                    print('Jet passed -> RETURN', round(t,1), flush=True)
+                if pull == 'RETURN' and offset < .15:
+                    pull = 'LANE'
+                    print('Back in lane', round(t,1), flush=True)
+                if (lidar_stop or lidar_brake) and not lidar_was:
+                    print('LiDAR STOP', seen_l['stop_cls'], round(seen_l['stop'],1), 'm', round(t,1), flush=True)
+                lidar_was = lidar_stop or lidar_brake
+                if pull != 'LANE':
+                    decision = {'PULL': 'PULL OVER', 'HOLD': 'YIELD AT EDGE', 'RETURN': 'RETURN TO LANE'}[pull]
+                elif lidar_stop or lidar_brake:
+                    decision = f"STOP {seen_l['stop_cls']} {max(0., seen_l['stop']):.1f}m"
+                elif seen_l['stop'] < 30:
+                    decision = f"SLOW {seen_l['stop_cls']} {seen_l['stop']:.1f}m"
+            offset += float(np.clip(offset_target-offset, -.07, .07))
+            rgb_block = t<blocked_until
+            if lidar is not None and pull in ('PULL','RETURN') and not lidar_brake:
+                rgb_block = False   # the LiDAR shows the shifted path is clear
+            blocked = stale or rgb_block or lidar_brake
             if error>4 or hits:
                 raise RuntimeError((pos,error,[(h.other_actor.type_id,h.normal_impulse) for h in hits]))
             if ready and gap<.55 and speed<.08 and hold is None:
@@ -287,20 +375,27 @@ def main():
                 # when the bumper reaches the line.
                 target = min(target, line_gap/(time_left+1), math.sqrt(3*line_gap))
             target = min(target,limits[index])
+            target = min(target,lidar_cap)
+            if pull in ('PULL','RETURN'):
+                target = min(target,2.2)
             cruise = min(target,cruise+.08*1.35)
             target = cruise
             stop = blocked or (approach and line_gap<.8) or gap<.55 or hold is not None or t<1
+            stop = stop or lidar_stop or pull == 'HOLD'
             if stop:
                 cruise = 0.
             boarding = hold is not None and stage < 2
             requested_hazard = boarding or (shared and blocked)
+            requested_hazard = requested_hazard or (lidar is not None and (lidar_stop or lidar_brake or pull != 'LANE'))
+            requested_hazard = requested_hazard or (hazards is not None and blocked)
             if hazard != requested_hazard:
                 hazard = requested_hazard
-                lights = carla.VehicleLightState
-                car.set_light_state(lights(lights.LeftBlinker|lights.RightBlinker) if hazard else lights.NONE)
+                car.set_light_state(lights(base_lights | lights.LeftBlinker | lights.RightBlinker)
+                                    if hazard else lights(base_lights))
                 print('Hazards',hazard,round(t,1),flush=True)
             aim = min(len(route)-1,np.searchsorted(arc_length,progress+4.4))
-            dx,dy = route[aim]-pos
+            aim_normal = np.array([-math.sin(headings[aim]), math.cos(headings[aim])])
+            dx,dy = route[aim]+offset*aim_normal-pos
             steer = np.clip(math.atan2(5.8*(dy*math.cos(yaw)-dx*math.sin(yaw)),
                                       max(2.,dx*dx+dy*dy))/1.22,-.9,.9)
             last_steer += float(np.clip(steer-last_steer,-.065,.065))
@@ -321,10 +416,19 @@ def main():
             cv2.copyTo(grass_image(800,480,90,frame.transform),mask,rgb)
             shade_hangar(rgb)
             screen.blit(pygame.image.frombuffer(rgb,(800,480),'RGB'),(0,0))
+            if hazards is not None:
+                hazards.draw(screen,pos,list(traffic.poses.values()))
+            if lidar is not None:
+                bev = lidar.bev(decision=decision)
+                screen.blit(pygame.image.frombuffer(bev.tobytes(),(180,180),'RGB'),(10,262))
             name = (*codes,'G')[stage]
             status = 'VISITED' if hold else 'RGB HOLD' if blocked else 'WAIT' if stop else 'APPROACH' if approach else 'DRIVE'
             if hold is not None and stage<2:
                 status = 'DROP OFF / HAZARDS' if station else 'PICK UP / HAZARDS'
+            elif pull != 'LANE':
+                status = {'PULL':'PULL OVER / HAZARDS','HOLD':'YIELD AT EDGE / HAZARDS','RETURN':'RETURN TO LANE'}[pull]
+            elif lidar_stop or lidar_brake:
+                status = f"LIDAR STOP {seen_l['stop_cls']}"
             text = f'{title}   |   {name}   {status}    {speed*3.6:.1f} km/h'
             screen.blit(font.render(text,True,'white','#16242c'),(10,10))
             arrivals = sorted((at,k) for k,at in parked.items() if k in destinations)
@@ -339,9 +443,12 @@ def main():
             if stage==2 and hold is not None and t-hold>12:
                 break
         print('Model contacts',traffic.contacts,'physical contacts',len(hits),flush=True)
+        if hazards is not None:
+            print('Clicked hazard contacts',hazards.contacts,flush=True)
     finally:
         for actor in reversed(actors):
             actor.destroy()
+        world.set_weather(original_weather)
         world.apply_settings(original)
         pygame.quit()
 
