@@ -1,0 +1,26 @@
+{
+  "scope": "Windows read-only server identity comparison; no CARLA connection or N1",
+  "command": "Fresh pwsh -NoProfile -NonInteractive; dot-source run_m1_windows_session.ps1; Get-M1ServerEvidence only",
+  "exit_code": 0,
+  "receipt_path": "results/m1/n1-reopen-20260914-01/server/server-started.json",
+  "status": "PASS",
+  "expected_pid": 2008,
+  "expected_created_at": "2026-09-14T12:22:54.1647760Z",
+  "expected_path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+  "evidence": {
+    "receipt_sha256": "93993ac33e1cd28c5d01f1fba666411578756f4d19bb63b15228d3afd93886b1",
+    "process": {
+      "Pid": 2008,
+      "CreatedAt": "2026-09-14T12:22:54.1647760Z",
+      "Path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "Owners": [
+        2008
+      ]
+    },
+    "observed_at": "2026-09-14T13:03:40.0052418+00:00"
+  },
+  "limitations": [
+    "Actual map and API responsiveness not checked",
+    "No WSL invocation, server manipulation, N1, code/settings changes, installation, commit/push"
+  ]
+}

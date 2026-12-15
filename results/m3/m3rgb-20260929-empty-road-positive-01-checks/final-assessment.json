@@ -1,0 +1,35 @@
+{
+  "verdict": "EMPTY-ROAD FRONT RGB POSITIVE CONTROL PASS",
+  "run_id": "m3rgb-20260929-empty-road-positive-01",
+  "assessed_at": "2026-09-29T21:47:15.775488+09:00",
+  "actual_runs": 1,
+  "original_result_status": "COLLECTION_PASS_PENDING_SERVER_EXIT_AND_IMAGE_REVIEW",
+  "visual_review": "PASS: first full-frame preview shows forward empty-road scene, not blank; no signal classification claim",
+  "server_exit_code": 0,
+  "forced_termination": false,
+  "ports_after": [],
+  "new_crash_directories": [],
+  "source_manifest_count": 184,
+  "source_changed": [],
+  "preexisting_files_checked": 505,
+  "preexisting_changed_before_documentation": [
+    "src/autonomy/adapters/m3_front_adapter.py"
+  ],
+  "observation_ticks": 200,
+  "rgb_observation_frames": 200,
+  "observation_elapsed_sim_s": 10.000000149011612,
+  "rgb_total": 230,
+  "radar_rgb_pairs": 230,
+  "tick_interval_ms": {
+    "min": 62.0,
+    "mean": 62.5,
+    "max": 63.0,
+    "under50_count": 0
+  },
+  "scope": "stationary 10s baseline only; historical signal failures unchanged; RHI unverified RECORD_ONLY",
+  "selected_raw_integrity": {
+    "count": 22,
+    "bytes": 81100800,
+    "hashes_match": true
+  }
+}

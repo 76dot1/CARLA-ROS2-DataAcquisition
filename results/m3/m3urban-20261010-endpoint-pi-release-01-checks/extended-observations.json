@@ -1,0 +1,144 @@
+{
+  "Baseline": {
+    "whole_gt_above20_zoh_s": 1.8500000275671482,
+    "whole_gt_above20_samples": 37,
+    "control_rows": 1691,
+    "first_release": null,
+    "last_in_diagnostic_zone": {
+      "frame": 59021,
+      "time": 53.95390712842345,
+      "relative_s": 8.50000012665987,
+      "sensor_kmh": 20.59826729444272,
+      "gt_kmh": 20.56980253942287,
+      "target_kmh": 20.0,
+      "progress_m": 40.057888212751216,
+      "mode": "CRUISE",
+      "caps": {
+        "request": 5.555555555555555,
+        "lead": null,
+        "signal": 5.5929653793552845,
+        "curvature": 5.555555555555555,
+        "endpoint": 14.369981110290867
+      },
+      "binding": [
+        "request",
+        "curvature"
+      ],
+      "policy": "baseline",
+      "throttle": 0.23105866038901401,
+      "brake": 0.0,
+      "steer": -5.3525062583567526e-05,
+      "error_mps": -0.16618535956742253,
+      "p": -0.0914019477620824,
+      "i_before": 1.7997570910400178,
+      "i_used": 1.7914478230616466,
+      "i_after": 1.7914478230616466,
+      "i_term": 0.3224606081510964,
+      "effort": 0.23105866038901401,
+      "release": false,
+      "target_drop": false,
+      "next_dt": 0.05000000074505806,
+      "returned": true,
+      "cycle_completed": true
+    },
+    "turn": {
+      "samples": 180,
+      "sensor_min_kmh": 0.0005491871830278044,
+      "sensor_max_kmh": 11.803419418257313,
+      "gt_max_kmh": 11.710241512340438,
+      "brake_samples": 19,
+      "max_abs_steer": 0.27909022867024386
+    },
+    "endpoint_remaining_sensor": 0.24917601037643067,
+    "endpoint_remaining_gt": 0.24917601037650172
+  },
+  "Candidate": {
+    "whole_gt_above20_zoh_s": 0.800000011920929,
+    "whole_gt_above20_samples": 16,
+    "control_rows": 1956,
+    "first_release": {
+      "frame": 35355,
+      "time": 84.00867834687233,
+      "relative_s": 5.950000088661909,
+      "sensor_kmh": 20.068176931500428,
+      "gt_kmh": 20.78175609459694,
+      "target_kmh": 20.0,
+      "progress_m": 23.135684106358006,
+      "mode": "CRUISE",
+      "caps": {
+        "request": 5.555555555555555,
+        "lead": null,
+        "signal": null,
+        "curvature": 5.555555555555555,
+        "endpoint": 16.039419236035197
+      },
+      "binding": [
+        "request",
+        "curvature"
+      ],
+      "policy": "release_positive_on_target",
+      "throttle": 0.0,
+      "brake": 0.010586362419094204,
+      "steer": -1.932700857036678e-06,
+      "error_mps": -0.018938036527896607,
+      "p": -0.010415920090343134,
+      "i_before": 1.8531726148760894,
+      "i_used": -0.0009469018263948304,
+      "i_after": -0.0009469018263948304,
+      "i_term": -0.00017044232875106945,
+      "effort": -0.010586362419094204,
+      "release": true,
+      "target_drop": false,
+      "next_dt": 0.05000000074505806,
+      "returned": true,
+      "cycle_completed": true
+    },
+    "last_in_diagnostic_zone": {
+      "frame": 35421,
+      "time": 87.30867839604616,
+      "relative_s": 9.250000137835741,
+      "sensor_kmh": 18.666871076779596,
+      "gt_kmh": 18.576063568837014,
+      "target_kmh": 20.0,
+      "progress_m": 39.93128582316793,
+      "mode": "CRUISE",
+      "caps": {
+        "request": 5.555555555555555,
+        "lead": null,
+        "signal": null,
+        "curvature": 5.555555555555555,
+        "endpoint": 14.383190337295344
+      },
+      "binding": [
+        "request",
+        "curvature"
+      ],
+      "policy": "release_positive_on_target",
+      "throttle": 0.48029364214996517,
+      "brake": 0.0,
+      "steer": -0.0005438791068879617,
+      "error_mps": 0.37031358978344553,
+      "p": 0.20367247438089506,
+      "i_before": 1.5182685858945504,
+      "i_used": 1.5367842653837227,
+      "i_after": 1.5367842653837227,
+      "i_term": 0.2766211677690701,
+      "effort": 0.48029364214996517,
+      "release": false,
+      "target_drop": false,
+      "next_dt": 0.05000000074505806,
+      "returned": true,
+      "cycle_completed": true
+    },
+    "turn": {
+      "samples": 134,
+      "sensor_min_kmh": 7.090577610556651,
+      "sensor_max_kmh": 11.692209028288907,
+      "gt_max_kmh": 11.615227792068287,
+      "brake_samples": 4,
+      "max_abs_steer": 0.27914101793804313
+    },
+    "endpoint_remaining_sensor": 0.24758910679814505,
+    "endpoint_remaining_gt": 0.24758910679803137
+  }
+}

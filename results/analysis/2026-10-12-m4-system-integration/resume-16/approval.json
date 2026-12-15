@@ -1,0 +1,36 @@
+{
+  "approval_id": "m4-resume16",
+  "run_id": "m4sr-20261013-town02-brake-only-16",
+  "scope": "BRAKE_ONLY",
+  "scenario": "m4_town02_stationary_lead",
+  "initial_map_profile": "M4Town02",
+  "execution_authorized": true,
+  "observation_ready": false,
+  "observation_status": "NOT_CONFIRMED",
+  "observation_confirmation_waiver": {
+    "authorized": true,
+    "run_id": "m4sr-20261013-town02-brake-only-16",
+    "instruction_sha256": "10b303eff3b5cc0e593f49ef84eea3d8b6ee6959964b121ef3454286087b124f"
+  },
+  "criteria_confirmed": true,
+  "diagnostics_ready": true,
+  "host": "172.29.80.1",
+  "port": 2000,
+  "dt_s": 0.05,
+  "observation_s": 18,
+  "requested_speed_kmh": 10.0,
+  "lead_ready_timeout_s": 2.0,
+  "max_server_starts": 1,
+  "max_positive_throttle_applications": 0,
+  "normal_driving_authorized": false,
+  "criteria": {
+    "approved": true,
+    "initial_gap_min_m": 9.5,
+    "initial_gap_max_m": 10.5,
+    "approach_m": 1.0,
+    "minimum_safe_gap_m": 2.0,
+    "final_gap_min_m": 2.5,
+    "final_gap_max_m": 4.5
+  },
+  "authorization": "Fresh resume16 attached instruction; exact instruction SHA256; no prior approvals or receipts reused. BRAKE_ONLY, FOLLOW forbidden; existing criteria retained but FOLLOW not exercised."
+}

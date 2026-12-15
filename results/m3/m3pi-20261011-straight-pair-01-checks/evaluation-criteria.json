@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "status": "PROPOSED_FOR_ACTUAL_REVIEW_NOT_ACTUAL_APPROVAL",
+  "distance_m": 40.1,
+  "time_s": 15.0,
+  "late_window_s": [
+    10.0,
+    15.0
+  ],
+  "target_kmh": 20.0,
+  "peak_limit_kmh": 21.0,
+  "overspeed_limit_s": 1.0,
+  "reach_limit_s": 5.0,
+  "unnecessary_brake_below_kmh": 19.5,
+  "meaningful_command_min": 0.01,
+  "max_direct_switches_per_1s_exclusive": 4,
+  "max_sensor_crossing_boundaries": 2,
+  "settling_band_kmh": 0.5,
+  "settling_hold_s": 1.0,
+  "comparison_round_digits": 6,
+  "settling_is_performance_gate": false,
+  "require_both_windows": true,
+  "definitions": {
+    "origin": "first successfully applied positive normal throttle; pre-command same-frame state",
+    "distance": "sensor route progress minus progress at origin; GT progress evaluated independently",
+    "spatial_end": "first sensor distance >=40.1; crossing state is closure only, previous ZOH interval retained; no interpolation",
+    "time_end": "t0+15.0; final held interval clipped exactly at this time; no invented tail",
+    "weights": "time-weighted ZOH of logged state until next real timestamp",
+    "tracking": "GT first target reach through window end; both sensor and GT errors on same interval",
+    "settling": "first simultaneous sensor+GT within 0.5km/h for observed consecutive 1s; diagnostic, not mandatory",
+    "late": "fixed [t0+10,t0+15) regardless of reach; never called settled without dwell evidence",
+    "switches": "adjacent effective throttle>=0.01 <-> brake>=0.01; neutral breaks adjacency; strict >0 also reported",
+    "no_reach": "valid completed window without GT target reach is PERFORMANCE_FAIL, tracking undefined",
+    "common_safety": "existing collision/corridor/traffic/sensor/apply/timeout/cleanup guards; 21km/h is NOT a limiter or abort"
+  }
+}

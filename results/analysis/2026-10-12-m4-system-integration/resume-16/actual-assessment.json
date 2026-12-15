@@ -1,0 +1,536 @@
+{
+  "run_id": "m4sr-20261013-town02-brake-only-16",
+  "status": "PASS",
+  "scope": "LIMITED_BRAKE_ONLY_ACTUAL_DIAGNOSIS",
+  "raw_result_status_preserved": "RUNTIME_COMPLETED_PENDING_EXTERNAL_CLEANUP",
+  "normal_follow": "NOT_RUN",
+  "m4_complete": false,
+  "server_starts": 1,
+  "auto_retry_count": 0,
+  "friction": {
+    "status": "PASS",
+    "spawn": {
+      "utc": "2026-10-13T13:38:06.520247+00:00",
+      "monotonic_ns": 24430714357,
+      "pid": 389,
+      "thread_id": 389,
+      "stage": "WORLD_SPAWN_ACTOR",
+      "state": "RETURNED",
+      "callsite": {
+        "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py",
+        "function": "update",
+        "line": 309,
+        "class": "ChangeRoadFriction"
+      },
+      "world_id": 2958089363121415066,
+      "actor_id": 116,
+      "type_id": "static.trigger.friction",
+      "cleanup_owner": "NOT_ASSUMED",
+      "frame": 118118,
+      "simulation_time_s": 268.82054410502315,
+      "timing_scope": "OBSERVATION_AFTER_SPAWN_RETURN_NOT_ENGINE_CREATION_TIME",
+      "provider_pool_ids_at_return": [
+        112,
+        113
+      ]
+    },
+    "registration": {
+      "utc": "2026-10-13T13:38:06.523556+00:00",
+      "monotonic_ns": 24434024478,
+      "pid": 389,
+      "thread_id": 389,
+      "stage": "PROJECT_FRICTION",
+      "state": "REGISTERED",
+      "session_id": "m4sr-20261013-town02-brake-only-16",
+      "world_id": 2958089363121415066,
+      "actor_id": 116,
+      "type_id": "static.trigger.friction",
+      "callsite": {
+        "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py",
+        "function": "update",
+        "line": 309,
+        "class": "ChangeRoadFriction"
+      }
+    },
+    "initial_actor_member": false,
+    "provider_member_at_spawn": false,
+    "provider_member_before_cleanup": false,
+    "provider_before_cleanup": {
+      "utc": "2026-10-13T13:38:09.466643+00:00",
+      "monotonic_ns": 27377110825,
+      "pid": 389,
+      "thread_id": 389,
+      "stage": "SR_PROVIDER_POOL_BEFORE_CLEANUP",
+      "state": "OBSERVED",
+      "actors": [
+        {
+          "id": 112,
+          "type_id": "vehicle.lincoln.mkz_2020"
+        },
+        {
+          "id": 113,
+          "type_id": "vehicle.lincoln.mkz_2020"
+        }
+      ]
+    },
+    "ordered_timeline": [
+      {
+        "utc": "2026-10-13T13:38:06.520247+00:00",
+        "monotonic_ns": 24430714357,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "WORLD_SPAWN_ACTOR",
+        "state": "RETURNED",
+        "callsite": {
+          "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py",
+          "function": "update",
+          "line": 309,
+          "class": "ChangeRoadFriction"
+        },
+        "world_id": 2958089363121415066,
+        "actor_id": 116,
+        "type_id": "static.trigger.friction",
+        "cleanup_owner": "NOT_ASSUMED",
+        "frame": 118118,
+        "simulation_time_s": 268.82054410502315,
+        "timing_scope": "OBSERVATION_AFTER_SPAWN_RETURN_NOT_ENGINE_CREATION_TIME",
+        "provider_pool_ids_at_return": [
+          112,
+          113
+        ]
+      },
+      {
+        "utc": "2026-10-13T13:38:06.523556+00:00",
+        "monotonic_ns": 24434024478,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "PROJECT_FRICTION",
+        "state": "REGISTERED",
+        "session_id": "m4sr-20261013-town02-brake-only-16",
+        "world_id": 2958089363121415066,
+        "actor_id": 116,
+        "type_id": "static.trigger.friction",
+        "callsite": {
+          "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py",
+          "function": "update",
+          "line": 309,
+          "class": "ChangeRoadFriction"
+        }
+      },
+      {
+        "utc": "2026-10-13T13:38:09.469802+00:00",
+        "monotonic_ns": 27380268116,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_MANAGER_PROVIDER_CLEANUP",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T13:38:10.879673+00:00",
+        "monotonic_ns": 28790142894,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_MANAGER_PROVIDER_CLEANUP",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T13:38:10.882814+00:00",
+        "monotonic_ns": 28793280680,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "PROJECT_FRICTION",
+        "state": "DESTROY_STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-16",
+        "world_id": 2958089363121415066,
+        "actor_id": 116,
+        "type_id": "static.trigger.friction"
+      },
+      {
+        "utc": "2026-10-13T13:38:10.886621+00:00",
+        "monotonic_ns": 28797088130,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "PROJECT_FRICTION",
+        "state": "DESTROY_RETURNED",
+        "actor_id": 116,
+        "returned": true,
+        "final_removal": "PENDING_WORLD_READBACK"
+      },
+      {
+        "utc": "2026-10-13T13:38:11.047173+00:00",
+        "monotonic_ns": 28957658058,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_FINAL_ACTOR_READBACK",
+        "state": "RETURNED"
+      }
+    ],
+    "destroy_attempt_count": 1,
+    "destroy_returned": true,
+    "present_in_final_world": false,
+    "identity_limit": "Actual returned handle in this run; no hardcoded ID or cross-run identity inference."
+  },
+  "actors": {
+    "status": "PASS",
+    "initial_count": 111,
+    "final_count": 111,
+    "remaining_new_count": 0,
+    "missing_initial_count": 0,
+    "initial_id_and_type_set_preserved": true,
+    "vehicle_walker_sensor_final": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "intermediate_status": "PENDING_FINAL_READBACK",
+    "intermediate_actor_count": 120,
+    "intermediate_friction_present": true,
+    "automatic_unknown_actor_destroy": false
+  },
+  "preparation": {
+    "status": "PASS",
+    "elapsed_sim_s": 1.3000000193715096,
+    "stable_hold_sim_s": 1.0000000149011612,
+    "start_frame": 118118,
+    "stable_since_frame": 118124,
+    "ready_frame": 118144,
+    "stable_max_ego_speed_mps": 0.18555307388307837,
+    "stable_max_lead_speed_mps": 0.18555307388307837
+  },
+  "sensors": {
+    "status": "PASS",
+    "callbacks": {
+      "gnss": {
+        "count": 2,
+        "last": {
+          "sensor_id": "117",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25884714435
+        }
+      },
+      "imu": {
+        "count": 2,
+        "last": {
+          "sensor_id": "118",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25884647627
+        }
+      },
+      "rgb": {
+        "count": 2,
+        "last": {
+          "sensor_id": "119",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25896322387
+        }
+      },
+      "radar": {
+        "count": 2,
+        "last": {
+          "sensor_id": "120",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25884834909
+        }
+      }
+    },
+    "origins_count": 4,
+    "front_readiness": "PRODUCED",
+    "radar_points_by_front_record": [
+      60,
+      67
+    ],
+    "scope_limit": "Existing callbacks/frame/time/source/origin/front readiness; not every raw physical value or FOLLOW perception performance."
+  },
+  "inference": {
+    "status": "PASS",
+    "request_id": 1,
+    "frame": 118146,
+    "parent_elapsed_s": 1.4036612790000014,
+    "timeout_s": 2.0,
+    "same_process_durations_s": {
+      "MODEL_PREDICT": 1.343494804,
+      "INFERENCE": 1.359231045
+    },
+    "warmup": {
+      "saved_rgb_inference": "NOT_RUN",
+      "reason": "SAME_WORLD_DIAGNOSTIC_REUSE_PRIOR_EVIDENCE"
+    },
+    "worker_cleanup": {
+      "session_id": "m4sr-20261013-town02-brake-only-16",
+      "pid": 421,
+      "exit_code": 0,
+      "forced_kill": false,
+      "failure": null,
+      "errors": [],
+      "cooperative_eof_requested": true,
+      "kill_reason": null,
+      "alive": false
+    },
+    "timing_limit": "Same-process monotonic duration including instrumentation, not pure GPU time."
+  },
+  "actuation": {
+    "status": "PASS",
+    "full_brake_application_count": 31,
+    "actual_control_readback_count": 29,
+    "positive_throttle_count": 0,
+    "normal_follow": "NOT_RUN",
+    "collision_events": 0,
+    "supervisor_veto_events": 0
+  },
+  "world": {
+    "status": "PASS",
+    "boundaries": [
+      {
+        "utc": "2026-10-13T13:37:54.105413+00:00",
+        "monotonic_ns": 12015889127,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "WORLD_A_INITIAL_RPC",
+        "state": "OBSERVED",
+        "world_id": 2958089363121415066,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 113253,
+        "simulation_time_s": 256.3384343981743
+      },
+      {
+        "utc": "2026-10-13T13:38:06.219282+00:00",
+        "monotonic_ns": 24129749835,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "WORLD_B_SR_INITIALIZED",
+        "state": "OBSERVED",
+        "world_id": 2958089363121415066,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 118113,
+        "simulation_time_s": 268.57054410129786
+      },
+      {
+        "utc": "2026-10-13T13:38:06.411360+00:00",
+        "monotonic_ns": 24321827514,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "WORLD_C_EGO_LEAD_CREATED",
+        "state": "OBSERVED",
+        "world_id": 2958089363121415066,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 118117,
+        "simulation_time_s": 268.7705441042781
+      },
+      {
+        "utc": "2026-10-13T13:38:11.003594+00:00",
+        "monotonic_ns": 28914069018,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "WORLD_D_AFTER_CLEANUP",
+        "state": "OBSERVED",
+        "world_id": 2958089363121415066,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 118164,
+        "simulation_time_s": 270.36643512919545
+      },
+      {
+        "utc": "2026-10-13T13:38:11.154917+00:00",
+        "monotonic_ns": 29065395424,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "WORLD_E_AFTER_RESTORE",
+        "state": "OBSERVED",
+        "world_id": 2958089363121415066,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 118220,
+        "simulation_time_s": 270.517459128052
+      }
+    ],
+    "map_api_calls": {
+      "scope": "SUPPLIED_SR_AND_PROJECT_CLIENT",
+      "attempts": [],
+      "forwarded_map_calls": 0
+    },
+    "restoration_map_load_calls": 0,
+    "settings": true,
+    "weather": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "final_rpc_readback": "PASS"
+  },
+  "server": {
+    "status": "PASS",
+    "supervisor": {
+      "errors": [],
+      "runner_exit_code": 0,
+      "owned_wsl_exited": true,
+      "server_exit_code": 0,
+      "utc": "2026-10-13T13:38:15.0425472+00:00",
+      "supervisor_exit_code": 0,
+      "after": {
+        "processes": [],
+        "ports": []
+      },
+      "run_id": "m4sr-20261013-town02-brake-only-16",
+      "normal_run_entered": false,
+      "runtime_status": "RUNTIME_COMPLETED_PENDING_EXTERNAL_CLEANUP",
+      "server_identity_matched": true,
+      "forced_termination": false
+    },
+    "events": {
+      "Status": "READ_CONFIRMED",
+      "StartUTC": "2026-10-13T13:33:33.4050045+00:00",
+      "EndUTC": "2026-10-13T13:38:14.8343176+00:00",
+      "Filter": {
+        "Providers": "Application Error / WER / .NET Runtime when present",
+        "Ids": [
+          1000,
+          1001,
+          1026
+        ],
+        "MessageRegex": "CarlaUE4",
+        "LogName": "Application"
+      },
+      "Events": [],
+      "Error": null
+    },
+    "dumps": {
+      "Status": "INVENTORY_READ_CONFIRMED",
+      "Folder": "D:\\CARLA\\diagnostics\\dumps\\m4sr-20261013-town02-brake-only-16",
+      "ObservedUTC": "2026-10-13T13:38:15.0230841+00:00",
+      "Pattern": "*.dmp",
+      "Recursive": false,
+      "Files": [],
+      "Error": null,
+      "Acquisition": "WER_CONFIGURED_BUT_DUMP_NOT_GUARANTEED"
+    }
+  },
+  "windows": {
+    "status": "PASS",
+    "execution": {
+      "Failure": null,
+      "ApplyExit": 0,
+      "RunId": "m4sr-20261013-town02-brake-only-16",
+      "SessionExit": 0,
+      "RestoreExit": 0,
+      "AdditionalExecution": "FORBIDDEN",
+      "UTC": "2026-10-13T13:38:35.5544321+00:00"
+    },
+    "independent_readback": {
+      "Rules": [
+        {
+          "Matches": true,
+          "Rule": {
+            "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "TCP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Store": "PersistentStore"
+        },
+        {
+          "Matches": true,
+          "Rule": {
+            "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "TCP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Store": "ActiveStore"
+        },
+        {
+          "Matches": true,
+          "Rule": {
+            "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "UDP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Store": "PersistentStore"
+        },
+        {
+          "Matches": true,
+          "Rule": {
+            "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "UDP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Store": "ActiveStore"
+        }
+      ],
+      "WERPresent": false,
+      "Status": "RESTORED_READBACK_PASS",
+      "UTC": "2026-10-13T13:38:35.5318101+00:00"
+    }
+  },
+  "historical_status": "Resume06/08/12/14 NOT_PASSED unchanged; previous live RGB timeout and Unreal root causes OPEN.",
+  "next_one": "Propose one stationary-lead sensor FOLLOW trial under new approval; do not execute automatically."
+}

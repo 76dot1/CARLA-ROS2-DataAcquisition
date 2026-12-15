@@ -1,0 +1,143 @@
+{
+  "status": "M2-C1 first run FAIL preserved; termination/evidence recovery offline validated; retry NOT_RUN",
+  "probe": "PASS",
+  "recovery": {
+    "collected": 8,
+    "executed": 8,
+    "passed": 8,
+    "seconds": 0.248,
+    "exit_code": 0
+  },
+  "windows": {
+    "python": "3.12.14",
+    "collected": 290,
+    "executed": 290,
+    "passed": 290,
+    "seconds": 4.576,
+    "exit_code": 0
+  },
+  "wsl": {
+    "os": "Ubuntu 22.04.5",
+    "python": "3.10.12",
+    "collected": 290,
+    "executed": 290,
+    "passed": 290,
+    "seconds": 22.07,
+    "exit_code": 0
+  },
+  "protected_manifest_count": 472,
+  "protected_mismatches": [],
+  "unchanged_code_config_tests_count": 75,
+  "code_config_test_changes": [],
+  "actual_carla_reruns": 0,
+  "actual_carla_connections": 0,
+  "actual_retry": "NOT_RUN",
+  "probe_details": {
+    "status": "PASS",
+    "scope": "OFFLINE RAW REPLAY PROBES; no CARLA connection, physics or PNG creation",
+    "original_status": "FAIL",
+    "actual_retry": "NOT_RUN",
+    "errors": [],
+    "gt_hint_changes": 399,
+    "gt_hint_policy": "next evaluator hint minus one adjacent segment; supervision unchanged",
+    "sensor_control_trace_identical": true,
+    "sensor_termination_identical": true,
+    "original_cycles": 881,
+    "replay_cycles": 426,
+    "capture_calls": 426,
+    "last_capture_frame": 6643,
+    "post_termination_capture_calls": 0,
+    "original_later_cycles_not_consumed": 455,
+    "last_sensor_progress": {
+      "segment": 44,
+      "progress_m": 89.7604896632628,
+      "remaining_m": 0.24809179886671018,
+      "endpoint_distance_m": 0.248092723323752,
+      "target": {
+        "target": {
+          "x_m": 46.49282455444336,
+          "y_m": -105.39946746826172,
+          "z_m": 0.0
+        },
+        "speed_mps": 0.0,
+        "stop_required": true,
+        "behavior": "CRUISE",
+        "reasons": [
+          "m2_fixed_cruise_dry_run",
+          "endpoint_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 25.04177374392748,
+          "frame": 6643,
+          "valid": true
+        }
+      },
+      "stopped": true
+    },
+    "replay_status": "COMPLETED",
+    "failure_kind": null,
+    "recorded_original": {
+      "status": "FAIL",
+      "errors": [
+        {
+          "stage": "evaluation_observation",
+          "type": "RuntimeError",
+          "message": "Capture budget exceeded",
+          "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/src/autonomy/m2_closed_loop.py\", line 124, in drive\n    raise RuntimeError('Capture budget exceeded')\nRuntimeError: Capture budget exceeded\n"
+        }
+      ],
+      "failure_kinds": [
+        "RuntimeError"
+      ]
+    },
+    "evidence_budget": {
+      "scope": "historical PNG prefix through termination frame; not a new capture",
+      "image_count": 223,
+      "bytes": 105422026,
+      "budget_bytes": 209715200,
+      "status": "PASS"
+    },
+    "cleanup": {
+      "scope": "recorded original run, no new actors",
+      "result": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_139": true,
+        "destroy_138": true,
+        "destroy_137": true,
+        "destroy_136": true,
+        "destroy_135": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      }
+    },
+    "restoration": {
+      "scope": "offline comparison of original before/after snapshots",
+      "result": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      }
+    },
+    "limitation": "Capture callback count verified offline; live camera draining and physical stopping remain NOT_RUN."
+  },
+  "git": {
+    "branch": "main",
+    "head": "c783acb223831e1967a336135d5fae248cbfcb41",
+    "modified_count": 5,
+    "untracked_count": 54,
+    "staged": [],
+    "operations": []
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "scope": "M1_FINAL_DIRECT_TRIAL",
+  "kind": "normal",
+  "run_id": "final-20260915-N3",
+  "status": "PASS",
+  "host": "172.29.80.1",
+  "speed_kmh": 20,
+  "offset_m": 0.0,
+  "capture": true,
+  "started_at": "2026-09-15T16:28:11.337714+09:00",
+  "drive_attempts": 1,
+  "last_successful_stage": "restoration",
+  "errors": [],
+  "before": {
+    "observed_at": "2026-09-15T16:28:11.488068+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599548339844,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    }
+  },
+  "run_status": "PASS",
+  "evaluation": {
+    "pass": true,
+    "checks": {
+      "endpoint_stop": true,
+      "cross_track_rmse": true,
+      "cross_track_max": true,
+      "lane_footprint": true,
+      "speed_mae": true,
+      "cruise_samples": true,
+      "speed_peak": true,
+      "frames": true,
+      "recovery": true
+    },
+    "sample_count": 423,
+    "cruise_sample_count": 216,
+    "cruise_speed_mae_mps": 0.15164052227183447,
+    "cross_track_rmse_m": 0.0011465962358197634,
+    "cross_track_max_m": 0.004119502688267944,
+    "min_lane_margin_m": 1.0767926266244219,
+    "peak_speed_mps": 6.09962215774357,
+    "final_speed_mps": 0.0,
+    "remaining_m": 0.24880546456972752,
+    "endpoint_distance_m": 0.24880615989319976,
+    "simulation_seconds": 21.15000031515956
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_140": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true
+  },
+  "collisions": [],
+  "evidence": {
+    "sample_count": 423,
+    "image_count": 226,
+    "image_bytes": 108069587,
+    "matched_drive_frames": 211,
+    "capture": true
+  },
+  "after": {
+    "observed_at": "2026-09-15T16:28:49.961698+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599548339844,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    }
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "observation_events": [
+    {
+      "stage": "client",
+      "started_at": "2026-09-15T16:28:11.422825+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.424364+09:00",
+      "elapsed_s": 0.001562083999999686
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-15T16:28:11.424388+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.424399+09:00",
+      "elapsed_s": 1.433499999947685e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-15T16:28:11.424403+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.425013+09:00",
+      "elapsed_s": 0.0006300719999998705
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-15T16:28:11.425037+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.447913+09:00",
+      "elapsed_s": 0.022928826000001123
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-15T16:28:11.447973+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.477398+09:00",
+      "elapsed_s": 0.029466626000001384,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-15T16:28:11.477451+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.480011+09:00",
+      "elapsed_s": 0.0025878579999982776
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-15T16:28:11.480343+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.482977+09:00",
+      "elapsed_s": 0.0026661410000023977
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-15T16:28:11.483013+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.485354+09:00",
+      "elapsed_s": 0.002366798000000614
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-15T16:28:11.485404+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.487965+09:00",
+      "elapsed_s": 0.0025909800000007976
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-15T16:28:11.487999+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:11.488023+09:00",
+      "elapsed_s": 3.8914000001000204e-05
+    },
+    {
+      "stage": "client",
+      "started_at": "2026-09-15T16:28:49.915273+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.916394+09:00",
+      "elapsed_s": 0.001139402999996264
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-15T16:28:49.916413+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.916425+09:00",
+      "elapsed_s": 1.549099999920145e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-15T16:28:49.916429+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.916883+09:00",
+      "elapsed_s": 0.00046786299999723724
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-15T16:28:49.916899+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.931505+09:00",
+      "elapsed_s": 0.014650873999997316
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-15T16:28:49.931557+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.951093+09:00",
+      "elapsed_s": 0.019597364999995648,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-15T16:28:49.951167+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.954539+09:00",
+      "elapsed_s": 0.003404717999998752
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-15T16:28:49.954641+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.956387+09:00",
+      "elapsed_s": 0.001764530000002651
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-15T16:28:49.956408+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.959324+09:00",
+      "elapsed_s": 0.002947425000002113
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-15T16:28:49.959371+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.961637+09:00",
+      "elapsed_s": 0.0022868439999967904
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-15T16:28:49.961661+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T16:28:49.961677+09:00",
+      "elapsed_s": 1.9578999996383573e-05
+    }
+  ],
+  "finished_at": "2026-09-15T16:28:49.963093+09:00"
+}

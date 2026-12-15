@@ -1,0 +1,57 @@
+{
+  "at_kst": "2026-09-23T00:57:19.677957+09:00",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "executable": "/home/taeho/.venvs/carla-project/bin/python",
+  "abi": "cpython-310-x86_64-linux-gnu",
+  "packages": {
+    "carla": "0.9.16",
+    "pip": "22.0.2",
+    "setuptools": "59.6.0"
+  },
+  "imports": {
+    "carla": {
+      "status": "PASS",
+      "file": "/home/taeho/.venvs/carla-project/lib/python3.10/site-packages/carla/__init__.py"
+    },
+    "autonomy.adapters.m3_front_adapter": {
+      "status": "PASS",
+      "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/adapters/m3_front_adapter.py"
+    },
+    "autonomy.m3_detector_scheduler": {
+      "status": "PASS",
+      "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/m3_detector_scheduler.py"
+    },
+    "autonomy.m3_rfdetr": {
+      "status": "PASS",
+      "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/m3_rfdetr.py"
+    },
+    "torch": {
+      "status": "FAIL",
+      "type": "ModuleNotFoundError",
+      "message": "No module named 'torch'"
+    },
+    "torchvision": {
+      "status": "FAIL",
+      "type": "ModuleNotFoundError",
+      "message": "No module named 'torchvision'"
+    },
+    "rfdetr": {
+      "status": "FAIL",
+      "type": "ModuleNotFoundError",
+      "message": "No module named 'rfdetr'"
+    },
+    "PIL": {
+      "status": "FAIL",
+      "type": "ModuleNotFoundError",
+      "message": "No module named 'PIL'"
+    },
+    "numpy": {
+      "status": "FAIL",
+      "type": "ModuleNotFoundError",
+      "message": "No module named 'numpy'"
+    }
+  },
+  "actual_carla_api_calls": 0,
+  "inference_calls": 0,
+  "unified_import_pass": false
+}

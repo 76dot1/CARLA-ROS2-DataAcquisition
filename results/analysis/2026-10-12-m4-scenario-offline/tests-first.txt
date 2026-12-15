@@ -1,0 +1,46 @@
+test_core_exception_safe_and_cleanup_idempotent (test_scenario_bridge.ScenarioBridgeTests.test_core_exception_safe_and_cleanup_idempotent) ... ok
+test_duplicate_skipped_and_wrong_time_ticks (test_scenario_bridge.ScenarioBridgeTests.test_duplicate_skipped_and_wrong_time_ticks) ... ok
+test_existing_core_commands_and_world_unchanged (test_scenario_bridge.ScenarioBridgeTests.test_existing_core_commands_and_world_unchanged) ... ok
+test_invalid_and_gt_inputs_stop (test_scenario_bridge.ScenarioBridgeTests.test_invalid_and_gt_inputs_stop) ... ok
+test_invalid_initial_clock_has_no_fabricated_stamp (test_scenario_bridge.ScenarioBridgeTests.test_invalid_initial_clock_has_no_fabricated_stamp) ... ok
+test_missing_startup_wait_then_abort (test_scenario_bridge.ScenarioBridgeTests.test_missing_startup_wait_then_abort) ... ok
+test_ownership_and_actuation_fail_closed (test_scenario_bridge.ScenarioBridgeTests.test_ownership_and_actuation_fail_closed) ... ok
+test_stale_lead_latches_no_resume (test_scenario_bridge.ScenarioBridgeTests.test_stale_lead_latches_no_resume) ... ok
+test_timeout_not_success_and_closed_rejects_input (test_scenario_bridge.ScenarioBridgeTests.test_timeout_not_success_and_closed_rejects_input) ... ok
+test_xosc_geometry_and_contract (test_scenario_bridge.ScenarioBridgeTests.test_xosc_geometry_and_contract) ... ok
+test_existing_rule_not_tuned_and_transition (test_m3_follow.FollowTests.test_existing_rule_not_tuned_and_transition) ... ok
+test_failure_safe (test_m3_follow.FollowTests.test_failure_safe) ... ok
+test_fresh_lead_follow_and_controller_response (test_m3_follow.FollowTests.test_fresh_lead_follow_and_controller_response) ... ok
+test_gt_inputs_rejected (test_m3_follow.FollowTests.test_gt_inputs_rejected) ... ok
+test_reuse_original_observation_stamp (test_m3_follow.FollowTests.test_reuse_original_observation_stamp) ... ok
+test_stale_safe_latched_never_absence (test_m3_follow.FollowTests.test_stale_safe_latched_never_absence) ... ok
+test_startup_wait_then_timeout (test_m3_follow.FollowTests.test_startup_wait_then_timeout) ... ok
+test_valid_absence_cruise (test_m3_follow.FollowTests.test_valid_absence_cruise) ... ok
+test_controller (unittest.loader._FailedTest.test_controller) ... ERROR
+test_bad_numeric_and_missing_route (test_behavior.BehaviorTests.test_bad_numeric_and_missing_route) ... ok
+test_close_lead_stops (test_behavior.BehaviorTests.test_close_lead_stops) ... ok
+test_combined_constraints_in_both_orders (test_behavior.BehaviorTests.test_combined_constraints_in_both_orders) ... ok
+test_cruise (test_behavior.BehaviorTests.test_cruise) ... ok
+test_finished (test_behavior.BehaviorTests.test_finished) ... ok
+test_follow (test_behavior.BehaviorTests.test_follow) ... ok
+test_invalid_policy (test_behavior.BehaviorTests.test_invalid_policy) ... ok
+test_off_route_lead_ignored (test_behavior.BehaviorTests.test_off_route_lead_ignored) ... ok
+test_red_and_green (test_behavior.BehaviorTests.test_red_and_green) ... ok
+test_stale_invalid_future_inputs (test_behavior.BehaviorTests.test_stale_invalid_future_inputs) ... ok
+test_unknown_relevant_signal (test_behavior.BehaviorTests.test_unknown_relevant_signal) ... ok
+
+======================================================================
+ERROR: test_controller (unittest.loader._FailedTest.test_controller)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_controller
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'test_controller'
+
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.010s
+
+FAILED (errors=1)

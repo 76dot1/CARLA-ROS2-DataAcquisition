@@ -1,0 +1,104 @@
+{
+  "Status": "RESTORED_ORIGINAL_SETTINGS_READBACK_CONFIRMED",
+  "UTC": "2026-10-12T13:07:14.7755511+00:00",
+  "AppWERKeyPresent": false,
+  "RulesMatchBefore": true,
+  "EdgePolicyUnchanged": [
+    {
+      "Store": "PersistentStore",
+      "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "DeferToUser"
+    },
+    {
+      "Store": "ActiveStore",
+      "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "DeferToUser"
+    },
+    {
+      "Store": "PersistentStore",
+      "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "DeferToUser"
+    },
+    {
+      "Store": "ActiveStore",
+      "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "DeferToUser"
+    }
+  ],
+  "Plan": {
+    "TaskId": "m4sr-20261012-stopped-lead-03",
+    "UTC": "2026-10-12T22:07:12.49783+09:00",
+    "AppKey": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\CarlaUE4-Win64-Shipping.exe",
+    "AppKeyWasPresent": false,
+    "DumpFolder": "D:\\CARLA\\diagnostics\\dumps\\m4sr-20261012-stopped-lead-03",
+    "DumpType": 1,
+    "DumpCount": 2,
+    "WindowsAddress": "172.29.80.1",
+    "WslAddress": "172.29.86.81",
+    "RulesBefore": [
+      {
+        "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Enabled": "True",
+        "Direction": "Inbound",
+        "Action": "Allow",
+        "Profile": "Public",
+        "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Protocol": "TCP",
+        "LocalAddress": [
+          "Any"
+        ],
+        "RemoteAddress": [
+          "Any"
+        ],
+        "LocalPort": [
+          "Any"
+        ],
+        "RemotePort": [
+          "Any"
+        ]
+      },
+      {
+        "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Enabled": "True",
+        "Direction": "Inbound",
+        "Action": "Allow",
+        "Profile": "Public",
+        "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Protocol": "UDP",
+        "LocalAddress": [
+          "Any"
+        ],
+        "RemoteAddress": [
+          "Any"
+        ],
+        "LocalPort": [
+          "Any"
+        ],
+        "RemotePort": [
+          "Any"
+        ]
+      }
+    ],
+    "RulesAfter": {
+      "LocalPort": "2000-2002",
+      "LocalAddress": "172.29.80.1",
+      "RemoteAddress": "172.29.86.81",
+      "RemotePort": "Any"
+    },
+    "RequiredApproval": "Administrator app-only WER + two exact CARLA firewall rules; restore original broad rules after owned session exits",
+    "DumpGuarantee": false,
+    "DumpFolderWriteProbe": "NOT_RUN",
+    "ServerStarts": 0,
+    "ClientCalls": 0
+  },
+  "DumpFolderPreserved": true,
+  "DumpFiles": [
+    {
+      "Name": "write-check.txt",
+      "Length": 41
+    }
+  ],
+  "RelatedProcesses": [],
+  "RelevantPorts": [],
+  "Actual": "NOT_RUN"
+}

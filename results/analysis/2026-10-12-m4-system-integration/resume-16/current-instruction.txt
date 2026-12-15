@@ -1,0 +1,213 @@
+# M4 재개16 — 마찰 Actor 단일 정리 및 전체 World 복원 실제 검증
+
+## 1. 목표와 실행 승인
+
+재개15 오프라인 수정 결과를 확인했습니다.
+
+이번 지시로 **M4Town02 BRAKE_ONLY 실제 진단 1회**를 새롭게 승인합니다.
+
+이번 작업의 핵심 목표는 다음 네 가지입니다.
+
+1. 공식 `ChangeRoadFriction.update()`가 생성한 마찰 Actor의 반환 핸들이 올바르게 등록되는지 확인
+2. `cleanup_manager_once` 이후 등록된 마찰 Actor가 정확히 한 번 정리되는지 확인
+3. 실제 CARLA World에서 최종 신규 Actor 잔존 수가 0인지 확인
+4. 기존 센서 준비·World 설정 복원·서버 정상 종료가 유지되는지 확인
+
+이번에는 정상 FOLLOW 주행을 승인하지 않습니다.
+
+사용자에게 화면 관찰·실행 준비 여부를 반복해서 묻지 마세요. 시작 전 관리자 권한 확인창 안내를 남기고, 정식 UAC 절차를 진행하세요. UAC 승인 실패 시 우회하거나 자동 재요청하지 않습니다.
+
+## 2. 기존 구현 및 사전검사
+
+작업 시작 시 다음을 확인하세요.
+
+- AGENTS.md
+- 최신 CHATGPT_HANDOFF_V2.md
+- docs/M4_SYSTEM_INTEGRATION_2026-10-12.md
+- 재개14 실제 Actor 생성·잔존 근거
+- 재개15의 `scenario_runtime.py` 수정
+- `tests/test_scenario_resume15.py`
+- 기존 M4Town02 실행·정리·원복 스크립트
+
+재개15 수정은 다음 계약을 유지해야 합니다.
+
+- 공식 Action의 실제 생성 호출 확인
+- 현재 세션·World 일치
+- 초기 Actor와 타 소유 Actor 보호
+- Provider에 등록되지 않은 반환 핸들만 별도 등록
+- 공식 manager 정리 이후 별도 friction cleanup
+- 중복 destroy 차단
+- 최종 전체 신규 Actor 잔존 검사 유지
+- 서버 timeout 이후 불필요한 RPC 차단
+
+관련 25 PASS 근거를 확인하고, 실행 승인·Run ID 연결에 필요한 최소 검사만 수행하세요.
+
+이번 실행을 위해 기존 코어 또는 공식 ScenarioRunner 원본을 수정하지 마세요.
+
+## 3. 실제 마찰 Actor 등록 검증
+
+새 Run ID와 새 실행 기록을 생성합니다.
+
+시나리오 실행 전 전체 Actor 목록과 World ID를 저장합니다.
+
+마찰 Actor가 생성되면 다음을 기록하세요.
+
+- 실제 Actor ID와 `type_id`
+- 공식 생성 호출부 및 Action
+- Actor 반환 핸들
+- 현재 session ID·World ID
+- 초기 Actor 목록 포함 여부
+- ScenarioRunner Provider 관리 목록 포함 여부
+- 프로젝트의 별도 friction owner 등록 결과
+
+**Actor ID 116을 하드코딩하거나 재개14와 같은 ID가 나온다고 가정하지 마세요.**
+
+등록된 객체가 공식 `ChangeRoadFriction`의 반환 핸들이라는 근거가 부족하면 임의 삭제하지 말고 원인을 기록하세요.
+
+## 4. 실제 단일 정리 검증
+
+기존 ScenarioRunner 정리 흐름을 유지합니다.
+
+`cleanup_manager_once`에서 다음 순서를 실제로 확인하세요.
+
+1. 기존 manager/provider 정리 시작
+2. manager/provider 정리 반환 또는 일반 예외 기록
+3. 등록된 friction owner 확인
+4. 마찰 Actor에 대한 단일 destroy 시도
+5. 실제 destroy 반환 결과
+6. 최종 World Actor 목록 readback
+
+최종 보고에는 해당 마찰 Actor의 `destroy_attempt_count`를 실제 계측에 근거해 표시하세요.
+
+기대값은 정확히 1회입니다. 단, 생성되지 않았거나 소유권 검사가 차단한 경우에는 시도하지 않은 이유를 별도로 기록합니다.
+
+중복 cleanup이 발생해도 같은 Actor를 다시 제거하지 않아야 합니다.
+
+**destroy API가 성공을 반환하더라도 최종 World 목록에 해당 Actor가 남아 있으면 FAIL입니다.**
+
+초기 전체 Actor ID 집합과 종료 직전 Actor ID 집합을 비교하여 신규 Actor가 모두 제거됐는지 확인하세요.
+
+차량·보행자·센서 잔존 0과 전체 신규 Actor 잔존 0을 별도 항목으로 평가합니다.
+
+기존 Actor를 신규 Actor 제거 대상으로 잘못 분류하거나 임의 삭제하지 마세요.
+
+## 5. 기존 무가속 센서 준비 유지
+
+재개14에서 성공한 실행 조건을 그대로 사용합니다.
+
+- 실제 초기 지도 Town02
+- A~E 동일 World ID 엄격 검사
+- 지도 load/reload 0회 목표
+- ScenarioRunner 단일 tick 소유
+- ActorPreparation: 두 차량 3D 속도 ≤0.2m/s 연속 1초, 제한 2초
+- GNSS/IMU/RGB/Radar 실제 callback 수신
+- 기존 4-origin 및 front readiness 확인
+- BRAKE_ONLY
+- 양의 throttle 적용 0회
+- 정상 FOLLOW 실행 0회
+
+인지 워커도 기존 정책을 유지합니다.
+
+- 저장 RGB 워밍업 0회
+- 첫 실제 RGB 추론 응답 제한 2초
+- 요청·추론·응답 단계별 계측 유지
+- 정상 종료 시 EOF→wait→exit 확인
+- timeout 시 자동 재시도 금지
+
+재개14의 첫 RGB 성공은 재개12 timeout의 근본 원인 해결을 증명하지 않습니다.
+
+이번 실행에서 timeout이 재발하면 센서 준비 실패를 기록하고, 가능한 범위에서 Actor 정리·World 복원 절차를 계속 수행하세요. 안전조건을 완화하거나 추론 제한을 늘리지 마세요.
+
+## 6. World·서버·Windows 종료 검증
+
+초기 World를 그대로 유지하며 종료합니다.
+
+종료 전 다음을 실제 RPC로 확인하세요.
+
+- 초기 지도 Town02와 최종 지도 일치
+- 초기·최종 World ID 일치
+- settings/weather/view 초기값 복원
+- 신규 Actor 잔존 0
+- 최종 RPC 응답 정상
+
+이번 실행에서 지도 복원을 위해 `load_world`를 호출해서는 안 됩니다.
+
+이후 소유 CARLA 서버의 정상 종료를 확인합니다.
+
+Windows 준비와 원복은 기존 CARLA 전용 방화벽 규칙 2개 및 앱별 WER 범위만 사용합니다.
+
+종료 후 ActiveStore·PersistentStore·WER를 독립 읽기로 대조하세요.
+
+서버 exit 0, 프로세스·포트 해제, Windows 원복은 각각 독립 평가합니다.
+
+Unreal 충돌이 발생한다면 새 덤프를 보존하고 자동 재시작하지 마세요.
+
+## 7. 실행 예산 및 금지 사항
+
+이번 승인 예산:
+
+- Windows 관리자 Apply 최대 1회 및 필요한 Restore
+- CARLA 서버 시작 최대 1회
+- 무가속 시나리오 1회
+- 양의 throttle 0회
+- 정상 FOLLOW 주행 0회
+- 서버·시나리오 자동 재시도 0회
+
+실행 중 기능 수정, 임계값 변경, 반복 실험, 임의 tick·sleep 추가는 금지합니다.
+
+다음 항목도 변경하지 않습니다.
+
+- 공식 ScenarioRunner 원본 및 XOSC
+- FOLLOW/Behavior/Baseline Controller
+- PI 정책·안전 기준
+- 센서 계약과 RF-DETR 모델
+- 추론 timeout 2초
+- 기존 World 동일성 계약
+
+Git commit/push, Notion 수정, ROS2 통합 확대, 환경 B 및 다른 시나리오도 수행하지 않습니다.
+
+## 8. 최종 보고
+
+첫 문장에서 다음 질문에 답하세요.
+
+**“실제 CARLA에서 공식 마찰 Actor를 정확히 한 번 제거했고, 전체 신규 Actor 잔존 0·센서 준비·World 복원·서버 정상 종료가 모두 확인됐는가?”**
+
+다음 정보를 보고하세요.
+
+1. 새 Run ID와 실제 서버 시작 횟수
+2. 마찰 Actor 실제 ID·type_id·생성 함수
+3. 소유권 등록 성공 여부
+4. manager cleanup과 friction cleanup의 실제 순서
+5. destroy 시도 횟수·반환값
+6. 최종 World readback에서 해당 Actor의 존재 여부
+7. 초기 대비 전체 신규 Actor 잔존 수
+8. 실제 RGB 추론 소요시간·센서 readiness
+9. 인지 워커 정상 종료 여부
+10. Town02·동일 World·설정 복원 여부
+11. 서버 종료코드·충돌 여부
+12. Windows 방화벽·WER 원복 결과
+
+각 항목을 PASS / FAIL / NOT_VERIFIED / NOT_RUN으로 독립 판정하세요.
+
+### 결과에 따른 다음 단계
+
+모든 무가속 준비·정리·복원·서버 종료 조건이 통과했다면:
+
+- 이번 진단의 제한된 실제 PASS를 선언
+- 정상 FOLLOW는 여전히 NOT_RUN으로 유지
+- 다음 단일 정지 선행차 FOLLOW 시험의 실행 조건만 제안
+- 실제 FOLLOW를 자동으로 시작하지 않음
+
+마찰 Actor 정리 또는 다른 조건이 실패했다면:
+
+- 실제 실패 단계와 근거 보존
+- 추가 서버 실행 없이 종료
+- 해당 장애에 한정된 다음 작업 하나만 제안
+
+과거 재개06·08·12·14의 실패 판정을 소급 변경하지 마세요.
+
+재개12의 RGB timeout 원인과 재개06·08의 Unreal 충돌 근본 원인은 OPEN 상태로 유지합니다.
+
+V1 원문, 과거 HANDOFF V2 기록, 실제 실행 원본·덤프·기존 미커밋 작업을 모두 보존하고 최신 결과만 문서 상단에 추가하세요.
+
+**이번 작업은 마찰 Actor 정리 수정의 실제 효과를 검증하는 단일 무가속 진단으로 종료합니다.**

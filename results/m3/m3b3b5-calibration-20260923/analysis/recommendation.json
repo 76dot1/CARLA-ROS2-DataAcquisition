@@ -1,0 +1,86 @@
+{
+  "status": "TEMPORARY_SHADOW_RECOMMENDATION_ONLY",
+  "shadow_candidate_confidence_threshold": 0.1,
+  "production_confidence_threshold": "NOT_VERIFIED",
+  "applied_to_production": false,
+  "selection_rule": "Highest evaluated coarse 0.05-step threshold preserving baseline matched-frame sets at all three diagnostic IoUs; exploratory, not a new acceptance gate",
+  "retained": {
+    "0.3": {
+      "confidence_threshold": 0.1,
+      "iou_threshold": 0.3,
+      "visible_frames": 79,
+      "matched_frames": 78,
+      "lead_frame_retention": 0.9873417721518988,
+      "retained_candidates": 1468,
+      "unmatched_candidates": 981,
+      "unmatched_per_frame": 12.417721518987342,
+      "zero_candidate_frames": 0,
+      "multiple_candidate_frames": 79,
+      "candidates_per_frame_mean": 18.582278481012658,
+      "candidates_per_frame_p95": 28.0,
+      "candidates_per_frame_max": 33,
+      "missing_lead_frames": [
+        22996
+      ]
+    },
+    "0.5": {
+      "confidence_threshold": 0.1,
+      "iou_threshold": 0.5,
+      "visible_frames": 79,
+      "matched_frames": 73,
+      "lead_frame_retention": 0.9240506329113924,
+      "retained_candidates": 1468,
+      "unmatched_candidates": 1176,
+      "unmatched_per_frame": 14.886075949367088,
+      "zero_candidate_frames": 0,
+      "multiple_candidate_frames": 79,
+      "candidates_per_frame_mean": 18.582278481012658,
+      "candidates_per_frame_p95": 28.0,
+      "candidates_per_frame_max": 33,
+      "missing_lead_frames": [
+        22948,
+        22968,
+        22994,
+        22996,
+        23002,
+        23008
+      ]
+    },
+    "0.7": {
+      "confidence_threshold": 0.1,
+      "iou_threshold": 0.7,
+      "visible_frames": 79,
+      "matched_frames": 64,
+      "lead_frame_retention": 0.810126582278481,
+      "retained_candidates": 1468,
+      "unmatched_candidates": 1272,
+      "unmatched_per_frame": 16.10126582278481,
+      "zero_candidate_frames": 0,
+      "multiple_candidate_frames": 79,
+      "candidates_per_frame_mean": 18.582278481012658,
+      "candidates_per_frame_p95": 28.0,
+      "candidates_per_frame_max": 33,
+      "missing_lead_frames": [
+        22942,
+        22948,
+        22960,
+        22962,
+        22966,
+        22968,
+        22974,
+        22994,
+        22996,
+        23002,
+        23008,
+        23020,
+        23022,
+        23024,
+        23030
+      ]
+    }
+  },
+  "candidate_reduction_fraction": 0.6938477580813347,
+  "holdout": "NOT_AVAILABLE; same single run used for analysis and recommendation",
+  "actual_new_threshold_validation": "NOT_RUN",
+  "distance_score_relation": "NOT_MEASURABLE: per-frame lead distance not recorded"
+}

@@ -1,0 +1,4503 @@
+{
+  "setup": "exit",
+  "frame": 9704,
+  "direction": "front",
+  "identity": {
+    "coordinate_frame": "project_world_y_left",
+    "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+    "sensor_id": "177",
+    "camera_id": "176",
+    "setup": "exit",
+    "direction": "front",
+    "frame": 9704,
+    "time": 35.42032906413078,
+    "source": "derived",
+    "valid": true
+  },
+  "candidates": [
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          573.3775634765625,
+          388.07745361328125,
+          706.305419921875,
+          499.78662109375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.9164764285087585,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 0,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        48,
+        50,
+        51,
+        53,
+        54,
+        56,
+        57,
+        58,
+        59,
+        61,
+        62,
+        63,
+        64
+      ],
+      "world_points": [
+        {
+          "id": 0,
+          "world": [
+            41.85758035504697,
+            -210.560537854073,
+            1.017106942885346
+          ],
+          "raw": {
+            "depth_m": 7.219263076782227,
+            "azimuth_rad": -0.0009134905994869769,
+            "altitude_rad": 0.0003256159834563732,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 2,
+          "world": [
+            42.627129584727484,
+            -210.90180644995058,
+            1.0183842669268592
+          ],
+          "raw": {
+            "depth_m": 7.6002631187438965,
+            "azimuth_rad": -0.10229901969432831,
+            "altitude_rad": 0.0004773560503963381,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 3,
+          "world": [
+            41.04511766232734,
+            -210.92665824188373,
+            0.7899945258240805
+          ],
+          "raw": {
+            "depth_m": 7.631378173828125,
+            "azimuth_rad": 0.10584260523319244,
+            "altitude_rad": -0.029456568881869316,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 5,
+          "world": [
+            41.44151434867824,
+            -210.60268327854627,
+            1.0137299942999385
+          ],
+          "raw": {
+            "depth_m": 7.2729411125183105,
+            "azimuth_rad": 0.05633043125271797,
+            "altitude_rad": -0.00014110401389189065,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 6,
+          "world": [
+            41.91474885226149,
+            -210.5625491905979,
+            1.0113450494405
+          ],
+          "raw": {
+            "depth_m": 7.221553325653076,
+            "azimuth_rad": -0.008829687722027302,
+            "altitude_rad": -0.0004723618330899626,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 7,
+          "world": [
+            41.57892694835329,
+            -211.30925705656634,
+            1.49241188551581
+          ],
+          "raw": {
+            "depth_m": 7.986917972564697,
+            "azimuth_rad": 0.03413073346018791,
+            "altitude_rad": 0.05984045937657356,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 8,
+          "world": [
+            41.631419593005305,
+            -210.56386668272825,
+            0.9780409683002974
+          ],
+          "raw": {
+            "depth_m": 7.22601842880249,
+            "azimuth_rad": 0.030390549451112747,
+            "altitude_rad": -0.0050810035318136215,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 10,
+          "world": [
+            41.86293406876162,
+            -210.5571999757029,
+            1.0020629398268088
+          ],
+          "raw": {
+            "depth_m": 7.215942859649658,
+            "azimuth_rad": -0.0016558425268158317,
+            "altitude_rad": -0.0017590635688975453,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 11,
+          "world": [
+            42.44870897360411,
+            -210.95588716907207,
+            1.30887676173331
+          ],
+          "raw": {
+            "depth_m": 7.643693447113037,
+            "azimuth_rad": -0.07833629101514816,
+            "altitude_rad": 0.03848835080862045,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 12,
+          "world": [
+            41.82152754445802,
+            -210.57795710629154,
+            0.6866294704478261
+          ],
+          "raw": {
+            "depth_m": 7.244174003601074,
+            "azimuth_rad": 0.004070640541613102,
+            "altitude_rad": -0.045310765504837036,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 13,
+          "world": [
+            41.87880205340949,
+            -210.5761866047845,
+            0.700864025132768
+          ],
+          "raw": {
+            "depth_m": 7.241767883300781,
+            "azimuth_rad": -0.0038447328843176365,
+            "altitude_rad": -0.04335827752947807,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 14,
+          "world": [
+            42.699007874998244,
+            -211.0637601666321,
+            0.8040624321732285
+          ],
+          "raw": {
+            "depth_m": 7.7717604637146,
+            "azimuth_rad": -0.10937391221523285,
+            "altitude_rad": -0.027113499119877815,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 16,
+          "world": [
+            42.00636998226681,
+            -210.5622085057927,
+            0.9871220587503763
+          ],
+          "raw": {
+            "depth_m": 7.222654819488525,
+            "azimuth_rad": -0.021515285596251488,
+            "altitude_rad": -0.0038260507863014936,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 17,
+          "world": [
+            41.947663552827755,
+            -211.05953060553776,
+            1.4069022966182692
+          ],
+          "raw": {
+            "depth_m": 7.7288126945495605,
+            "azimuth_rad": -0.012525233440101147,
+            "altitude_rad": 0.050759997218847275,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 18,
+          "world": [
+            42.1531156174823,
+            -214.62867616331974,
+            0.22000012836108507
+          ],
+          "raw": {
+            "depth_m": 11.319375991821289,
+            "azimuth_rad": -0.026760660111904144,
+            "altitude_rad": -0.07026982307434082,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 19,
+          "world": [
+            42.043312644513854,
+            -210.63293127022445,
+            1.24316255545036
+          ],
+          "raw": {
+            "depth_m": 7.297764301300049,
+            "azimuth_rad": -0.02637021243572235,
+            "altitude_rad": 0.03130323439836502,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 20,
+          "world": [
+            42.02189527818073,
+            -210.5911128378376,
+            1.1032993165378902
+          ],
+          "raw": {
+            "depth_m": 7.252389430999756,
+            "azimuth_rad": -0.023569917306303978,
+            "altitude_rad": 0.012209118343889713,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 21,
+          "world": [
+            42.04669878235578,
+            -210.5715633813219,
+            0.7131605603750129
+          ],
+          "raw": {
+            "depth_m": 7.239218711853027,
+            "azimuth_rad": -0.027061916887760162,
+            "altitude_rad": -0.04167341813445091,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 22,
+          "world": [
+            42.38837091135704,
+            -213.0362468432587,
+            0.21999997162049056
+          ],
+          "raw": {
+            "depth_m": 9.742321968078613,
+            "azimuth_rad": -0.055372655391693115,
+            "altitude_rad": -0.08166845887899399,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 23,
+          "world": [
+            42.040754604667676,
+            -212.06951826338488,
+            1.6933930064620715
+          ],
+          "raw": {
+            "depth_m": 8.75663948059082,
+            "azimuth_rad": -0.02173854224383831,
+            "altitude_rad": 0.07757747173309326,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 24,
+          "world": [
+            42.31306390071141,
+            -210.65605596800083,
+            1.1223479566133512
+          ],
+          "raw": {
+            "depth_m": 7.330147743225098,
+            "azimuth_rad": -0.06308668851852417,
+            "altitude_rad": 0.014678501524031162,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 25,
+          "world": [
+            41.48017244199017,
+            -210.63874837775097,
+            1.1661239001962154
+          ],
+          "raw": {
+            "depth_m": 7.30845308303833,
+            "azimuth_rad": 0.050770267844200134,
+            "altitude_rad": 0.020712794736027718,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 28,
+          "world": [
+            42.424608147267485,
+            -211.34995793085716,
+            1.458786258288645
+          ],
+          "raw": {
+            "depth_m": 8.041464805603027,
+            "azimuth_rad": -0.07150300592184067,
+            "altitude_rad": 0.05524565279483795,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 29,
+          "world": [
+            41.54742893766429,
+            -210.56049668004414,
+            0.8718778453542854
+          ],
+          "raw": {
+            "depth_m": 7.227010250091553,
+            "azimuth_rad": 0.042023658752441406,
+            "altitude_rad": -0.01977134309709072,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 30,
+          "world": [
+            42.45368848768302,
+            -210.68829639674763,
+            0.683427262687648
+          ],
+          "raw": {
+            "depth_m": 7.3791399002075195,
+            "azimuth_rad": -0.08185039460659027,
+            "altitude_rad": -0.044915858656167984,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 31,
+          "world": [
+            41.91371705029134,
+            -210.54553469326217,
+            0.9354538908519346
+          ],
+          "raw": {
+            "depth_m": 7.204966068267822,
+            "azimuth_rad": -0.008707329630851746,
+            "altitude_rad": -0.011006845161318779,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 32,
+          "world": [
+            42.57172885037669,
+            -210.80070589196788,
+            1.0755842563443714
+          ],
+          "raw": {
+            "depth_m": 7.494413375854492,
+            "azimuth_rad": -0.09632278233766556,
+            "altitude_rad": 0.00811653770506382,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 33,
+          "world": [
+            41.36022734161869,
+            -210.63994261067168,
+            1.0455534397922572
+          ],
+          "raw": {
+            "depth_m": 7.315209865570068,
+            "azimuth_rad": 0.06713840365409851,
+            "altitude_rad": 0.004210035782307386,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 34,
+          "world": [
+            41.54017552885671,
+            -210.62904303117094,
+            0.5462008035725205
+          ],
+          "raw": {
+            "depth_m": 7.309422969818115,
+            "azimuth_rad": 0.04262237623333931,
+            "altitude_rad": -0.06414691358804703,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 35,
+          "world": [
+            41.670063895440485,
+            -213.39848688414827,
+            0.22000002365345062
+          ],
+          "raw": {
+            "depth_m": 10.090184211730957,
+            "azimuth_rad": 0.017987294122576714,
+            "altitude_rad": -0.07884695380926132,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 36,
+          "world": [
+            41.38739984978818,
+            -210.67166382831633,
+            1.164634872771655
+          ],
+          "raw": {
+            "depth_m": 7.346559047698975,
+            "azimuth_rad": 0.06315755099058151,
+            "altitude_rad": 0.020402617752552032,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 38,
+          "world": [
+            42.32696333321353,
+            -210.63877132003208,
+            0.6177432329364818
+          ],
+          "raw": {
+            "depth_m": 7.323768138885498,
+            "azimuth_rad": -0.06513256579637527,
+            "altitude_rad": -0.05423542857170105,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 39,
+          "world": [
+            42.52956805239718,
+            -210.80223016286473,
+            0.5402358068221246
+          ],
+          "raw": {
+            "depth_m": 7.506760120391846,
+            "azimuth_rad": -0.0907016396522522,
+            "altitude_rad": -0.06325458735227585,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 40,
+          "world": [
+            41.42277689112516,
+            -210.62186205288705,
+            1.060671953572009
+          ],
+          "raw": {
+            "depth_m": 7.293310165405273,
+            "azimuth_rad": 0.058747485280036926,
+            "altitude_rad": 0.006295635364949703,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 41,
+          "world": [
+            41.48089999360931,
+            -211.54922379571627,
+            1.5599634438362067
+          ],
+          "raw": {
+            "depth_m": 8.234354019165039,
+            "azimuth_rad": 0.045058175921440125,
+            "altitude_rad": 0.06625976413488388,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 42,
+          "world": [
+            42.11073659059746,
+            -210.55727428906135,
+            0.9350654395358872
+          ],
+          "raw": {
+            "depth_m": 7.221109390258789,
+            "azimuth_rad": -0.035981014370918274,
+            "altitude_rad": -0.011036034673452377,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 43,
+          "world": [
+            41.86674354703621,
+            -210.55755259755165,
+            1.0025706498212146
+          ],
+          "raw": {
+            "depth_m": 7.216301918029785,
+            "azimuth_rad": -0.0021836606319993734,
+            "altitude_rad": -0.0016886199591681361,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 44,
+          "world": [
+            41.94766688536647,
+            -210.6368155556733,
+            1.2951243015694862
+          ],
+          "raw": {
+            "depth_m": 7.301562786102295,
+            "azimuth_rad": -0.013251334428787231,
+            "altitude_rad": 0.03840780630707741,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 45,
+          "world": [
+            41.720634466972356,
+            -211.4788847728283,
+            1.5578481731268237
+          ],
+          "raw": {
+            "depth_m": 8.156750679016113,
+            "azimuth_rad": 0.016016986221075058,
+            "altitude_rad": 0.06663119047880173,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 47,
+          "world": [
+            41.15002618160968,
+            -210.79280110859526,
+            1.0926089283018312
+          ],
+          "raw": {
+            "depth_m": 7.4848246574401855,
+            "azimuth_rad": 0.09379327297210693,
+            "altitude_rad": 0.010401592589914799,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 48,
+          "world": [
+            41.91777967076233,
+            -210.56580121609616,
+            0.7605812724353858
+          ],
+          "raw": {
+            "depth_m": 7.229301452636719,
+            "azimuth_rad": -0.009245197288691998,
+            "altitude_rad": -0.035166241228580475,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 50,
+          "world": [
+            41.979365820889434,
+            -210.56209985935183,
+            0.9934031383473036
+          ],
+          "raw": {
+            "depth_m": 7.221994400024414,
+            "azimuth_rad": -0.017777293920516968,
+            "altitude_rad": -0.002956680255010724,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 51,
+          "world": [
+            41.80030274348855,
+            -210.55564215964168,
+            0.9859299961669334
+          ],
+          "raw": {
+            "depth_m": 7.214599609375,
+            "azimuth_rad": 0.0070251584984362125,
+            "altitude_rad": -0.003995553124696016,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 53,
+          "world": [
+            41.113330366397136,
+            -212.90212750142905,
+            0.22000002882167047
+          ],
+          "raw": {
+            "depth_m": 9.62214183807373,
+            "azimuth_rad": 0.0770011693239212,
+            "altitude_rad": -0.08269080519676208,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 54,
+          "world": [
+            42.33790464923471,
+            -214.08120657864004,
+            0.22000019703330997
+          ],
+          "raw": {
+            "depth_m": 10.780296325683594,
+            "azimuth_rad": -0.04530627280473709,
+            "altitude_rad": -0.07378996908664703,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 56,
+          "world": [
+            41.67240711857573,
+            -210.56515063873584,
+            0.9935801855350004
+          ],
+          "raw": {
+            "depth_m": 7.226110458374023,
+            "azimuth_rad": 0.024715572595596313,
+            "altitude_rad": -0.0029304949566721916,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 57,
+          "world": [
+            41.87169382278074,
+            -210.56167932741192,
+            1.018469826233901
+          ],
+          "raw": {
+            "depth_m": 7.220431804656982,
+            "azimuth_rad": -0.002868003910407424,
+            "altitude_rad": 0.0005143170128576458,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 58,
+          "world": [
+            41.28359926260002,
+            -210.6643168371803,
+            0.6988070024782803
+          ],
+          "raw": {
+            "depth_m": 7.351778507232666,
+            "azimuth_rad": 0.07732515037059784,
+            "altitude_rad": -0.042989131063222885,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 59,
+          "world": [
+            41.895247159973465,
+            -210.63394247452237,
+            1.3058997357410735
+          ],
+          "raw": {
+            "depth_m": 7.29860782623291,
+            "azimuth_rad": -0.006069249007850885,
+            "altitude_rad": 0.03990086540579796,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 61,
+          "world": [
+            41.83121451777476,
+            -210.55574943665937,
+            0.9940459727260399
+          ],
+          "raw": {
+            "depth_m": 7.2145280838012695,
+            "azimuth_rad": 0.0027404725551605225,
+            "altitude_rad": -0.0028706369921565056,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 62,
+          "world": [
+            41.45205952885914,
+            -210.6087511629705,
+            1.042653358078348
+          ],
+          "raw": {
+            "depth_m": 7.278467178344727,
+            "azimuth_rad": 0.05483696237206459,
+            "altitude_rad": 0.0038328387308865786,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 63,
+          "world": [
+            41.39986788455464,
+            -213.3502191161485,
+            0.22000017631179003
+          ],
+          "raw": {
+            "depth_m": 10.05057430267334,
+            "azimuth_rad": 0.04504096880555153,
+            "altitude_rad": -0.07915832847356796,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 64,
+          "world": [
+            41.920862404283476,
+            -210.54611209283132,
+            0.9415672671764213
+          ],
+          "raw": {
+            "depth_m": 7.205544471740723,
+            "azimuth_rad": -0.00969829224050045,
+            "altitude_rad": -0.010157487355172634,
+            "velocity_mps": 0.0
+          }
+        }
+      ],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [
+          {
+            "parameters": {
+              "heading_rad": -1.6988629679874505,
+              "rear_plane": 203.5361244088227,
+              "side_plane": 68.11641689966353,
+              "side_sign": -1
+            },
+            "optimizer_success": true,
+            "termination": 4,
+            "nfev": 8,
+            "jacobian_rank": 3,
+            "jacobian_singular_values": [
+              625.8355555053448,
+              4.418919529176901,
+              0.010531382857454568
+            ],
+            "rear_ids": [
+              0,
+              6,
+              8,
+              10,
+              12,
+              13,
+              16,
+              19,
+              20,
+              21,
+              24,
+              29,
+              30,
+              31,
+              32,
+              38,
+              39,
+              42,
+              43,
+              44,
+              48,
+              50,
+              51,
+              56,
+              57,
+              59,
+              61,
+              64
+            ],
+            "side_ids": [
+              5,
+              25,
+              34,
+              40,
+              53,
+              62
+            ],
+            "rear_span_m": 1.046590347880752,
+            "side_span_m": 2.32252794125003,
+            "rear_identified": true,
+            "side_identified": true,
+            "supporting_point_count": 34,
+            "gap_m": 7.364755707509943,
+            "reason": null,
+            "surface_kind": "REAR_AND_SIDE",
+            "points": [
+              {
+                "point_id": 0,
+                "residual_m": 0.04585493527756057,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04623901507864907
+              },
+              {
+                "point_id": 2,
+                "residual_m": 0.19433449072261055,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.19960752522927153
+              },
+              {
+                "point_id": 3,
+                "residual_m": 0.46854149589339045,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 5,
+                "residual_m": 0.11676809687534728,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.049210555093587384
+              },
+              {
+                "point_id": 6,
+                "residual_m": 0.05116145101348479,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.051644620830567624
+              },
+              {
+                "point_id": 7,
+                "residual_m": 0.1097605675296478,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.7355643973478635
+              },
+              {
+                "point_id": 8,
+                "residual_m": 0.013668825881950397,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.013734290507957448
+              },
+              {
+                "point_id": 10,
+                "residual_m": 0.049849238146066455,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05027162828846548
+              },
+              {
+                "point_id": 11,
+                "residual_m": 0.27075964458060753,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.2766312965216369
+              },
+              {
+                "point_id": 12,
+                "residual_m": 0.02397378342843126,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02415926981499453
+              },
+              {
+                "point_id": 13,
+                "residual_m": 0.033044705961287946,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.03333430390116232
+              },
+              {
+                "point_id": 14,
+                "residual_m": 0.3457818456330699,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.3557634288522783
+              },
+              {
+                "point_id": 16,
+                "residual_m": 0.06320090856212346,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06391461231854027
+              },
+              {
+                "point_id": 17,
+                "residual_m": 0.4375462568750663,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.4419064403412224
+              },
+              {
+                "point_id": 18,
+                "residual_m": 1.103192790098248,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.9990591941276876
+              },
+              {
+                "point_id": 19,
+                "residual_m": 0.002224483094948937,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.0022512770602795373
+              },
+              {
+                "point_id": 20,
+                "residual_m": 0.036516125631493423,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.036940004690897615
+              },
+              {
+                "point_id": 21,
+                "residual_m": 0.05907331077696654,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.059791303323959974
+              },
+              {
+                "point_id": 22,
+                "residual_m": 1.1331414335267027,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.381749374962501
+              },
+              {
+                "point_id": 23,
+                "residual_m": 0.6649043361676519,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 1.4435408861953465
+              },
+              {
+                "point_id": 24,
+                "residual_m": 0.009291977426414633,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.00946436340388504
+              },
+              {
+                "point_id": 25,
+                "residual_m": 0.07382046635424899,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.08015578372243387
+              },
+              {
+                "point_id": 28,
+                "residual_m": 0.6646813125184963,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6781410545872938
+              },
+              {
+                "point_id": 29,
+                "residual_m": 0.01822643399449582,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.006307542179578485
+              },
+              {
+                "point_id": 30,
+                "residual_m": 0.004724293589589479,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.004830327863482001
+              },
+              {
+                "point_id": 31,
+                "residual_m": 0.06790483250642865,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0685449723031509
+              },
+              {
+                "point_id": 32,
+                "residual_m": 0.10113748624792152,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.10373818508847468
+              },
+              {
+                "point_id": 33,
+                "residual_m": 0.19263077300655596,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -3.163562428935197
+              },
+              {
+                "point_id": 34,
+                "residual_m": 0.015548300942484161,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.06285648582091281
+              },
+              {
+                "point_id": 35,
+                "residual_m": 0.4669810303809925,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.8098088720811307
+              },
+              {
+                "point_id": 36,
+                "residual_m": 0.1616294552758859,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -2.49184242232776
+              },
+              {
+                "point_id": 38,
+                "residual_m": 0.028210267531790123,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.028745068705162538
+              },
+              {
+                "point_id": 39,
+                "residual_m": 0.10803391897729853,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.11067172128958562
+              },
+              {
+                "point_id": 40,
+                "residual_m": 0.13290265442704197,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.07066850889989336
+              },
+              {
+                "point_id": 41,
+                "residual_m": 0.04318418551260095,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.9862385964560323
+              },
+              {
+                "point_id": 42,
+                "residual_m": 0.08142409251451,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.08253214038669351
+              },
+              {
+                "point_id": 43,
+                "residual_m": 0.049986038624695084,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.050413066215185466
+              },
+              {
+                "point_id": 44,
+                "residual_m": 0.018292534554205986,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.018476724696865433
+              },
+              {
+                "point_id": 45,
+                "residual_m": 0.2719719151889848,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.8880304636070863
+              },
+              {
+                "point_id": 47,
+                "residual_m": 0.38158791942562686,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 48,
+                "residual_m": 0.048323144038050714,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04878230532070541
+              },
+              {
+                "point_id": 50,
+                "residual_m": 0.059859778654725915,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06050209160920531
+              },
+              {
+                "point_id": 51,
+                "residual_m": 0.043395220747470375,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04371506509011615
+              },
+              {
+                "point_id": 53,
+                "residual_m": 0.14858668401798525,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -2.910998964869017
+              },
+              {
+                "point_id": 54,
+                "residual_m": 1.2165474289864306,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.4361492578267354
+              },
+              {
+                "point_id": 56,
+                "residual_m": 0.017630182540500527,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.017724761165571687
+              },
+              {
+                "point_id": 57,
+                "residual_m": 0.046525337575758385,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.046927018298697325
+              },
+              {
+                "point_id": 58,
+                "residual_m": 0.265518319783979,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -5.2350205969459385
+              },
+              {
+                "point_id": 59,
+                "residual_m": 0.022137864565650034,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.022338525424540907
+              },
+              {
+                "point_id": 61,
+                "residual_m": 0.04723677690097361,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.047610185471375244
+              },
+              {
+                "point_id": 62,
+                "residual_m": 0.10553430353301962,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.053899840465461125
+              },
+              {
+                "point_id": 63,
+                "residual_m": 0.1928331362685043,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.7890455738820417
+              },
+              {
+                "point_id": 64,
+                "residual_m": 0.06824474360431054,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06889751846278848
+              }
+            ],
+            "unexplained_nearer_ids": [],
+            "rear_center": {
+              "world_xy_m": [
+                41.85183834598417,
+                -210.6060320046279
+              ],
+              "route_s_m": 94.9446475987198,
+              "assumption": "rear center lies on nominal route centerline; +/-0.25 center prior unresolved"
+            },
+            "conditional_width_m": 0.5812466209131628,
+            "score": 0.08519354625587698
+          },
+          {
+            "parameters": {
+              "heading_rad": -1.698862968233741,
+              "rear_plane": 203.53612442926865,
+              "side_plane": 68.11641690218381,
+              "side_sign": -1
+            },
+            "optimizer_success": true,
+            "termination": 4,
+            "nfev": 12,
+            "jacobian_rank": 3,
+            "jacobian_singular_values": [
+              625.83547621898,
+              4.418919725928982,
+              0.01053138066933636
+            ],
+            "rear_ids": [
+              0,
+              6,
+              8,
+              10,
+              12,
+              13,
+              16,
+              19,
+              20,
+              21,
+              24,
+              29,
+              30,
+              31,
+              32,
+              38,
+              39,
+              42,
+              43,
+              44,
+              48,
+              50,
+              51,
+              56,
+              57,
+              59,
+              61,
+              64
+            ],
+            "side_ids": [
+              5,
+              25,
+              34,
+              40,
+              53,
+              62
+            ],
+            "rear_span_m": 1.0465903479072125,
+            "side_span_m": 2.3225279412578743,
+            "rear_identified": true,
+            "side_identified": true,
+            "supporting_point_count": 34,
+            "gap_m": 7.3647557451122765,
+            "reason": null,
+            "surface_kind": "REAR_AND_SIDE",
+            "points": [
+              {
+                "point_id": 0,
+                "residual_m": 0.045854972571532926,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04623905268647273
+              },
+              {
+                "point_id": 2,
+                "residual_m": 0.19433445322994203,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.19960748673081377
+              },
+              {
+                "point_id": 3,
+                "residual_m": 0.46854144818095733,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 5,
+                "residual_m": 0.11676804925451734,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.04921051780490827
+              },
+              {
+                "point_id": 6,
+                "residual_m": 0.05116148832144063,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05164465849261393
+              },
+              {
+                "point_id": 7,
+                "residual_m": 0.10976061531874848,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.7355643599505455
+              },
+              {
+                "point_id": 8,
+                "residual_m": 0.013668863120756214,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.013734327925444293
+              },
+              {
+                "point_id": 10,
+                "residual_m": 0.0498492754412041,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05027166590123376
+              },
+              {
+                "point_id": 11,
+                "residual_m": 0.2707596071298042,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.2766312582729472
+              },
+              {
+                "point_id": 12,
+                "residual_m": 0.023973820714076055,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0241593073898618
+              },
+              {
+                "point_id": 13,
+                "residual_m": 0.0330447432608878,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.03333434152873782
+              },
+              {
+                "point_id": 14,
+                "residual_m": 0.3457818081177777,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.3557633902752456
+              },
+              {
+                "point_id": 16,
+                "residual_m": 0.0632009458924756,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06391465007282195
+              },
+              {
+                "point_id": 17,
+                "residual_m": 0.4375462195434636,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.44190640265300696
+              },
+              {
+                "point_id": 18,
+                "residual_m": 1.103192838680144,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.999059156333367
+              },
+              {
+                "point_id": 19,
+                "residual_m": 0.002224445753370219,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.0022512392690068207
+              },
+              {
+                "point_id": 20,
+                "residual_m": 0.03651616296653515,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.03694004246071365
+              },
+              {
+                "point_id": 21,
+                "residual_m": 0.05907334811743681,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05979134112057951
+              },
+              {
+                "point_id": 22,
+                "residual_m": 1.133141481712201,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.381749336929895
+              },
+              {
+                "point_id": 23,
+                "residual_m": 0.6649043841279365,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 1.4435408484393764
+              },
+              {
+                "point_id": 24,
+                "residual_m": 0.009292014834613838,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.009464401506536577
+              },
+              {
+                "point_id": 25,
+                "residual_m": 0.07382041872583045,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.08015574640835442
+              },
+              {
+                "point_id": 28,
+                "residual_m": 0.6646812750612128,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6781410164052842
+              },
+              {
+                "point_id": 29,
+                "residual_m": 0.018226402138848095,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.006307579536080806
+              },
+              {
+                "point_id": 30,
+                "residual_m": 0.004724256146005246,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.004830289579749684
+              },
+              {
+                "point_id": 31,
+                "residual_m": 0.06790486981358868,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06854500996432875
+              },
+              {
+                "point_id": 32,
+                "residual_m": 0.10113744877199338,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.10373814665470359
+              },
+              {
+                "point_id": 33,
+                "residual_m": 0.1926307253740731,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -3.1635616338978805
+              },
+              {
+                "point_id": 34,
+                "residual_m": 0.015548253318314664,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.06285644846739342
+              },
+              {
+                "point_id": 35,
+                "residual_m": 0.466981078677577,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.8098088345928462
+              },
+              {
+                "point_id": 36,
+                "residual_m": 0.16162940763649658,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -2.4918416784291963
+              },
+              {
+                "point_id": 38,
+                "residual_m": 0.02821030494285992,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.028745106826844682
+              },
+              {
+                "point_id": 39,
+                "residual_m": 0.1080338815116022,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.11067168291517039
+              },
+              {
+                "point_id": 40,
+                "residual_m": 0.1329026068009398,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.07066847162193551
+              },
+              {
+                "point_id": 41,
+                "residual_m": 0.043184233363405156,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.9862385591145594
+              },
+              {
+                "point_id": 42,
+                "residual_m": 0.0814241298702143,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.08253217825411305
+              },
+              {
+                "point_id": 43,
+                "residual_m": 0.049986075920770645,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05041310383150434
+              },
+              {
+                "point_id": 44,
+                "residual_m": 0.018292497235876226,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.018476687003419524
+              },
+              {
+                "point_id": 45,
+                "residual_m": 0.2719719630150621,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.8880304261070336
+              },
+              {
+                "point_id": 47,
+                "residual_m": 0.38158787174917563,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 48,
+                "residual_m": 0.04832318134688762,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04878234298570618
+              },
+              {
+                "point_id": 50,
+                "residual_m": 0.05985981597848422,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.060502129335647976
+              },
+              {
+                "point_id": 51,
+                "residual_m": 0.0433952580272603,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04371510264598676
+              },
+              {
+                "point_id": 53,
+                "residual_m": 0.14858663582513998,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -2.910998006683277
+              },
+              {
+                "point_id": 54,
+                "residual_m": 1.21654747742879,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.4361492198818655
+              },
+              {
+                "point_id": 56,
+                "residual_m": 0.017630219789339208,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.017724798614686506
+              },
+              {
+                "point_id": 57,
+                "residual_m": 0.04652537487316977,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04692705591963983
+              },
+              {
+                "point_id": 58,
+                "residual_m": 0.26551827214312596,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -5.235019632259791
+              },
+              {
+                "point_id": 59,
+                "residual_m": 0.02213782726019531,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.022338487781686386
+              },
+              {
+                "point_id": 61,
+                "residual_m": 0.047236814188323706,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04761022305496121
+              },
+              {
+                "point_id": 62,
+                "residual_m": 0.1055342559110386,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.05389980317007652
+              },
+              {
+                "point_id": 63,
+                "residual_m": 0.1928331845618061,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.78904553654048
+              },
+              {
+                "point_id": 64,
+                "residual_m": 0.06824478091328956,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06889755613098875
+              }
+            ],
+            "unexplained_nearer_ids": [],
+            "rear_center": {
+              "world_xy_m": [
+                41.85183834598761,
+                -210.60603204223023
+              ],
+              "route_s_m": 94.94464763632213,
+              "assumption": "rear center lies on nominal route centerline; +/-0.25 center prior unresolved"
+            },
+            "conditional_width_m": 0.5812467257423748,
+            "score": 0.08519355260832023
+          },
+          {
+            "parameters": {
+              "heading_rad": -1.57433177673697,
+              "rear_plane": 210.53981322627246,
+              "side_plane": 41.23980415002982,
+              "side_sign": -1
+            },
+            "optimizer_success": false,
+            "termination": 0,
+            "nfev": 120,
+            "jacobian_rank": 3,
+            "jacobian_singular_values": [
+              204.39897724186787,
+              0.043967225777879294,
+              0.003061277787477964
+            ],
+            "rear_ids": [
+              0,
+              5,
+              6,
+              8,
+              10,
+              12,
+              13,
+              16,
+              19,
+              20,
+              21,
+              24,
+              25,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              36,
+              38,
+              39,
+              40,
+              42,
+              43,
+              44,
+              47,
+              48,
+              50,
+              51,
+              56,
+              57,
+              58,
+              59,
+              61,
+              62,
+              64
+            ],
+            "side_ids": [],
+            "rear_span_m": 1.4217217304643128,
+            "side_span_m": 0.0,
+            "rear_identified": true,
+            "side_identified": false,
+            "supporting_point_count": 37,
+            "gap_m": null,
+            "reason": "OPTIMIZATION_INCOMPLETE",
+            "surface_kind": "REAR_ONLY",
+            "points": [
+              {
+                "point_id": 0,
+                "residual_m": 0.1285763834382294,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12857765585951786
+              },
+              {
+                "point_id": 2,
+                "residual_m": 0.20996938250252128,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.2111508204690965
+              },
+              {
+                "point_id": 3,
+                "residual_m": 0.24041413142711576,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.24167782193918638
+              },
+              {
+                "point_id": 5,
+                "residual_m": 0.08496024488738385,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.08507878822217654
+              },
+              {
+                "point_id": 6,
+                "residual_m": 0.12676717542268534,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12677686703998847
+              },
+              {
+                "point_id": 7,
+                "residual_m": 0.6211233029054597,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6214141258676322
+              },
+              {
+                "point_id": 8,
+                "residual_m": 0.12444799719983735,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12449288670312314
+              },
+              {
+                "point_id": 10,
+                "residual_m": 0.1319331686950136,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13193494642271786
+              },
+              {
+                "point_id": 11,
+                "residual_m": 0.26468055946108393,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.26557011635494404
+              },
+              {
+                "point_id": 12,
+                "residual_m": 0.11102977744317855,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.11102979334944803
+              },
+              {
+                "point_id": 13,
+                "residual_m": 0.11300275862262765,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.11300583608575496
+              },
+              {
+                "point_id": 14,
+                "residual_m": 0.37170351500453946,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.374049720763501
+              },
+              {
+                "point_id": 16,
+                "residual_m": 0.1274317793426576,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1274717737490227
+              },
+              {
+                "point_id": 17,
+                "residual_m": 0.37009476550031195,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.37014250226027273
+              },
+              {
+                "point_id": 18,
+                "residual_m": 3.9384916532283967,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.9402998150178
+              },
+              {
+                "point_id": 19,
+                "residual_m": 0.056840065567769216,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.056865492311913485
+              },
+              {
+                "point_id": 20,
+                "residual_m": 0.09858251673327345,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.09861874192251067
+              },
+              {
+                "point_id": 21,
+                "residual_m": 0.11821954243549726,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.11827490221409234
+              },
+              {
+                "point_id": 22,
+                "residual_m": 2.345240553785146,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.349315619326357
+              },
+              {
+                "point_id": 23,
+                "residual_m": 1.3797469931627404,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 1.3801877811537402
+              },
+              {
+                "point_id": 24,
+                "residual_m": 0.03466920239006299,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.034746284524699175
+              },
+              {
+                "point_id": 25,
+                "residual_m": 0.049032044547629994,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04908679403057184
+              },
+              {
+                "point_id": 28,
+                "residual_m": 0.6588340655110017,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6606932944697275
+              },
+              {
+                "point_id": 29,
+                "residual_m": 0.12752103468346832,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12761554459205515
+              },
+              {
+                "point_id": 30,
+                "residual_m": 0.0029261452883133643,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0029368446524955533
+              },
+              {
+                "point_id": 31,
+                "residual_m": 0.14377791854636257,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.14378869418893997
+              },
+              {
+                "point_id": 32,
+                "residual_m": 0.10906532248262124,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.10961137157250539
+              },
+              {
+                "point_id": 33,
+                "residual_m": 0.04741376007575582,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0475098245440287
+              },
+              {
+                "point_id": 34,
+                "residual_m": 0.05894946794026623,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.058994527964794985
+              },
+              {
+                "point_id": 35,
+                "residual_m": 2.7100178639916805,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.7103008935207695
+              },
+              {
+                "point_id": 36,
+                "residual_m": 0.015788807521403214,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.01581691221651147
+              },
+              {
+                "point_id": 38,
+                "residual_m": 0.052002882980474396,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.052125728514832353
+              },
+              {
+                "point_id": 39,
+                "residual_m": 0.11073864093350494,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.11123218047733976
+              },
+              {
+                "point_id": 40,
+                "residual_m": 0.06571534520287514,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.06581563520582086
+              },
+              {
+                "point_id": 41,
+                "residual_m": 0.8614351110055338,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.8621782639756324
+              },
+              {
+                "point_id": 42,
+                "residual_m": 0.13273494738734826,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13283865059326014
+              },
+              {
+                "point_id": 43,
+                "residual_m": 0.13159401724175268,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13159616930869908
+              },
+              {
+                "point_id": 44,
+                "residual_m": 0.0526176543053225,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.052625068824332225
+              },
+              {
+                "point_id": 45,
+                "residual_m": 0.7902489602508638,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.790310521057261
+              },
+              {
+                "point_id": 47,
+                "residual_m": 0.10618693665935552,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.10662093512111269
+              },
+              {
+                "point_id": 48,
+                "residual_m": 0.12352588553335409,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12353597474640725
+              },
+              {
+                "point_id": 50,
+                "residual_m": 0.12744495344264806,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12747390353934065
+              },
+              {
+                "point_id": 51,
+                "residual_m": 0.13326954556634973,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13327035709377322
+              },
+              {
+                "point_id": 53,
+                "residual_m": 2.21562988279058,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.221622484729585
+              },
+              {
+                "point_id": 54,
+                "residual_m": 3.3903721790568966,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.3944200778834603
+              },
+              {
+                "point_id": 56,
+                "residual_m": 0.123308958259571,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12333662170974108
+              },
+              {
+                "point_id": 57,
+                "residual_m": 0.12748481458788774,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12748742826894557
+              },
+              {
+                "point_id": 58,
+                "residual_m": 0.022768771725509396,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.022830899885246985
+              },
+              {
+                "point_id": 59,
+                "residual_m": 0.0553053905713341,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05530794159077939
+              },
+              {
+                "point_id": 61,
+                "residual_m": 0.13327155602203788,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13327159812586806
+              },
+              {
+                "point_id": 62,
+                "residual_m": 0.07892968026456515,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0790336599895242
+              },
+              {
+                "point_id": 63,
+                "residual_m": 2.66270566013182,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.6650008495468205
+              },
+              {
+                "point_id": 64,
+                "residual_m": 0.1432257845745255,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.14323832702824713
+              }
+            ],
+            "unexplained_nearer_ids": [],
+            "score": 0.11190680902872553
+          },
+          {
+            "parameters": {
+              "heading_rad": -1.575004389897786,
+              "rear_plane": 210.51110210776395,
+              "side_plane": 41.38237979506145,
+              "side_sign": -1
+            },
+            "optimizer_success": false,
+            "termination": 0,
+            "nfev": 120,
+            "jacobian_rank": 3,
+            "jacobian_singular_values": [
+              205.1258161204776,
+              0.0433442238374004,
+              0.00266967176799862
+            ],
+            "rear_ids": [
+              0,
+              5,
+              6,
+              8,
+              10,
+              12,
+              13,
+              16,
+              19,
+              20,
+              21,
+              24,
+              25,
+              29,
+              30,
+              31,
+              32,
+              33,
+              34,
+              36,
+              38,
+              39,
+              40,
+              42,
+              43,
+              44,
+              47,
+              48,
+              50,
+              51,
+              56,
+              57,
+              58,
+              59,
+              61,
+              62,
+              64
+            ],
+            "side_ids": [],
+            "rear_span_m": 1.4217233449048905,
+            "side_span_m": 0.0,
+            "rear_identified": true,
+            "side_identified": false,
+            "supporting_point_count": 37,
+            "gap_m": null,
+            "reason": "OPTIMIZATION_INCOMPLETE",
+            "surface_kind": "REAR_ONLY",
+            "points": [
+              {
+                "point_id": 0,
+                "residual_m": 0.12856735199670766,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12856903813847081
+              },
+              {
+                "point_id": 2,
+                "residual_m": 0.20945992016609694,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.21065359092436522
+              },
+              {
+                "point_id": 3,
+                "residual_m": 0.24096867841595326,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.24221861235481928
+              },
+              {
+                "point_id": 5,
+                "residual_m": 0.08467147383160523,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.08478661980005753
+              },
+              {
+                "point_id": 6,
+                "residual_m": 0.1267966012137265,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12680737846245044
+              },
+              {
+                "point_id": 7,
+                "residual_m": 0.6213178090818587,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6215960679999677
+              },
+              {
+                "point_id": 8,
+                "residual_m": 0.12428685686518293,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12432947004555377
+              },
+              {
+                "point_id": 10,
+                "residual_m": 0.13192772951225606,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1319299976702857
+              },
+              {
+                "point_id": 11,
+                "residual_m": 0.26429096343778724,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.2651939073393633
+              },
+              {
+                "point_id": 12,
+                "residual_m": 0.11099654195197672,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.11099654299872691
+              },
+              {
+                "point_id": 13,
+                "residual_m": 0.11300804181971102,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.11301170598496518
+              },
+              {
+                "point_id": 14,
+                "residual_m": 0.3711360207194298,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.3735164855344703
+              },
+              {
+                "point_id": 16,
+                "residual_m": 0.12752282936128267,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12756503104263617
+              },
+              {
+                "point_id": 17,
+                "residual_m": 0.37004190678189275,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.37009371874674696
+              },
+              {
+                "point_id": 18,
+                "residual_m": 3.9382913110603113,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.9401805877699734
+              },
+              {
+                "point_id": 19,
+                "residual_m": 0.056956147695842674,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05698278580154935
+              },
+              {
+                "point_id": 20,
+                "residual_m": 0.09868408446408239,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.09872216958779895
+              },
+              {
+                "point_id": 21,
+                "residual_m": 0.11833774229387473,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1183956215627143
+              },
+              {
+                "point_id": 22,
+                "residual_m": 2.3448861239842813,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.349054287794885
+              },
+              {
+                "point_id": 23,
+                "residual_m": 1.3796288904506184,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 1.3800934188714065
+              },
+              {
+                "point_id": 24,
+                "residual_m": 0.03496678162093758,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0350461060829863
+              },
+              {
+                "point_id": 25,
+                "residual_m": 0.04876936915911756,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.048822284102457
+              },
+              {
+                "point_id": 28,
+                "residual_m": 0.6584596536646075,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6603513672208557
+              },
+              {
+                "point_id": 29,
+                "residual_m": 0.12730339277703706,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12739447061799483
+              },
+              {
+                "point_id": 30,
+                "residual_m": 0.0033183937165119914,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.003330719833697152
+              },
+              {
+                "point_id": 31,
+                "residual_m": 0.14380660603006845,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1438186007021831
+              },
+              {
+                "point_id": 32,
+                "residual_m": 0.10859338641412819,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.10914445263573834
+              },
+              {
+                "point_id": 33,
+                "residual_m": 0.047070411750382846,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.047163770830700065
+              },
+              {
+                "point_id": 34,
+                "residual_m": 0.0587271258398232,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05877048331467351
+              },
+              {
+                "point_id": 35,
+                "residual_m": 2.7101456299717483,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.7104029374839516
+              },
+              {
+                "point_id": 36,
+                "residual_m": 0.015463818253294903,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.01549072600230034
+              },
+              {
+                "point_id": 38,
+                "residual_m": 0.052309766069839725,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05243577407231818
+              },
+              {
+                "point_id": 39,
+                "residual_m": 0.11029505858999755,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.1107936897652022
+              },
+              {
+                "point_id": 40,
+                "residual_m": 0.06541402112640071,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0655114307556657
+              },
+              {
+                "point_id": 41,
+                "residual_m": 0.8616949259879334,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.8624143981383516
+              },
+              {
+                "point_id": 42,
+                "residual_m": 0.13289618238317757,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13300357861916087
+              },
+              {
+                "point_id": 43,
+                "residual_m": 0.13159114126324312,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13159382925641552
+              },
+              {
+                "point_id": 44,
+                "residual_m": 0.05266941443585438,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05267744299878465
+              },
+              {
+                "point_id": 45,
+                "residual_m": 0.7903477110590131,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.7904028223342293
+              },
+              {
+                "point_id": 47,
+                "residual_m": 0.1066712699168022,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.10710075247577988
+              },
+              {
+                "point_id": 48,
+                "residual_m": 0.12355735834640313,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12356854038077505
+              },
+              {
+                "point_id": 50,
+                "residual_m": 0.1275178399604613,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1275486641748804
+              },
+              {
+                "point_id": 51,
+                "residual_m": 0.1332219759896418,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1332225046507637
+              },
+              {
+                "point_id": 53,
+                "residual_m": 2.216133404868657,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.222017874411747
+              },
+              {
+                "point_id": 54,
+                "residual_m": 3.390048972001665,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.3942088464070532
+              },
+              {
+                "point_id": 56,
+                "residual_m": 0.12317538981059784,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.12320129576545838
+              },
+              {
+                "point_id": 57,
+                "residual_m": 0.12748527895178086,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.1274884705796339
+              },
+              {
+                "point_id": 58,
+                "residual_m": 0.022373946208034567,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02243388663568832
+              },
+              {
+                "point_id": 59,
+                "residual_m": 0.05532188528758297,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.055324807002193555
+              },
+              {
+                "point_id": 61,
+                "residual_m": 0.13324477823468328,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.13324492171048666
+              },
+              {
+                "point_id": 62,
+                "residual_m": 0.07864801778438846,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.07874892456161764
+              },
+              {
+                "point_id": 63,
+                "residual_m": 2.663015287837567,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.6652368982846135
+              },
+              {
+                "point_id": 64,
+                "residual_m": 0.14325927958489615,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.14327313274799064
+              }
+            ],
+            "unexplained_nearer_ids": [],
+            "score": 0.11187598661342144
+          },
+          {
+            "parameters": {
+              "heading_rad": -1.4429382245350413,
+              "rear_plane": 214.19753306018254,
+              "side_plane": 14.841579345721135,
+              "side_sign": 1
+            },
+            "optimizer_success": true,
+            "termination": 4,
+            "nfev": 10,
+            "jacobian_rank": 3,
+            "jacobian_singular_values": [
+              540.3620183106106,
+              5.09117584630968,
+              0.01458138064530302
+            ],
+            "rear_ids": [
+              0,
+              5,
+              6,
+              8,
+              10,
+              12,
+              13,
+              16,
+              25,
+              29,
+              31,
+              33,
+              34,
+              36,
+              40,
+              43,
+              44,
+              47,
+              48,
+              50,
+              51,
+              56,
+              57,
+              58,
+              59,
+              61,
+              62,
+              64
+            ],
+            "side_ids": [
+              19,
+              20,
+              21,
+              22,
+              42
+            ],
+            "rear_span_m": 0.8787565757822726,
+            "side_span_m": 2.4941385590323364,
+            "rear_identified": true,
+            "side_identified": true,
+            "supporting_point_count": 33,
+            "gap_m": 7.338632607728158,
+            "reason": null,
+            "surface_kind": "REAR_AND_SIDE",
+            "points": [
+              {
+                "point_id": 0,
+                "residual_m": 0.018480461794126768,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.018630374148208492
+              },
+              {
+                "point_id": 2,
+                "residual_m": 0.5455028759829261,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 3,
+                "residual_m": 0.24105425217098286,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.247790172471467
+              },
+              {
+                "point_id": 5,
+                "residual_m": 0.02973164445009502,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.030243202860457792
+              },
+              {
+                "point_id": 6,
+                "residual_m": 0.009195986864313,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.009261517029054792
+              },
+              {
+                "point_id": 7,
+                "residual_m": 0.546097614039871,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6977304210536446
+              },
+              {
+                "point_id": 8,
+                "residual_m": 0.04401656933032427,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04457352546632928
+              },
+              {
+                "point_id": 10,
+                "residual_m": 0.02110844184733196,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02127766207729718
+              },
+              {
+                "point_id": 11,
+                "residual_m": 0.3616428282575619,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 12,
+                "residual_m": 0.005800492714598704,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.005851340824694475
+              },
+              {
+                "point_id": 13,
+                "residual_m": 0.00025346818060256737,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.00025542983540845785
+              },
+              {
+                "point_id": 14,
+                "residual_m": 0.5961437219545171,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 16,
+                "residual_m": 0.0021487216113769136,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.002160928871258893
+              },
+              {
+                "point_id": 17,
+                "residual_m": 0.14852827701715832,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.4911888648060606
+              },
+              {
+                "point_id": 18,
+                "residual_m": 0.39985509071124525,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 4.074941156235125
+              },
+              {
+                "point_id": 19,
+                "residual_m": 0.0007357490437751579,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.07740303198736681
+              },
+              {
+                "point_id": 20,
+                "residual_m": 0.015174524106258858,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.1457696552718682
+              },
+              {
+                "point_id": 21,
+                "residual_m": 0.01191926770473728,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.016654092402577002
+              },
+              {
+                "point_id": 22,
+                "residual_m": 0.03653057931022374,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.5044122089745043
+              },
+              {
+                "point_id": 23,
+                "residual_m": 0.18498065035512745,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 1.5100336737998472
+              },
+              {
+                "point_id": 24,
+                "residual_m": 0.265336471088208,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -4.099366032013257
+              },
+              {
+                "point_id": 25,
+                "residual_m": 0.01096835987860345,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.011145706866433482
+              },
+              {
+                "point_id": 28,
+                "residual_m": 0.2874907583869426,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 29,
+                "residual_m": 0.05806871400235991,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05891683664279271
+              },
+              {
+                "point_id": 30,
+                "residual_m": 0.40070220142140656,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 31,
+                "residual_m": 0.026203164750256747,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.026390273628830528
+              },
+              {
+                "point_id": 32,
+                "residual_m": 0.5034456966430607,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 33,
+                "residual_m": 0.0031413578584533752,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.003202041901036216
+              },
+              {
+                "point_id": 34,
+                "residual_m": 0.008993230273574682,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.009125519740832462
+              },
+              {
+                "point_id": 35,
+                "residual_m": 0.722102334887877,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.802142224628964
+              },
+              {
+                "point_id": 36,
+                "residual_m": 0.03178569556783373,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.03237452679880515
+              },
+              {
+                "point_id": 38,
+                "residual_m": 0.2813264122983483,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -4.487974125252373
+              },
+              {
+                "point_id": 39,
+                "residual_m": 0.46143468554836353,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 40,
+                "residual_m": 0.01309863467241712,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.01333004932323957
+              },
+              {
+                "point_id": 41,
+                "residual_m": 0.6739225667596571,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.9279428396622453
+              },
+              {
+                "point_id": 42,
+                "residual_m": 0.07725635585962642,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.010607308962292505
+              },
+              {
+                "point_id": 43,
+                "residual_m": 0.020272951690003538,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.020434108458008585
+              },
+              {
+                "point_id": 44,
+                "residual_m": 0.06866154197004448,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.06911494850055837
+              },
+              {
+                "point_id": 45,
+                "residual_m": 0.4271760478747275,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.8840423719512551
+              },
+              {
+                "point_id": 47,
+                "residual_m": 0.12166664457927823,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.12471777507160928
+              },
+              {
+                "point_id": 48,
+                "residual_m": 0.005584046997057612,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.00562355968759426
+              },
+              {
+                "point_id": 50,
+                "residual_m": 0.0014023392095054987,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0014108789577600962
+              },
+              {
+                "point_id": 51,
+                "residual_m": 0.030639663602869405,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.030920513867607583
+              },
+              {
+                "point_id": 53,
+                "residual_m": 1.2110006090147607,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.256275734277383
+              },
+              {
+                "point_id": 54,
+                "residual_m": 0.1467665805301266,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.5467746506110056
+              },
+              {
+                "point_id": 56,
+                "residual_m": 0.03751677357749372,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.03795772139720802
+              },
+              {
+                "point_id": 57,
+                "residual_m": 0.015548697388965138,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.015670948167390668
+              },
+              {
+                "point_id": 58,
+                "residual_m": 0.01126306061928517,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.011504380578259378
+              },
+              {
+                "point_id": 59,
+                "residual_m": 0.05912787259526908,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.0595691075702618
+              },
+              {
+                "point_id": 61,
+                "residual_m": 0.02659170121620491,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02682009825038927
+              },
+              {
+                "point_id": 62,
+                "residual_m": 0.022368674290589752,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02274724281775291
+              },
+              {
+                "point_id": 63,
+                "residual_m": 0.9839381877585662,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.7307820721642164
+              },
+              {
+                "point_id": 64,
+                "residual_m": 0.02471937408117242,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.024892946682454165
+              }
+            ],
+            "unexplained_nearer_ids": [],
+            "rear_center": {
+              "world_xy_m": [
+                41.85183595434296,
+                -210.5799089049556
+              ],
+              "route_s_m": 94.91852449893801,
+              "assumption": "rear center lies on nominal route centerline; +/-0.25 center prior unresolved"
+            },
+            "conditional_width_m": 0.3648341758332343,
+            "score": 0.07292961545633798
+          },
+          {
+            "parameters": {
+              "heading_rad": -1.4429382245362252,
+              "rear_plane": 214.19753306016537,
+              "side_plane": 14.841579345721135,
+              "side_sign": 1
+            },
+            "optimizer_success": true,
+            "termination": 4,
+            "nfev": 15,
+            "jacobian_rank": 3,
+            "jacobian_singular_values": [
+              540.3620180126475,
+              5.0911758474349424,
+              0.014581379742370277
+            ],
+            "rear_ids": [
+              0,
+              5,
+              6,
+              8,
+              10,
+              12,
+              13,
+              16,
+              25,
+              29,
+              31,
+              33,
+              34,
+              36,
+              40,
+              43,
+              44,
+              47,
+              48,
+              50,
+              51,
+              56,
+              57,
+              58,
+              59,
+              61,
+              62,
+              64
+            ],
+            "side_ids": [
+              19,
+              20,
+              21,
+              22,
+              42
+            ],
+            "rear_span_m": 0.8787565757821305,
+            "side_span_m": 2.4941385590323932,
+            "rear_identified": true,
+            "side_identified": true,
+            "supporting_point_count": 33,
+            "gap_m": 7.338632607728343,
+            "reason": null,
+            "surface_kind": "REAR_AND_SIDE",
+            "points": [
+              {
+                "point_id": 0,
+                "residual_m": 0.01848046179432572,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.018630374148407264
+              },
+              {
+                "point_id": 2,
+                "residual_m": 0.5455028762370215,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 3,
+                "residual_m": 0.24105425217177867,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.24779017247221566
+              },
+              {
+                "point_id": 5,
+                "residual_m": 0.02973164444978238,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.030243202860133194
+              },
+              {
+                "point_id": 6,
+                "residual_m": 0.009195986864568795,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.00926151702930975
+              },
+              {
+                "point_id": 7,
+                "residual_m": 0.5460976137854523,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.6977304210537411
+              },
+              {
+                "point_id": 8,
+                "residual_m": 0.04401656933023901,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.04457352546623461
+              },
+              {
+                "point_id": 10,
+                "residual_m": 0.021108441847530912,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.021277662077494257
+              },
+              {
+                "point_id": 11,
+                "residual_m": 0.3616428285116946,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 12,
+                "residual_m": 0.0058004927147408125,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.005851340824837487
+              },
+              {
+                "point_id": 13,
+                "residual_m": 0.00025346818085836276,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0002554298356654953
+              },
+              {
+                "point_id": 14,
+                "residual_m": 0.5961437222088168,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 16,
+                "residual_m": 0.0021487216109790097,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.0021609288708587596
+              },
+              {
+                "point_id": 17,
+                "residual_m": 0.1485282767629812,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.49118886480576496
+              },
+              {
+                "point_id": 18,
+                "residual_m": 0.39985509045284395,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 4.074941156234697
+              },
+              {
+                "point_id": 19,
+                "residual_m": 0.00073574929746556,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.07740303198695786
+              },
+              {
+                "point_id": 20,
+                "residual_m": 0.01517452385261997,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.14576965283700852
+              },
+              {
+                "point_id": 21,
+                "residual_m": 0.011919267958358404,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.01665409240214578
+              },
+              {
+                "point_id": 22,
+                "residual_m": 0.03653057956678829,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.5044122125253572
+              },
+              {
+                "point_id": 23,
+                "residual_m": 0.18498065009975306,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 1.5100336737994826
+              },
+              {
+                "point_id": 24,
+                "residual_m": 0.2653364713419677,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -4.09936603600861
+              },
+              {
+                "point_id": 25,
+                "residual_m": 0.010968359878859246,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.011145706866691453
+              },
+              {
+                "point_id": 28,
+                "residual_m": 0.28749075864153006,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 29,
+                "residual_m": 0.05806871400216096,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.05891683664257771
+              },
+              {
+                "point_id": 30,
+                "residual_m": 0.40070220167522486,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 31,
+                "residual_m": 0.026203164750540964,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02639027362911208
+              },
+              {
+                "point_id": 32,
+                "residual_m": 0.5034456968970318,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 33,
+                "residual_m": 0.0031413578580554713,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0032020419006301443
+              },
+              {
+                "point_id": 34,
+                "residual_m": 0.008993230273773634,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.009125519741032493
+              },
+              {
+                "point_id": 35,
+                "residual_m": 0.7221023346309945,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.802142224628915
+              },
+              {
+                "point_id": 36,
+                "residual_m": 0.03178569556820321,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.032374526799173735
+              },
+              {
+                "point_id": 38,
+                "residual_m": 0.28132641255209023,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": -4.487974129384917
+              },
+              {
+                "point_id": 39,
+                "residual_m": 0.4614346858023275,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": null
+              },
+              {
+                "point_id": 40,
+                "residual_m": 0.01309863467207606,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.01333004932288978
+              },
+              {
+                "point_id": 41,
+                "residual_m": 0.6739225665049737,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.9279428396624314
+              },
+              {
+                "point_id": 42,
+                "residual_m": 0.07725635611323867,
+                "assigned_face": "side",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.010607308961806701
+              },
+              {
+                "point_id": 43,
+                "residual_m": 0.02027295169020249,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.020434108458205674
+              },
+              {
+                "point_id": 44,
+                "residual_m": 0.06866154196976026,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.06911494850026272
+              },
+              {
+                "point_id": 45,
+                "residual_m": 0.4271760476200903,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 0.8840423719511918
+              },
+              {
+                "point_id": 47,
+                "residual_m": 0.12166664457996035,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.12471777507227486
+              },
+              {
+                "point_id": 48,
+                "residual_m": 0.005584046997284986,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.005623559687822062
+              },
+              {
+                "point_id": 50,
+                "residual_m": 0.0014023392098465592,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.0014108789581032662
+              },
+              {
+                "point_id": 51,
+                "residual_m": 0.03063966360298309,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.030920513867716517
+              },
+              {
+                "point_id": 53,
+                "residual_m": 1.2110006087585443,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.256275734277897
+              },
+              {
+                "point_id": 54,
+                "residual_m": 0.14676658027234168,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 3.5467746506104096
+              },
+              {
+                "point_id": 56,
+                "residual_m": 0.0375167735774653,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.037957721397172725
+              },
+              {
+                "point_id": 57,
+                "residual_m": 0.01554869738916409,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.01567094816758947
+              },
+              {
+                "point_id": 58,
+                "residual_m": 0.01126306061976834,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.011504380578750284
+              },
+              {
+                "point_id": 59,
+                "residual_m": 0.05912787259504171,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": 0.05956910757002457
+              },
+              {
+                "point_id": 61,
+                "residual_m": 0.026591701216403862,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02682009825058631
+              },
+              {
+                "point_id": 62,
+                "residual_m": 0.022368674290305535,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.02274724281745878
+              },
+              {
+                "point_id": 63,
+                "residual_m": 0.9839381875017814,
+                "assigned_face": null,
+                "status": "UNEXPLAINED_RETAINED",
+                "ray_earlier_surface_m": 2.730782072164429
+              },
+              {
+                "point_id": 64,
+                "residual_m": 0.024719374081428214,
+                "assigned_face": "rear",
+                "status": "ADOPTED",
+                "ray_earlier_surface_m": -0.024892946682708545
+              }
+            ],
+            "unexplained_nearer_ids": [],
+            "rear_center": {
+              "world_xy_m": [
+                41.85183595434296,
+                -210.57990890495577
+              ],
+              "route_s_m": 94.9185244989382,
+              "assumption": "rear center lies on nominal route centerline; +/-0.25 center prior unresolved"
+            },
+            "conditional_width_m": 0.3648341753260844,
+            "score": 0.07292961546113401
+          }
+        ],
+        "point_diagnostics": [
+          {
+            "point_id": 0,
+            "route_s": 94.89915397405218,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 2,
+            "route_s": 95.24048710803645,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 3,
+            "route_s": 95.26520613215834,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 5,
+            "route_s": 94.94126130636842,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 6,
+            "route_s": 94.90117054450089,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 7,
+            "route_s": 95.64784766194101,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 8,
+            "route_s": 94.9024620970574,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 10,
+            "route_s": 94.8958165858432,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 11,
+            "route_s": 95.29455285331396,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 12,
+            "route_s": 94.91656992546434,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 13,
+            "route_s": 94.91480466760262,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 14,
+            "route_s": 95.4024468564138,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 16,
+            "route_s": 94.90083824786205,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 17,
+            "route_s": 95.39815424000969,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 18,
+            "route_s": 98.96731932338358,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 19,
+            "route_s": 94.97156439419912,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 20,
+            "route_s": 94.92974400116911,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 21,
+            "route_s": 94.91019681556395,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 22,
+            "route_s": 97.37491154823257,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 23,
+            "route_s": 96.40814970682658,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 24,
+            "route_s": 94.99471378834359,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 25,
+            "route_s": 94.97732994467611,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 28,
+            "route_s": 95.6886259604871,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 29,
+            "route_s": 94.89908440481328,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 30,
+            "route_s": 95.02696709152069,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 31,
+            "route_s": 94.88415595277216,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 32,
+            "route_s": 95.13938739318776,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 33,
+            "route_s": 94.97851319628995,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 34,
+            "route_s": 94.9676300915834,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 35,
+            "route_s": 97.73708721332221,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 36,
+            "route_s": 95.01023690151906,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 38,
+            "route_s": 94.97743041297834,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 39,
+            "route_s": 95.14090263361166,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 40,
+            "route_s": 94.96043836516336,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 41,
+            "route_s": 95.88780542544954,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 42,
+            "route_s": 94.89591358619971,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 43,
+            "route_s": 94.89616955645862,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 44,
+            "route_s": 94.97543992300096,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 45,
+            "route_s": 95.81748835120284,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 47,
+            "route_s": 95.13135244908202,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 48,
+            "route_s": 94.90442284746523,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 50,
+            "route_s": 94.90072712911683,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 51,
+            "route_s": 94.89425303571944,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 53,
+            "route_s": 97.24067547351717,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 54,
+            "route_s": 98.41986295283608,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 56,
+            "route_s": 94.90374980557964,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 57,
+            "route_s": 94.90029673951288,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 58,
+            "route_s": 95.00288040718628,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 59,
+            "route_s": 94.97256204269289,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 61,
+            "route_s": 94.89436314279413,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 62,
+            "route_s": 94.94733015620729,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 63,
+            "route_s": 97.68879676974086,
+            "status": "FIT_INPUT"
+          },
+          {
+            "point_id": 64,
+            "route_s": 94.88473400651559,
+            "status": "FIT_INPUT"
+          }
+        ],
+        "gap_m": 7.338632607728158,
+        "status": "TEMPORARY_SURFACE_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "numerical_gap_range_m": [
+          7.338632607728158,
+          7.3647557451122765
+        ],
+        "reason": "ROUTE_CENTER_ASSUMPTION_NOT_VERIFIED",
+        "elapsed_s": 0.11184602899999874
+      },
+      "identical_point_set_reused": false,
+      "raw_to_output_s": 0.11245124399999895
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          767.4669799804688,
+          351.25958251953125,
+          795.2694091796875,
+          361.1609802246094
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.17254051566123962,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 5,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": false,
+      "raw_to_output_s": 1.3557999999136428e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          61.47026062011719,
+          386.4457702636719,
+          98.98927307128906,
+          426.4862976074219
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.15383227169513702,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 9,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 3.357000004200472e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          660.3321533203125,
+          368.9146423339844,
+          674.9087524414062,
+          380.2377624511719
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.14633603394031525,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 10,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 2.0839999947952492e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          718.28173828125,
+          352.46234130859375,
+          751.4376831054688,
+          361.9929504394531
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.12198731303215027,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 15,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.853999997081246e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          752.4002685546875,
+          352.0070495605469,
+          770.2725830078125,
+          360.3858947753906
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.11199389398097992,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 17,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.8029999964142007e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          725.615234375,
+          352.4644470214844,
+          744.8980712890625,
+          360.8448181152344
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10771334171295166,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 21,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.7440000021906599e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          854.5553588867188,
+          355.34210205078125,
+          880.6141357421875,
+          365.9558410644531
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10347617417573929,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 23,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.6540000018494538e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          834.6414794921875,
+          354.32513427734375,
+          855.1776733398438,
+          364.34716796875
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10213997215032578,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 25,
+        "origin": {
+          "sensor_id": "176",
+          "config_reference": "exit-front-rgb-176",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 35.42032906413078,
+            "frame": 9704,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        41.85098625848564,
+        -203.3412781715393,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "177",
+          "camera_id": "176",
+          "setup": "exit",
+          "direction": "front",
+          "frame": 9704,
+          "time": 35.42032906413078,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 1.8739999987360534e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.7640000038454673e-06
+    }
+  ],
+  "raw_to_output_s": 0.11247906199999846,
+  "control_valid": false,
+  "target_identity_confirmed": false
+}

@@ -1,0 +1,71 @@
+{
+  "load_s": 3.996624842000003,
+  "weight_sha256": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d",
+  "device": "cuda:0",
+  "precision": "FP32 eager",
+  "resolution": 384,
+  "warmup": {
+    "phase": "DETECTOR_WARMING",
+    "sealed": false,
+    "failure": null,
+    "worker_alive": true,
+    "unfinished_frame_at_seal": null,
+    "failed_frames_total": 0,
+    "anchor": null,
+    "camera_hz": 20.0,
+    "nominal_detector_hz": 10.0,
+    "counts": {
+      "camera_frames": 0,
+      "eligible": 0,
+      "scheduled": 0,
+      "processed": 0,
+      "success_empty": 0,
+      "success_detected": 0,
+      "failure": 0,
+      "superseded": 0,
+      "cancelled_pending": 0,
+      "not_scheduled": 0,
+      "rejected_input": 0,
+      "skipped_busy": 0,
+      "events": 0,
+      "results_evicted": 0,
+      "candidate_count": 0,
+      "abandoned_active": 0
+    },
+    "pending_count": 0,
+    "active_frame": null,
+    "peak_pending": 0,
+    "warmup_completed": 10,
+    "warmup_recent_durations_s": [
+      2.4466698490000027,
+      0.046769170999994,
+      0.03210017699998957,
+      0.029133063999978503,
+      0.029779170000011845,
+      0.03233582000001434,
+      0.03142782599999805,
+      0.03487766300000317,
+      0.03295316800000592,
+      0.023138246000002027
+    ],
+    "retained_results": 0,
+    "event_samples_discarded": 0,
+    "durations": {
+      "completed": 0,
+      "retained": 0,
+      "discarded": 0,
+      "lifetime_mean_s": null,
+      "lifetime_max_s": null,
+      "recent_p50_s": null,
+      "recent_p95_s": null
+    },
+    "policy": {
+      "frame_stride": 2,
+      "fixed_delta_s": 0.05,
+      "event_capacity": 1024,
+      "result_capacity": 256,
+      "duration_capacity": 256
+    },
+    "actual_shadow": "NOT_RUN"
+  }
+}

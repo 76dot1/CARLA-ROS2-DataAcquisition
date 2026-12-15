@@ -1,0 +1,62 @@
+{
+  "original_grid": {
+    "total": 28561,
+    "counts": {
+      "still_invalid": 28081,
+      "newly_invalid_non_forward_ray": 448,
+      "still_valid": 32
+    },
+    "examples": {
+      "newly_invalid_non_forward_ray": {
+        "depth": 0.0,
+        "azimuth": -3.141592653589793,
+        "altitude": -1.5707963267948966,
+        "velocity": -100.0
+      }
+    }
+  },
+  "expanded_grid": {
+    "total": 3780,
+    "counts": {
+      "still_invalid": 2880,
+      "newly_invalid_non_forward_ray": 342,
+      "still_valid": 225,
+      "newly_valid_geometry": 330,
+      "newly_valid_rounding_only": 3
+    },
+    "examples": {
+      "newly_invalid_non_forward_ray": {
+        "depth": 0.0,
+        "azimuth": -3.141592653589793,
+        "altitude": -1.5707963267948966,
+        "velocity": -1000.0
+      },
+      "newly_valid_geometry": {
+        "depth": 60.00001,
+        "azimuth": -0.26,
+        "altitude": -0.08,
+        "velocity": -1000.0
+      },
+      "newly_valid_rounding_only": {
+        "depth": 60.00001,
+        "azimuth": 0.0,
+        "altitude": 0.0,
+        "velocity": -1000.0
+      }
+    }
+  },
+  "historical_evidence": [
+    {
+      "run_id": "m3b2b-20260922-front-empty-01",
+      "files": 16,
+      "mismatch": []
+    },
+    {
+      "run_id": "m3b2b-20260922-front-empty-diagnostic-02",
+      "files": 16,
+      "mismatch": []
+    }
+  ],
+  "actual_run_count": 0,
+  "carla_api_calls": 0
+}

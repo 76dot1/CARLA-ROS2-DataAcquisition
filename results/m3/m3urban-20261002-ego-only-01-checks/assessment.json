@@ -1,0 +1,489 @@
+{
+  "status": "FAIL",
+  "actual_count": 1,
+  "source_head": "0d5dee73e12009b3255bcfd6e84f3e332c3d849d",
+  "frames": [
+    13224,
+    13919
+  ],
+  "modes": {
+    "STARTUP": 4,
+    "CRUISE": 262,
+    "STOP_SIGNAL": 310,
+    "SAFETY_STOP": 4,
+    "TURN": 115,
+    "ABORT": 1
+  },
+  "straight_including_signal_stop": {
+    "sensor_kmh": {
+      "n": 576,
+      "min": 0.0,
+      "mean": 8.16933036483681,
+      "max": 22.019349353023767
+    },
+    "gt_kmh": {
+      "n": 576,
+      "min": 0.0,
+      "mean": 8.176885706536979,
+      "max": 22.040094009697203
+    }
+  },
+  "cruise_mode": {
+    "sensor_kmh": {
+      "n": 262,
+      "min": 0.0,
+      "mean": 15.727246188715856,
+      "max": 22.019349353023767
+    },
+    "gt_kmh": {
+      "n": 262,
+      "min": 0.0,
+      "mean": 15.772712996222435,
+      "max": 22.040094009697203
+    }
+  },
+  "turn": {
+    "sensor_kmh": {
+      "n": 116,
+      "min": 7.691162958417893,
+      "mean": 9.195697659959418,
+      "max": 11.803419418257313
+    },
+    "gt_kmh": {
+      "n": 116,
+      "min": 7.692135577580772,
+      "mean": 9.211639584838153,
+      "max": 11.710241512340438
+    }
+  },
+  "junction_s": [
+    65.49999544024566,
+    83.13999189207843
+  ],
+  "turn_entry": {
+    "frame": 13804,
+    "time": 37.79766761139035,
+    "mode": "TURN",
+    "signal_id": null,
+    "raw_rgb_color": null,
+    "green_count": 0,
+    "retired_signals": 1,
+    "progress_m": 65.51663830045379,
+    "front_s": 67.96941570602743,
+    "remaining_m": 43.62336894900287,
+    "signal_age_s": null,
+    "sensor_speed_mps": 3.2787276161825867,
+    "binding": [
+      "curvature"
+    ]
+  },
+  "turn_exit": "NOT_REACHED_BY_EGO_ORIGIN",
+  "yaw_change_deg": 75.28620910644528,
+  "maximum_abs_gt_origin_lateral_m": 0.6271349057215285,
+  "min_body_margin_m": 0.44389529580166553,
+  "A_retire": {
+    "frame": 13737,
+    "time": 34.44766756147146,
+    "mode": "CRUISE",
+    "signal_id": null,
+    "raw_rgb_color": "green",
+    "green_count": 0,
+    "retired_signals": 1,
+    "progress_m": 49.92593911924012,
+    "front_s": 52.36584070052312,
+    "remaining_m": 59.21406813021654,
+    "signal_age_s": 0.05000000074505806,
+    "sensor_speed_mps": 3.7683112437879274,
+    "binding": [
+      "request",
+      "curvature"
+    ]
+  },
+  "A_stop_samples": 248,
+  "A_stop_duration_s": 12.35000018402934,
+  "A_min_stop_distance_m": 1.9964086551183726,
+  "source_age": {
+    "n": 514,
+    "min": 0.0,
+    "mean": 0.049805448212976125,
+    "max": 0.05000000074505806
+  },
+  "signal_frames": {
+    "467:red": 513,
+    "467:green": 27,
+    "467:unknown": 2,
+    "461:yellow": 1
+  },
+  "last_signals": [
+    {
+      "frame": 13735,
+      "time": 34.347667559981346,
+      "signal_id": "467",
+      "observation": {
+        "relevant": true,
+        "state": "green",
+        "stop_line_distance_m": 0.3107167813905307,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 34.347667559981346,
+          "frame": 13735,
+          "valid": true
+        }
+      },
+      "roi": [
+        799,
+        272,
+        841,
+        368
+      ],
+      "support": {
+        "RED": 26,
+        "YELLOW": 0,
+        "GREEN": 251
+      },
+      "error": null
+    },
+    {
+      "frame": 13736,
+      "time": 34.397667560726404,
+      "signal_id": "467",
+      "observation": {
+        "relevant": true,
+        "state": "green",
+        "stop_line_distance_m": 0.14068041841091555,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 34.397667560726404,
+          "frame": 13736,
+          "valid": true
+        }
+      },
+      "roi": [
+        803,
+        270,
+        845,
+        368
+      ],
+      "support": {
+        "RED": 23,
+        "YELLOW": 0,
+        "GREEN": 261
+      },
+      "error": null
+    },
+    {
+      "frame": 13919,
+      "time": 43.54766769707203,
+      "signal_id": "461",
+      "observation": {
+        "relevant": true,
+        "state": "yellow",
+        "stop_line_distance_m": 20.98828908288456,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 43.54766769707203,
+          "frame": 13919,
+          "valid": true
+        }
+      },
+      "roi": [
+        522,
+        334,
+        530,
+        363
+      ],
+      "support": {
+        "RED": 2,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "error": null
+    }
+  ],
+  "last_normal": {
+    "frame": 13918,
+    "time": 43.49766769632697,
+    "mode": "TURN",
+    "signal_id": null,
+    "raw_rgb_color": null,
+    "green_count": 0,
+    "retired_signals": 1,
+    "progress_m": 80.75237949607917,
+    "front_s": 83.13783313414754,
+    "remaining_m": 28.387627753377487,
+    "signal_age_s": null,
+    "sensor_speed_mps": 2.724907759066481,
+    "binding": [
+      "curvature"
+    ]
+  },
+  "last_cycle": {
+    "frame": 13919,
+    "time": 43.54766769707203,
+    "mode": "ABORT",
+    "signal_id": "461",
+    "raw_rgb_color": null,
+    "green_count": 0,
+    "retired_signals": 1,
+    "progress_m": 80.88837571538645,
+    "front_s": 83.27836474863055,
+    "remaining_m": 28.251631534070214,
+    "signal_age_s": null,
+    "sensor_speed_mps": 2.727251444133469,
+    "binding": [
+      "MISSING_OR_STALE_RELEVANT_SIGNAL"
+    ]
+  },
+  "transitions": [
+    {
+      "frame": 13224,
+      "time": 8.797667179256678,
+      "mode": "STARTUP",
+      "signal_id": "467",
+      "raw_rgb_color": "red",
+      "green_count": 0,
+      "retired_signals": 0,
+      "progress_m": 1.3277342017634498e-09,
+      "front_s": 2.4399018299595205,
+      "remaining_m": 109.14000724812892,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 0.0,
+      "binding": [
+        "STARTUP"
+      ]
+    },
+    {
+      "frame": 13228,
+      "time": 8.99766718223691,
+      "mode": "CRUISE",
+      "signal_id": "467",
+      "raw_rgb_color": "red",
+      "green_count": 0,
+      "retired_signals": 0,
+      "progress_m": 1.3277342017634498e-09,
+      "front_s": 2.4399018299595205,
+      "remaining_m": 109.14000724812892,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 0.0,
+      "binding": [
+        "request",
+        "curvature"
+      ]
+    },
+    {
+      "frame": 13399,
+      "time": 17.547667309641838,
+      "mode": "STOP_SIGNAL",
+      "signal_id": "467",
+      "raw_rgb_color": "red",
+      "green_count": 0,
+      "retired_signals": 0,
+      "progress_m": 40.334171497519186,
+      "front_s": 42.77407332579518,
+      "remaining_m": 68.80583575193748,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 5.525665627011622,
+      "binding": [
+        "signal"
+      ]
+    },
+    {
+      "frame": 13709,
+      "time": 33.04766754060984,
+      "mode": "SAFETY_STOP",
+      "signal_id": "467",
+      "raw_rgb_color": "green",
+      "green_count": 1,
+      "retired_signals": 0,
+      "progress_m": 47.8817950436829,
+      "front_s": 50.32169681972513,
+      "remaining_m": 61.25821220577376,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 0.0,
+      "binding": [
+        "safety",
+        "unknown_or_invalid_signal"
+      ]
+    },
+    {
+      "frame": 13710,
+      "time": 33.097667541354895,
+      "mode": "CRUISE",
+      "signal_id": "467",
+      "raw_rgb_color": "green",
+      "green_count": 2,
+      "retired_signals": 0,
+      "progress_m": 47.8817950436829,
+      "front_s": 50.32169681972513,
+      "remaining_m": 61.25821220577376,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 0.0,
+      "binding": [
+        "request",
+        "curvature"
+      ]
+    },
+    {
+      "frame": 13724,
+      "time": 33.79766755178571,
+      "mode": "SAFETY_STOP",
+      "signal_id": "467",
+      "raw_rgb_color": "unknown",
+      "green_count": 0,
+      "retired_signals": 0,
+      "progress_m": 48.33025082831284,
+      "front_s": 50.770152178129095,
+      "remaining_m": 60.80975642114382,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 1.8142706608665158,
+      "binding": [
+        "safety",
+        "unknown_or_invalid_signal"
+      ]
+    },
+    {
+      "frame": 13726,
+      "time": 33.897667553275824,
+      "mode": "SAFETY_STOP",
+      "signal_id": "467",
+      "raw_rgb_color": "green",
+      "green_count": 1,
+      "retired_signals": 0,
+      "progress_m": 48.540555142812714,
+      "front_s": 50.98045609367536,
+      "remaining_m": 60.599452106643945,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 2.16064487911736,
+      "binding": [
+        "safety",
+        "unknown_or_invalid_signal"
+      ]
+    },
+    {
+      "frame": 13727,
+      "time": 33.94766755402088,
+      "mode": "CRUISE",
+      "signal_id": "467",
+      "raw_rgb_color": "green",
+      "green_count": 2,
+      "retired_signals": 0,
+      "progress_m": 48.64773291375943,
+      "front_s": 51.08763418790376,
+      "remaining_m": 60.49227433569723,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 2.143555698157958,
+      "binding": [
+        "request",
+        "curvature"
+      ]
+    },
+    {
+      "frame": 13737,
+      "time": 34.44766756147146,
+      "mode": "CRUISE",
+      "signal_id": null,
+      "raw_rgb_color": "green",
+      "green_count": 0,
+      "retired_signals": 1,
+      "progress_m": 49.92593911924012,
+      "front_s": 52.36584070052312,
+      "remaining_m": 59.21406813021654,
+      "signal_age_s": 0.05000000074505806,
+      "sensor_speed_mps": 3.7683112437879274,
+      "binding": [
+        "request",
+        "curvature"
+      ]
+    },
+    {
+      "frame": 13738,
+      "time": 34.49766756221652,
+      "mode": "CRUISE",
+      "signal_id": null,
+      "raw_rgb_color": null,
+      "green_count": 0,
+      "retired_signals": 1,
+      "progress_m": 50.131902275658966,
+      "front_s": 52.57180386006869,
+      "remaining_m": 59.00810497379769,
+      "signal_age_s": null,
+      "sensor_speed_mps": 4.119263067356881,
+      "binding": [
+        "request",
+        "curvature"
+      ]
+    },
+    {
+      "frame": 13804,
+      "time": 37.79766761139035,
+      "mode": "TURN",
+      "signal_id": null,
+      "raw_rgb_color": null,
+      "green_count": 0,
+      "retired_signals": 1,
+      "progress_m": 65.51663830045379,
+      "front_s": 67.96941570602743,
+      "remaining_m": 43.62336894900287,
+      "signal_age_s": null,
+      "sensor_speed_mps": 3.2787276161825867,
+      "binding": [
+        "curvature"
+      ]
+    },
+    {
+      "frame": 13919,
+      "time": 43.54766769707203,
+      "mode": "ABORT",
+      "signal_id": "461",
+      "raw_rgb_color": null,
+      "green_count": 0,
+      "retired_signals": 1,
+      "progress_m": 80.88837571538645,
+      "front_s": 83.27836474863055,
+      "remaining_m": 28.251631534070214,
+      "signal_age_s": null,
+      "sensor_speed_mps": 2.727251444133469,
+      "binding": [
+        "MISSING_OR_STALE_RELEVANT_SIGNAL"
+      ]
+    }
+  ],
+  "tick_interval_ms": {
+    "n": 745,
+    "min": 62.0,
+    "mean": 62.6255033557047,
+    "max": 156.0
+  },
+  "tick_interval_under50ms": 0,
+  "normal_elapsed_sim_s": 34.55000051483512,
+  "normal_tick_wall_s": 43.281,
+  "normal_tick_sim_wall_ratio": 0.7982717708656251,
+  "screen_fps": "NOT_MEASURED",
+  "command": {
+    "steer": {
+      "n": 696,
+      "min": -0.0008930067767005643,
+      "mean": 0.038099228935668465,
+      "max": 0.27909022867024386
+    },
+    "throttle": {
+      "n": 696,
+      "min": 0.0,
+      "mean": 0.2752414508114864,
+      "max": 1.0
+    },
+    "brake": {
+      "n": 696,
+      "min": 0.0,
+      "mean": 0.3506715490664484,
+      "max": 1.0
+    }
+  },
+  "post_actor_counts": {
+    "vehicle.*": 0,
+    "walker.*": 0,
+    "sensor.*": 0
+  },
+  "server_exit": 0,
+  "source_control_signal_invalid": 1
+}

@@ -1,0 +1,168 @@
+{
+  "scope": "M1_FINAL_DIRECT_TRIAL",
+  "kind": "manual-interrupt",
+  "run_id": "manual-20260915-ctrlc-01",
+  "status": "FAIL",
+  "host": "172.29.80.1",
+  "speed_kmh": 20,
+  "offset_m": 0.0,
+  "capture": true,
+  "started_at": "2026-09-15T17:55:17.981267+09:00",
+  "drive_attempts": 1,
+  "last_successful_stage": "run_result",
+  "errors": [
+    {
+      "stage": "capture_and_log_evidence",
+      "type": "ValueError",
+      "message": "Capture inventory missing, duplicated or inconsistent",
+      "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/scripts/run_m1_direct_recovery.py\", line 119, in execute\n    record['evidence'] = check_evidence(output, stored, capture)\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/scripts/run_m1_direct_recovery.py\", line 36, in check_evidence\n    raise ValueError('Capture inventory missing, duplicated or inconsistent')\nValueError: Capture inventory missing, duplicated or inconsistent\n"
+    }
+  ],
+  "before": {
+    "observed_at": "2026-09-15T17:55:18.151792+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599548339844,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    }
+  },
+  "run_status": "INTERRUPTED",
+  "evaluation": null,
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_149": true,
+    "destroy_148": true,
+    "destroy_147": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true
+  },
+  "collisions": [],
+  "interrupt_check": "PASS",
+  "brake_evidence": "Existing runner finally called emergency_brake without recorded error; physical stop not measured",
+  "observation_events": [
+    {
+      "stage": "client",
+      "started_at": "2026-09-15T17:55:18.086783+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.088298+09:00",
+      "elapsed_s": 0.0015379489999998164
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-15T17:55:18.088322+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.088336+09:00",
+      "elapsed_s": 1.8668000000054974e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-15T17:55:18.088341+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.088800+09:00",
+      "elapsed_s": 0.00046969100000016084
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-15T17:55:18.088813+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.109955+09:00",
+      "elapsed_s": 0.021184734999999844
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-15T17:55:18.110004+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.142850+09:00",
+      "elapsed_s": 0.03289816499999976,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-15T17:55:18.142913+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.144635+09:00",
+      "elapsed_s": 0.0017460110000002693
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-15T17:55:18.144810+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.146846+09:00",
+      "elapsed_s": 0.0020584699999997014
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-15T17:55:18.146871+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.149034+09:00",
+      "elapsed_s": 0.0021842360000001726
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-15T17:55:18.149079+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.151722+09:00",
+      "elapsed_s": 0.002662647999999823
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-15T17:55:18.151745+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T17:55:18.151759+09:00",
+      "elapsed_s": 1.7785000000269946e-05
+    }
+  ],
+  "finished_at": "2026-09-15T17:55:34.206407+09:00"
+}

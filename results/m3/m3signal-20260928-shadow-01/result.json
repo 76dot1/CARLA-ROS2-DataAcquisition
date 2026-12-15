@@ -1,0 +1,27 @@
+{
+  "run_id": "m3signal-20260928-shadow-01",
+  "status": "FAIL",
+  "actual_attempts": 1,
+  "started_at": "2026-09-28T00:21:48.424607+09:00",
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_signal_shadow.py\", line 29, in main\n    result['environment']=adapter.prepare(cfg);write(out/'prepare-snapshot.json',SessionObserver().snapshot('localhost'))\n                          ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_adapter.py\", line 43, in prepare\n    env=super().prepare(config,offset,False)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m2_control_adapter.py\", line 62, in prepare\n    environment = super().prepare(config, offset, capture)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py\", line 104, in prepare\n    for _ in range(20):self.tick()\n                       ^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py\", line 113, in tick\n    self.follow_view()\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py\", line 125, in follow_view\n    self._world.get_spectator().set_transform(c.Transform(c.Location(x=t.location.x-8*f.x,y=t.location.y-8*f.y,z=t.location.z+4),c.Rotation(pitch=-18,yaw=t.rotation.yaw)))\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: time-out of 10000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000\n",
+    "post: time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000"
+  ],
+  "gt_decision_input": 0,
+  "drain_pending_frames": [],
+  "cleanup": {
+    "errors": [
+      "restore_view: time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+      "restore_settings: time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000"
+    ],
+    "collision_query_ok": true,
+    "destroy_136": false,
+    "destroy_135": false,
+    "cleanup_error": "time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+    "restore_error": "time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+    "collisions": [],
+    "ok": false,
+    "signal_restore_errors": []
+  },
+  "finished_at": "2026-09-28T00:22:44.911497+09:00"
+}

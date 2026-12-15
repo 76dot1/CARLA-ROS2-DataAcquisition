@@ -1,0 +1,37 @@
+{
+  "status": "M2-C1 elapsed-time stop criterion integrated and offline validated; actual retry NOT_RUN",
+  "tests": {
+    "stop_and_semantics": 32,
+    "recovery": 22,
+    "windows": 322,
+    "wsl_collected": 322,
+    "wsl_pass": 322,
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "changed_existing_code": [
+    "src\\autonomy\\m2_closed_loop.py",
+    "src\\autonomy\\validation_semantics.py",
+    "scripts\\run_m2_closed_loop.py",
+    "tests\\test_m2_recovery.py",
+    "tests\\test_validation_semantics.py"
+  ],
+  "new_test": "tests/test_m2_stop_duration.py",
+  "protected_identical": 719,
+  "external_log_append": [
+    "results\\m2\\m2c1-20260917-N0-retry01-audit\\server-console.log"
+  ],
+  "original_fail_preserved": 472,
+  "staged": 0,
+  "git_operations": [],
+  "modified_count": 5,
+  "untracked_count": 61,
+  "carla_connections": 0,
+  "actual_runs": 0,
+  "commit_push": false,
+  "raw_retry_new_stop_criterion": "FAIL"
+}

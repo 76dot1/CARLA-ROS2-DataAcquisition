@@ -1,0 +1,155 @@
+M0 verification 2026-09-06T23:57:53.626645+09:00
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -X utf8 -S C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex\scripts\run_tests.py
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트
+EXPECTED_EXIT: 0; ACTUAL_EXIT: 0
+
+test_bad_numeric_and_missing_route (test_behavior.BehaviorTests.test_bad_numeric_and_missing_route) ... ok
+test_close_lead_stops (test_behavior.BehaviorTests.test_close_lead_stops) ... ok
+test_combined_constraints_in_both_orders (test_behavior.BehaviorTests.test_combined_constraints_in_both_orders) ... ok
+test_cruise (test_behavior.BehaviorTests.test_cruise) ... ok
+test_finished (test_behavior.BehaviorTests.test_finished) ... ok
+test_follow (test_behavior.BehaviorTests.test_follow) ... ok
+test_invalid_policy (test_behavior.BehaviorTests.test_invalid_policy) ... ok
+test_off_route_lead_ignored (test_behavior.BehaviorTests.test_off_route_lead_ignored) ... ok
+test_red_and_green (test_behavior.BehaviorTests.test_red_and_green) ... ok
+test_stale_invalid_future_inputs (test_behavior.BehaviorTests.test_stale_invalid_future_inputs) ... ok
+test_unknown_relevant_signal (test_behavior.BehaviorTests.test_unknown_relevant_signal) ... ok
+test_adapter_never_fakes_success (test_config_adapter.ConfigAdapterTests.test_adapter_never_fakes_success) ... ok
+test_bad_json (test_config_adapter.ConfigAdapterTests.test_bad_json) ... ok
+test_cli_exit_codes_from_other_directory (test_config_adapter.ConfigAdapterTests.test_cli_exit_codes_from_other_directory) ... ok
+test_drafts_not_runtime_ready (test_config_adapter.ConfigAdapterTests.test_drafts_not_runtime_ready) ... ok
+test_import_does_not_load_carla_or_ros (test_config_adapter.ConfigAdapterTests.test_import_does_not_load_carla_or_ros) ... ok
+test_invalid_config (test_config_adapter.ConfigAdapterTests.test_invalid_config) ... ok
+test_invalid_scenario (test_config_adapter.ConfigAdapterTests.test_invalid_scenario) ... ok
+test_bad_commands (test_metrics.MetricTests.test_bad_commands) ... ok
+test_empty_data (test_metrics.MetricTests.test_empty_data) ... ok
+test_known_errors (test_metrics.MetricTests.test_known_errors) ... ok
+test_nonfinite_errors (test_metrics.MetricTests.test_nonfinite_errors) ... ok
+test_success_denominator (test_metrics.MetricTests.test_success_denominator) ... ok
+test_ttc (test_metrics.MetricTests.test_ttc) ... ok
+test_units (test_metrics.MetricTests.test_units) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.559s
+
+OK
+
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -X utf8 C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex\scripts\doctor.py
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex
+EXPECTED_EXIT: 0; ACTUAL_EXIT: 0
+{
+  "checked_at": "2026-09-06T23:57:54.838973+09:00",
+  "root": "C:\\Users\\thk06\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트\\Codex",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "architecture": "AMD64",
+  "python": {
+    "version": "3.12.14",
+    "executable": "C:\\Users\\thk06\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe"
+  },
+  "root_read_write": true,
+  "commands_on_path": {
+    "python": null,
+    "py": null,
+    "git": null,
+    "docker": null,
+    "ros2": null,
+    "nvidia-smi": null
+  },
+  "git": {
+    "executable": "C:\\Users\\thk06\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd\\git.exe",
+    "status": "## No commits yet on main\n?? .gitignore\n?? AGENTS.md\n?? ARCHITECTURE.md\n?? PROJECT.md\n?? README.md\n?? config/\n?? docs/\n?? pyproject.toml\n?? results/\n?? scripts/\n?? src/\n?? tests/",
+    "exit_code": 0
+  },
+  "packages_in_this_python": {
+    "carla": false,
+    "rclpy": false,
+    "srunner": false
+  },
+  "disk_free_bytes": 165053673472,
+  "ram_gpu": "See docs/ENVIRONMENT.md; not collected by this portable script",
+  "carla_server": "UNKNOWN: no supplied server path; no connection attempted",
+  "ros2_docker_scenario_runner": "Discovery only; absence here does not prove absence on host"
+}
+
+
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -X utf8 C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex\scripts\check_config.py --draft
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex
+EXPECTED_EXIT: 0; ACTUAL_EXIT: 0
+DRAFT VALID (not runnable)
+
+
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe -X utf8 C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex\scripts\check_config.py
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex
+EXPECTED_EXIT: 2; ACTUAL_EXIT: 2
+CONFIG NOT READY
+project.json: runtime requires map; currently unset
+project.json: runtime requires route; currently unset
+project.json: runtime requires spawn; currently unset
+project.json: runtime requires map_route_verified=true after actual verification
+red_light.json: runtime requires stop_boundary; currently unset
+red_light.json: runtime requires signal_red_duration_s; currently unset
+lead_vehicle.json: runtime requires lead_spawn; currently unset
+lead_vehicle.json: runtime requires lead_speed_kmh; currently unset
+
+
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe -c safe.directory=C:/Users/thk06/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트/Codex status --short --branch
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex
+EXPECTED_EXIT: 0; ACTUAL_EXIT: 0
+## No commits yet on main
+?? .gitignore
+?? AGENTS.md
+?? ARCHITECTURE.md
+?? PROJECT.md
+?? README.md
+?? config/
+?? docs/
+?? pyproject.toml
+?? results/
+?? scripts/
+?? src/
+?? tests/
+
+
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe -c safe.directory=C:/Users/thk06/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트/Codex check-ignore docs/source/course.pptx docs/source/course.pdf .env results/mock/sample.csv CARLA_0.9.15/server.exe tmp/pdfs/course-29.png
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex
+EXPECTED_EXIT: 0; ACTUAL_EXIT: 0
+docs/source/course.pptx
+docs/source/course.pdf
+.env
+results/mock/sample.csv
+CARLA_0.9.15/server.exe
+tmp/pdfs/course-29.png
+
+
+
+COMMAND: C:\Users\thk06\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe -c safe.directory=C:/Users/thk06/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트/Codex remote
+CWD: C:\Users\thk06\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트\Codex
+EXPECTED_EXIT: 0; ACTUAL_EXIT: 0
+
+
+
+VERIFIED CODE/CONFIG SHA256:
+001d535b3ce0c22be656527c124bcb8c3b626dbaa635adffa8af23fb8594883f  config/project.json
+34ba4dcb1e6997ade44326ee25872d4612cfb729c594acde958cf8192169285e  config/scenarios/lead_vehicle.json
+cb2a94d3653b8092c1c93b367614f3ff2c89e2a90685c95aeb2e79bf056614ff  config/scenarios/normal.json
+fcdb6165cb2a187fc8311181615d2e44cbdac5b8166ee7edb2fe799c155a107e  config/scenarios/red_light.json
+f5dcb5c7baa9d3a939047465e57a1dc767c857f639c5e5834c896c979a2e35e8  scripts/check_config.py
+b8fc67beae46c87e7739ad6a1e90d706f90be2ca840d7ec2863b809576092715  scripts/doctor.py
+8ea112421d4a853c6b988225b90c1d973a09164a2359898b65840b35897f99ef  scripts/run_tests.py
+415a6e4efcfb32656eed0e3687eda93c5d5778f7a65ae12882a89267e76217ea  src/autonomy/__init__.py
+a1d065f3bda01369f4f066be590aee3484416c99ad9b340fadb471b9bd8af417  src/autonomy/adapters/__init__.py
+465592e9cdaa0077a3e7c39950140004bb41007070760ba564537f488d107c6e  src/autonomy/adapters/base.py
+c70bdc50b2ec42ad53d673c69ad60ef5cb86c89b3709f59bc366a15c4ca81503  src/autonomy/adapters/carla_adapter.py
+e91b9bb3f9745f64d601ba3ea8126820822fa4bd06daf1e19c1cd20c089f537e  src/autonomy/behavior.py
+7781f3b03a2f63233f369a7c1979bf850ee509e831cab96325bb32b76fdfa148  src/autonomy/config.py
+01d58b204624228793f0e34a0c43106a6ab9cf972cf27d9cc2973eaba697f004  src/autonomy/metrics.py
+c4081cb9c6f5d23c4ae58ff5bfdcefaba3ff0b49413cc5b848fc7121b5cd17be  src/autonomy/types.py
+fe70865c8e9e1402ae7fd39d59d689c6b620f48fa1512a6abd1b65856f78142e  tests/test_behavior.py
+b00203fecccef2d948a3bffc2b412a07105f5cc2f3d7ec889bb22a704c8dd891  tests/test_config_adapter.py
+8b16c54c280cc3499e115b0476ca69e92f5c5ac957ab8ec0318210ffa61c82b8  tests/test_metrics.py

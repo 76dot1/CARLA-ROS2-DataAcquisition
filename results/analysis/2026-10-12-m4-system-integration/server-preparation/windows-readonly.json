@@ -1,0 +1,109 @@
+{
+  "UTC": "2026-10-12T10:40:03.1577161+00:00",
+  "scope": "READ_ONLY_M4_SERVER_PREPARATION",
+  "processes": [],
+  "ports": [],
+  "windows_wsl_interface": [
+    {
+      "IPAddress": "172.29.80.1",
+      "PrefixLength": 20,
+      "InterfaceAlias": "vEthernet (WSL (Hyper-V firewall))",
+      "InterfaceIndex": 33
+    }
+  ],
+  "wer": [
+    {
+      "values": null,
+      "key": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps",
+      "exists": true
+    },
+    {
+      "values": null,
+      "key": "HKLM:\\SOFTWARE\\Microsoft\\Windows\\Windows Error Reporting\\LocalDumps\\CarlaUE4-Win64-Shipping.exe",
+      "exists": false
+    },
+    {
+      "values": {
+        "UserDebuggerHotKey": 0
+      },
+      "key": "HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\AeDebug",
+      "exists": true
+    }
+  ],
+  "procdump": [
+    {
+      "Exists": false,
+      "Path": "C:/Sysinternals/procdump64.exe"
+    },
+    {
+      "Exists": false,
+      "Path": "C:/Tools/Sysinternals/procdump64.exe"
+    },
+    {
+      "Exists": false,
+      "Path": "D:/Tools/Sysinternals/procdump64.exe"
+    }
+  ],
+  "storage": [
+    {
+      "Name": "C",
+      "Root": "C:\\",
+      "Free": 34347253760
+    },
+    {
+      "Name": "D",
+      "Root": "D:\\",
+      "Free": 195037855744
+    }
+  ],
+  "carla_firewall_rules": [
+    {
+      "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "DisplayName": "CARLA UE4",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "LocalAddress": "Any",
+      "RemoteAddress": "Any",
+      "Protocol": "TCP",
+      "LocalPort": "Any",
+      "RemotePort": "Any"
+    },
+    {
+      "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "DisplayName": "CARLA UE4",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "LocalAddress": "Any",
+      "RemoteAddress": "Any",
+      "Protocol": "UDP",
+      "LocalPort": "Any",
+      "RemotePort": "Any"
+    }
+  ],
+  "dump_path_checks": [
+    {
+      "Exists": true,
+      "ACL": "BUILTIN\\Administrators Allow  FullControl\nBUILTIN\\Administrators Allow  268435456\nNT AUTHORITY\\SYSTEM Allow  FullControl\nNT AUTHORITY\\SYSTEM Allow  268435456\nNT AUTHORITY\\Authenticated Users Allow  Modify, Synchronize\nNT AUTHORITY\\Authenticated Users Allow  -536805376\nBUILTIN\\Users Allow  ReadAndExecute, Synchronize\nBUILTIN\\Users Allow  -1610612736",
+      "write_probe": "NOT_RUN",
+      "Path": "D:/CARLA"
+    },
+    {
+      "Exists": false,
+      "ACL": null,
+      "write_probe": "NOT_RUN",
+      "Path": "D:/CARLA/diagnostics"
+    },
+    {
+      "Exists": false,
+      "ACL": null,
+      "write_probe": "NOT_RUN",
+      "Path": "D:/CARLA/diagnostics/dumps"
+    }
+  ]
+}

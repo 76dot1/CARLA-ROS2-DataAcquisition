@@ -1,0 +1,158 @@
+{
+  "analysis_result": "B — PARTIALLY_CONFIRMED",
+  "existing_actual": "FUNCTIONAL PASS / PERFORMANCE NOT_EVALUATED / OVERALL D unchanged",
+  "initial_categories": {
+    "GREEN1_CONFIRMATION_WAIT": 3,
+    "RGB_VALID_UNKNOWN": 10
+  },
+  "unique_sources": 12,
+  "early_groups": [
+    {
+      "first": 35245,
+      "last": 35245,
+      "samples": 1,
+      "start_s": 78.50867826491594,
+      "last_s": 78.50867826491594,
+      "relative_start_s": 0.45000000670552254,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 0.0,
+      "sensor_last_kmh": 0.0,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 35257,
+      "last": 35262,
+      "samples": 6,
+      "start_s": 79.10867827385664,
+      "last_s": 79.35867827758193,
+      "relative_start_s": 1.0500000156462193,
+      "observed_span_s": 0.2500000037252903,
+      "command_zoh_s": 0.30000000447034836,
+      "nominal_sample_time_s": 0.30000000000000004,
+      "sensor_before_kmh": 8.627016615563669,
+      "sensor_last_kmh": 10.410097112348538,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 35275,
+      "last": 35280,
+      "samples": 6,
+      "start_s": 80.00867828726768,
+      "last_s": 80.25867829099298,
+      "relative_start_s": 1.9500000290572643,
+      "observed_span_s": 0.2500000037252903,
+      "command_zoh_s": 0.30000000447034836,
+      "nominal_sample_time_s": 0.30000000000000004,
+      "sensor_before_kmh": 15.134767363968313,
+      "sensor_last_kmh": 15.280885587595414,
+      "integral_before": 0.15222756213706243,
+      "integral_after": 0.0
+    }
+  ],
+  "raw_unknown_unique_sources": 9,
+  "raw_unknown_control_samples_with_exact_image": 5,
+  "raw_unknown_unique_sources_with_exact_image": 4,
+  "first_release": {
+    "frame": 35355,
+    "time": 84.00867834687233,
+    "relative_s": 5.950000088661909,
+    "mode": "CRUISE",
+    "target_kmh": 20.0,
+    "sensor_kmh": 20.068176931500428,
+    "gt_kmh": 20.78175609459694,
+    "progress_m": 23.135684106358006,
+    "throttle": 0.0,
+    "brake": 0.010586362419094204,
+    "raw_rgb": "green",
+    "signal": "green",
+    "green_count": 76,
+    "identity": "467",
+    "i_before": 1.8531726148760894,
+    "i_after": -0.0009469018263948304,
+    "release_reconstructed": true,
+    "baseline_replay_command": {
+      "steer": -1.932700857036678e-06,
+      "throttle": 0.32298470825860187,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 84.00867834687233,
+        "frame": 35355,
+        "valid": true
+      }
+    },
+    "baseline_replay_i": 1.8522257130496946,
+    "next_dt": 0.05000000074505806
+  },
+  "first_gt20": {
+    "frame": 35355,
+    "time": 84.00867834687233,
+    "relative_s": 5.950000088661909,
+    "mode": "CRUISE",
+    "target_kmh": 20.0,
+    "sensor_kmh": 20.068176931500428,
+    "gt_kmh": 20.78175609459694,
+    "progress_m": 23.135684106358006,
+    "throttle": 0.0,
+    "brake": 0.010586362419094204,
+    "raw_rgb": "green",
+    "signal": "green",
+    "green_count": 76,
+    "identity": "467",
+    "i_before": 1.8531726148760894,
+    "i_after": -0.0009469018263948304,
+    "release_reconstructed": true,
+    "baseline_replay_command": {
+      "steer": -1.932700857036678e-06,
+      "throttle": 0.32298470825860187,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 84.00867834687233,
+        "frame": 35355,
+        "valid": true
+      }
+    },
+    "baseline_replay_i": 1.8522257130496946,
+    "next_dt": 0.05000000074505806
+  },
+  "candidate_gt_peak": {
+    "frame": 35357,
+    "time": 84.10867834836245,
+    "relative_s": 6.050000090152025,
+    "mode": "CRUISE",
+    "target_kmh": 20.0,
+    "sensor_kmh": 21.66613848151614,
+    "gt_kmh": 21.668653259643015,
+    "progress_m": 23.732844475636934,
+    "throttle": 0.0,
+    "brake": 0.26220824276355625,
+    "raw_rgb": "green",
+    "signal": "green",
+    "green_count": 78,
+    "identity": "467",
+    "i_before": -0.01941089935382703,
+    "i_after": -0.04255171159710676,
+    "release_reconstructed": false,
+    "baseline_replay_command": {
+      "steer": -1.2525508237233262e-05,
+      "throttle": 0.07136282791413989,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 84.10867834836245,
+        "frame": 35357,
+        "valid": true
+      }
+    },
+    "baseline_replay_i": 1.8106209032789828,
+    "next_dt": 0.05000000074505806
+  },
+  "first_baseline_command_difference_on_candidate_inputs": 35355,
+  "runtime_modules_loaded": [],
+  "actual_runs": 0
+}

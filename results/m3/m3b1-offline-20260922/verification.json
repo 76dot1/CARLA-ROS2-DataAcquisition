@@ -1,0 +1,95 @@
+{
+  "recorded_kst": "2026-09-22T00:42:20.5775513+09:00",
+  "head": "b422422e2e8f3cec172ebbbbbb7d97c78b3dafc3",
+  "b0_push": "PASS",
+  "status": "M3-B1 Front RGB/Radar raw Shadow collector offline foundation PASS",
+  "actual_carla_collection": "NOT_RUN",
+  "actual_perception": "NOT_RUN / NOT_IMPLEMENTED",
+  "actual_timing_tolerance": "NOT_YET_DEFINED",
+  "new_tests": 61,
+  "related_tests": 255,
+  "windows_tests": 509,
+  "wsl_tests": 509,
+  "windows_python": "3.12.14",
+  "wsl_ubuntu": "22.04.5",
+  "wsl_python": "3.10.12",
+  "final_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "review_failure_count": 1,
+  "protected_files_checked": 149,
+  "protected_files_changed": 0,
+  "files": [
+    {
+      "sha256": "94DB87B70BEEB934753DA4A5D5FAEE4CD98CD520D0EF622C6E7DBFF589233329",
+      "path": "src/autonomy/m3_raw.py"
+    },
+    {
+      "sha256": "6BACD61C2B0C6431D5411689BADFBEC2580FD4DC1F9CF6E6E7D134E19D8CCAAB",
+      "path": "src/autonomy/m3_shadow_collector.py"
+    },
+    {
+      "sha256": "77135FC6405A64E380298F16F24ACC4D80041CA256E59FFFAAA893A49E2EB7C2",
+      "path": "tests/test_m3_shadow_collector.py"
+    },
+    {
+      "sha256": "C779862F90F905DC8DEB4BDA51C52D1B78DF6AF6908C186083E79671971093A2",
+      "path": "docs/M3_B1_SHADOW_COLLECTOR_OFFLINE_2026-09-22.md"
+    }
+  ],
+  "logs": [
+    {
+      "summary": [
+        "Ran 61 tests in 0.022s",
+        "OK"
+      ],
+      "sha256": "187E1E1812250B9CDFD696E659D516A2AB1A5701DE751A0F943CA188B738C5A2",
+      "file": "new-tests-final.log"
+    },
+    {
+      "summary": [
+        "Ran 58 tests in 0.015s",
+        "OK"
+      ],
+      "sha256": "34839645CFE363E71876B4DA132D7F77C24199C60E6F80D9471CBF0404969D6B",
+      "file": "new-tests-initial.log"
+    },
+    {
+      "summary": [
+        "Ran 61 tests in 0.026s",
+        "FAILED (failures=1)"
+      ],
+      "sha256": "B874499FCB826FAEEA7E4E30AD6DCB6EE5151C382BD3ADBB97C32ADE5F527476",
+      "file": "new-tests-review.log"
+    },
+    {
+      "summary": [
+        "Ran 255 tests in 1.057s",
+        "OK"
+      ],
+      "sha256": "3AC45A2279FB3A151A06CDB03A1108810589A29B9840EA6CA8FA308D4612A78F",
+      "file": "related-tests.log"
+    },
+    {
+      "summary": [
+        "ok",
+        "Ran 509 tests in 6.014s",
+        "OK"
+      ],
+      "sha256": "53D0F2961A28FF50C5EBADEAC0838860D969A4F058EE2E3B3833DB579EAE9651",
+      "file": "windows-tests.log"
+    },
+    {
+      "summary": [
+        "ok",
+        "Ran 509 tests in 37.634s",
+        "OK"
+      ],
+      "sha256": "68F2E18029E3F276E5B66F83C2FAAE17BD1EBE66EE54604DD4659C97827A0E9E",
+      "file": "wsl-tests.log"
+    }
+  ]
+}

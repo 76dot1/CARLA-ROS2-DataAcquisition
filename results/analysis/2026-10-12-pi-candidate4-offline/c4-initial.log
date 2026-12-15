@@ -1,0 +1,24 @@
+test_bad_dt_clock_and_nonfinite_rate_reset_before_pi_mutation (test_controller_throttle_damping.ThrottleDampingTests.test_bad_dt_clock_and_nonfinite_rate_reset_before_pi_mutation) ... ok
+test_continuity_at_proximity_and_output_zero_boundaries (test_controller_throttle_damping.ThrottleDampingTests.test_continuity_at_proximity_and_output_zero_boundaries) ... ok
+test_decline_and_recovery_release_without_integral_reset (test_controller_throttle_damping.ThrottleDampingTests.test_decline_and_recovery_release_without_integral_reset) ... ok
+test_explicit_selection_and_parameter_boundaries (test_controller_throttle_damping.ThrottleDampingTests.test_explicit_selection_and_parameter_boundaries) ... ok
+test_far_initial_acceleration_and_other_targets (test_controller_throttle_damping.ThrottleDampingTests.test_far_initial_acceleration_and_other_targets) ... ok
+test_long_attenuation_exposes_bounded_integral_accumulation (test_controller_throttle_damping.ThrottleDampingTests.test_long_attenuation_exposes_bounded_integral_accumulation) ... ok
+test_near_rise_formula_actual_timestamp_and_integral_identity (test_controller_throttle_damping.ThrottleDampingTests.test_near_rise_formula_actual_timestamp_and_integral_identity) ... ok
+test_runner_config_recording_evaluator_and_fault_cleanup (test_controller_throttle_damping.ThrottleDampingTests.test_runner_config_recording_evaluator_and_fault_cleanup) ... ok
+test_session_admission_and_launcher_with_process_standins (test_controller_throttle_damping.ThrottleDampingTests.test_session_admission_and_launcher_with_process_standins) ... ok
+test_stop_invalid_gt_target_change_and_noise (test_controller_throttle_damping.ThrottleDampingTests.test_stop_invalid_gt_target_change_and_noise) ... FAIL
+
+======================================================================
+FAIL: test_stop_invalid_gt_target_change_and_noise (test_controller_throttle_damping.ThrottleDampingTests.test_stop_invalid_gt_target_change_and_noise)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_controller_throttle_damping.py", line 127, in test_stop_invalid_gt_target_change_and_noise
+    self.assertTrue(math.isfinite(cmd.throttle));self.assertLess(c.last_output_trace['attenuation_weight'],.02)
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.26074038973384195 not less than 0.02
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.334s
+
+FAILED (failures=1)

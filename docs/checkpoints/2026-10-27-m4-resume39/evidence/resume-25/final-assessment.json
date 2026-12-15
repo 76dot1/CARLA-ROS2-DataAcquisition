@@ -1,0 +1,77 @@
+{
+  "utc": "2026-10-14T04:14:48.914687+00:00",
+  "network_preflight": "PASS",
+  "whole_preparation_procedure": "PARTIAL",
+  "reason": "Network/Plan verified; actual holder stop returned 4. Do not report full normal session termination.",
+  "raw_orchestrator_status_preserved": "NETWORK_NOT_VERIFIED",
+  "derived_network_verdict_basis": "All collected address/route/state gates and unchanged official Plan passed before holder stop. Original orchestrator used a combined NETWORK_NOT_VERIFIED status for holder exit failure.",
+  "distribution_starts": 1,
+  "holder_invocations": 1,
+  "maximum_lifetime_s": 180,
+  "windows_holder": {
+    "StartUTC": "2026-10-14T04:10:48.8076940Z",
+    "UTC": "2026-10-14T04:10:48.8155690+00:00",
+    "WindowsPid": 15596,
+    "MaxLifetimeSeconds": 180
+  },
+  "linux_holder": 304,
+  "actual_holder_lifetime_s": 7.289599579,
+  "holder_exit_code": 4,
+  "holder_normal_stop": "FAIL",
+  "holder_residue": "NONE",
+  "final_distribution": "Stopped",
+  "network": {
+    "WindowsAddress": "172.29.80.1",
+    "WindowsPrefix": 20,
+    "UbuntuAddress": "172.29.86.81",
+    "UbuntuPrefix": 20,
+    "LinuxDefaultGateway": "172.29.80.1",
+    "LinuxDevice": "eth0",
+    "LinuxHostRoute": [
+      {
+        "dst": "172.29.80.1",
+        "dev": "eth0",
+        "prefsrc": "172.29.86.81",
+        "flags": [],
+        "uid": 1000,
+        "cache": []
+      }
+    ],
+    "SameSubnet": true,
+    "HostRouteMatches": true,
+    "WindowsUp": true,
+    "WindowsConnectedRoute": "172.29.80.0/20",
+    "ConnectedRouteMatches": true,
+    "HistoricalAddressesMatch": true,
+    "Mode": "nat"
+  },
+  "address_change": "NO_CHANGE_CONFIRMED_AT_OBSERVATION",
+  "plan": {
+    "attempts": 1,
+    "exit_code": 0,
+    "status": "PASS",
+    "source": "scripts/prepare_m4_diagnostics.ps1 -Action Plan",
+    "same_live_distribution": "CONFIRMED: holder alive, Running before/after, same foreground process exits only after Plan"
+  },
+  "stop_protocol": {
+    "cause": "Windows WriteLine emits CRLF; Linux reader accepts only STOP LF",
+    "evidence": "Exit4 path + same writer byte reproduction; original received bytes were not recorded.",
+    "fix": "Analysis-only helper now sends explicit STOP LF; original executed helper copied unchanged.",
+    "fixed_offline": "PASS",
+    "fixed_actual": "NOT_RUN"
+  },
+  "dispatch": {
+    "new_focused_python_tests": 4,
+    "status": "PASS",
+    "powershell_rejected_inputs": 22,
+    "prior_resume24_23_pass": "PRESERVED; not counted again as 23 new tests",
+    "modes": "BRAKE_ONLY/M4Town02/same World/WeatherGate/warmup0/server1/FOLLOW0/throttle0"
+  },
+  "operational_source_changes": 0,
+  "network_firewall_WER_changes": 0,
+  "CARLA_server_Client_RPC_ScenarioRunner_inference_actors_ticks_UAC_actual": 0,
+  "new_actual_approval_receipts": 0,
+  "commit_push_Notion": 0,
+  "next_actual_preparation": "Network and dispatch prerequisites verified. Separate actual approval still required; recheck live addresses at that time and use LF stop fix. Full helper normal exit is not actual-verified.",
+  "extra_environment_run_required_now": false
+}

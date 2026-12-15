@@ -1,0 +1,722 @@
+{
+  "run_id": "m3urban-20261002-ego-only-01",
+  "status": "FAIL",
+  "started": "2026-10-02T01:01:40.569402+09:00",
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_urban_ego.py\", line 62, in execute\n    if row['abort']:raise RuntimeError(row['abort'])\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: MISSING_OR_STALE_RELEVANT_SIGNAL\n"
+  ],
+  "secondary_errors": [],
+  "lead_enabled": false,
+  "signal_mutations": 0,
+  "command_attempts": 696,
+  "command_returns": 696,
+  "completed_cycles": 696,
+  "b_acquired": false,
+  "b_red_stop": "NOT_EXERCISED",
+  "endpoint_stop": false,
+  "actual_scope": "EGO_ONLY_URBAN_NOT_FOLLOW",
+  "binding": {
+    "bindings": [
+      {
+        "identity": "467",
+        "actor_id": 33,
+        "group_ids": [
+          31,
+          32,
+          33
+        ],
+        "activate_s": 0.0,
+        "stop_s": 52.318105474843506,
+        "target": {
+          "signal_id": 33,
+          "road": 5,
+          "lane": 1,
+          "stop_xodr_s": 12.681889038085915,
+          "stop_world": [
+            65.38279724121094,
+            187.58221435546875,
+            0.0
+          ],
+          "lamp_world_points": [
+            [
+              58.171993255615234,
+              185.4610595703125,
+              2.114222764968872
+            ],
+            [
+              58.171993255615234,
+              185.4610595703125,
+              3.3355963230133057
+            ],
+            [
+              58.449180603027344,
+              185.4610595703125,
+              2.114222764968872
+            ],
+            [
+              58.449180603027344,
+              185.4610595703125,
+              3.3355963230133057
+            ],
+            [
+              58.17198944091797,
+              185.01028442382812,
+              2.114222764968872
+            ],
+            [
+              58.17198944091797,
+              185.01028442382812,
+              3.3355963230133057
+            ],
+            [
+              58.44917678833008,
+              185.01028442382812,
+              2.114222764968872
+            ],
+            [
+              58.44917678833008,
+              185.01028442382812,
+              3.3355963230133057
+            ]
+          ],
+          "route": [
+            {
+              "x_m": 65.7009048461914,
+              "y_m": -187.58236694335938,
+              "z_m": 0.0,
+              "yaw_rad": -3.142050983613396,
+              "road_id": 5,
+              "lane_id": 1,
+              "section_id": 0,
+              "s": 13.0,
+              "lane_width_m": 4.0,
+              "is_junction": false,
+              "junction_id": -1,
+              "advance_m": 0.5
+            }
+          ]
+        }
+      },
+      {
+        "identity": "461",
+        "actor_id": 44,
+        "group_ids": [
+          42,
+          43,
+          44
+        ],
+        "activate_s": 83.13999189207843,
+        "stop_s": 104.26665518024325,
+        "target": {
+          "signal_id": 44,
+          "road": 8,
+          "lane": 1,
+          "stop_xodr_s": 7.662140731811499,
+          "stop_world": [
+            41.8526496887207,
+            219.92803955078125,
+            0.0
+          ],
+          "lamp_world_points": [
+            [
+              39.614288330078125,
+              227.0948028564453,
+              2.114222764968872
+            ],
+            [
+              39.614288330078125,
+              227.0948028564453,
+              3.3355963230133057
+            ],
+            [
+              39.61428451538086,
+              226.64402770996094,
+              2.114222764968872
+            ],
+            [
+              39.61428451538086,
+              226.64402770996094,
+              3.3355963230133057
+            ],
+            [
+              39.33711624145508,
+              227.0948028564453,
+              2.114222764968872
+            ],
+            [
+              39.33711624145508,
+              227.0948028564453,
+              3.3355963230133057
+            ],
+            [
+              39.33711242675781,
+              226.64402770996094,
+              2.114222764968872
+            ],
+            [
+              39.33711242675781,
+              226.64402770996094,
+              3.3355963230133057
+            ]
+          ],
+          "route": [
+            {
+              "x_m": 41.852638244628906,
+              "y_m": -219.8013916015625,
+              "z_m": 0.0,
+              "yaw_rad": -1.5707096409014145,
+              "road_id": 8,
+              "lane_id": 1,
+              "section_id": 0,
+              "s": 7.788788795471191,
+              "lane_width_m": 4.0,
+              "is_junction": false,
+              "junction_id": -1,
+              "advance_m": 0.5
+            }
+          ]
+        }
+      }
+    ],
+    "observed": [
+      {
+        "xodr_id": "467",
+        "actor_id": 33,
+        "group_ids": [
+          31,
+          32,
+          33
+        ],
+        "stop_waypoints": [
+          {
+            "road": 5,
+            "lane": 1,
+            "s": 12.681889038085915,
+            "xyz": [
+              65.38279724121094,
+              -187.58221435546875,
+              0.0
+            ]
+          }
+        ],
+        "lamp_boxes": [
+          [
+            [
+              58.171993255615234,
+              -185.4610595703125,
+              2.114222764968872
+            ],
+            [
+              58.171993255615234,
+              -185.4610595703125,
+              3.3355963230133057
+            ],
+            [
+              58.449180603027344,
+              -185.4610595703125,
+              2.114222764968872
+            ],
+            [
+              58.449180603027344,
+              -185.4610595703125,
+              3.3355963230133057
+            ],
+            [
+              58.17198944091797,
+              -185.01028442382812,
+              2.114222764968872
+            ],
+            [
+              58.17198944091797,
+              -185.01028442382812,
+              3.3355963230133057
+            ],
+            [
+              58.44917678833008,
+              -185.01028442382812,
+              2.114222764968872
+            ],
+            [
+              58.44917678833008,
+              -185.01028442382812,
+              3.3355963230133057
+            ]
+          ]
+        ]
+      },
+      {
+        "xodr_id": "461",
+        "actor_id": 44,
+        "group_ids": [
+          42,
+          43,
+          44
+        ],
+        "stop_waypoints": [
+          {
+            "road": 8,
+            "lane": 1,
+            "s": 7.662140731811499,
+            "xyz": [
+              41.8526496887207,
+              -219.92803955078125,
+              0.0
+            ]
+          }
+        ],
+        "lamp_boxes": [
+          [
+            [
+              39.614288330078125,
+              -227.0948028564453,
+              2.114222764968872
+            ],
+            [
+              39.614288330078125,
+              -227.0948028564453,
+              3.3355963230133057
+            ],
+            [
+              39.61428451538086,
+              -226.64402770996094,
+              2.114222764968872
+            ],
+            [
+              39.61428451538086,
+              -226.64402770996094,
+              3.3355963230133057
+            ],
+            [
+              39.33711624145508,
+              -227.0948028564453,
+              2.114222764968872
+            ],
+            [
+              39.33711624145508,
+              -227.0948028564453,
+              3.3355963230133057
+            ],
+            [
+              39.33711242675781,
+              -226.64402770996094,
+              2.114222764968872
+            ],
+            [
+              39.33711242675781,
+              -226.64402770996094,
+              3.3355963230133057
+            ]
+          ]
+        ]
+      }
+    ],
+    "signal_mutations": 0
+  },
+  "environment": {
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "host": "localhost",
+    "port": 2000,
+    "map": "Town02",
+    "original_settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "original_weather": "WeatherParameters(cloudiness=10.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=250.000000, sun_altitude_angle=30.000000, fog_density=10.000000, fog_distance=60.000000, fog_falloff=0.900000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+    "original_view": "Transform(Location(x=108.279999, y=307.859985, z=4.310000), Rotation(pitch=0.000000, yaw=-5.801944, roll=0.000000))",
+    "route_map_validation": {
+      "points": 213,
+      "transitions": 2,
+      "max_canonical_error_m": 0.0,
+      "actual": false,
+      "scope": "static centerline/connectivity only; body envelope separate"
+    },
+    "vehicle_id": 135,
+    "spawn": "Transform(Location(x=117.700897, y=187.606201, z=0.500000), Rotation(pitch=0.000000, yaw=180.026260, roll=0.000000))",
+    "offset_m": 0,
+    "wheelbase_m": 2.8604736328125,
+    "max_steer_rad": 1.2217303432379762,
+    "settings": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": "WeatherParameters(cloudiness=5.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=-1.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+    "sensor_ids": [
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "collision_listening": true,
+    "front_shadow": {
+      "ego_blueprint": "vehicle.lincoln.mkz_2020",
+      "ego_id": 135,
+      "bounding_box_corners": [
+        [
+          -2.452479839324951,
+          -0.918353796005249,
+          0.0037063956260681152
+        ],
+        [
+          -2.452479839324951,
+          -0.918353796005249,
+          1.4939839839935303
+        ],
+        [
+          -2.452479839324951,
+          0.9183595180511475,
+          0.0037063956260681152
+        ],
+        [
+          -2.452479839324951,
+          0.9183595180511475,
+          1.4939839839935303
+        ],
+        [
+          2.439901828765869,
+          -0.918353796005249,
+          0.0037063956260681152
+        ],
+        [
+          2.439901828765869,
+          -0.918353796005249,
+          1.4939839839935303
+        ],
+        [
+          2.439901828765869,
+          0.9183595180511475,
+          0.0037063956260681152
+        ],
+        [
+          2.439901828765869,
+          0.9183595180511475,
+          1.4939839839935303
+        ]
+      ],
+      "armed_after_frame": 13193,
+      "selected_windows": [
+        [
+          13203,
+          13204
+        ],
+        [
+          13253,
+          13272
+        ]
+      ],
+      "sensors": [
+        {
+          "kind": "rgb",
+          "actor_id": 139,
+          "type_id": "sensor.camera.rgb",
+          "requested_attributes": {
+            "image_size_x": "1280",
+            "image_size_y": "720",
+            "fov": "90",
+            "sensor_tick": "0",
+            "lens_k": "0",
+            "lens_kcube": "0"
+          },
+          "actual_attributes": {
+            "role_name": "front",
+            "ros_name": "",
+            "ros_frame_id": "",
+            "ros_publish_tf": "true",
+            "chromatic_aberration_offset": "0.0",
+            "sensor_tick": "0",
+            "fstop": "1.4",
+            "image_size_x": "1280",
+            "image_size_y": "720",
+            "fov": "90",
+            "lens_circle_falloff": "5.0",
+            "lens_circle_multiplier": "0.0",
+            "exposure_compensation": "0.0",
+            "lens_y_size": "0.08",
+            "lens_k": "0",
+            "exposure_mode": "histogram",
+            "lens_kcube": "0",
+            "lens_x_size": "0.08",
+            "exposure_max_bright": "12.0",
+            "shutter_speed": "200.0",
+            "bloom_intensity": "0.675",
+            "iso": "100.0",
+            "enable_postprocess_effects": "true",
+            "gamma": "2.2",
+            "motion_blur_intensity": "0.45",
+            "motion_blur_max_distortion": "0.35",
+            "lens_flare_intensity": "0.1",
+            "motion_blur_min_object_screen_size": "0.1",
+            "exposure_min_bright": "10.0",
+            "exposure_speed_up": "3.0",
+            "exposure_speed_down": "1.0",
+            "tint": "0.0",
+            "calibration_constant": "16.0",
+            "focal_distance": "1000.0",
+            "min_fstop": "1.2",
+            "blade_count": "5",
+            "blur_amount": "1.0",
+            "blur_radius": "0.0",
+            "slope": "0.88",
+            "toe": "0.55",
+            "white_clip": "0.04",
+            "shoulder": "0.26",
+            "black_clip": "0.0",
+            "temp": "6500.0",
+            "chromatic_aberration_intensity": "0.0"
+          },
+          "mounting": {
+            "translation_m": [
+              1.5,
+              0.0,
+              2.0
+            ],
+            "rotation_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "config": {
+            "reference": "m3urban-20261002-ego-only-01-rgb-139",
+            "sensor_id": "139",
+            "sensor_type": "sensor.camera.rgb",
+            "parent_ego_reference": "135",
+            "mounting": {
+              "translation_m": [
+                1.5,
+                0.0,
+                2.0
+              ],
+              "rotation_deg": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "requested_sensor_tick_s": 0.0,
+            "spec": {
+              "width": 1280,
+              "height": 720,
+              "horizontal_fov_deg": 90.0
+            }
+          }
+        },
+        {
+          "kind": "radar",
+          "actor_id": 140,
+          "type_id": "sensor.other.radar",
+          "requested_attributes": {
+            "horizontal_fov": "30",
+            "vertical_fov": "10",
+            "range": "60",
+            "points_per_second": "1500",
+            "sensor_tick": "0"
+          },
+          "actual_attributes": {
+            "role_name": "default",
+            "noise_seed": "0",
+            "ros_name": "",
+            "ros_frame_id": "",
+            "range": "60",
+            "ros_publish_tf": "true",
+            "sensor_tick": "0",
+            "horizontal_fov": "30",
+            "vertical_fov": "10",
+            "points_per_second": "1500"
+          },
+          "mounting": {
+            "translation_m": [
+              2.5399018287658692,
+              0.0,
+              0.8
+            ],
+            "rotation_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "config": {
+            "reference": "m3urban-20261002-ego-only-01-radar-140",
+            "sensor_id": "140",
+            "sensor_type": "sensor.other.radar",
+            "parent_ego_reference": "135",
+            "mounting": {
+              "translation_m": [
+                2.5399018287658692,
+                0.0,
+                0.8
+              ],
+              "rotation_deg": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "requested_sensor_tick_s": 0.0,
+            "spec": {
+              "horizontal_fov_deg": 30.0,
+              "vertical_fov_deg": 10.0,
+              "range_m": 60.0,
+              "points_per_second": 1500
+            }
+          }
+        }
+      ],
+      "control_path": "unchanged M2 GNSS/IMU only; Front raw Shadow has no control output"
+    }
+  },
+  "last_cycle": {
+    "frame": 13919,
+    "time": 43.54766769707203,
+    "mode": "ABORT",
+    "signal_id": "461",
+    "source_signal_id": "461",
+    "signal": {
+      "relevant": true,
+      "state": "unknown",
+      "stop_line_distance_m": 20.988290431612697,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 43.54766769707203,
+        "frame": 13919,
+        "valid": false
+      }
+    },
+    "raw_rgb_color": null,
+    "signal_age_s": null,
+    "pose_stamp": null,
+    "green_count": 0,
+    "retired_signals": 1,
+    "progress_m": 80.88837571538645,
+    "front_s": 83.27836474863055,
+    "remaining_m": 28.251631534070214,
+    "caps": {},
+    "binding": [
+      "MISSING_OR_STALE_RELEVANT_SIGNAL"
+    ],
+    "target": {
+      "target": null,
+      "speed_mps": 0.0,
+      "stop_required": true,
+      "behavior": "EMERGENCY_STOP",
+      "reasons": [
+        "MISSING_OR_STALE_RELEVANT_SIGNAL"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 43.54766769707203,
+        "frame": 13919,
+        "valid": true
+      }
+    },
+    "command": {
+      "steer": 0.0,
+      "throttle": 0.0,
+      "brake": 1.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 43.54766769707203,
+        "frame": 13919,
+        "valid": true
+      }
+    },
+    "input_error": "MISSING_OR_STALE_RELEVANT_SIGNAL",
+    "abort": "MISSING_OR_STALE_RELEVANT_SIGNAL",
+    "lead_mode": "DISABLED_BY_SCENARIO",
+    "lead": null,
+    "sensor_speed_mps": 2.727251444133469,
+    "panel": "ABORT speed=9.8 target=0.0 km/h signal=461:unknown lead=DISABLED gap=None caps_kmh={} reasons=MISSING_OR_STALE_RELEVANT_SIGNAL",
+    "evaluation_only": {
+      "ego": {
+        "position": {
+          "x_m": 42.19436264038086,
+          "y_m": -196.58016967773438,
+          "z_m": 0.21530631184577942
+        },
+        "speed_mps": 2.732909851893125,
+        "yaw_rad": -1.828059019677096,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 43.54766769707203,
+          "frame": 13919,
+          "valid": true
+        }
+      },
+      "whole_body_margin_m": 0.6186017916647581
+    },
+    "attempted": true,
+    "returned": true,
+    "cycle_completed": true
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_140": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true
+  },
+  "callbacks": {
+    "rgb": 726,
+    "radar": 726
+  },
+  "worker_error": null,
+  "first_image": [
+    {
+      "frame": 13194,
+      "timestamp_s": 7.297667156904936,
+      "file": "00013194.bgra",
+      "width": 1280,
+      "height": 720,
+      "encoding": "BGRA8",
+      "bytes": 3686400,
+      "sha256": "b82a8b64bfd72e061aa016aca02b9c5f4ac8d1a68595240275e114a33ac4044c"
+    }
+  ],
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "wall_s": 59.84399999999732,
+  "finished": "2026-10-02T01:02:40.422400+09:00"
+}

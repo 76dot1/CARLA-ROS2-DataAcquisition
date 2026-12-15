@@ -1,0 +1,184 @@
+{
+  "utc": "2026-10-14T05:30:50.416506+00:00",
+  "run_id": "m4sr-20261014-town02-clearnoon-follow-28",
+  "overall_result": "PASS",
+  "actual_follow_result": "PASS",
+  "windows_restore": "PASS",
+  "wsl_holder_exit": "PASS",
+  "current_distribution_state": "Stopped",
+  "counts": {
+    "wsl_distribution_starts": 1,
+    "uac_apply": 1,
+    "uac_restore": 1,
+    "server_starts": 1,
+    "scenario_attempts": 1,
+    "normal_follow_attempts": 1,
+    "automatic_retries": 0,
+    "git_commit": 0,
+    "git_push": 0,
+    "notion": 0
+  },
+  "offline_python": {
+    "total": 60,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "scope": "OFFLINE_DOUBLES"
+  },
+  "offline_powershell": {
+    "SingleRuntimeGuard": "PASS",
+    "RejectedCases": 14,
+    "SingleServerGuard": "PASS",
+    "Status": "PASS",
+    "AdminChildDoubles": [
+      {
+        "ActualUAC": 0,
+        "ActualExit": 0,
+        "ExpectedExit": 0,
+        "Status": "EXIT_OBSERVED",
+        "Action": "Apply"
+      },
+      {
+        "ActualUAC": 0,
+        "ActualExit": 0,
+        "ExpectedExit": 0,
+        "Status": "EXIT_OBSERVED",
+        "Action": "Restore"
+      },
+      {
+        "ActualUAC": 0,
+        "ActualExit": 7,
+        "ExpectedExit": 7,
+        "Status": "EXIT_OBSERVED",
+        "Action": "Apply"
+      },
+      {
+        "ActualUAC": 0,
+        "ActualExit": 1,
+        "ExpectedExit": 1,
+        "Status": "UAC_OR_LAUNCH_FAILED",
+        "Action": "Restore"
+      }
+    ],
+    "RestoreFinally": "PASS",
+    "Parsed": 5,
+    "ActualCalls": 0
+  },
+  "control": {
+    "requests": 163,
+    "confirmed": 163,
+    "status": "PASS",
+    "reasons": {
+      "NORMAL_SENSOR_CRUISE": 40,
+      "NORMAL_SENSOR_FOLLOW": 123
+    },
+    "positive_throttle": 163,
+    "errors": [],
+    "terminal_confirmations": [
+      {
+        "session_id": "m4sr-20261014-town02-clearnoon-follow-28",
+        "utc": "2026-10-14T05:23:50.748564+00:00",
+        "monotonic_ns": 347727375495,
+        "thread_id": 456,
+        "event": "CONTROL_CONFIRMED",
+        "request_clock": {
+          "timestamp_s": 273.31983134895563,
+          "frame": 112890
+        },
+        "readback_clock": {
+          "timestamp_s": 273.3698313497007,
+          "frame": 112891
+        },
+        "expected": {
+          "throttle": 0.0,
+          "brake": 1.0,
+          "steer": -0.0
+        },
+        "actual": {
+          "throttle": 0.0,
+          "brake": 1.0,
+          "steer": -0.0
+        },
+        "flags": {
+          "hand_brake": false,
+          "reverse": false,
+          "manual_gear_shift": false
+        },
+        "gear": 1,
+        "reason": "FINALIZATION:NORMAL_STOP_CANDIDATE",
+        "matched": true
+      }
+    ],
+    "sensor_origin4_commands": 163
+  },
+  "follow_termination": {
+    "reason": "NORMAL_STOP_CANDIDATE",
+    "clock": {
+      "timestamp_s": 273.31983134895563,
+      "frame": 112890
+    },
+    "follow_active_start": {
+      "timestamp_s": 265.16983122751117,
+      "frame": 112727
+    },
+    "elapsed_follow_s": 8.150000121444464,
+    "brake_confirmed": true,
+    "error": null,
+    "status": "NORMAL_STOP_CANDIDATE",
+    "follow": "EXERCISED"
+  },
+  "stop_hold": {
+    "samples": 21,
+    "duration_s": 1.0000000149011612,
+    "sensor_speed_max_mps": 0.17731135448557292,
+    "gt_speed_max_mps": 0.18477079595938312,
+    "lead_gt_speed_max_mps": 2.555948244600495e-06,
+    "last_sensor_speed_mps": 0.07813033290035536,
+    "last_gt_speed_mps": 0.07683383104230493
+  },
+  "final_gap_normal_m": 3.155048608972341,
+  "final_gap_after_brake_m": 3.1501388068104643,
+  "normal_approach_m": 6.84164596843267,
+  "gt_peak_kmh": 8.736362624049224,
+  "sensor_peak_kmh": 8.704470565550992,
+  "weather": {
+    "status": "PASS",
+    "counts": {
+      "AFTER_SR_ENVIRONMENT": 1,
+      "BEFORE_SENSOR_READINESS": 190,
+      "BEFORE_SENSOR_PREPARATION": 1,
+      "BEFORE_FOLLOW_ACTIVE": 1,
+      "BEFORE_NORMAL_COMMAND": 162,
+      "RESTORED_INITIAL": 1
+    }
+  },
+  "apply_child": {
+    "Action": "Apply",
+    "StartedUTC": "2026-10-14T05:18:33.3608720+00:00",
+    "Status": "EXIT_OBSERVED",
+    "ExitCode": 0,
+    "Error": null,
+    "ScriptSHA256": "bcccc9a9a3b74029efe92976492ea529a1777d386ecb0694634bc5c02972ec66",
+    "EndedUTC": "2026-10-14T05:18:52.5770152+00:00"
+  },
+  "restore_child": {
+    "Action": "Restore",
+    "StartedUTC": "2026-10-14T05:23:56.3884348+00:00",
+    "Status": "EXIT_OBSERVED",
+    "ExitCode": 0,
+    "Error": null,
+    "ScriptSHA256": "bcccc9a9a3b74029efe92976492ea529a1777d386ecb0694634bc5c02972ec66",
+    "EndedUTC": "2026-10-14T05:24:14.0046024+00:00"
+  },
+  "source_manifest_files_unchanged_during_actual": 148,
+  "carla_ros2_in_control_path": false,
+  "scope": "ONE Town02 stationary lead sensor FOLLOW; not overall M4 or robust perception PASS",
+  "remaining": [
+    "actual 18s expiry NOT_EXERCISED",
+    "past misclassification root cause UNKNOWN",
+    "RGB timeout and Unreal crash root causes OPEN",
+    "M4 whole integration incomplete"
+  ],
+  "next_one": "ROS2 thin wrapper and SR input/command/tick/timeout ownership review; no action this turn"
+}

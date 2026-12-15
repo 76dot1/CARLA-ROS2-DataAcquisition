@@ -1,0 +1,230 @@
+{
+  "scope": "STATIC_COLLECTION_ONLY",
+  "route_file": "config/m3_urban_town02_candidate.json",
+  "sensors": {
+    "front": {
+      "yaw_deg": 0.0,
+      "camera_fov": 90.0,
+      "radar_fov": 30.0,
+      "pps": 1500
+    },
+    "left": {
+      "yaw_deg": -45.0,
+      "camera_fov": 90.0,
+      "radar_fov": 80.0,
+      "pps": 3500
+    }
+  },
+  "setups": [
+    {
+      "name": "straight",
+      "gap": 7.3,
+      "route_s": 19.999994473299683,
+      "ego": {
+        "x_m": 97.7009048461914,
+        "y_m": -187.59703063964844,
+        "z_m": 0.0,
+        "yaw_rad": -3.142050983613396,
+        "road_id": 5,
+        "lane_id": 1,
+        "section_id": 0,
+        "s": 45.0,
+        "lane_width_m": 4.0,
+        "is_junction": false,
+        "junction_id": -1,
+        "advance_m": 0.5
+      },
+      "lead": {
+        "x_m": 85.50852446276015,
+        "y_m": -187.59143415204616,
+        "z_m": 0.0,
+        "yaw_rad": 3.1411348899496794
+      },
+      "streams": {
+        "front": {
+          "full_body": true,
+          "bbox_width": 142.66036847159398,
+          "bbox_height": 130.48688866831145,
+          "expected_common_points": 56.06689453125
+        },
+        "left": {
+          "full_body": false,
+          "bbox_width": 288.91021928327996,
+          "bbox_height": 214.39004010331627,
+          "expected_common_points": 0.76904296875
+        }
+      }
+    },
+    {
+      "name": "entry",
+      "gap": 11.3333333333,
+      "route_s": 59.99999486398981,
+      "ego": {
+        "x_m": 57.70090866088867,
+        "y_m": -187.5786895751953,
+        "z_m": 0.0,
+        "yaw_rad": -3.142050983613396,
+        "road_id": 5,
+        "lane_id": 1,
+        "section_id": 0,
+        "s": 5.0,
+        "lane_width_m": 4.0,
+        "is_junction": false,
+        "junction_id": -1,
+        "advance_m": 0.5
+      },
+      "lead": {
+        "x_m": 43.2143846758817,
+        "y_m": -192.11839221333616,
+        "z_m": 0.0,
+        "yaw_rad": -2.0575636214089603
+      },
+      "streams": {
+        "front": {
+          "full_body": true,
+          "bbox_width": 244.28660986560385,
+          "bbox_height": 94.23336495186453,
+          "expected_common_points": 5.56640625
+        },
+        "left": {
+          "full_body": true,
+          "bbox_width": 275.65968856852385,
+          "bbox_height": 109.09098416592104,
+          "expected_common_points": 30.76171875
+        }
+      }
+    },
+    {
+      "name": "middle",
+      "gap": 7.3,
+      "route_s": 70.26634854612233,
+      "ego": {
+        "x_m": 47.5091667175293,
+        "y_m": -188.16334533691406,
+        "z_m": 0.0,
+        "yaw_rad": -2.7584516570433633,
+        "road_id": 224,
+        "lane_id": 1,
+        "section_id": 0,
+        "s": 10.908788681030273,
+        "lane_width_m": 4.0,
+        "is_junction": true,
+        "junction_id": 188,
+        "advance_m": 0.5
+      },
+      "lead": {
+        "x_m": 41.85075244746028,
+        "y_m": -198.12011466742865,
+        "z_m": 0.0,
+        "yaw_rad": -1.5707047712667386
+      },
+      "streams": {
+        "front": {
+          "full_body": false,
+          "bbox_width": 437.55182084185464,
+          "bbox_height": 189.13847089415276,
+          "expected_common_points": 0.0
+        },
+        "left": {
+          "full_body": true,
+          "bbox_width": 237.51093889335004,
+          "bbox_height": 140.96540684533636,
+          "expected_common_points": 79.8095703125
+        }
+      }
+    },
+    {
+      "name": "difficult",
+      "gap": 20.0,
+      "route_s": 59.99999486398981,
+      "ego": {
+        "x_m": 57.70090866088867,
+        "y_m": -187.5786895751953,
+        "z_m": 0.0,
+        "yaw_rad": -3.142050983613396,
+        "road_id": 5,
+        "lane_id": 1,
+        "section_id": 0,
+        "s": 5.0,
+        "lane_width_m": 4.0,
+        "is_junction": false,
+        "junction_id": -1,
+        "advance_m": 0.5
+      },
+      "lead": {
+        "x_m": 41.85096569872374,
+        "y_m": -200.55376097593523,
+        "z_m": 0.0,
+        "yaw_rad": -1.570712403455267
+      },
+      "streams": {
+        "front": {
+          "full_body": false,
+          "bbox_width": 293.6937662828548,
+          "bbox_height": 73.96535012396942,
+          "expected_common_points": 0.0
+        },
+        "left": {
+          "full_body": true,
+          "bbox_width": 161.7597326378683,
+          "bbox_height": 60.51849726378117,
+          "expected_common_points": 47.42431640625
+        }
+      }
+    },
+    {
+      "name": "exit",
+      "gap": 7.3,
+      "route_s": 85.14000715857995,
+      "ego": {
+        "x_m": 41.85098648071289,
+        "y_m": -200.8013916015625,
+        "z_m": 0.0,
+        "yaw_rad": -1.5707096409014145,
+        "road_id": 8,
+        "lane_id": 1,
+        "section_id": 0,
+        "s": 26.788789749145508,
+        "lane_width_m": 4.0,
+        "is_junction": false,
+        "junction_id": -1,
+        "advance_m": 0.5
+      },
+      "lead": {
+        "x_m": 41.85204550612995,
+        "y_m": -212.99377322357606,
+        "z_m": 0.0,
+        "yaw_rad": -1.5707047740608058
+      },
+      "streams": {
+        "front": {
+          "full_body": true,
+          "bbox_width": 142.6603684662839,
+          "bbox_height": 130.48697059550705,
+          "expected_common_points": 56.06689453125
+        },
+        "left": {
+          "full_body": false,
+          "bbox_width": 288.91019338817614,
+          "bbox_height": 214.38994906625135,
+          "expected_common_points": 0.76904296875
+        }
+      }
+    }
+  ],
+  "startup_ticks": 30,
+  "observation_ticks": 40,
+  "selected_offsets": [
+    40,
+    60
+  ],
+  "images_per_camera": 3,
+  "budget_bytes": 209715200,
+  "body_prior": {
+    "front_m": 2.439901828765869,
+    "rear_m": 2.452479839324951,
+    "half_width_m": 0.9183651804924011,
+    "height_m": 1.49,
+    "path_extent_bound_m": 5.5
+  }
+}

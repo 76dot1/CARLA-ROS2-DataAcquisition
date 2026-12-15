@@ -1,0 +1,56 @@
+{
+  "status": "M3 SIGNAL RGB-ABSENCE ISOLATION PASS",
+  "run_id": "m3signal-20260928-rgb-isolation-01",
+  "source_head": "ef35b7533a1157d5beb89fada2f5000e8d6258eb",
+  "new_checkpoint": false,
+  "settling_frames": [
+    13255,
+    13274
+  ],
+  "runtime_frames": [
+    13275,
+    13294
+  ],
+  "settling_intervals": {
+    "count": 19,
+    "min_ms": 62.0,
+    "mean_ms": 123.36842105263158,
+    "max_ms": 1219.0,
+    "below_50ms": 0
+  },
+  "runtime_intervals": {
+    "count": 19,
+    "min_ms": 62.0,
+    "mean_ms": 62.473684210526315,
+    "max_ms": 63.0,
+    "below_50ms": 0
+  },
+  "prepare_to_runtime_ms": 2078.0,
+  "runtime_first_last_timestamp": [
+    24.710302889347076,
+    25.66030290350318
+  ],
+  "same_frame_pairs": 20,
+  "follow_skipped": 40,
+  "historical_files": 58,
+  "historical_changed": [],
+  "source_changed": [],
+  "server_exit": 0,
+  "os_after": {
+    "time": "2026-09-28T10:36:42.4485307+09:00",
+    "process_count": 0,
+    "port_count": 0,
+    "new_crashes": []
+  },
+  "offline_tests": {
+    "command": "D:/CARLA/client-check/Scripts/python.exe -B -m unittest discover -s tests -p test_m3_signal*.py",
+    "new": 3,
+    "total": 45,
+    "passed": 45,
+    "exit_code": 0
+  },
+  "interpretation": "Render crash not reproduced in one otherwise-matched run with Front RGB absent; RGB camera/render-capture path stronger suspect; exact root cause NOT_CONFIRMED.",
+  "runtime_nominal_simulation_seconds": 1.0,
+  "runtime_first_to_last_sensor_timestamp_span_s": 0.9500000141561031,
+  "prepare_observer_snapshot_limitation": "frame/timestamps zero and actor lists empty despite completed prepare; not used for duration or cleanup proof"
+}

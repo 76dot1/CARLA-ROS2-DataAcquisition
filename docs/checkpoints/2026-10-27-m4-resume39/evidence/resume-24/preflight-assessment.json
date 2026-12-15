@@ -1,0 +1,79 @@
+{
+  "utc": "2026-10-14T04:04:13.667291+00:00",
+  "status": "PREFLIGHT_BLOCKED",
+  "reason": "NETWORK_NOT_VERIFIED",
+  "wsl_start": {
+    "command": "wsl.exe -d Ubuntu-22.04 -- /bin/true",
+    "attempts": 1,
+    "exit_code": 0,
+    "immediate_state": "Running",
+    "address_probe_gate": "WSL_NOT_RUNNING_NO_RESTART",
+    "last_observed_state": "Stopped",
+    "stop_cause": "NOT_VERIFIED",
+    "limitation": "Short launch command exited before separate network collection; no foreground session was retained. This does not establish a WSL fault."
+  },
+  "windows": {
+    "interface": "vEthernet (WSL (Hyper-V firewall))",
+    "ifIndex": 33,
+    "status": "Up",
+    "ipv4": "172.29.80.1/20",
+    "connected_route": "172.29.80.0/20",
+    "next_hop": "0.0.0.0",
+    "historical_match": "CONFIRMED"
+  },
+  "ubuntu": {
+    "ipv4_prefix": "NOT_VERIFIED",
+    "interface": "NOT_VERIFIED",
+    "default_route": "NOT_VERIFIED",
+    "route_to_windows": "NOT_VERIFIED",
+    "networking_mode": "NOT_VERIFIED"
+  },
+  "address_change": "NOT_VERIFIED",
+  "firewall_original_stores_match": true,
+  "temporary_scope_applied": false,
+  "expected_scope": {
+    "host": "172.29.80.1",
+    "peer": "172.29.86.81",
+    "peer_prefix": 20,
+    "mode": "nat",
+    "ports": "2000-2002",
+    "edge": "Block"
+  },
+  "diagnostics_plan": {
+    "status": "NOT_RUN",
+    "reason": "Plan calls WSL Linux commands and could cause a prohibited second launch while Stopped."
+  },
+  "dispatch": {
+    "status": "OFFLINE_PASS",
+    "prepared_existing_id": "m4-resume23",
+    "existing_planned_run": "m4sr-20261014-town02-clearnoon-brake-only-23",
+    "actual_authority": "NONE_THIS_TASK",
+    "python_tests": 23,
+    "python_exit_code": 0,
+    "powershell": "PASS",
+    "unsafe_inputs_rejected": 22,
+    "second_start": "BLOCKED"
+  },
+  "counts": {
+    "wsl_start_attempts": 1,
+    "wsl_restart": 0,
+    "UAC_Apply": 0,
+    "UAC_Restore": 0,
+    "server_starts": 0,
+    "Client_RPC": 0,
+    "ScenarioRunner": 0,
+    "inference": 0,
+    "sensor_actor_creation": 0,
+    "simulation_tick": 0,
+    "actual_dispatch": 0,
+    "FOLLOW": 0,
+    "positive_throttle": 0,
+    "firewall_WER_changes": 0,
+    "new_actual_run_ids": 0,
+    "new_approval_files": 0,
+    "commit": 0,
+    "push": 0,
+    "Notion": 0
+  },
+  "next": "Separate authorization for one WSL session that collects Linux addresses/routes during the initial launch and remains active through Windows/Plan checks; no CARLA authorization implied."
+}

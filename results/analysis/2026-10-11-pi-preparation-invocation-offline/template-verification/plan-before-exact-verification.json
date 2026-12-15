@@ -1,0 +1,56 @@
+{
+  "status": "VERIFIED_OFFLINE_TEMPLATE_NOT_ACTUAL_AUTHORIZATION",
+  "executable": "C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+  "powershell_version": "7.6.5",
+  "argv": [
+    "-NoProfile",
+    "-File",
+    "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\invoke_m3_pi_preparation.ps1",
+    "-PowerShellExecutable",
+    "C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe",
+    "-Mode",
+    "Live",
+    "-ActualAuthorized",
+    "-ReceiptPath",
+    "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-server\\server-started.json",
+    "-SupervisorReceiptPath",
+    "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\supervisor-start.json",
+    "-BeforePath",
+    "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\os-before-launch.json",
+    "-OutputDirectory",
+    "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation"
+  ],
+  "working_directory": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+  "command": "$ErrorActionPreference='Stop'\nSet-Location -LiteralPath 'C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex'\n$preparationArguments=@('-NoProfile','-File','C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\invoke_m3_pi_preparation.ps1','-PowerShellExecutable','C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe','-Mode','Live','-ActualAuthorized','-ReceiptPath','C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-server\\server-started.json','-SupervisorReceiptPath','C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\supervisor-start.json','-BeforePath','C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\os-before-launch.json','-OutputDirectory','C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation')\n& 'C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/pwsh.exe' @preparationArguments\n$preparationExit=$LASTEXITCODE\nexit $preparationExit\n",
+  "scope": "Future separately authorized LIVE OS observation only",
+  "caller_sha256": "5d0704611fb2a8b8065e2b66d18499458e11840768b4d6537cc6926b250e59a5",
+  "observer_sha256": "8469428b5c6445aea085f5b850790a5a1399c89916a516186b70ed5df9ae212a",
+  "source_manifest": "source-manifest-after.json",
+  "stdout_path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation\\observer.stdout.log",
+  "stderr_path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation\\observer.stderr.log",
+  "exit_record_path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation\\observer-exit.json",
+  "result_path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation\\preparation\\passive-ready.json",
+  "upper_gate_path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-straight-baseline-03-checks\\preparation-invocation\\gate.json",
+  "required_gate": {
+    "outer_exit": 0,
+    "observer_exit": 0,
+    "Status": "PREPARATION_GATE_PASS",
+    "AllowRpcProbe": true,
+    "RpcStatus": "NOT_VERIFIED"
+  },
+  "matching_tests": [
+    "test_standalone_real_caller_numeric_replay",
+    "test_actual_upper_real_caller_numeric_replay",
+    "test_standalone_live_branch_fixture",
+    "test_actual_upper_live_branch_fixture"
+  ],
+  "offline_substitutions": "Saved receipt/OS timeline and output paths; Replay mode or isolated Live provider/clock test copy. No OS/server/RPC.",
+  "reserved_ids": {
+    "baseline": "m3pi-20261011-straight-baseline-03",
+    "candidate": "m3pi-20261011-straight-candidate-03"
+  },
+  "paths_confirmed_absent": true,
+  "baseline_gate": "All safety/data/endpoint/cleanup/server-exit gates before Candidate; otherwise NOT_RUN",
+  "forbidden_alternative": "Never call observe_m3_pi_preparation.ps1 directly with & inside parent script; do not create inline substitute caller.",
+  "actual_approval_required": true
+}

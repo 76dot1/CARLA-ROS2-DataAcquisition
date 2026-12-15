@@ -1,0 +1,275 @@
+{
+  "horizontal_position": {
+    "count": 428,
+    "mean": 0.002832680672967226,
+    "min": 9.489114780321334e-05,
+    "max": 0.007336678382723633,
+    "p95": 0.005625846708096775,
+    "rmse": 0.0031876870877047265
+  },
+  "heading_abs_rad": {
+    "count": 428,
+    "mean": 1.649050111686073e-07,
+    "min": 2.442793967105672e-09,
+    "max": 6.982448588210843e-07,
+    "p95": 4.2423334942753846e-07,
+    "rmse": 2.098831223621893e-07
+  },
+  "state_age_s": {
+    "count": 428,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "state_frame_difference_max": 0,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 428
+  },
+  "initialization_s": 0.05000000074505806,
+  "ready_ratio": 0.9976689976689976,
+  "longest_invalid_s": 0.05,
+  "steady_longest_invalid_s": 0.0,
+  "raw_counts": {
+    "duplicate": 0,
+    "out_of_order": 0,
+    "missing": 0,
+    "callback_error": 0
+  },
+  "unconsumed": 0,
+  "row_count": 429,
+  "callback_count": 858,
+  "speed": {
+    "2D": {
+      "all": {
+        "mae": 0.059225560609971896,
+        "bias": 0.005298519815826277,
+        "max_abs": 0.35455011038635664,
+        "count": 428,
+        "p95": 0.14040200647631867
+      },
+      "phases": {
+        "cruise": {
+          "errors": {
+            "mae": 0.055636763569095846,
+            "bias": 0.0018783769129741658,
+            "max_abs": 0.179251759139901,
+            "count": 216,
+            "p95": 0.12873192047873228
+          },
+          "estimate": {
+            "count": 216,
+            "mean": 5.457595290489618,
+            "min": 4.873452292870495,
+            "max": 6.123046539853695,
+            "p95": 5.7939750465494,
+            "rmse": 5.460753211119409
+          }
+        },
+        "deceleration": {
+          "errors": {
+            "mae": 0.04856202039540805,
+            "bias": 0.02175871577785981,
+            "max_abs": 0.22609007148880167,
+            "count": 79,
+            "p95": 0.11219660775373166
+          },
+          "estimate": {
+            "count": 79,
+            "mean": 2.545221325048101,
+            "min": 0.2165198331339659,
+            "max": 5.471621652101016,
+            "p95": 5.323689522435595,
+            "rmse": 2.9255394288847016
+          }
+        },
+        "departure": {
+          "errors": {
+            "mae": 0.07426336338868654,
+            "bias": -0.018536747885511514,
+            "max_abs": 0.35455011038635664,
+            "count": 98,
+            "p95": 0.18469363757189963
+          },
+          "estimate": {
+            "count": 98,
+            "mean": 4.2297781815250755,
+            "min": 0.032346153198611206,
+            "max": 6.116911383985535,
+            "p95": 5.3754984224633775,
+            "rmse": 4.57270575674337
+          }
+        },
+        "endpoint_stop": {
+          "errors": {
+            "mae": 0.06333685105185012,
+            "bias": 0.05599142326572657,
+            "max_abs": 0.20601178970402229,
+            "count": 35,
+            "p95": 0.13120141364059604
+          },
+          "estimate": {
+            "count": 35,
+            "mean": 0.0931800138329926,
+            "min": 0.028085691031000885,
+            "max": 0.21549351572610123,
+            "p95": 0.21158373279355516,
+            "rmse": 0.1045150072068105
+          }
+        }
+      }
+    },
+    "3D": {
+      "all": {
+        "mae": 0.10306562688825499,
+        "bias": 0.0682610094245939,
+        "max_abs": 1.2584339707247398,
+        "count": 428,
+        "p95": 0.3437740555545203
+      },
+      "phases": {
+        "cruise": {
+          "errors": {
+            "mae": 0.06497080906561382,
+            "bias": 0.030316368464358662,
+            "max_abs": 0.286214567194949,
+            "count": 216,
+            "p95": 0.14610448793836928
+          },
+          "estimate": {
+            "count": 216,
+            "mean": 5.486033282041002,
+            "min": 4.881625756235381,
+            "max": 6.167154095546849,
+            "p95": 5.808206924704264,
+            "rmse": 5.4892355019965375
+          }
+        },
+        "deceleration": {
+          "errors": {
+            "mae": 0.11221383240901088,
+            "bias": 0.1028235131394819,
+            "max_abs": 0.6921512223102027,
+            "count": 79,
+            "p95": 0.2998460766629226
+          },
+          "estimate": {
+            "count": 79,
+            "mean": 2.626286122409723,
+            "min": 0.2183565300390943,
+            "max": 5.526469722793572,
+            "p95": 5.337165336253828,
+            "rmse": 2.98061382922933
+          }
+        },
+        "departure": {
+          "errors": {
+            "mae": 0.11577683902721563,
+            "bias": 0.04772396267738866,
+            "max_abs": 1.2584339707247398,
+            "count": 98,
+            "p95": 0.35006038121300764
+          },
+          "estimate": {
+            "count": 98,
+            "mean": 4.296038892087975,
+            "min": 0.10608931108346653,
+            "max": 6.150201347416747,
+            "p95": 5.413779702622663,
+            "rmse": 4.600690937622492
+          }
+        },
+        "endpoint_stop": {
+          "errors": {
+            "mae": 0.2819248732863303,
+            "bias": 0.2819248732863303,
+            "max_abs": 0.8301157741188782,
+            "count": 35,
+            "p95": 0.732013877577609
+          },
+          "estimate": {
+            "count": 35,
+            "mean": 0.3191134638535963,
+            "min": 0.05439538507943196,
+            "max": 0.9048353583536505,
+            "p95": 0.7808384239810464,
+            "rmse": 0.3917730803558088
+          }
+        }
+      }
+    }
+  },
+  "speed_sample_count": 428,
+  "capture_status": "COMPLETED",
+  "collector_contract": "PASS",
+  "cleanup_ok": true,
+  "restoration_ok": true,
+  "noise": {
+    "profile": "N1",
+    "seed": 42,
+    "label": "low synthetic noise",
+    "angular_std_deg": 2e-08,
+    "altitude_std_m": 0.02,
+    "accel_std_mps2": 0.01,
+    "gyro_std_radps": 0.001,
+    "local_axis_std_approx_m": 0.0022254992599391255,
+    "local_conversion_scope": "near Town02 lat0=0, lon0=0; per-axis first-order conversion",
+    "units": {
+      "noise_lat_stddev": "degree",
+      "noise_lon_stddev": "degree",
+      "noise_alt_stddev": "m",
+      "noise_lat_bias": "degree",
+      "noise_lon_bias": "degree",
+      "noise_alt_bias": "m",
+      "noise_accel_stddev_xyz": "m/s^2",
+      "noise_gyro_stddev_xyz": "rad/s",
+      "noise_gyro_bias_xyz": "rad/s",
+      "sensor_tick": "simulation seconds"
+    },
+    "raw": {
+      "gnss": {
+        "sensor_tick": "0.0",
+        "noise_seed": "42",
+        "noise_lat_bias": "0.0",
+        "noise_lat_stddev": "2e-08",
+        "noise_lon_bias": "0.0",
+        "noise_lon_stddev": "2e-08",
+        "noise_alt_bias": "0.0",
+        "noise_alt_stddev": "0.02"
+      },
+      "imu": {
+        "sensor_tick": "0.0",
+        "noise_seed": "42",
+        "noise_accel_stddev_x": "0.01",
+        "noise_gyro_stddev_x": "0.001",
+        "noise_gyro_bias_x": "0.0",
+        "noise_accel_stddev_y": "0.01",
+        "noise_gyro_stddev_y": "0.001",
+        "noise_gyro_bias_y": "0.0",
+        "noise_accel_stddev_z": "0.01",
+        "noise_gyro_stddev_z": "0.001",
+        "noise_gyro_bias_z": "0.0"
+      }
+    },
+    "compass_noise": "NOT AFFECTED by accel/gyro noise in CARLA0.9.16 ComputeCompass; heading-noise robustness NOT_TESTED"
+  },
+  "speed_reference": "M1 3D GT velocity magnitude; 2D differs on vertical motion",
+  "phase_definition": "M1 elapsed<5 departure; target=20/3.6 cruise; GT<=.2 endpoint_stop; remaining deceleration; stationary file all stationary",
+  "first_ready_position": {
+    "sensor": {
+      "x_m": 136.50391642361902,
+      "y_m": -105.45296030774492,
+      "z_m": 0.22469145525246859
+    },
+    "gt": {
+      "x_m": 136.50137329101562,
+      "y_m": -105.44943237304688,
+      "z_m": 0.2135542631149292
+    },
+    "frame": 1174176
+  },
+  "analyzed_at": "2026-09-16T15:00:21.233396+00:00",
+  "input_sha256": "f51c8589b0b0842c959d6aaa3209b3158e60780fa0595c5fa08ca3e2a345ab14"
+}

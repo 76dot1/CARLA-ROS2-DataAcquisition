@@ -1,0 +1,79 @@
+{
+  "status": "BLOCKED",
+  "preflight_status": "FAIL",
+  "observed_at": "2026-09-17T15:35:53.187612+09:00",
+  "snapshot": {
+    "observed_at": "2026-09-17T15:35:53.187612+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    }
+  },
+  "actual_drive_attempts": 0,
+  "R1": {
+    "seed": 2042,
+    "status": "PASS"
+  },
+  "R2": {
+    "seed": 3042,
+    "status": "NOT_RUN"
+  },
+  "R3": {
+    "seed": 4042,
+    "status": "NOT_RUN"
+  },
+  "error": "ValueError: Session must be asynchronous and rendered",
+  "exit_code": 1,
+  "source_changed": false,
+  "settings_changed": false,
+  "checkpoint": "8fa8e16386cee97e45bb53fe7e31e215806c4328",
+  "remote_matches": true,
+  "validated_regression": "Existing Windows/WSL339/339 PASS; tested code hash unchanged",
+  "cause": "State remains synchronous. Responsible actor/process unknown.",
+  "next_action": "Read-only diagnosis before any settings overwrite or R2 retry"
+}

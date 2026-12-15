@@ -1,0 +1,111 @@
+{
+  "scope": "OFFLINE_ENDPOINT_IMPLEMENTATION_REGRESSION",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "D:\\CARLA\\client-check\\Scripts\\python.exe",
+  "actual": 0,
+  "model_inference": 0,
+  "external_runtime_imports_prohibited": true,
+  "imports": [
+    "autonomy",
+    "autonomy.adapters",
+    "autonomy.adapters.m1_adapter",
+    "autonomy.adapters.m1_session_adapter",
+    "autonomy.adapters.m2_control_adapter",
+    "autonomy.adapters.m2_shadow_adapter",
+    "autonomy.adapters.m3_front_adapter",
+    "autonomy.adapters.m3_rgb_positive",
+    "autonomy.adapters.m3_signal_control_adapter",
+    "autonomy.adapters.m3_signal_natural",
+    "autonomy.adapters.m3_signal_route",
+    "autonomy.adapters.m3_urban_ego",
+    "autonomy.adapters.m3_urban_route",
+    "autonomy.adapters.route_map_validation",
+    "autonomy.behavior",
+    "autonomy.capture_evidence",
+    "autonomy.controller",
+    "autonomy.final_capture",
+    "autonomy.localization",
+    "autonomy.m2_entry",
+    "autonomy.m2_readiness",
+    "autonomy.m3_combined",
+    "autonomy.m3_evidence_handoff",
+    "autonomy.m3_follow",
+    "autonomy.m3_gap",
+    "autonomy.m3_radar_camera",
+    "autonomy.m3_radar_startup",
+    "autonomy.m3_raw",
+    "autonomy.m3_raw_writer",
+    "autonomy.m3_sensor_bridge",
+    "autonomy.m3_sensor_lead",
+    "autonomy.m3_shadow_collector",
+    "autonomy.m3_shadow_ingress",
+    "autonomy.m3_signal",
+    "autonomy.m3_signal_color",
+    "autonomy.m3_signal_control",
+    "autonomy.m3_signal_shadow",
+    "autonomy.m3_tick_pacing",
+    "autonomy.m3_urban",
+    "autonomy.m3_urban_cycle",
+    "autonomy.m3_urban_ego",
+    "autonomy.m3_world",
+    "autonomy.route",
+    "autonomy.sensor_contract",
+    "autonomy.sensor_coordinates",
+    "autonomy.shadow_metrics",
+    "autonomy.shadow_profiles",
+    "autonomy.shadow_robustness",
+    "autonomy.types",
+    "run_m3_urban_ego",
+    "test_m3_urban",
+    "test_m3_urban_boundary",
+    "test_m3_urban_ego"
+  ],
+  "configs": [
+    {
+      "path": "config/m3_urban_ego_only.json",
+      "exists": true,
+      "json_type": "dict"
+    },
+    {
+      "path": "config/m3_urban_town02_candidate.json",
+      "exists": true,
+      "json_type": "dict"
+    },
+    {
+      "path": "config/m3_urban_signal_reference.json",
+      "exists": true,
+      "json_type": "dict"
+    },
+    {
+      "path": "config/m3_signal_hsv_temporary.json",
+      "exists": true,
+      "json_type": "dict"
+    }
+  ],
+  "URBAN_XODR_was_set": false,
+  "route": {
+    "points": 213,
+    "length_m": 109.14000724945666
+  },
+  "apply_contract": "UrbanEgoAdapter.apply_control is CarlaAdapter.apply_control; no apply alias",
+  "test_modules": [
+    "test_m3_urban_boundary",
+    "test_m3_urban_ego",
+    "test_m3_urban",
+    "test_m3_urban_endpoint",
+    "test_m1",
+    "test_m2_stop_duration"
+  ],
+  "total": 69,
+  "passed": 47,
+  "failures": 21,
+  "errors": 0,
+  "skipped": [
+    {
+      "test": "test_m3_urban_ego.BindingTests.test_live_prepare_validator_and_junction_whole_body",
+      "reason": "explicit installed local map dependency"
+    }
+  ],
+  "success": false,
+  "exit_code": 1
+}

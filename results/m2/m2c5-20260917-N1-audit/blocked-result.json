@@ -1,0 +1,238 @@
+{
+  "stage": "M2-C5",
+  "status": "BLOCKED",
+  "preflight_status": "FAIL",
+  "actual_new_drive_attempts": 0,
+  "checkpoint": "8fa8e16386cee97e45bb53fe7e31e215806c4328",
+  "checkpoint_push": "PASS",
+  "R1": {
+    "run_id": "m2c4-20260917-N1-normal-01",
+    "seed": 2042,
+    "status": "PASS",
+    "source": "existing C4"
+  },
+  "R2": {
+    "run_id": "m2c5-20260917-N1-R2-seed3042",
+    "seed": 3042,
+    "status": "NOT_RUN"
+  },
+  "R3": {
+    "run_id": "m2c5-20260917-N1-R3-seed4042",
+    "seed": 4042,
+    "status": "NOT_RUN"
+  },
+  "last_success": "Checkpoint pushed; code frozen; read-only CARLA snapshot saved",
+  "failed_stage": "validate_snapshot: expected asynchronous rendered baseline",
+  "error": "ValueError: Session must be asynchronous and rendered",
+  "observed": {
+    "observed_at": "2026-09-17T15:04:44.615971+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    }
+  },
+  "previous_C4_after": {
+    "observed_at": "2026-09-17T13:48:53.548415+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    }
+  },
+  "causal_status": "State transition observed; actor/process responsible UNKNOWN. No server crash conclusion.",
+  "actual_settings_changes": 0,
+  "server_start_stop": 0,
+  "actual_retries": 0,
+  "tests": {
+    "audit_profile_seed": "13/13 PASS",
+    "windows": "339/339 PASS exit0",
+    "wsl": "339/339 PASS exit0"
+  },
+  "protection": {
+    "evidence_count": 2120,
+    "development_count": 7,
+    "evidence_changed": [],
+    "historical_development_changed": [
+      "src\\autonomy\\m2_readiness.py"
+    ],
+    "execution_changed": [],
+    "passed": true
+  },
+  "R1_diagnostics": {
+    "run_id": "m2c4-20260917-N1-normal-01",
+    "ready_count": 434,
+    "cruise_count": 219,
+    "throttle": {
+      "values": {
+        "count": 219,
+        "mean": 0.430190089277364,
+        "min": 0.0,
+        "max": 0.7909045101981976,
+        "p95": 0.708874339176067,
+        "rmse": 0.4855174728868331,
+        "stddev_population": 0.22508599149203024
+      },
+      "absolute_cycle_change": {
+        "count": 218,
+        "mean": 0.07125896399960242,
+        "min": 0.0,
+        "max": 0.2919044069039515,
+        "p95": 0.19085748867496333,
+        "rmse": 0.09324578225240233,
+        "stddev_population": 0.06014096738135991
+      }
+    },
+    "brake": {
+      "values": {
+        "count": 219,
+        "mean": 0.00028147676685047094,
+        "min": 0.0,
+        "max": 0.044527642185333116,
+        "p95": 0.0,
+        "rmse": 0.003144584577617615,
+        "stddev_population": 0.003131961525228871
+      },
+      "absolute_cycle_change": {
+        "count": 218,
+        "mean": 0.0005365289336768575,
+        "min": 0.0,
+        "max": 0.044527642185333116,
+        "p95": 0.0,
+        "rmse": 0.004336529952531835,
+        "stddev_population": 0.004303211444088396
+      }
+    },
+    "cruise_accel_brake_sign_reversals": 6,
+    "gt_near_stationary_sensor_speed": {
+      "count": 18,
+      "mean": 0.10590366696177506,
+      "min": 0.04493204890490661,
+      "max": 0.19461563155652264,
+      "p95": 0.18553140527958017,
+      "rmse": 0.1159793034000371,
+      "stddev_population": 0.04728226032252791
+    },
+    "endpoint_near_stationary_sensor_speed": {
+      "count": 16,
+      "mean": 0.10522272602506129,
+      "min": 0.0481411680810741,
+      "max": 0.19461563155652264,
+      "p95": 0.1866001377827499,
+      "rmse": 0.11415460894773838,
+      "stddev_population": 0.044265705369574304
+    },
+    "near_stationary_definition": "Independent GT speed <=0.001m/s; descriptive subset only, not a completion threshold",
+    "cruise_definition": "Same GT sample mask as existing evaluator: elapsed>=5s, target=20/3.6 within1e-6; commands aligned by same simulation frame",
+    "comparison_scope": "One N1 viability run vs three N0 runs; descriptive, not population significance or a new Gate"
+  },
+  "R1_stop_resets": [
+    {
+      "step": 400,
+      "speed": 0.26032732759836313,
+      "progress": 89.60887084240537,
+      "previous_samples": 8
+    },
+    {
+      "step": 413,
+      "speed": 0.2533925251704324,
+      "progress": 89.75716686244066,
+      "previous_samples": 6
+    }
+  ],
+  "stochastic_group_comparison": "NOT_AVAILABLE: only one actual N1 run; no R2/R3 measurements",
+  "auxiliary_events": [
+    "Staged diff check found new blank EOF in DEVELOPMENT_LOG; whitespace corrected before commit; subsequent check PASS.",
+    "Initial commit/push command rejected before execution due to destination trust. Connected GitHub owner matched origin; local commit and subsequently reviewed normal push succeeded.",
+    "Windows CIM process query access denied in sandbox. No PID identity/termination cause claimed."
+  ],
+  "next_action": "Read-only diagnosis of the asynchronous C4 end vs synchronous C5 start; do not retry or overwrite settings before review"
+}

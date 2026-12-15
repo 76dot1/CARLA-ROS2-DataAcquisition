@@ -1,0 +1,27 @@
+{
+  "run_id": "m3d2-20260927-stopped-lead-04",
+  "actual_limit": 1,
+  "map": "Town02",
+  "profile": "N0",
+  "seed": 2042,
+  "weather": "ClearNoon",
+  "ego_kmh": 20,
+  "lead_kmh": 15,
+  "initial_requested_gap_m": 10,
+  "lead_decel_start_s": 7,
+  "lead_decel_mps2": 1,
+  "window_s": 18,
+  "freshness_s": 0.25,
+  "pacing": "consecutive actual world.tick request >=50000000ns; no catch-up; M3 FOLLOW only",
+  "criteria": [
+    "pacing applied/no deliberate burst",
+    "freshness INVALID0",
+    "lead stop",
+    "normal FOLLOW ego stop, not ABORT stop",
+    "positive GT gap",
+    "collision0",
+    "GT decision0",
+    "stop hold/drain/cleanup/restoration/post actor0/server exit0"
+  ],
+  "retry": false
+}

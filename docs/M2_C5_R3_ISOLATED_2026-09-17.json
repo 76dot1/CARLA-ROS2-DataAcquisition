@@ -1,0 +1,829 @@
+{
+  "status": "R3_RUNTIME_PASS_AUXILIARY_AUDIT_FAIL",
+  "c5_final": "NOT_CONFIRMED_3_OF_3",
+  "failed_checks": [
+    "final_drain_no_extra_bytes"
+  ],
+  "records": [
+    {
+      "run_id": "m2c4-20260917-N1-normal-01",
+      "seed": 2042,
+      "runtime_status": "FIRST_RUN_PASS",
+      "localization": {
+        "horizontal_position": {
+          "count": 434,
+          "mean": 0.00278465797761604,
+          "min": 0.00010397926230991851,
+          "max": 0.007999234838123195,
+          "p95": 0.0053761564054210145,
+          "rmse": 0.0031488504245606335
+        },
+        "heading_abs_rad": {
+          "count": 434,
+          "mean": 1.7184920328747765e-07,
+          "min": 1.6772765398798128e-09,
+          "max": 6.954291502658805e-07,
+          "p95": 4.258961611824929e-07,
+          "rmse": 2.1317182619380445e-07
+        },
+        "speed": {
+          "2D": {
+            "all": {
+              "mae": 0.06613817783028493,
+              "bias": 0.00786699045031963,
+              "max_abs": 0.43906269799755826,
+              "count": 434,
+              "p95": 0.15782617509725674
+            },
+            "phases": {
+              "endpoint_stop": {
+                "estimate": {
+                  "count": 47,
+                  "mean": 0.10268792323615344,
+                  "min": 0.029163257903051517,
+                  "max": 0.2533925251704324,
+                  "p95": 0.1837348606108095,
+                  "rmse": 0.11391082909053481
+                }
+              }
+            }
+          }
+        },
+        "state_age_s": {
+          "count": 434,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "state_frame_difference_max": 0,
+        "states": {
+          "INITIALIZING": 1,
+          "READY": 434
+        },
+        "row_count": 435,
+        "ready_ratio": 0.9977011494252873,
+        "initialization_s": 0.05000000074505806,
+        "longest_invalid_s": 0.05,
+        "steady_longest_invalid_s": 0.0,
+        "invalid_count": 0,
+        "raw_counts": {
+          "duplicate": 0,
+          "out_of_order": 0,
+          "missing": 0,
+          "callback_error": 0
+        },
+        "unconsumed": 0,
+        "collector_contract": "PASS",
+        "cleanup_ok": true,
+        "restoration_ok": true,
+        "capture_status": "COMPLETED",
+        "noise": {
+          "profile": "N1",
+          "seed": 2042
+        },
+        "speed_reference": "independent GT 3D velocity magnitude"
+      },
+      "driving": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 434,
+        "cruise_sample_count": 219,
+        "cruise_speed_mae_mps": 0.3961792395125657,
+        "cross_track_rmse_m": 0.0012063596140042122,
+        "cross_track_max_m": 0.004390149494718923,
+        "min_lane_margin_m": 1.073654194027394,
+        "peak_speed_mps": 6.166438024190539,
+        "final_speed_mps": 2.742797176826584e-05,
+        "remaining_m": 0.24907585263393628,
+        "endpoint_distance_m": 0.24907689000043173,
+        "simulation_seconds": 21.750000324100256,
+        "gt_stop": {
+          "criterion": "elapsed_time_v1",
+          "required_s": 1.0,
+          "samples": 28,
+          "first_timestamp": 4692.7358523495495,
+          "last_timestamp": 4694.085852369666,
+          "duration_s": 1.3500000201165676,
+          "sample_count_20_pass": true,
+          "elapsed_time_pass": true,
+          "status": "PASS",
+          "consecutive_stop_samples": 28,
+          "stop_start_timestamp_s": 4692.7358523495495,
+          "stop_end_timestamp_s": 4694.085852369666,
+          "stop_hold_duration_s": 1.3500000201165676,
+          "time_tolerance_s": 1e-12
+        }
+      },
+      "initialization_from_arming_s": 0.10000000149011612,
+      "termination_cycle": 435,
+      "final_progress_m": 89.75442510026295,
+      "final_segment": 44,
+      "termination_frame": 1892167,
+      "sensor_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 21,
+        "first_timestamp": 4693.085852354765,
+        "last_timestamp": 4694.085852369666,
+        "duration_s": 1.0000000149011612,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 21,
+        "stop_start_timestamp_s": 4693.085852354765,
+        "stop_end_timestamp_s": 4694.085852369666,
+        "stop_hold_duration_s": 1.0000000149011612,
+        "time_tolerance_s": 1e-12
+      },
+      "gt_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 28,
+        "first_timestamp": 4692.7358523495495,
+        "last_timestamp": 4694.085852369666,
+        "duration_s": 1.3500000201165676,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 28,
+        "stop_start_timestamp_s": 4692.7358523495495,
+        "stop_end_timestamp_s": 4694.085852369666,
+        "stop_hold_duration_s": 1.3500000201165676,
+        "time_tolerance_s": 1e-12
+      },
+      "throttle_delta": {
+        "count": 218,
+        "mean": 0.07125896399960242,
+        "min": 0.0,
+        "max": 0.2919044069039515,
+        "p95": 0.19085748867496333,
+        "rmse": 0.09324578225240233
+      },
+      "brake_delta": {
+        "count": 218,
+        "mean": 0.0005365289336768575,
+        "min": 0.0,
+        "max": 0.044527642185333116,
+        "p95": 0.0,
+        "rmse": 0.004336529952531835
+      },
+      "near_stop_speed": {
+        "count": 16,
+        "mean": 0.10522272602506129,
+        "min": 0.0481411680810741,
+        "max": 0.19461563155652264,
+        "p95": 0.1866001377827499,
+        "rmse": 0.11415460894773838
+      },
+      "stop_timer_resets": 2,
+      "image_count": 227,
+      "inventory_count": 227,
+      "evidence_bytes": 107705888,
+      "recorded_capture_bytes": 107705888,
+      "collision_count": 0,
+      "cleanup": true,
+      "restoration": true,
+      "entry_gate": true,
+      "control_provenance": true,
+      "condition": {
+        "map": "Town02",
+        "speed_kmh": 20,
+        "offset_m": 0.0,
+        "capture": true,
+        "profile": "N1",
+        "seed": 2042,
+        "dt": 0.05,
+        "sensor_tick": 0,
+        "speed_estimator": "2D",
+        "route_sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+      }
+    },
+    {
+      "run_id": "m2c5-20260917-N1-R2",
+      "seed": 3042,
+      "runtime_status": "FIRST_RUN_PASS",
+      "localization": {
+        "horizontal_position": {
+          "count": 434,
+          "mean": 0.002747177306103705,
+          "min": 0.0002680045959999307,
+          "max": 0.008233227585225919,
+          "p95": 0.005406118393491672,
+          "rmse": 0.0031096250793457274
+        },
+        "heading_abs_rad": {
+          "count": 434,
+          "mean": 1.7616560097324763e-07,
+          "min": 9.296427183613787e-09,
+          "max": 6.204202458448549e-07,
+          "p95": 4.1620266475472786e-07,
+          "rmse": 2.1435428232106263e-07
+        },
+        "speed": {
+          "2D": {
+            "all": {
+              "mae": 0.06481033635779133,
+              "bias": 0.00629001901121988,
+              "max_abs": 0.4415251638643847,
+              "count": 434,
+              "p95": 0.16224170451045083
+            },
+            "phases": {
+              "endpoint_stop": {
+                "estimate": {
+                  "count": 45,
+                  "mean": 0.09327231226051073,
+                  "min": 0.025233007737843788,
+                  "max": 0.22319826301211848,
+                  "p95": 0.1720403636744961,
+                  "rmse": 0.10489648422047483
+                }
+              }
+            }
+          }
+        },
+        "state_age_s": {
+          "count": 434,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "state_frame_difference_max": 0,
+        "states": {
+          "INITIALIZING": 1,
+          "READY": 434
+        },
+        "row_count": 435,
+        "ready_ratio": 0.9977011494252873,
+        "initialization_s": 0.05000000074505806,
+        "longest_invalid_s": 0.05,
+        "steady_longest_invalid_s": 0.0,
+        "invalid_count": 0,
+        "raw_counts": {
+          "duplicate": 0,
+          "out_of_order": 0,
+          "missing": 0,
+          "callback_error": 0
+        },
+        "unconsumed": 0,
+        "collector_contract": "PASS",
+        "cleanup_ok": true,
+        "restoration_ok": true,
+        "capture_status": "COMPLETED",
+        "noise": {
+          "profile": "N1",
+          "seed": 3042
+        },
+        "speed_reference": "independent GT 3D velocity magnitude"
+      },
+      "driving": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 434,
+        "cruise_sample_count": 220,
+        "cruise_speed_mae_mps": 0.40365773027959956,
+        "cross_track_rmse_m": 0.001084346527864943,
+        "cross_track_max_m": 0.00484189997409419,
+        "min_lane_margin_m": 1.071029671868355,
+        "peak_speed_mps": 6.166610633104495,
+        "final_speed_mps": 2.8632532214660265e-05,
+        "remaining_m": 0.2490916718862337,
+        "endpoint_distance_m": 0.2490922984581314,
+        "simulation_seconds": 21.750000324100256,
+        "gt_stop": {
+          "criterion": "elapsed_time_v1",
+          "required_s": 1.0,
+          "samples": 32,
+          "first_timestamp": 77.89092022180557,
+          "last_timestamp": 79.44092024490237,
+          "duration_s": 1.5500000230967999,
+          "sample_count_20_pass": true,
+          "elapsed_time_pass": true,
+          "status": "PASS",
+          "consecutive_stop_samples": 32,
+          "stop_start_timestamp_s": 77.89092022180557,
+          "stop_end_timestamp_s": 79.44092024490237,
+          "stop_hold_duration_s": 1.5500000230967999,
+          "time_tolerance_s": 2.886579864025407e-14
+        }
+      },
+      "initialization_from_arming_s": 0.10000000149011612,
+      "termination_cycle": 435,
+      "final_progress_m": 89.76124398595503,
+      "final_segment": 44,
+      "termination_frame": 75200,
+      "sensor_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 21,
+        "first_timestamp": 78.44092023000121,
+        "last_timestamp": 79.44092024490237,
+        "duration_s": 1.0000000149011612,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 21,
+        "stop_start_timestamp_s": 78.44092023000121,
+        "stop_end_timestamp_s": 79.44092024490237,
+        "stop_hold_duration_s": 1.0000000149011612,
+        "time_tolerance_s": 2.886579864025407e-14
+      },
+      "gt_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 32,
+        "first_timestamp": 77.89092022180557,
+        "last_timestamp": 79.44092024490237,
+        "duration_s": 1.5500000230967999,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 32,
+        "stop_start_timestamp_s": 77.89092022180557,
+        "stop_end_timestamp_s": 79.44092024490237,
+        "stop_hold_duration_s": 1.5500000230967999,
+        "time_tolerance_s": 2.886579864025407e-14
+      },
+      "throttle_delta": {
+        "count": 219,
+        "mean": 0.07290278693298803,
+        "min": 0.0003654239488454225,
+        "max": 0.27036646092311223,
+        "p95": 0.18635609032746175,
+        "rmse": 0.09325824470736761
+      },
+      "brake_delta": {
+        "count": 219,
+        "mean": 0.0003863876745675585,
+        "min": 0.0,
+        "max": 0.024560232198715337,
+        "p95": 0.0,
+        "rmse": 0.002701158708421569
+      },
+      "near_stop_speed": {
+        "count": 12,
+        "mean": 0.0947116942387809,
+        "min": 0.03540730890951872,
+        "max": 0.1649472640085165,
+        "p95": 0.1618772784371528,
+        "rmse": 0.10394122024690723
+      },
+      "stop_timer_resets": 2,
+      "image_count": 227,
+      "inventory_count": 227,
+      "evidence_bytes": 107884957,
+      "recorded_capture_bytes": 107884957,
+      "collision_count": 0,
+      "cleanup": true,
+      "restoration": true,
+      "entry_gate": true,
+      "control_provenance": true,
+      "condition": {
+        "map": "Town02",
+        "speed_kmh": 20,
+        "offset_m": 0.0,
+        "capture": true,
+        "profile": "N1",
+        "seed": 3042,
+        "dt": 0.05,
+        "sensor_tick": 0,
+        "speed_estimator": "2D",
+        "route_sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+      }
+    },
+    {
+      "run_id": "m2c5-20260917-N1-R3",
+      "seed": 4042,
+      "runtime_status": "FIRST_RUN_PASS",
+      "localization": {
+        "horizontal_position": {
+          "count": 429,
+          "mean": 0.0026764148563181793,
+          "min": 0.00019087429733310185,
+          "max": 0.007809073032502681,
+          "p95": 0.005164555849252866,
+          "rmse": 0.003018025265584026
+        },
+        "heading_abs_rad": {
+          "count": 429,
+          "mean": 1.7057025443567938e-07,
+          "min": 5.930509416884888e-10,
+          "max": 6.513930417284541e-07,
+          "p95": 4.308543702258305e-07,
+          "rmse": 2.040602686216872e-07
+        },
+        "speed": {
+          "2D": {
+            "all": {
+              "mae": 0.061034057443500794,
+              "bias": 0.006217865177864106,
+              "max_abs": 0.30855396004806757,
+              "count": 429,
+              "p95": 0.15732248792113843
+            },
+            "phases": {
+              "endpoint_stop": {
+                "estimate": {
+                  "count": 36,
+                  "mean": 0.08739514953418995,
+                  "min": 0.004306340360586628,
+                  "max": 0.28085028202628004,
+                  "p95": 0.24178018480924257,
+                  "rmse": 0.10773052375125124
+                }
+              }
+            }
+          }
+        },
+        "state_age_s": {
+          "count": 429,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "state_frame_difference_max": 0,
+        "states": {
+          "INITIALIZING": 1,
+          "READY": 429
+        },
+        "row_count": 430,
+        "ready_ratio": 0.9976744186046511,
+        "initialization_s": 0.05000000074505806,
+        "longest_invalid_s": 0.05,
+        "steady_longest_invalid_s": 0.0,
+        "invalid_count": 0,
+        "raw_counts": {
+          "duplicate": 0,
+          "out_of_order": 0,
+          "missing": 0,
+          "callback_error": 0
+        },
+        "unconsumed": 0,
+        "collector_contract": "PASS",
+        "cleanup_ok": true,
+        "restoration_ok": true,
+        "capture_status": "COMPLETED",
+        "noise": {
+          "profile": "N1",
+          "seed": 4042
+        },
+        "speed_reference": "independent GT 3D velocity magnitude"
+      },
+      "driving": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 429,
+        "cruise_sample_count": 219,
+        "cruise_speed_mae_mps": 0.39583904744552245,
+        "cross_track_rmse_m": 0.0011506119683699554,
+        "cross_track_max_m": 0.003639704023850646,
+        "min_lane_margin_m": 1.0747313717821623,
+        "peak_speed_mps": 6.173929027726131,
+        "final_speed_mps": 0.0,
+        "remaining_m": 0.24605268228965826,
+        "endpoint_distance_m": 0.246055935279906,
+        "simulation_seconds": 21.500000320374966,
+        "gt_stop": {
+          "criterion": "elapsed_time_v1",
+          "required_s": 1.0,
+          "samples": 22,
+          "first_timestamp": 29.186827417463064,
+          "last_timestamp": 30.236827433109283,
+          "duration_s": 1.0500000156462193,
+          "sample_count_20_pass": true,
+          "elapsed_time_pass": true,
+          "status": "PASS",
+          "consecutive_stop_samples": 22,
+          "stop_start_timestamp_s": 29.186827417463064,
+          "stop_end_timestamp_s": 30.236827433109283,
+          "stop_hold_duration_s": 1.0500000156462193,
+          "time_tolerance_s": 7.549516567451064e-15
+        }
+      },
+      "initialization_from_arming_s": 0.10000000149011612,
+      "termination_cycle": 430,
+      "final_progress_m": 89.76386282888858,
+      "final_segment": 44,
+      "termination_frame": 8100,
+      "sensor_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 21,
+        "first_timestamp": 29.236827418208122,
+        "last_timestamp": 30.236827433109283,
+        "duration_s": 1.0000000149011612,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 21,
+        "stop_start_timestamp_s": 29.236827418208122,
+        "stop_end_timestamp_s": 30.236827433109283,
+        "stop_hold_duration_s": 1.0000000149011612,
+        "time_tolerance_s": 7.549516567451064e-15
+      },
+      "gt_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 22,
+        "first_timestamp": 29.186827417463064,
+        "last_timestamp": 30.236827433109283,
+        "duration_s": 1.0500000156462193,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 22,
+        "stop_start_timestamp_s": 29.186827417463064,
+        "stop_end_timestamp_s": 30.236827433109283,
+        "stop_hold_duration_s": 1.0500000156462193,
+        "time_tolerance_s": 7.549516567451064e-15
+      },
+      "throttle_delta": {
+        "count": 218,
+        "mean": 0.06952670864430698,
+        "min": 0.0003252887121814041,
+        "max": 0.3297226611486357,
+        "p95": 0.17661993564856254,
+        "rmse": 0.091097736599123
+      },
+      "brake_delta": {
+        "count": 218,
+        "mean": 0.0006583244644834865,
+        "min": 0.0,
+        "max": 0.03427940711404348,
+        "p95": 0.0,
+        "rmse": 0.004173874937108072
+      },
+      "near_stop_speed": {
+        "count": 19,
+        "mean": 0.07171634622549533,
+        "min": 0.02194867590774282,
+        "max": 0.1574435628558811,
+        "p95": 0.14600596623734327,
+        "rmse": 0.08099135983739668
+      },
+      "stop_timer_resets": 6,
+      "image_count": 225,
+      "inventory_count": 225,
+      "evidence_bytes": 107143770,
+      "recorded_capture_bytes": 106663293,
+      "collision_count": 0,
+      "cleanup": true,
+      "restoration": true,
+      "entry_gate": true,
+      "control_provenance": true,
+      "condition": {
+        "map": "Town02",
+        "speed_kmh": 20,
+        "offset_m": 0.0,
+        "capture": true,
+        "profile": "N1",
+        "seed": 4042,
+        "dt": 0.05,
+        "sensor_tick": 0,
+        "speed_estimator": "2D",
+        "route_sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+      }
+    }
+  ],
+  "statistics": {
+    "position_rmse_m": {
+      "min": 0.003018025265584026,
+      "mean": 0.0030921669231634623,
+      "max": 0.0031488504245606335,
+      "std_population": 5.4817247701047174e-05
+    },
+    "position_p95_m": {
+      "min": 0.005164555849252866,
+      "mean": 0.005315610216055184,
+      "max": 0.005406118393491672,
+      "std_population": 0.00010750967857150808
+    },
+    "position_max_m": {
+      "min": 0.007809073032502681,
+      "mean": 0.008013845151950598,
+      "max": 0.008233227585225919,
+      "std_population": 0.00017346828163781406
+    },
+    "speed_mae_mps": {
+      "min": 0.061034057443500794,
+      "mean": 0.06399419054385902,
+      "max": 0.06613817783028493,
+      "std_population": 0.002162187429879872
+    },
+    "speed_bias_mps": {
+      "min": 0.006217865177864106,
+      "mean": 0.006791624879801205,
+      "max": 0.00786699045031963,
+      "std_population": 0.0007609686268650395
+    },
+    "speed_p95_mps": {
+      "min": 0.15732248792113843,
+      "mean": 0.15913012250961533,
+      "max": 0.16224170451045083,
+      "std_population": 0.0022098087554943305
+    },
+    "speed_max_mps": {
+      "min": 0.30855396004806757,
+      "mean": 0.39638060730333685,
+      "max": 0.4415251638643847,
+      "std_population": 0.062110954002293044
+    },
+    "heading_mean_rad": {
+      "min": 1.7057025443567938e-07,
+      "mean": 1.728616862321349e-07,
+      "max": 1.7616560097324763e-07,
+      "std_population": 2.393855607422968e-09
+    },
+    "initialization_s": {
+      "min": 0.10000000149011612,
+      "mean": 0.10000000149011612,
+      "max": 0.10000000149011612,
+      "std_population": 0.0
+    },
+    "ready_ratio": {
+      "min": 0.9976744186046511,
+      "mean": 0.9976922391517419,
+      "max": 0.9977011494252873,
+      "std_population": 1.2601029692359103e-05
+    },
+    "cruise_mae_mps": {
+      "min": 0.39583904744552245,
+      "mean": 0.39855867241256254,
+      "max": 0.40365773027959956,
+      "std_population": 0.00360825220932644
+    },
+    "lateral_rmse_m": {
+      "min": 0.001084346527864943,
+      "mean": 0.0011471060367463702,
+      "max": 0.0012063596140042122,
+      "std_population": 4.9873285866745126e-05
+    },
+    "lateral_max_m": {
+      "min": 0.003639704023850646,
+      "mean": 0.004290584497554586,
+      "max": 0.00484189997409419,
+      "std_population": 0.0004958182914406885
+    },
+    "endpoint_m": {
+      "min": 0.246055935279906,
+      "mean": 0.24807504124615637,
+      "max": 0.2490922984581314,
+      "std_population": 0.0014277373783608582
+    },
+    "final_speed_mps": {
+      "min": 0.0,
+      "mean": 1.868683466097537e-05,
+      "max": 2.8632532214660265e-05,
+      "std_population": 1.3222735060045312e-05
+    },
+    "termination_cycle": {
+      "min": 430,
+      "mean": 433.3333333333333,
+      "max": 435,
+      "std_population": 2.3570226039551585
+    },
+    "sensor_stop_s": {
+      "min": 1.0000000149011612,
+      "mean": 1.0000000149011612,
+      "max": 1.0000000149011612,
+      "std_population": 0.0
+    },
+    "gt_stop_s": {
+      "min": 1.0500000156462193,
+      "mean": 1.3166666862865288,
+      "max": 1.5500000230967999,
+      "std_population": 0.2054804698275301
+    },
+    "throttle_delta_mean": {
+      "min": 0.06952670864430698,
+      "mean": 0.07122948652563248,
+      "max": 0.07290278693298803,
+      "std_population": 0.0013784357907738849
+    },
+    "throttle_delta_p95": {
+      "min": 0.17661993564856254,
+      "mean": 0.18461117155032922,
+      "max": 0.19085748867496333,
+      "std_population": 0.005941971345100089
+    },
+    "throttle_delta_max": {
+      "min": 0.27036646092311223,
+      "mean": 0.29733117632523315,
+      "max": 0.3297226611486357,
+      "std_population": 0.024534017147176502
+    },
+    "brake_delta_mean": {
+      "min": 0.0003863876745675585,
+      "mean": 0.0005270803575759675,
+      "max": 0.0006583244644834865,
+      "std_population": 0.0001112185869364038
+    },
+    "brake_delta_p95": {
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0,
+      "std_population": 0.0
+    },
+    "brake_delta_max": {
+      "min": 0.024560232198715337,
+      "mean": 0.034455760499363976,
+      "max": 0.044527642185333116,
+      "std_population": 0.00815261474541783
+    },
+    "near_stop_speed_mean": {
+      "min": 0.07171634622549533,
+      "mean": 0.09055025549644584,
+      "max": 0.10522272602506129,
+      "std_population": 0.013991844079625955
+    },
+    "near_stop_speed_p95": {
+      "min": 0.14600596623734327,
+      "mean": 0.16482779415241533,
+      "max": 0.1866001377827499,
+      "std_population": 0.01670331001336728
+    },
+    "near_stop_speed_max": {
+      "min": 0.1574435628558811,
+      "mean": 0.17233548614030675,
+      "max": 0.19461563155652264,
+      "std_population": 0.016049507626358515
+    },
+    "stop_timer_resets": {
+      "min": 2,
+      "mean": 3.3333333333333335,
+      "max": 6,
+      "std_population": 1.8856180831641267
+    }
+  },
+  "actual_runs_this_task": 1,
+  "server_starts_this_task": 1,
+  "map_loads_this_task": 1,
+  "comparison_scope": "Three distinct N1 seeds; descriptive only; R3 auxiliary audit FAIL retained. Not three independent server sessions.",
+  "diagnostic_definition": "Throttle/brake absolute consecutive-command differences within evaluator cruise mask; near-stop subset GT speed <=0.001m/s and sensor progress>85m. No new thresholds.",
+  "final_capture": {
+    "final_png": "00008100.png",
+    "frame": 8100,
+    "bytes": 480477,
+    "recorded_capture_bytes": 106663293,
+    "final_image_bytes": 107143770,
+    "post_termination_frames": 0,
+    "inventory_matches": true,
+    "finding": "Final drain saves a completed image from termination frame; cycle capture_bytes is not updated after final drain. Existing audit requires exact equality and fails. No audit or runtime fix applied."
+  },
+  "tests": {
+    "new": 3,
+    "windows": 342,
+    "wsl": 342,
+    "all_pass": true
+  },
+  "protection_scope": {
+    "evidence_count": 2359,
+    "development_count": 7,
+    "evidence_changed": [],
+    "historical_development_changed": [
+      "src\\autonomy\\m2_readiness.py"
+    ],
+    "execution_changed": [],
+    "passed": true
+  },
+  "raw_manifest_count": 237,
+  "server_exit": 0,
+  "server_exit_at": "2026-09-17T22:28:08.6098650+09:00",
+  "port_listeners": []
+}

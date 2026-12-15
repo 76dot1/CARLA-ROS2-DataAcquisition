@@ -1,0 +1,1927 @@
+{
+  "scope": "M2-B actual GNSS/IMU capture and shadow validation completed; M2-C NOT_RUN",
+  "m2a_checkpoint": "9e6b800974f523308204367d9240f43cb545cc35",
+  "performance_gate": "NOT_SET",
+  "sensor_control": false,
+  "map_check": {
+    "kind": "M2-B STATIC MAP CHECK",
+    "status": "PASS",
+    "points": [
+      {
+        "carla_local": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "project_expected": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "gnss_from_static_map": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "project_estimate": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "roundtrip_error_m": 0.0
+      },
+      {
+        "carla_local": [
+          100.0,
+          0.0,
+          5.0
+        ],
+        "project_expected": [
+          100.0,
+          -0.0,
+          5.0
+        ],
+        "gnss_from_static_map": [
+          0.0,
+          0.0008986747539842821,
+          5.0
+        ],
+        "project_estimate": [
+          99.99999999920598,
+          -0.0,
+          5.0
+        ],
+        "roundtrip_error_m": 7.940172963571968e-10
+      },
+      {
+        "carla_local": [
+          0.0,
+          100.0,
+          2.0
+        ],
+        "project_expected": [
+          0.0,
+          -100.0,
+          2.0
+        ],
+        "gnss_from_static_map": [
+          0.00089867475402113,
+          0.0,
+          2.0
+        ],
+        "project_estimate": [
+          0.0,
+          -100.00000000000001,
+          2.0
+        ],
+        "roundtrip_error_m": 1.4210854715202004e-14
+      },
+      {
+        "carla_local": [
+          136.50137329101562,
+          105.44943237304688,
+          0.0
+        ],
+        "project_expected": [
+          136.50137329101562,
+          -105.44943237304688,
+          0.0
+        ],
+        "gnss_from_static_map": [
+          0.0009476474267779612,
+          0.0012267033807325679,
+          0.0
+        ],
+        "project_estimate": [
+          136.50137329008368,
+          -105.44943237304688,
+          0.0
+        ],
+        "roundtrip_error_m": 9.319478522229474e-10
+      },
+      {
+        "carla_local": [
+          90.50138854980469,
+          105.41814422607422,
+          0.0
+        ],
+        "project_expected": [
+          90.50138854980469,
+          -105.41814422607422,
+          0.0
+        ],
+        "gnss_from_static_map": [
+          0.0009473662482218662,
+          0.0008133131310195286,
+          0.0
+        ],
+        "project_estimate": [
+          90.50138854887975,
+          -105.41814422607422,
+          0.0
+        ],
+        "roundtrip_error_m": 9.249419008483528e-10
+      },
+      {
+        "carla_local": [
+          46.49282455444336,
+          105.39946746826172,
+          0.0
+        ],
+        "project_expected": [
+          46.49282455444336,
+          -105.39946746826172,
+          0.0
+        ],
+        "gnss_from_static_map": [
+          0.0009471984049847967,
+          0.0004178192767555107,
+          0.0
+        ],
+        "project_estimate": [
+          46.49282455493014,
+          -105.39946746826172,
+          0.0
+        ],
+        "roundtrip_error_m": 4.867786174145294e-10
+      }
+    ],
+    "errors": [],
+    "before": {
+      "observed_at": "2026-09-16T23:11:17.208991+09:00",
+      "client_version": "0.9.16",
+      "server_version": "0.9.16",
+      "map": "Town02",
+      "actors": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      },
+      "settings": {
+        "synchronous_mode": false,
+        "no_rendering_mode": false,
+        "fixed_delta_seconds": null,
+        "substepping": true,
+        "max_substep_delta_time": 0.01,
+        "max_substeps": 10,
+        "max_culling_distance": 0.0,
+        "deterministic_ragdolls": true,
+        "tile_stream_distance": 3000.0,
+        "actor_active_distance": 2000.0,
+        "spectator_as_ego": true
+      },
+      "weather": {
+        "cloudiness": 10.0,
+        "precipitation": 0.0,
+        "precipitation_deposits": 0.0,
+        "wind_intensity": 10.0,
+        "sun_azimuth_angle": 250.0,
+        "sun_altitude_angle": 30.0,
+        "fog_density": 10.0,
+        "fog_distance": 60.0,
+        "fog_falloff": 0.8999999761581421,
+        "wetness": 0.0,
+        "scattering_intensity": 1.0,
+        "mie_scattering_scale": 0.029999999329447746,
+        "rayleigh_scattering_scale": 0.03310000151395798,
+        "dust_storm": 0.0
+      },
+      "view": {
+        "location": {
+          "x": 108.27999877929688,
+          "y": 307.8599853515625,
+          "z": 4.309999942779541
+        },
+        "rotation": {
+          "pitch": 0.0,
+          "yaw": -5.801944255828857,
+          "roll": 0.0
+        }
+      }
+    },
+    "georeference": {
+      "latitude_origin_deg": 0.0,
+      "longitude_origin_deg": 0.0,
+      "map_id": "Carla/Maps/Town02",
+      "projection": "carla-0.9.16-spherical-tmerc"
+    },
+    "native_inverse_available": true,
+    "numerical_roundtrip_tolerance_m": 0.001
+  },
+  "stationary_first_fail": {
+    "result": {
+      "kind": "M2-B STATIONARY",
+      "status": "FAIL",
+      "control_source": "M1 GROUND_TRUTH",
+      "sensor_control": false,
+      "performance_gate": "NOT_SET",
+      "errors": [],
+      "last_successful_stage": "stationary",
+      "environment": {
+        "client_version": "0.9.16",
+        "server_version": "0.9.16",
+        "host": "172.29.80.1",
+        "port": 2000,
+        "map": "Town02",
+        "original_settings": {
+          "synchronous_mode": false,
+          "no_rendering_mode": false,
+          "fixed_delta_seconds": null,
+          "substepping": true,
+          "max_substep_delta_time": 0.01,
+          "max_substeps": 10,
+          "max_culling_distance": 0.0,
+          "deterministic_ragdolls": true,
+          "tile_stream_distance": 3000.0,
+          "actor_active_distance": 2000.0,
+          "spectator_as_ego": true
+        },
+        "original_weather": "WeatherParameters(cloudiness=10.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=250.000000, sun_altitude_angle=30.000000, fog_density=10.000000, fog_distance=60.000000, fog_falloff=0.900000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+        "original_view": "Transform(Location(x=108.279999, y=307.859985, z=4.310000), Rotation(pitch=0.000000, yaw=-5.801944, roll=0.000000))",
+        "vehicle_id": 135,
+        "spawn": "Transform(Location(x=136.501373, y=105.449432, z=0.500000), Rotation(pitch=0.000000, yaw=-179.961029, roll=0.000000))",
+        "offset_m": 0,
+        "wheelbase_m": 2.86046875,
+        "max_steer_rad": 1.2217303432379762,
+        "settings": {
+          "synchronous_mode": true,
+          "no_rendering_mode": false,
+          "fixed_delta_seconds": 0.05,
+          "substepping": true,
+          "max_substep_delta_time": 0.01,
+          "max_substeps": 10,
+          "max_culling_distance": 0.0,
+          "deterministic_ragdolls": true,
+          "tile_stream_distance": 3000.0,
+          "actor_active_distance": 2000.0,
+          "spectator_as_ego": true
+        },
+        "weather": "WeatherParameters(cloudiness=5.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=-1.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+        "sensor_ids": [
+          136,
+          137,
+          138
+        ],
+        "collision_listening": true,
+        "shadow_sensor_ids": [
+          137,
+          138
+        ]
+      },
+      "capture_frames_requested": 100,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_138": true,
+        "destroy_137": true,
+        "destroy_136": true,
+        "destroy_135": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true,
+        "shadow_sensor_ids": [
+          137,
+          138
+        ],
+        "shadow_errors": []
+      },
+      "shadow_errors": [],
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "contract_status": "FAIL"
+    },
+    "summary": {
+      "scope": "M2-B SHADOW; not sensor-controlled driving",
+      "performance_gate": "NOT_SET",
+      "row_count": 100,
+      "ready_count": 97,
+      "states": {
+        "INITIALIZING": 2,
+        "MISSING_MEASUREMENT": 1,
+        "READY": 97
+      },
+      "valid_state_ratio": 0.97,
+      "initialization_time_s": 0.15000000223517418,
+      "collector": {
+        "counts": {
+          "duplicate": 0,
+          "out_of_order": 0,
+          "missing": 2,
+          "callback_error": 0
+        },
+        "callback_count": 198,
+        "unconsumed_callback_count": 0,
+        "pending_frames": []
+      },
+      "percentile_method": "linear interpolation at .95*(n-1)",
+      "callback_latency_definition": "arrival minus tick request monotonic time; includes simulation/RPC, not one-way network latency",
+      "horizontal_position_m": {
+        "count": 97,
+        "mean": 9.319478522229474e-10,
+        "min": 9.319478522229474e-10,
+        "max": 9.319478522229474e-10,
+        "p95": 9.319478522229474e-10,
+        "rmse": 9.319478522229474e-10
+      },
+      "longitudinal_position_error_m": {
+        "count": 97,
+        "mean": 9.319476373797382e-10,
+        "min": 9.319476373797405e-10,
+        "max": 9.319476373797405e-10,
+        "p95": 9.319476373797405e-10,
+        "rmse": 9.319476373797411e-10
+      },
+      "lateral_position_error_m": {
+        "count": 97,
+        "mean": 6.328074625152351e-13,
+        "min": 6.328074625152351e-13,
+        "max": 6.328074625152351e-13,
+        "p95": 6.328074625152351e-13,
+        "rmse": 6.328074625152356e-13
+      },
+      "heading_absolute_error_rad": {
+        "count": 97,
+        "mean": 1.89629927760393e-07,
+        "min": 1.89629927760393e-07,
+        "max": 1.89629927760393e-07,
+        "p95": 1.89629927760393e-07,
+        "rmse": 1.8962992776039324e-07
+      },
+      "state_age_s": {
+        "count": 97,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "state_frame_difference": {
+        "count": 97,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "speed_baseline_3d": {
+        "mae": 1.7366703324383514e-05,
+        "bias": 1.7366703324383514e-05,
+        "max_abs": 0.0007175518138801693,
+        "count": 97
+      },
+      "speed_comparison": {
+        "2d": {
+          "errors": {
+            "mae": 8.082707791377368e-05,
+            "bias": -8.082707791377368e-05,
+            "max_abs": 0.004432735499239327,
+            "count": 96
+          },
+          "stopped_estimate_mps": {
+            "count": 96,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "p95": 0.0,
+            "rmse": 0.0
+          },
+          "stopped_errors": {
+            "mae": 8.082707791377368e-05,
+            "bias": -8.082707791377368e-05,
+            "max_abs": 0.004432735499239327,
+            "count": 96
+          },
+          "lag_candidates": [],
+          "best_lag_frames": null,
+          "start_first_5s": {
+            "mae": 8.082707791377368e-05,
+            "bias": -8.082707791377368e-05,
+            "max_abs": 0.004432735499239327,
+            "count": 96
+          },
+          "after_peak": null
+        },
+        "3d": {
+          "errors": {
+            "mae": 1.0073108422760748e-05,
+            "bias": 1.0073108422760748e-05,
+            "max_abs": 0.0005490206368538699,
+            "count": 96
+          },
+          "stopped_estimate_mps": {
+            "count": 96,
+            "mean": 9.090018633653442e-05,
+            "min": 0.0,
+            "max": 0.004981756136093197,
+            "p95": 0.0,
+            "rmse": 0.0006360718139323108
+          },
+          "stopped_errors": {
+            "mae": 1.0073108422760748e-05,
+            "bias": 1.0073108422760748e-05,
+            "max_abs": 0.0005490206368538699,
+            "count": 96
+          },
+          "lag_candidates": [],
+          "best_lag_frames": null,
+          "start_first_5s": {
+            "mae": 1.0073108422760748e-05,
+            "bias": 1.0073108422760748e-05,
+            "max_abs": 0.0005490206368538699,
+            "count": 96
+          },
+          "after_peak": null
+        },
+        "sample_count": 96,
+        "lag_resolution_s": 0.05,
+        "baseline_choice": "PROPOSAL_ONLY; M2-A estimator unchanged"
+      },
+      "spatial_checks": [
+        {
+          "frame": 294077,
+          "progress_m": 0.0,
+          "gnss": [
+            0.0009476474267779612,
+            0.0012267033807325679,
+            0.214320108294487
+          ],
+          "estimate": {
+            "x_m": 136.50137329008368,
+            "y_m": -105.44943237304688,
+            "z_m": 0.214320108294487
+          },
+          "gt": {
+            "x_m": 136.50137329101562,
+            "y_m": -105.44943237304688,
+            "z_m": 0.214320108294487
+          },
+          "horizontal_error_m": 9.319478522229474e-10
+        },
+        {
+          "frame": 294077,
+          "progress_m": 0.0,
+          "gnss": [
+            0.0009476474267779612,
+            0.0012267033807325679,
+            0.214320108294487
+          ],
+          "estimate": {
+            "x_m": 136.50137329008368,
+            "y_m": -105.44943237304688,
+            "z_m": 0.214320108294487
+          },
+          "gt": {
+            "x_m": 136.50137329101562,
+            "y_m": -105.44943237304688,
+            "z_m": 0.214320108294487
+          },
+          "horizontal_error_m": 9.319478522229474e-10
+        },
+        {
+          "frame": 294077,
+          "progress_m": 0.0,
+          "gnss": [
+            0.0009476474267779612,
+            0.0012267033807325679,
+            0.214320108294487
+          ],
+          "estimate": {
+            "x_m": 136.50137329008368,
+            "y_m": -105.44943237304688,
+            "z_m": 0.214320108294487
+          },
+          "gt": {
+            "x_m": 136.50137329101562,
+            "y_m": -105.44943237304688,
+            "z_m": 0.214320108294487
+          },
+          "horizontal_error_m": 9.319478522229474e-10
+        }
+      ],
+      "sensor_delivery": {
+        "gnss": {
+          "count": 99,
+          "frame_intervals": {
+            "count": 98,
+            "mean": 1.010204081632653,
+            "min": 1,
+            "max": 2,
+            "p95": 1.0,
+            "rmse": 1.0151907431108496
+          },
+          "simulation_intervals_s": {
+            "count": 98,
+            "mean": 0.050510204834293346,
+            "min": 0.05000000074505806,
+            "max": 0.10000000149011612,
+            "p95": 0.05000000074505806,
+            "rmse": 0.050759537911918465
+          },
+          "arrival_since_tick_request_s": {
+            "count": 99,
+            "mean": 0.001526010636363632,
+            "min": 0.0012726120000081664,
+            "max": 0.0026578990000132308,
+            "p95": 0.0017437458999950192,
+            "rmse": 0.001535822373091271
+          },
+          "measurement_age_s": {
+            "count": 99,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "p95": 0.0,
+            "rmse": 0.0
+          }
+        },
+        "imu": {
+          "count": 99,
+          "frame_intervals": {
+            "count": 98,
+            "mean": 1.010204081632653,
+            "min": 1,
+            "max": 2,
+            "p95": 1.0,
+            "rmse": 1.0151907431108496
+          },
+          "simulation_intervals_s": {
+            "count": 98,
+            "mean": 0.050510204834293346,
+            "min": 0.05000000074505806,
+            "max": 0.10000000149011612,
+            "p95": 0.05000000074505806,
+            "rmse": 0.050759537911918465
+          },
+          "arrival_since_tick_request_s": {
+            "count": 99,
+            "mean": 0.001568251999999012,
+            "min": 0.0013416700000163928,
+            "max": 0.002573326000003817,
+            "p95": 0.0018028561999955171,
+            "rmse": 0.0015777561036503236
+          },
+          "measurement_age_s": {
+            "count": 99,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "p95": 0.0,
+            "rmse": 0.0
+          }
+        }
+      },
+      "pair_frame_delta": {
+        "count": 99,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "callback_first": {
+        "gnss": 74,
+        "imu": 25
+      },
+      "stationary_position_displacement_m": {
+        "count": 97,
+        "mean": 0.0004298925092539836,
+        "min": 0.0,
+        "max": 0.0004363209009170532,
+        "p95": 0.0004363209009170532,
+        "rmse": 0.0004325393486917632
+      },
+      "stationary_compass_change_rad": {
+        "count": 97,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "contract_status": "FAIL"
+    }
+  },
+  "stationary_retry": {
+    "result": {
+      "kind": "M2-B STATIONARY",
+      "status": "COMPLETED",
+      "control_source": "M1 GROUND_TRUTH",
+      "sensor_control": false,
+      "performance_gate": "NOT_SET",
+      "errors": [],
+      "last_successful_stage": "evidence_and_restoration",
+      "environment": {
+        "client_version": "0.9.16",
+        "server_version": "0.9.16",
+        "host": "172.29.80.1",
+        "port": 2000,
+        "map": "Town02",
+        "original_settings": {
+          "synchronous_mode": false,
+          "no_rendering_mode": false,
+          "fixed_delta_seconds": null,
+          "substepping": true,
+          "max_substep_delta_time": 0.01,
+          "max_substeps": 10,
+          "max_culling_distance": 0.0,
+          "deterministic_ragdolls": true,
+          "tile_stream_distance": 3000.0,
+          "actor_active_distance": 2000.0,
+          "spectator_as_ego": true
+        },
+        "original_weather": "WeatherParameters(cloudiness=10.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=250.000000, sun_altitude_angle=30.000000, fog_density=10.000000, fog_distance=60.000000, fog_falloff=0.900000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+        "original_view": "Transform(Location(x=108.279999, y=307.859985, z=4.310000), Rotation(pitch=0.000000, yaw=-5.801944, roll=0.000000))",
+        "vehicle_id": 139,
+        "spawn": "Transform(Location(x=136.501373, y=105.449432, z=0.500000), Rotation(pitch=0.000000, yaw=-179.961029, roll=0.000000))",
+        "offset_m": 0,
+        "wheelbase_m": 2.86046875,
+        "max_steer_rad": 1.2217303432379762,
+        "settings": {
+          "synchronous_mode": true,
+          "no_rendering_mode": false,
+          "fixed_delta_seconds": 0.05,
+          "substepping": true,
+          "max_substep_delta_time": 0.01,
+          "max_substeps": 10,
+          "max_culling_distance": 0.0,
+          "deterministic_ragdolls": true,
+          "tile_stream_distance": 3000.0,
+          "actor_active_distance": 2000.0,
+          "spectator_as_ego": true
+        },
+        "weather": "WeatherParameters(cloudiness=5.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=-1.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+        "sensor_ids": [
+          140,
+          141,
+          142
+        ],
+        "collision_listening": true,
+        "shadow_sensor_ids": [
+          141,
+          142
+        ]
+      },
+      "capture_frames_requested": 100,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_142": true,
+        "destroy_141": true,
+        "destroy_140": true,
+        "destroy_139": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true,
+        "shadow_sensor_ids": [
+          141,
+          142
+        ],
+        "shadow_errors": []
+      },
+      "shadow_errors": [],
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "contract_status": "PASS"
+    },
+    "summary": {
+      "scope": "M2-B SHADOW; not sensor-controlled driving",
+      "performance_gate": "NOT_SET",
+      "row_count": 100,
+      "ready_count": 99,
+      "states": {
+        "INITIALIZING": 1,
+        "READY": 99
+      },
+      "valid_state_ratio": 0.99,
+      "initialization_time_s": 0.05000000074505806,
+      "collector": {
+        "counts": {
+          "duplicate": 0,
+          "out_of_order": 0,
+          "missing": 0,
+          "callback_error": 0
+        },
+        "callback_count": 200,
+        "unconsumed_callback_count": 0,
+        "pending_frames": []
+      },
+      "percentile_method": "linear interpolation at .95*(n-1)",
+      "callback_latency_definition": "arrival minus tick request monotonic time; includes simulation/RPC, not one-way network latency",
+      "horizontal_position_m": {
+        "count": 99,
+        "mean": 9.319478522229474e-10,
+        "min": 9.319478522229474e-10,
+        "max": 9.319478522229474e-10,
+        "p95": 9.319478522229474e-10,
+        "rmse": 9.319478522229474e-10
+      },
+      "longitudinal_position_error_m": {
+        "count": 99,
+        "mean": 9.319476373797382e-10,
+        "min": 9.319476373797405e-10,
+        "max": 9.319476373797405e-10,
+        "p95": 9.319476373797405e-10,
+        "rmse": 9.319476373797411e-10
+      },
+      "lateral_position_error_m": {
+        "count": 99,
+        "mean": 6.328074625152351e-13,
+        "min": 6.328074625152351e-13,
+        "max": 6.328074625152351e-13,
+        "p95": 6.328074625152351e-13,
+        "rmse": 6.328074625152356e-13
+      },
+      "heading_absolute_error_rad": {
+        "count": 99,
+        "mean": 1.89629927760393e-07,
+        "min": 1.89629927760393e-07,
+        "max": 1.89629927760393e-07,
+        "p95": 1.89629927760393e-07,
+        "rmse": 1.8962992776039324e-07
+      },
+      "state_age_s": {
+        "count": 99,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "state_frame_difference": {
+        "count": 99,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "speed_baseline_3d": {
+        "mae": 3.855940913797279e-05,
+        "bias": 3.855940913797279e-05,
+        "max_abs": 0.0011992881228965243,
+        "count": 99
+      },
+      "speed_comparison": {
+        "2d": {
+          "errors": {
+            "mae": 0.00021862477417817228,
+            "bias": -0.00021862477417817228,
+            "max_abs": 0.0077806757770128455,
+            "count": 98
+          },
+          "stopped_estimate_mps": {
+            "count": 98,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "p95": 0.0,
+            "rmse": 0.0
+          },
+          "stopped_errors": {
+            "mae": 0.00021862477417817228,
+            "bias": -0.00021862477417817228,
+            "max_abs": 0.0077806757770128455,
+            "count": 98
+          },
+          "lag_candidates": [],
+          "best_lag_frames": null,
+          "start_first_5s": {
+            "mae": 0.00021862477417817228,
+            "bias": -0.00021862477417817228,
+            "max_abs": 0.0077806757770128455,
+            "count": 98
+          },
+          "after_peak": null
+        },
+        "3d": {
+          "errors": {
+            "mae": 2.671523858941614e-05,
+            "bias": 2.671523858941614e-05,
+            "max_abs": 0.0009335231592975807,
+            "count": 98
+          },
+          "stopped_estimate_mps": {
+            "count": 98,
+            "mean": 0.0002453400127675884,
+            "min": 0.0,
+            "max": 0.008714198936310426,
+            "p95": 0.0,
+            "rmse": 0.0012712413774102565
+          },
+          "stopped_errors": {
+            "mae": 2.671523858941614e-05,
+            "bias": 2.671523858941614e-05,
+            "max_abs": 0.0009335231592975807,
+            "count": 98
+          },
+          "lag_candidates": [],
+          "best_lag_frames": null,
+          "start_first_5s": {
+            "mae": 2.671523858941614e-05,
+            "bias": 2.671523858941614e-05,
+            "max_abs": 0.0009335231592975807,
+            "count": 98
+          },
+          "after_peak": null
+        },
+        "sample_count": 98,
+        "lag_resolution_s": 0.05,
+        "baseline_choice": "PROPOSAL_ONLY; M2-A estimator unchanged"
+      },
+      "spatial_checks": [
+        {
+          "frame": 322438,
+          "progress_m": 0.0,
+          "gnss": [
+            0.0009476474267779612,
+            0.0012267033807325679,
+            0.2135542631149292
+          ],
+          "estimate": {
+            "x_m": 136.50137329008368,
+            "y_m": -105.44943237304688,
+            "z_m": 0.2135542631149292
+          },
+          "gt": {
+            "x_m": 136.50137329101562,
+            "y_m": -105.44943237304688,
+            "z_m": 0.2135542631149292
+          },
+          "horizontal_error_m": 9.319478522229474e-10
+        },
+        {
+          "frame": 322438,
+          "progress_m": 0.0,
+          "gnss": [
+            0.0009476474267779612,
+            0.0012267033807325679,
+            0.2135542631149292
+          ],
+          "estimate": {
+            "x_m": 136.50137329008368,
+            "y_m": -105.44943237304688,
+            "z_m": 0.2135542631149292
+          },
+          "gt": {
+            "x_m": 136.50137329101562,
+            "y_m": -105.44943237304688,
+            "z_m": 0.2135542631149292
+          },
+          "horizontal_error_m": 9.319478522229474e-10
+        },
+        {
+          "frame": 322438,
+          "progress_m": 0.0,
+          "gnss": [
+            0.0009476474267779612,
+            0.0012267033807325679,
+            0.2135542631149292
+          ],
+          "estimate": {
+            "x_m": 136.50137329008368,
+            "y_m": -105.44943237304688,
+            "z_m": 0.2135542631149292
+          },
+          "gt": {
+            "x_m": 136.50137329101562,
+            "y_m": -105.44943237304688,
+            "z_m": 0.2135542631149292
+          },
+          "horizontal_error_m": 9.319478522229474e-10
+        }
+      ],
+      "sensor_delivery": {
+        "gnss": {
+          "count": 100,
+          "frame_intervals": {
+            "count": 99,
+            "mean": 1.0,
+            "min": 1,
+            "max": 1,
+            "p95": 1.0,
+            "rmse": 1.0
+          },
+          "simulation_intervals_s": {
+            "count": 99,
+            "mean": 0.05000000074505806,
+            "min": 0.05000000074505806,
+            "max": 0.05000000074505806,
+            "p95": 0.05000000074505806,
+            "rmse": 0.050000000745058
+          },
+          "arrival_since_tick_request_s": {
+            "count": 100,
+            "mean": 0.001541259260000345,
+            "min": 0.0013505649999956404,
+            "max": 0.002041117000004533,
+            "p95": 0.0017284414000172887,
+            "rmse": 0.0015450064878024916
+          },
+          "measurement_age_s": {
+            "count": 100,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "p95": 0.0,
+            "rmse": 0.0
+          }
+        },
+        "imu": {
+          "count": 100,
+          "frame_intervals": {
+            "count": 99,
+            "mean": 1.0,
+            "min": 1,
+            "max": 1,
+            "p95": 1.0,
+            "rmse": 1.0
+          },
+          "simulation_intervals_s": {
+            "count": 99,
+            "mean": 0.05000000074505806,
+            "min": 0.05000000074505806,
+            "max": 0.05000000074505806,
+            "p95": 0.05000000074505806,
+            "rmse": 0.050000000745058
+          },
+          "arrival_since_tick_request_s": {
+            "count": 100,
+            "mean": 0.0015804677100007326,
+            "min": 0.0013329960000021401,
+            "max": 0.0021155560000067908,
+            "p95": 0.0017743613000163804,
+            "rmse": 0.0015847397373115026
+          },
+          "measurement_age_s": {
+            "count": 100,
+            "mean": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "p95": 0.0,
+            "rmse": 0.0
+          }
+        }
+      },
+      "pair_frame_delta": {
+        "count": 100,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "callback_first": {
+        "imu": 24,
+        "gnss": 76
+      },
+      "stationary_position_displacement_m": {
+        "count": 99,
+        "mean": 0.001175982482505567,
+        "min": 0.0,
+        "max": 0.0012021660804748535,
+        "p95": 0.0012021660804748535,
+        "rmse": 0.001185351514398566
+      },
+      "stationary_compass_change_rad": {
+        "count": 99,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "contract_status": "PASS"
+    }
+  },
+  "shadow_summary": {
+    "scope": "M2-B SHADOW; not sensor-controlled driving",
+    "performance_gate": "NOT_SET",
+    "row_count": 430,
+    "ready_count": 429,
+    "states": {
+      "INITIALIZING": 1,
+      "READY": 429
+    },
+    "valid_state_ratio": 0.9976744186046511,
+    "initialization_time_s": 0.05000000074505806,
+    "collector": {
+      "counts": {
+        "duplicate": 0,
+        "out_of_order": 0,
+        "missing": 0,
+        "callback_error": 0
+      },
+      "callback_count": 860,
+      "unconsumed_callback_count": 0,
+      "pending_frames": []
+    },
+    "percentile_method": "linear interpolation at .95*(n-1)",
+    "callback_latency_definition": "arrival minus tick request monotonic time; includes simulation/RPC, not one-way network latency",
+    "horizontal_position_m": {
+      "count": 429,
+      "mean": 7.243842909962375e-10,
+      "min": 4.632738637155853e-12,
+      "max": 1.410306538505109e-09,
+      "p95": 1.3716771718463858e-09,
+      "rmse": 8.382038781279652e-10
+    },
+    "longitudinal_position_error_m": {
+      "count": 429,
+      "mean": 1.0302339394195241e-10,
+      "min": -1.4103061089231464e-09,
+      "max": 1.4000530837854837e-09,
+      "p95": 1.3461541567976621e-09,
+      "rmse": 8.382027643333583e-10
+    },
+    "lateral_position_error_m": {
+      "count": 429,
+      "mean": -1.7557869484898823e-13,
+      "min": -4.878126289120813e-12,
+      "max": 4.578243178344831e-12,
+      "p95": 9.382543999614195e-13,
+      "rmse": 1.3664452704476317e-12
+    },
+    "heading_absolute_error_rad": {
+      "count": 429,
+      "mean": 1.6454414747492745e-07,
+      "min": 5.416222581544616e-09,
+      "max": 6.945289112714192e-07,
+      "p95": 4.5913960144972066e-07,
+      "rmse": 2.1617783625287118e-07
+    },
+    "state_age_s": {
+      "count": 429,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0,
+      "rmse": 0.0
+    },
+    "state_frame_difference": {
+      "count": 429,
+      "mean": 0.0,
+      "min": 0,
+      "max": 0,
+      "p95": 0.0,
+      "rmse": 0.0
+    },
+    "speed_baseline_3d": {
+      "mae": 0.018451547750987438,
+      "bias": -0.0006100173522324011,
+      "max_abs": 0.5074837244436159,
+      "count": 429
+    },
+    "speed_comparison": {
+      "2d": {
+        "errors": {
+          "mae": 0.01853724747835482,
+          "bias": -0.0006857604379840938,
+          "max_abs": 0.5074718884650196,
+          "count": 428
+        },
+        "stopped_estimate_mps": {
+          "count": 43,
+          "mean": 0.03148857956575692,
+          "min": 0.0,
+          "max": 0.22094774672241024,
+          "p95": 0.12355041142539851,
+          "rmse": 0.058963008515615346
+        },
+        "stopped_errors": {
+          "mae": 0.008394500042583313,
+          "bias": 0.00434020980495798,
+          "max_abs": 0.21147953859464033,
+          "count": 43
+        },
+        "lag_candidates": [
+          {
+            "lag_frames": -3,
+            "mae": 0.12121240566178489
+          },
+          {
+            "lag_frames": -2,
+            "mae": 0.08708719124086056
+          },
+          {
+            "lag_frames": -1,
+            "mae": 0.05687364855089016
+          },
+          {
+            "lag_frames": 0,
+            "mae": 0.018757922646556596
+          },
+          {
+            "lag_frames": 1,
+            "mae": 0.032026222088622804
+          },
+          {
+            "lag_frames": 2,
+            "mae": 0.0646814879146621
+          },
+          {
+            "lag_frames": 3,
+            "mae": 0.09854249143137632
+          }
+        ],
+        "best_lag_frames": 0,
+        "start_first_5s": {
+          "mae": 0.03732787226856309,
+          "bias": -0.022819699076976944,
+          "max_abs": 0.17568640547963676,
+          "count": 100
+        },
+        "after_peak": {
+          "mae": 0.013470775361284042,
+          "bias": 0.0064767945870698425,
+          "max_abs": 0.5074718884650196,
+          "count": 303
+        }
+      },
+      "3d": {
+        "errors": {
+          "mae": 0.018491856768810083,
+          "bias": -0.0006142447014733573,
+          "max_abs": 0.5074837244436159,
+          "count": 428
+        },
+        "stopped_estimate_mps": {
+          "count": 43,
+          "mean": 0.03219365526989739,
+          "min": 0.0,
+          "max": 0.22117099507014196,
+          "p95": 0.12356869853085767,
+          "rmse": 0.059026565658525536
+        },
+        "stopped_errors": {
+          "mae": 0.007946811369463354,
+          "bias": 0.005045285509098448,
+          "max_abs": 0.21170278694237205,
+          "count": 43
+        },
+        "lag_candidates": [
+          {
+            "lag_frames": -3,
+            "mae": 0.12120428243895318
+          },
+          {
+            "lag_frames": -2,
+            "mae": 0.08708338189103215
+          },
+          {
+            "lag_frames": -1,
+            "mae": 0.056873348736875474
+          },
+          {
+            "lag_frames": 0,
+            "mae": 0.01874956066692105
+          },
+          {
+            "lag_frames": 1,
+            "mae": 0.03200819342382336
+          },
+          {
+            "lag_frames": 2,
+            "mae": 0.06466458246803176
+          },
+          {
+            "lag_frames": 3,
+            "mae": 0.0985248452148379
+          }
+        ],
+        "best_lag_frames": 0,
+        "start_first_5s": {
+          "mae": 0.03712069196053272,
+          "bias": -0.022531199995566586,
+          "max_abs": 0.1756484287669795,
+          "count": 100
+        },
+        "after_peak": {
+          "mae": 0.013470568977387224,
+          "bias": 0.006477275397485202,
+          "max_abs": 0.5074837244436159,
+          "count": 303
+        }
+      },
+      "sample_count": 428,
+      "lag_resolution_s": 0.05,
+      "baseline_choice": "PROPOSAL_ONLY; M2-A estimator unchanged"
+    },
+    "spatial_checks": [
+      {
+        "frame": 333366,
+        "progress_m": 0.0,
+        "gnss": [
+          0.0009476474267779612,
+          0.0012267033807325679,
+          0.2135542631149292
+        ],
+        "estimate": {
+          "x_m": 136.50137329008368,
+          "y_m": -105.44943237304688,
+          "z_m": 0.2135542631149292
+        },
+        "gt": {
+          "x_m": 136.50137329101562,
+          "y_m": -105.44943237304688,
+          "z_m": 0.2135542631149292
+        },
+        "horizontal_error_m": 9.319478522229474e-10
+      },
+      {
+        "frame": 333552,
+        "progress_m": 44.997424238897594,
+        "gnss": [
+          0.0009473698135187514,
+          0.0008223229844401896,
+          0.21545696258544922
+        ],
+        "estimate": {
+          "x_m": 91.50395965470021,
+          "y_m": -105.41854095458986,
+          "z_m": 0.21545696258544922
+        },
+        "gt": {
+          "x_m": 91.50395965576172,
+          "y_m": -105.41854095458984,
+          "z_m": 0.21545696258544922
+        },
+        "horizontal_error_m": 1.0615082147565674e-09
+      },
+      {
+        "frame": 333782,
+        "progress_m": 89.7613442022443,
+        "gnss": [
+          0.0009471968280253498,
+          0.0004200411436746092,
+          0.21534450352191925
+        ],
+        "estimate": {
+          "x_m": 46.74006271223691,
+          "y_m": -105.39929199218747,
+          "z_m": 0.21534450352191925
+        },
+        "gt": {
+          "x_m": 46.74006271362305,
+          "y_m": -105.3992919921875,
+          "z_m": 0.21534450352191925
+        },
+        "horizontal_error_m": 1.3861338746395447e-09
+      }
+    ],
+    "sensor_delivery": {
+      "gnss": {
+        "count": 430,
+        "frame_intervals": {
+          "count": 429,
+          "mean": 1.0,
+          "min": 1,
+          "max": 1,
+          "p95": 1.0,
+          "rmse": 1.0
+        },
+        "simulation_intervals_s": {
+          "count": 429,
+          "mean": 0.05000000074505806,
+          "min": 0.05000000074505806,
+          "max": 0.05000000074505806,
+          "p95": 0.05000000074505806,
+          "rmse": 0.05000000074505802
+        },
+        "arrival_since_tick_request_s": {
+          "count": 430,
+          "mean": 0.0015350064255816834,
+          "min": 0.0009891420000371909,
+          "max": 0.002985344000023815,
+          "p95": 0.0019453418500006592,
+          "rmse": 0.001554388126061691
+        },
+        "measurement_age_s": {
+          "count": 430,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "imu": {
+        "count": 430,
+        "frame_intervals": {
+          "count": 429,
+          "mean": 1.0,
+          "min": 1,
+          "max": 1,
+          "p95": 1.0,
+          "rmse": 1.0
+        },
+        "simulation_intervals_s": {
+          "count": 429,
+          "mean": 0.05000000074505806,
+          "min": 0.05000000074505806,
+          "max": 0.05000000074505806,
+          "p95": 0.05000000074505806,
+          "rmse": 0.05000000074505802
+        },
+        "arrival_since_tick_request_s": {
+          "count": 430,
+          "mean": 0.0015834855930226567,
+          "min": 0.0010537680000197724,
+          "max": 0.0030387290000248868,
+          "p95": 0.0019889028499875394,
+          "rmse": 0.0016018256515276013
+        },
+        "measurement_age_s": {
+          "count": 430,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        }
+      }
+    },
+    "pair_frame_delta": {
+      "count": 430,
+      "mean": 0.0,
+      "min": 0,
+      "max": 0,
+      "p95": 0.0,
+      "rmse": 0.0
+    },
+    "callback_first": {
+      "gnss": 361,
+      "imu": 69
+    },
+    "contract_status": "PASS"
+  },
+  "shadow_result": {
+    "kind": "M2-B SHADOW",
+    "status": "COMPLETED",
+    "control_source": "M1 GROUND_TRUTH",
+    "sensor_control": false,
+    "performance_gate": "NOT_SET",
+    "errors": [],
+    "last_successful_stage": "evidence_and_restoration",
+    "cleanup": {
+      "errors": [],
+      "collision_query_ok": true,
+      "destroy_147": true,
+      "destroy_146": true,
+      "destroy_145": true,
+      "destroy_144": true,
+      "destroy_143": true,
+      "actors_absent": true,
+      "settings_restored": true,
+      "weather_restored": true,
+      "view_position_error_m": 0.0,
+      "view_angle_error_deg": 0.0,
+      "view_restored": true,
+      "map_unchanged": true,
+      "collisions": [],
+      "ok": true,
+      "shadow_sensor_ids": [
+        146,
+        147
+      ],
+      "shadow_errors": []
+    },
+    "shadow_errors": [],
+    "restoration": {
+      "settings": true,
+      "weather": true,
+      "position_error_m": 0.0,
+      "angle_error_deg": 0.0,
+      "map": true,
+      "ok": true
+    },
+    "contract_status": "PASS"
+  },
+  "gt_trial": {
+    "scope": "M1_FINAL_DIRECT_TRIAL",
+    "kind": "normal",
+    "run_id": "gt_trial",
+    "status": "PASS",
+    "host": "172.29.80.1",
+    "speed_kmh": 20,
+    "offset_m": 0,
+    "capture": true,
+    "started_at": "2026-09-16T23:24:47.255393+09:00",
+    "drive_attempts": 1,
+    "last_successful_stage": "restoration",
+    "errors": [],
+    "run_status": "PASS",
+    "evaluation": {
+      "pass": true,
+      "checks": {
+        "endpoint_stop": true,
+        "cross_track_rmse": true,
+        "cross_track_max": true,
+        "lane_footprint": true,
+        "speed_mae": true,
+        "cruise_samples": true,
+        "speed_peak": true,
+        "frames": true,
+        "recovery": true
+      },
+      "sample_count": 420,
+      "cruise_sample_count": 216,
+      "cruise_speed_mae_mps": 0.10247014759295367,
+      "cross_track_rmse_m": 0.0010732838770864575,
+      "cross_track_max_m": 0.004154224969099208,
+      "min_lane_margin_m": 1.0758219248208782,
+      "peak_speed_mps": 6.011002954985749,
+      "final_speed_mps": 0.0,
+      "remaining_m": 0.2472372598852104,
+      "endpoint_distance_m": 0.24723822145132238,
+      "simulation_seconds": 21.000000312924385
+    },
+    "cleanup": {
+      "errors": [],
+      "collision_query_ok": true,
+      "destroy_147": true,
+      "destroy_146": true,
+      "destroy_145": true,
+      "destroy_144": true,
+      "destroy_143": true,
+      "actors_absent": true,
+      "settings_restored": true,
+      "weather_restored": true,
+      "view_position_error_m": 0.0,
+      "view_angle_error_deg": 0.0,
+      "view_restored": true,
+      "map_unchanged": true,
+      "collisions": [],
+      "ok": true,
+      "shadow_sensor_ids": [
+        146,
+        147
+      ],
+      "shadow_errors": []
+    },
+    "collisions": [],
+    "evidence": {
+      "sample_count": 420,
+      "image_count": 225,
+      "image_bytes": 106431780,
+      "matched_drive_frames": 210,
+      "capture": true,
+      "status": "PASS"
+    },
+    "restoration": {
+      "settings": true,
+      "weather": true,
+      "position_error_m": 0.0,
+      "angle_error_deg": 0.0,
+      "map": true,
+      "ok": true,
+      "status": "PASS"
+    },
+    "finished_at": "2026-09-16T23:25:30.569299+09:00"
+  },
+  "sensors": {
+    "map": "Carla/Maps/Town02",
+    "georeference": {
+      "latitude_origin_deg": 0.0,
+      "longitude_origin_deg": 0.0,
+      "map_id": "Carla/Maps/Town02",
+      "projection": "carla-0.9.16-spherical-tmerc"
+    },
+    "sensors": [
+      {
+        "role": "M2-B shadow localization only",
+        "kind": "gnss",
+        "type_id": "sensor.other.gnss",
+        "sensor_id": 146,
+        "attributes": {
+          "noise_alt_bias": "0.0",
+          "noise_lon_bias": "0.0",
+          "noise_seed": "42",
+          "noise_alt_stddev": "0.0",
+          "sensor_tick": "0.0",
+          "noise_lon_stddev": "0.0",
+          "ros_publish_tf": "true",
+          "ros_frame_id": "",
+          "noise_lat_bias": "0.0",
+          "noise_lat_stddev": "0.0",
+          "ros_name": "",
+          "role_name": "default"
+        },
+        "mounting": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      },
+      {
+        "role": "M2-B shadow localization only",
+        "kind": "imu",
+        "type_id": "sensor.other.imu",
+        "sensor_id": 147,
+        "attributes": {
+          "noise_gyro_bias_y": "0.0",
+          "noise_gyro_bias_x": "0.0",
+          "noise_gyro_stddev_z": "0.0",
+          "noise_gyro_stddev_y": "0.0",
+          "noise_gyro_stddev_x": "0.0",
+          "noise_accel_stddev_z": "0.0",
+          "noise_accel_stddev_y": "0.0",
+          "noise_accel_stddev_x": "0.0",
+          "noise_seed": "42",
+          "sensor_tick": "0.0",
+          "ros_publish_tf": "true",
+          "ros_frame_id": "",
+          "noise_gyro_bias_z": "0.0",
+          "ros_name": "",
+          "role_name": "default"
+        },
+        "mounting": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "pitch": 0,
+          "yaw": 0,
+          "roll": 0
+        }
+      }
+    ],
+    "timing_policy": {
+      "max_age_s": 0.1,
+      "max_pair_interval_s": 0.1
+    },
+    "callback_wait_s": 2.0,
+    "control_source": "unchanged M1 Ground Truth",
+    "noise_scope": "explicit zero-noise capture baseline"
+  },
+  "after": {
+    "observed_at": "2026-09-16T23:25:30.628964+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    }
+  },
+  "phase_speed_comparison": {
+    "scope": "Offline evaluation, no threshold/estimator changes",
+    "input_sha256": {
+      "results\\m2\\m2b-20260916-shadow-01\\sensors\\shadow.jsonl": "02f87e72d537fc0a7b09a8bfab9236321936be84b00279f721c81b6fb73da878",
+      "results\\m2\\m2b-20260916-shadow-01\\gt_trial\\run\\samples.jsonl": "7d092c46ffd75e785612e5f44902bed526477513e306c138d1fb1b01be65bed2",
+      "results\\m2\\m2b-20260916-shadow-01\\speed-2d-3d.csv": "93cff351d8e77699992c1abbb64294b5770a4b3bdfb7f18e6944ed80447ac432"
+    },
+    "gt_speed_definition": "Existing M1 snapshot velocity magnitude in 3D; 2D comparison has this same reference",
+    "lag_definition": "Sensor estimate at t versus GT at t-lag; search -3..3 frames, 50ms resolution, same central index set. Not proof of zero sub-frame delay.",
+    "phases": {
+      "departure_first_5s": {
+        "2d": {
+          "errors": {
+            "mae": 0.03757397948812155,
+            "bias": -0.023801093313449918,
+            "max_abs": 0.17568640547963676,
+            "count": 98
+          },
+          "lag_candidates": [
+            {
+              "lag_frames": -3,
+              "mae": 0.26520579538385447,
+              "bias": -0.19417737335580953,
+              "max_abs": 1.265849944648489,
+              "count": 95
+            },
+            {
+              "lag_frames": -2,
+              "mae": 0.19439014130520496,
+              "bias": -0.1381817091585657,
+              "max_abs": 0.9088979276063127,
+              "count": 95
+            },
+            {
+              "lag_frames": -1,
+              "mae": 0.12360782673272146,
+              "bias": -0.08177176368890231,
+              "max_abs": 0.6011015739647354,
+              "count": 95
+            },
+            {
+              "lag_frames": 0,
+              "mae": 0.03857001500996773,
+              "bias": -0.024362195587674884,
+              "max_abs": 0.17568640547963676,
+              "count": 95
+            },
+            {
+              "lag_frames": 1,
+              "mae": 0.06317523243464414,
+              "bias": 0.03362471404663724,
+              "max_abs": 0.3122817392578323,
+              "count": 95
+            },
+            {
+              "lag_frames": 2,
+              "mae": 0.14169942224239382,
+              "bias": 0.09278191315887262,
+              "max_abs": 0.7148825118574403,
+              "count": 95
+            },
+            {
+              "lag_frames": 3,
+              "mae": 0.20705289507516153,
+              "bias": 0.15259910424097137,
+              "max_abs": 0.9964423071451565,
+              "count": 95
+            }
+          ],
+          "best_lag_frames": 0
+        },
+        "3d": {
+          "errors": {
+            "mae": 0.03736256488413788,
+            "bias": -0.0235067126220859,
+            "max_abs": 0.1756484287669795,
+            "count": 98
+          },
+          "lag_candidates": [
+            {
+              "lag_frames": -3,
+              "mae": 0.2651710180464563,
+              "bias": -0.1940873665320762,
+              "max_abs": 1.2658486932983442,
+              "count": 95
+            },
+            {
+              "lag_frames": -2,
+              "mae": 0.19437428109318328,
+              "bias": -0.1380917023348324,
+              "max_abs": 0.9088966762561679,
+              "count": 95
+            },
+            {
+              "lag_frames": -1,
+              "mae": 0.1236068429817846,
+              "bias": -0.081681756865169,
+              "max_abs": 0.6010748476137644,
+              "count": 95
+            },
+            {
+              "lag_frames": 0,
+              "mae": 0.03851927645300506,
+              "bias": -0.024272188763941577,
+              "max_abs": 0.1756484287669795,
+              "count": 95
+            },
+            {
+              "lag_frames": 1,
+              "mae": 0.06309908962505043,
+              "bias": 0.03371472087037055,
+              "max_abs": 0.312287554757682,
+              "count": 95
+            },
+            {
+              "lag_frames": 2,
+              "mae": 0.1416309332099321,
+              "bias": 0.09287191998260594,
+              "max_abs": 0.7149204885700976,
+              "count": 95
+            },
+            {
+              "lag_frames": 3,
+              "mae": 0.20698172086180885,
+              "bias": 0.15268911106470467,
+              "max_abs": 0.9964434155196611,
+              "count": 95
+            }
+          ],
+          "best_lag_frames": 0
+        }
+      },
+      "endpoint_deceleration": {
+        "2d": {
+          "errors": {
+            "mae": 0.024388581260823283,
+            "bias": 0.019269557476372087,
+            "max_abs": 0.5074718884650196,
+            "count": 105
+          },
+          "lag_candidates": [
+            {
+              "lag_frames": -3,
+              "mae": 0.20666710150951612,
+              "bias": 0.17372964096377455,
+              "max_abs": 1.5304169151073186,
+              "count": 105
+            },
+            {
+              "lag_frames": -2,
+              "mae": 0.14651497688964002,
+              "bias": 0.12289029769319455,
+              "max_abs": 1.4433126312910511,
+              "count": 105
+            },
+            {
+              "lag_frames": -1,
+              "mae": 0.08740508359327194,
+              "bias": 0.07118149391754128,
+              "max_abs": 1.224024694337218,
+              "count": 105
+            },
+            {
+              "lag_frames": 0,
+              "mae": 0.024388581260823283,
+              "bias": 0.019269557476372087,
+              "max_abs": 0.5074718884650196,
+              "count": 105
+            },
+            {
+              "lag_frames": 1,
+              "mae": 0.045694554746577916,
+              "bias": -0.032893917447141714,
+              "max_abs": 0.6518847401922905,
+              "count": 105
+            },
+            {
+              "lag_frames": 2,
+              "mae": 0.10626931565847013,
+              "bias": -0.084876280511945,
+              "max_abs": 1.3601217267903438,
+              "count": 105
+            },
+            {
+              "lag_frames": 3,
+              "mae": 0.16758049387472623,
+              "bias": -0.13703798050679977,
+              "max_abs": 1.4600115907772535,
+              "count": 105
+            }
+          ],
+          "best_lag_frames": 0
+        },
+        "3d": {
+          "errors": {
+            "mae": 0.024400880717789297,
+            "bias": 0.01928629251059386,
+            "max_abs": 0.5074837244436159,
+            "count": 105
+          },
+          "lag_candidates": [
+            {
+              "lag_frames": -3,
+              "mae": 0.20666592387244678,
+              "bias": 0.17374637599799628,
+              "max_abs": 1.5304169922150033,
+              "count": 105
+            },
+            {
+              "lag_frames": -2,
+              "mae": 0.14651402113672404,
+              "bias": 0.12290703272741632,
+              "max_abs": 1.4433127083987358,
+              "count": 105
+            },
+            {
+              "lag_frames": -1,
+              "mae": 0.08740477307529908,
+              "bias": 0.07119822895176305,
+              "max_abs": 1.2240247714449026,
+              "count": 105
+            },
+            {
+              "lag_frames": 0,
+              "mae": 0.024400880717789297,
+              "bias": 0.01928629251059386,
+              "max_abs": 0.5074837244436159,
+              "count": 105
+            },
+            {
+              "lag_frames": 1,
+              "mae": 0.04569098415195018,
+              "bias": -0.03287718241291994,
+              "max_abs": 0.6518729042136941,
+              "count": 105
+            },
+            {
+              "lag_frames": 2,
+              "mae": 0.10626333608663693,
+              "bias": -0.08485954547772323,
+              "max_abs": 1.3601055620857516,
+              "count": 105
+            },
+            {
+              "lag_frames": 3,
+              "mae": 0.16757396650961429,
+              "bias": -0.13702124547257802,
+              "max_abs": 1.4599954260726613,
+              "count": 105
+            }
+          ],
+          "best_lag_frames": 0
+        }
+      }
+    },
+    "max_speed_error_sample": {
+      "frame": 333686.0,
+      "time_s": 830.9328306354582,
+      "speed_2d": 4.518814749490251,
+      "speed_3d": 4.518826585468847,
+      "gt_speed": 4.0113428610252315
+    },
+    "baseline_proposal": "Keep 3D for next controlled comparison provisionally; this zero-noise run alone does not settle 2D/3D choice. No adoption/change made."
+  },
+  "executed_manifest_hashes_match_current": {
+    "src/autonomy/__init__.py": true,
+    "src/autonomy/adapters/__init__.py": true,
+    "src/autonomy/adapters/base.py": true,
+    "src/autonomy/adapters/carla_adapter.py": true,
+    "src/autonomy/adapters/m1_adapter.py": true,
+    "src/autonomy/adapters/m1_session_adapter.py": true,
+    "src/autonomy/adapters/m2_shadow_adapter.py": true,
+    "src/autonomy/behavior.py": true,
+    "src/autonomy/capture_evidence.py": true,
+    "src/autonomy/config.py": true,
+    "src/autonomy/controller.py": true,
+    "src/autonomy/evaluation.py": true,
+    "src/autonomy/ground_truth.py": true,
+    "src/autonomy/localization.py": true,
+    "src/autonomy/metrics.py": true,
+    "src/autonomy/route.py": true,
+    "src/autonomy/runner.py": true,
+    "src/autonomy/sensor_contract.py": true,
+    "src/autonomy/sensor_coordinates.py": true,
+    "src/autonomy/shadow_metrics.py": true,
+    "src/autonomy/types.py": true,
+    "config/m1_route.json": true,
+    "config/project.json": true,
+    "config/scenarios/lead_vehicle.json": true,
+    "config/scenarios/normal.json": true,
+    "config/scenarios/red_light.json": true
+  },
+  "original_artifacts": "results\\m2\\m2b-20260916-shadow-01"
+}

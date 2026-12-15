@@ -1,0 +1,17 @@
+{
+  "method": "ONE_FIXED_LATTICE_COMMON_RECTANGLE",
+  "lateral_samples": 5,
+  "heading_samples": 9,
+  "length_samples": 7,
+  "max_pose_evaluations_per_candidate": 50000,
+  "max_seconds_per_candidate": 10.0,
+  "center_samples": "existing envelope cell midpoints; no adaptive refinement",
+  "width": "2.2m upper bound; smaller widths cannot add containment poses or change rear center",
+  "unsearched": "continuous inter-grid positions, offsets, headings and lengths; support subsets",
+  "stage1": [
+    ["straight", 6017, "front"],
+    ["entry", 6927, "left"],
+    ["middle", 7855, "left"],
+    ["difficult", 8790, "left"]
+  ]
+}

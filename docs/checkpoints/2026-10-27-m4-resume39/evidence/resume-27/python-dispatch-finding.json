@@ -1,0 +1,8 @@
+{
+  "scope": "IN_MEMORY_OFFLINE_FIXTURE_NOT_AN_APPROVAL",
+  "generic_validation": "ACCEPTS_FIXTURE",
+  "same_world_session": false,
+  "selected_legacy_branch": "if not same_world_diagnostic:\n    backend = ScenarioDetectorProcess(root, approval['run_id'], output / 'worker')\n    front = root / 'results/m3/m3d2-20260927-stopped-lead-04/front'\n    entry = json.loads((front / 'images/inventory.jsonl').read_text().splitlines()[0])\n    backend.warmup(stored_image(front, entry), iterations=10)",
+  "readiness": "BLOCKED_FRESH_FOLLOW_BINDING_REQUIRED",
+  "execute_called": false
+}

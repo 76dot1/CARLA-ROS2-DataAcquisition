@@ -1,0 +1,668 @@
+{
+  "status": "M1_DEFINED_SCOPE_VERIFIED",
+  "normal_pass": 3,
+  "offset_pass": 2,
+  "interrupt_pass": 1,
+  "actual_runs_in_this_final_set": 7,
+  "extra_preparation_failures": [
+    "final-20260915-N2 (no drive)"
+  ],
+  "scope": "Town02, ~90m near-straight,20km/h,Ground Truth,empty road,capture=true",
+  "limitations": [
+    "curves",
+    "traffic lights",
+    "lead vehicles",
+    "ROS2",
+    "OpenSCENARIO"
+  ],
+  "runs": {
+    "N1": {
+      "run_id": "final-20260915-N1",
+      "status": "PASS",
+      "run_status": "PASS",
+      "offset_m": 0.0,
+      "capture": true,
+      "sample_count": 420,
+      "image_count": 225,
+      "inventory_count": 225,
+      "image_bytes": 107181859,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_137": true,
+        "destroy_136": true,
+        "destroy_135": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "started_at": "2026-09-15T14:47:25.912089+09:00",
+      "finished_at": "2026-09-15T14:48:09.607525+09:00",
+      "unlisted_files": [],
+      "missing_files": [],
+      "samples_sha256": "ebd48e69f0f2113c34592d47bc1d126c482cfc8e6766123ddd128ff14cbfae46",
+      "last_sample_elapsed_s": 21.000000312924385,
+      "last_sample_speed_mps": 0.0,
+      "errors": [],
+      "evaluation": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 420,
+        "cruise_sample_count": 216,
+        "cruise_speed_mae_mps": 0.10152602990836657,
+        "cross_track_rmse_m": 0.0010950958758172917,
+        "cross_track_max_m": 0.0041379829701058335,
+        "min_lane_margin_m": 1.076503442910699,
+        "peak_speed_mps": 6.012768642709408,
+        "final_speed_mps": 0.0,
+        "remaining_m": 0.249439741473779,
+        "endpoint_distance_m": 0.24943991342758715,
+        "simulation_seconds": 21.000000312924385
+      }
+    },
+    "N2": {
+      "run_id": "final-20260915-N2-retry1",
+      "status": "PASS",
+      "run_status": "PASS",
+      "offset_m": 0.0,
+      "capture": true,
+      "sample_count": 425,
+      "image_count": 227,
+      "inventory_count": 227,
+      "image_bytes": 108152964,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_137": true,
+        "destroy_136": true,
+        "destroy_135": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 3.0517578125e-05,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 3.0517578125e-05,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "started_at": "2026-09-15T16:20:06.023840+09:00",
+      "finished_at": "2026-09-15T16:20:47.847449+09:00",
+      "unlisted_files": [],
+      "missing_files": [],
+      "samples_sha256": "4cc74789bfb5721fc1dc89e212cea13a54198c165d9bbbc3e25bd262ef328f85",
+      "last_sample_elapsed_s": 21.250000316649675,
+      "last_sample_speed_mps": 0.0,
+      "errors": [],
+      "evaluation": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 425,
+        "cruise_sample_count": 221,
+        "cruise_speed_mae_mps": 0.20888095843919868,
+        "cross_track_rmse_m": 0.0011308887633574897,
+        "cross_track_max_m": 0.004119593736922811,
+        "min_lane_margin_m": 1.0765058619392347,
+        "peak_speed_mps": 5.458929705771357,
+        "final_speed_mps": 0.0,
+        "remaining_m": 0.24748974907943477,
+        "endpoint_distance_m": 0.24749022318909206,
+        "simulation_seconds": 21.250000316649675
+      }
+    },
+    "N3": {
+      "run_id": "final-20260915-N3",
+      "status": "PASS",
+      "run_status": "PASS",
+      "offset_m": 0.0,
+      "capture": true,
+      "sample_count": 423,
+      "image_count": 226,
+      "inventory_count": 226,
+      "image_bytes": 108069587,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_140": true,
+        "destroy_139": true,
+        "destroy_138": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "started_at": "2026-09-15T16:28:11.337714+09:00",
+      "finished_at": "2026-09-15T16:28:49.963093+09:00",
+      "unlisted_files": [],
+      "missing_files": [],
+      "samples_sha256": "041c0fd36298df2a32233705529793dd5669d0a4330c7abf271c99105bd02ddd",
+      "last_sample_elapsed_s": 21.15000031515956,
+      "last_sample_speed_mps": 0.0,
+      "errors": [],
+      "evaluation": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 423,
+        "cruise_sample_count": 216,
+        "cruise_speed_mae_mps": 0.1516405222718344,
+        "cross_track_rmse_m": 0.0011465962358197627,
+        "cross_track_max_m": 0.004119502688267944,
+        "min_lane_margin_m": 1.0767926266244219,
+        "peak_speed_mps": 6.09962215774357,
+        "final_speed_mps": 0.0,
+        "remaining_m": 0.24880546456972752,
+        "endpoint_distance_m": 0.24880615989319976,
+        "simulation_seconds": 21.15000031515956
+      }
+    },
+    "+0.5m": {
+      "run_id": "final-20260915-offset-plus05",
+      "status": "PASS",
+      "run_status": "PASS",
+      "offset_m": 0.5,
+      "capture": true,
+      "sample_count": 422,
+      "image_count": 226,
+      "inventory_count": 226,
+      "image_bytes": 107958817,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_143": true,
+        "destroy_142": true,
+        "destroy_141": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "started_at": "2026-09-15T17:24:38.086315+09:00",
+      "finished_at": "2026-09-15T17:25:16.752137+09:00",
+      "unlisted_files": [],
+      "missing_files": [],
+      "samples_sha256": "64b2829c6fe44a6dba0327371e23694bdc4ed39a248f7954c87f4b3d3edfbee1",
+      "last_sample_elapsed_s": 21.1000003144145,
+      "last_sample_speed_mps": 0.0,
+      "errors": [],
+      "evaluation": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 422,
+        "cruise_sample_count": 216,
+        "cruise_speed_mae_mps": 0.1451431051110223,
+        "cross_track_rmse_m": 0.12935524464351464,
+        "cross_track_max_m": 0.5000001333973895,
+        "min_lane_margin_m": 0.5594257797478317,
+        "peak_speed_mps": 6.098823700421967,
+        "final_speed_mps": 0.0,
+        "remaining_m": 0.2483865711544695,
+        "endpoint_distance_m": 0.2483868629910594,
+        "simulation_seconds": 21.1000003144145
+      },
+      "recovery": {
+        "first_sample_time_s": 0.05000000074505806,
+        "first_sample_lateral_m": 0.500000112675467,
+        "first_entry_time_s": 1.750000026077032,
+        "first_entry_lateral_m": 0.24691547733223787,
+        "continuous_until_s": 21.1000003144145,
+        "continuous_duration_s": 19.35000028833747,
+        "held_until_finish": true,
+        "max_abs_error_after_5s_m": 0.004125458462553378,
+        "final_lateral_m": 0.0003807580163251422,
+        "criterion_scope": "project internal; not official course requirement"
+      }
+    },
+    "-0.5m": {
+      "run_id": "manual-20260915-offset-minus05-01",
+      "status": "PASS",
+      "run_status": "PASS",
+      "offset_m": -0.5,
+      "capture": true,
+      "sample_count": 421,
+      "image_count": 225,
+      "inventory_count": 225,
+      "image_bytes": 107756941,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_146": true,
+        "destroy_145": true,
+        "destroy_144": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true
+      },
+      "started_at": "2026-09-15T17:47:17.091156+09:00",
+      "finished_at": "2026-09-15T17:47:54.681952+09:00",
+      "unlisted_files": [],
+      "missing_files": [],
+      "samples_sha256": "28955a4fe04ba5f154b8c61a3d8530ffa99c8ec6c06865b68164aecaa35c887e",
+      "last_sample_elapsed_s": 21.050000313669443,
+      "last_sample_speed_mps": 0.00015510172282972171,
+      "errors": [],
+      "evaluation": {
+        "pass": true,
+        "checks": {
+          "endpoint_stop": true,
+          "cross_track_rmse": true,
+          "cross_track_max": true,
+          "lane_footprint": true,
+          "speed_mae": true,
+          "cruise_samples": true,
+          "speed_peak": true,
+          "frames": true,
+          "recovery": true
+        },
+        "sample_count": 421,
+        "cruise_sample_count": 216,
+        "cruise_speed_mae_mps": 0.10331446296259271,
+        "cross_track_rmse_m": 0.12911238604171138,
+        "cross_track_max_m": 0.500000112675467,
+        "min_lane_margin_m": 0.5595173117282803,
+        "peak_speed_mps": 5.970961822493904,
+        "final_speed_mps": 0.00015510172282972171,
+        "remaining_m": 0.2475505703167329,
+        "endpoint_distance_m": 0.24755117174361427,
+        "simulation_seconds": 21.050000313669443
+      },
+      "recovery": {
+        "first_sample_time_s": 0.05000000074505806,
+        "first_sample_lateral_m": -0.500000112675467,
+        "first_entry_time_s": 1.750000026077032,
+        "first_entry_lateral_m": -0.24338249351263536,
+        "continuous_until_s": 21.050000313669443,
+        "continuous_duration_s": 19.30000028759241,
+        "held_until_finish": true,
+        "max_abs_error_after_5s_m": 0.0055671155451471966,
+        "final_lateral_m": 0.0005456807662827697,
+        "criterion_scope": "project internal; not official course requirement"
+      }
+    },
+    "Ctrl+C first": {
+      "run_id": "manual-20260915-ctrlc-01",
+      "status": "FAIL",
+      "run_status": "INTERRUPTED",
+      "offset_m": 0.0,
+      "capture": true,
+      "sample_count": 161,
+      "image_count": 90,
+      "inventory_count": 89,
+      "image_bytes": 42372076,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_149": true,
+        "destroy_148": true,
+        "destroy_147": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": null,
+      "started_at": "2026-09-15T17:55:17.981267+09:00",
+      "finished_at": "2026-09-15T17:55:34.206407+09:00",
+      "unlisted_files": [
+        "02326678.png"
+      ],
+      "missing_files": [],
+      "samples_sha256": "bf0c5fde8e1e1c74d2505ed3b27ad91a44224fb32b2d434feb3ffe02737d27e5",
+      "last_sample_elapsed_s": 8.050000119954348,
+      "last_sample_speed_mps": 5.490810539572063,
+      "errors": [
+        {
+          "stage": "capture_and_log_evidence",
+          "type": "ValueError",
+          "message": "Capture inventory missing, duplicated or inconsistent",
+          "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/scripts/run_m1_direct_recovery.py\", line 119, in execute\n    record['evidence'] = check_evidence(output, stored, capture)\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/scripts/run_m1_direct_recovery.py\", line 36, in check_evidence\n    raise ValueError('Capture inventory missing, duplicated or inconsistent')\nValueError: Capture inventory missing, duplicated or inconsistent\n"
+        }
+      ],
+      "performance_evaluation": "NOT_APPLICABLE: intentional interruption"
+    },
+    "Ctrl+C retry": {
+      "run_id": "manual-20260915-ctrlc-02",
+      "status": "PASS",
+      "run_status": "INTERRUPTED",
+      "offset_m": 0.0,
+      "capture": true,
+      "sample_count": 141,
+      "image_count": 80,
+      "inventory_count": 80,
+      "image_bytes": 37561868,
+      "collision_count": 0,
+      "cleanup": {
+        "errors": [],
+        "collision_query_ok": true,
+        "destroy_152": true,
+        "destroy_151": true,
+        "destroy_150": true,
+        "actors_absent": true,
+        "settings_restored": true,
+        "weather_restored": true,
+        "view_position_error_m": 0.0,
+        "view_angle_error_deg": 0.0,
+        "view_restored": true,
+        "map_unchanged": true,
+        "collisions": [],
+        "ok": true
+      },
+      "restoration": {
+        "settings": true,
+        "weather": true,
+        "position_error_m": 0.0,
+        "angle_error_deg": 0.0,
+        "map": true,
+        "ok": true,
+        "status": "PASS"
+      },
+      "started_at": "2026-09-15T18:25:18.275041+09:00",
+      "finished_at": "2026-09-15T18:25:34.774372+09:00",
+      "unlisted_files": [],
+      "missing_files": [],
+      "samples_sha256": "0bf2360c846f695aec3f1c4415005e9895f0f5d32bf12ccb3178fa5ec51f0323",
+      "last_sample_elapsed_s": 7.050000105053186,
+      "last_sample_speed_mps": 5.4697643667721865,
+      "errors": [],
+      "performance_evaluation": "NOT_APPLICABLE: intentional interruption"
+    }
+  },
+  "code_cohort_differences_from_ctrlc02": {
+    "N1": [
+      "src/autonomy/adapters/m1_adapter.py",
+      "src/autonomy/capture_evidence.py",
+      "src/autonomy/runner.py"
+    ],
+    "N2": [
+      "src/autonomy/adapters/m1_adapter.py",
+      "src/autonomy/capture_evidence.py",
+      "src/autonomy/runner.py"
+    ],
+    "N3": [
+      "src/autonomy/adapters/m1_adapter.py",
+      "src/autonomy/capture_evidence.py",
+      "src/autonomy/runner.py"
+    ],
+    "+0.5m": [
+      "src/autonomy/adapters/m1_adapter.py",
+      "src/autonomy/capture_evidence.py",
+      "src/autonomy/runner.py"
+    ],
+    "-0.5m": [
+      "src/autonomy/adapters/m1_adapter.py",
+      "src/autonomy/capture_evidence.py",
+      "src/autonomy/runner.py"
+    ],
+    "Ctrl+C first": [
+      "src/autonomy/adapters/m1_adapter.py",
+      "src/autonomy/capture_evidence.py",
+      "src/autonomy/runner.py"
+    ],
+    "Ctrl+C retry": []
+  },
+  "current_source_hashes": {
+    "src/autonomy/__init__.py": "415a6e4efcfb32656eed0e3687eda93c5d5778f7a65ae12882a89267e76217ea",
+    "src/autonomy/adapters/__init__.py": "a1d065f3bda01369f4f066be590aee3484416c99ad9b340fadb471b9bd8af417",
+    "src/autonomy/adapters/base.py": "465592e9cdaa0077a3e7c39950140004bb41007070760ba564537f488d107c6e",
+    "src/autonomy/adapters/carla_adapter.py": "789811f7be1ff36f4676bec5af1c1477672d8201865945b6c70602177507aa1c",
+    "src/autonomy/adapters/m1_adapter.py": "96d24fb3ab8e01a60d6e9cb0dd6335d502062d6f78096b605a511604bf471454",
+    "src/autonomy/adapters/m1_session_adapter.py": "8653fe44e0c05a3cb9ab208fae78675453b45dda1908f7d93733bb6f42d5d780",
+    "src/autonomy/behavior.py": "e91b9bb3f9745f64d601ba3ea8126820822fa4bd06daf1e19c1cd20c089f537e",
+    "src/autonomy/capture_evidence.py": "10378e8fc895292d0bac128a4a87471008ca6e71901d6e9970a0a8154d244267",
+    "src/autonomy/config.py": "7781f3b03a2f63233f369a7c1979bf850ee509e831cab96325bb32b76fdfa148",
+    "src/autonomy/controller.py": "148088d98dee71aad031e774f219e488bb5f9b23481bd05ac1253c08f375c5d1",
+    "src/autonomy/evaluation.py": "33c5445a849c82213922795619687ec5dce64b8e3778ace4a67b9dcc2c7f9485",
+    "src/autonomy/metrics.py": "01d58b204624228793f0e34a0c43106a6ab9cf972cf27d9cc2973eaba697f004",
+    "src/autonomy/route.py": "8ecae4ea92bd71caad56b76cfd4ef72a9670209e083f0c694dbfab5dcf0fd597",
+    "src/autonomy/runner.py": "ef71e4af84f71b22073ed1e2e4f66154c971f6401d0c94b3b4cd37f392e815fb",
+    "src/autonomy/types.py": "c4081cb9c6f5d23c4ae58ff5bfdcefaba3ff0b49413cc5b848fc7121b5cd17be",
+    "config/m1_route.json": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171",
+    "config/project.json": "001d535b3ce0c22be656527c124bcb8c3b626dbaa635adffa8af23fb8594883f",
+    "config/scenarios/lead_vehicle.json": "34ba4dcb1e6997ade44326ee25872d4612cfb729c594acde958cf8192169285e",
+    "config/scenarios/normal.json": "cb2a94d3653b8092c1c93b367614f3ff2c89e2a90685c95aeb2e79bf056614ff",
+    "config/scenarios/red_light.json": "fcdb6165cb2a187fc8311181615d2e44cbdac5b8166ee7edb2fe799c155a107e"
+  },
+  "originals": [
+    {
+      "path": "results/m1/final-20260915-N1/recovery-result.json",
+      "bytes": 9696,
+      "sha256": "a9cf6366cc4fbc8316f81b425f6df1aadb06b3ec21ea5c09274205f864b4b2c6"
+    },
+    {
+      "path": "results/m1/final-20260915-N1/run/result.json",
+      "bytes": 45690,
+      "sha256": "ec65546cffecbce5cc649350850a2bbb0700ba2cc40b11362ab139d27128d9a5"
+    },
+    {
+      "path": "results/m1/final-20260915-N1/run/samples.jsonl",
+      "bytes": 283688,
+      "sha256": "ebd48e69f0f2113c34592d47bc1d126c482cfc8e6766123ddd128ff14cbfae46"
+    },
+    {
+      "path": "results/m1/final-20260915-N2-retry1/recovery-result.json",
+      "bytes": 9723,
+      "sha256": "ad08b52a6fd1a02dc0a795db29d645209e19269580f733e78794248807c7c020"
+    },
+    {
+      "path": "results/m1/final-20260915-N2-retry1/run/result.json",
+      "bytes": 46043,
+      "sha256": "bb2fde9a1cdb87a02c8a6b2d54331e6335a83b963c0c548cb255ef7d5dde3a25"
+    },
+    {
+      "path": "results/m1/final-20260915-N2-retry1/run/samples.jsonl",
+      "bytes": 286707,
+      "sha256": "4cc74789bfb5721fc1dc89e212cea13a54198c165d9bbbc3e25bd262ef328f85"
+    },
+    {
+      "path": "results/m1/final-20260915-N3/recovery-result.json",
+      "bytes": 9004,
+      "sha256": "82ecb8d751b1f292797d162ca34983cd8ba2a51f79a7035626a37fa9b33428f7"
+    },
+    {
+      "path": "results/m1/final-20260915-N3/run/result.json",
+      "bytes": 46398,
+      "sha256": "f79abd91e18f7d058fb4fa49cafb99fe38d3a00e1a055c62edde49d9b21046ad"
+    },
+    {
+      "path": "results/m1/final-20260915-N3/run/samples.jsonl",
+      "bytes": 286731,
+      "sha256": "041c0fd36298df2a32233705529793dd5669d0a4330c7abf271c99105bd02ddd"
+    },
+    {
+      "path": "results/m1/final-20260915-offset-plus05/recovery-result.json",
+      "bytes": 9006,
+      "sha256": "0f5995fccb8ce1c936385219d3ec6c9b4bce5dc2978736dbdac76514de2a7757"
+    },
+    {
+      "path": "results/m1/final-20260915-offset-plus05/run/result.json",
+      "bytes": 46493,
+      "sha256": "3aef02cd015e0e159fb90dd9a113df98308815759b43b4730747a92f757f7113"
+    },
+    {
+      "path": "results/m1/final-20260915-offset-plus05/run/samples.jsonl",
+      "bytes": 286421,
+      "sha256": "64b2829c6fe44a6dba0327371e23694bdc4ed39a248f7954c87f4b3d3edfbee1"
+    },
+    {
+      "path": "results/m1/manual-20260915-offset-minus05-01/recovery-result.json",
+      "bytes": 9039,
+      "sha256": "d8a9c974c87e9099b922442bbb74006dccf29750a9da10938e6c697478bce2f3"
+    },
+    {
+      "path": "results/m1/manual-20260915-offset-minus05-01/run/result.json",
+      "bytes": 46401,
+      "sha256": "e179ee45c6260af58b178b8512787a21885b9e1528c3d57515108ca2f54e48a6"
+    },
+    {
+      "path": "results/m1/manual-20260915-offset-minus05-01/run/samples.jsonl",
+      "bytes": 286153,
+      "sha256": "28955a4fe04ba5f154b8c61a3d8530ffa99c8ec6c06865b68164aecaa35c887e"
+    },
+    {
+      "path": "results/m1/manual-20260915-ctrlc-01/recovery-result.json",
+      "bytes": 5388,
+      "sha256": "ae88ab233bc2aa14c95bfe47573829af25f37e7449f0603cdd3658eb216eff5f"
+    },
+    {
+      "path": "results/m1/manual-20260915-ctrlc-01/run/result.json",
+      "bytes": 30332,
+      "sha256": "c5bf1109917f2cd8f65bb52c10b9bbd9e1bd13ccecfd97ef7b23944557595b5a"
+    },
+    {
+      "path": "results/m1/manual-20260915-ctrlc-01/run/samples.jsonl",
+      "bytes": 108074,
+      "sha256": "bf0c5fde8e1e1c74d2505ed3b27ad91a44224fb32b2d434feb3ffe02737d27e5"
+    },
+    {
+      "path": "results/m1/manual-20260915-ctrlc-02/recovery-result.json",
+      "bytes": 8479,
+      "sha256": "93dcb0221ab72ad8fb4ce67544c4a029da64386b9a29600ac7aec65f0fc9fea6"
+    },
+    {
+      "path": "results/m1/manual-20260915-ctrlc-02/run/result.json",
+      "bytes": 29721,
+      "sha256": "ef3a6ba925c9e3df56ed2b53df463b71edb59ff0442613e6e682ab5f07a8a00a"
+    },
+    {
+      "path": "results/m1/manual-20260915-ctrlc-02/run/samples.jsonl",
+      "bytes": 94662,
+      "sha256": "0bf2360c846f695aec3f1c4415005e9895f0f5d32bf12ccb3178fa5ec51f0323"
+    }
+  ],
+  "representative_images": [
+    {
+      "file": "carla-N1-driving.png",
+      "original": "results/m1/final-20260915-N1/run/frames/00003033.png",
+      "sha256": "2e031cc78b638e81085005ebf3fab69a04c3f2adc0191d6dc541f3b4a50ed35c",
+      "run_id": "final-20260915-N1",
+      "frame": 3033,
+      "simulation_seconds": 10.221742030233145,
+      "elapsed_s": 5.000000074505806,
+      "speed_mps": 5.77202407332059,
+      "lateral_error_m": -0.0006068408760778533
+    },
+    {
+      "file": "carla-minus05-recovery.png",
+      "original": "results/m1/manual-20260915-offset-minus05-01/run/frames/02145450.png",
+      "sha256": "673e84ab99a533832e5cd7fbe576b939434a290ebc9b0bd1cd32b6bd88710c3e",
+      "run_id": "manual-20260915-offset-minus05-01",
+      "frame": 2145450,
+      "simulation_seconds": 5196.097357444465,
+      "elapsed_s": 1.700000025331974,
+      "speed_mps": 4.9762529604994,
+      "lateral_error_m": -0.2561172377445367
+    }
+  ]
+}

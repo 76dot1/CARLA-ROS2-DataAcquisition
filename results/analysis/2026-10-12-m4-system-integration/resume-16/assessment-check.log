@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "preparation": {
+    "status": "PASS",
+    "elapsed_sim_s": 1.3000000193715096,
+    "stable_hold_sim_s": 1.0000000149011612,
+    "start_frame": 118118,
+    "stable_since_frame": 118124,
+    "ready_frame": 118144,
+    "stable_max_ego_speed_mps": 0.18555307388307837,
+    "stable_max_lead_speed_mps": 0.18555307388307837
+  },
+  "inference": {
+    "status": "PASS",
+    "request_id": 1,
+    "frame": 118146,
+    "parent_elapsed_s": 1.4036612790000014,
+    "timeout_s": 2.0,
+    "same_process_durations_s": {
+      "MODEL_PREDICT": 1.343494804,
+      "INFERENCE": 1.359231045
+    },
+    "warmup": {
+      "saved_rgb_inference": "NOT_RUN",
+      "reason": "SAME_WORLD_DIAGNOSTIC_REUSE_PRIOR_EVIDENCE"
+    },
+    "worker_cleanup": {
+      "session_id": "m4sr-20261013-town02-brake-only-16",
+      "pid": 421,
+      "exit_code": 0,
+      "forced_kill": false,
+      "failure": null,
+      "errors": [],
+      "cooperative_eof_requested": true,
+      "kill_reason": null,
+      "alive": false
+    },
+    "timing_limit": "Same-process monotonic duration including instrumentation, not pure GPU time."
+  },
+  "actors": {
+    "status": "PASS",
+    "initial_count": 111,
+    "final_count": 111,
+    "remaining_new_count": 0,
+    "missing_initial_count": 0,
+    "initial_id_and_type_set_preserved": true,
+    "vehicle_walker_sensor_final": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "intermediate_status": "PENDING_FINAL_READBACK",
+    "intermediate_actor_count": 120,
+    "intermediate_friction_present": true,
+    "automatic_unknown_actor_destroy": false
+  },
+  "actuation": {
+    "status": "PASS",
+    "full_brake_application_count": 31,
+    "actual_control_readback_count": 29,
+    "positive_throttle_count": 0,
+    "normal_follow": "NOT_RUN",
+    "collision_events": 0,
+    "supervisor_veto_events": 0
+  }
+}
+Evidence files: 127

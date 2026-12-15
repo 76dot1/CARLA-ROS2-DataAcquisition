@@ -1,0 +1,145 @@
+{
+  "UTC": "2026-10-13T11:37:02.3167930+00:00",
+  "Status": "UNCHANGED_PASS",
+  "Rules": [
+    {
+      "Matches": true,
+      "Store": "PersistentStore",
+      "Rule": {
+        "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Enabled": "True",
+        "Direction": "Inbound",
+        "Action": "Allow",
+        "Profile": "Public",
+        "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "EdgeTraversalPolicy": "DeferToUser",
+        "Protocol": "TCP",
+        "LocalAddress": [
+          "Any"
+        ],
+        "RemoteAddress": [
+          "Any"
+        ],
+        "LocalPort": [
+          "Any"
+        ],
+        "RemotePort": [
+          "Any"
+        ]
+      }
+    },
+    {
+      "Matches": true,
+      "Store": "PersistentStore",
+      "Rule": {
+        "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Enabled": "True",
+        "Direction": "Inbound",
+        "Action": "Allow",
+        "Profile": "Public",
+        "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "EdgeTraversalPolicy": "DeferToUser",
+        "Protocol": "UDP",
+        "LocalAddress": [
+          "Any"
+        ],
+        "RemoteAddress": [
+          "Any"
+        ],
+        "LocalPort": [
+          "Any"
+        ],
+        "RemotePort": [
+          "Any"
+        ]
+      }
+    },
+    {
+      "Matches": true,
+      "Store": "ActiveStore",
+      "Rule": {
+        "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Enabled": "True",
+        "Direction": "Inbound",
+        "Action": "Allow",
+        "Profile": "Public",
+        "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "EdgeTraversalPolicy": "DeferToUser",
+        "Protocol": "TCP",
+        "LocalAddress": [
+          "Any"
+        ],
+        "RemoteAddress": [
+          "Any"
+        ],
+        "LocalPort": [
+          "Any"
+        ],
+        "RemotePort": [
+          "Any"
+        ]
+      }
+    },
+    {
+      "Matches": true,
+      "Store": "ActiveStore",
+      "Rule": {
+        "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "Enabled": "True",
+        "Direction": "Inbound",
+        "Action": "Allow",
+        "Profile": "Public",
+        "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+        "EdgeTraversalPolicy": "DeferToUser",
+        "Protocol": "UDP",
+        "LocalAddress": [
+          "Any"
+        ],
+        "RemoteAddress": [
+          "Any"
+        ],
+        "LocalPort": [
+          "Any"
+        ],
+        "RemotePort": [
+          "Any"
+        ]
+      }
+    }
+  ],
+  "WERPresent": false,
+  "WERSameAsBefore": true,
+  "DumpFolderPresent": false,
+  "RelatedProcesses": [],
+  "TCP": [],
+  "UDP": [],
+  "PreparationArtifacts": [
+    {
+      "Present": false,
+      "Name": "diagnostics-settings"
+    },
+    {
+      "Present": false,
+      "Name": "approval.json"
+    },
+    {
+      "Present": false,
+      "Name": "execution-budget"
+    }
+  ],
+  "RuntimeArtifacts": [
+    {
+      "Path": "results\\m4\\m4sr-20261013-town02-brake-only-10",
+      "Present": false
+    },
+    {
+      "Path": "results\\m4\\m4sr-20261013-town02-brake-only-10-checks",
+      "Present": false
+    },
+    {
+      "Path": "results\\m4\\m4sr-20261013-town02-brake-only-10-server",
+      "Present": false
+    }
+  ],
+  "Restoration": "NOT_RUN_NO_CHANGES_APPLIED"
+}

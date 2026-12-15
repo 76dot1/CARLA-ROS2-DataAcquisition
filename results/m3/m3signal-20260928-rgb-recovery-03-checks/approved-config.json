@@ -1,0 +1,30 @@
+{
+  "attempt": 1,
+  "max_sessions": 2,
+  "renderer": "DX11",
+  "target": "results\\m3\\m3signal-20260928-rgb-recovery-03-checks\\selected-static-target.json",
+  "stationary": true,
+  "rgb_spawn": true,
+  "rgb_listen": true,
+  "gnss": true,
+  "imu": true,
+  "dynamic_spectator_follow": false,
+  "dt": 0.05,
+  "acquisition_max_ticks": 40,
+  "color_ticks": {
+    "RED": 60,
+    "YELLOW": 60,
+    "GREEN": 60
+  },
+  "transition_ticks": 5,
+  "frame_history": 64,
+  "rgb_queue": 16,
+  "final_drain_wall_s": 1.0,
+  "image_budget_bytes": 209715200,
+  "actual_rhi_required": false,
+  "attempt2_only": "render crash/no RGB => scene bypass; clear harness defect => offline fix and one retry; RGB+ROI issue => offline only",
+  "attempt_in_current_request": 2,
+  "rhi_evidence_policy": "RECORD_ONLY",
+  "scene": "Town02 road15 lane1",
+  "reason": "Attempt1 actual RenderThread Assert; fresh process/ports0 confirmed; scene-only bypass"
+}

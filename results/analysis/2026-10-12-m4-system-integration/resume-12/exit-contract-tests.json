@@ -1,0 +1,61 @@
+[
+  {
+    "ParentExit": 0,
+    "ChildExit": 0,
+    "Case": "apply-ok",
+    "Status": "EXIT_OBSERVED",
+    "Pass": true
+  },
+  {
+    "ParentExit": 0,
+    "ChildExit": 0,
+    "Case": "restore-ok",
+    "Status": "EXIT_OBSERVED",
+    "Pass": true
+  },
+  {
+    "ParentExit": 7,
+    "ChildExit": 7,
+    "Case": "apply-fail",
+    "Status": "EXIT_OBSERVED",
+    "Pass": true
+  },
+  {
+    "ParentExit": 9,
+    "ChildExit": 9,
+    "Case": "restore-fail",
+    "Status": "EXIT_OBSERVED",
+    "Pass": true
+  },
+  {
+    "ParentExit": 1,
+    "ChildExit": null,
+    "Case": "denied",
+    "Status": "UAC_OR_LAUNCH_FAILED",
+    "Pass": true
+  },
+  {
+    "ParentExit": 0,
+    "SyntheticDispatch": true,
+    "Pass": true,
+    "Case": "parent-ok",
+    "ApplyExit": 0,
+    "RestoreExit": 0
+  },
+  {
+    "ParentExit": 1,
+    "SyntheticDispatch": false,
+    "Pass": true,
+    "Case": "parent-apply-fail",
+    "ApplyExit": 7,
+    "RestoreExit": 0
+  },
+  {
+    "ParentExit": 1,
+    "SyntheticDispatch": true,
+    "Pass": true,
+    "Case": "parent-restore-fail",
+    "ApplyExit": 0,
+    "RestoreExit": 9
+  }
+]

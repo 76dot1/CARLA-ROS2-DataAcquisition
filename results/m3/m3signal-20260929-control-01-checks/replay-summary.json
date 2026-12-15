@@ -1,0 +1,23 @@
+{
+  "frames": 1200,
+  "roi_recomputed_matches": 1200,
+  "predictions": {
+    "RED": 920,
+    "GREEN": 219,
+    "YELLOW": 61
+  },
+  "all_label_matches": 1200,
+  "transition_frames": 25,
+  "transition_predictions": {
+    "RED": 10,
+    "GREEN": 10,
+    "YELLOW": 5
+  },
+  "transition_label_matches": 25,
+  "abort_count": 0,
+  "behaviors": {
+    "CRUISE": 1198,
+    "EMERGENCY_STOP": 2
+  },
+  "scope": "saved actual ROI pixels + same-frame sensor pose replay through shared HSV and existing Behavior/Controller; no actual moving/latency replay; all25 transition frames included"
+}

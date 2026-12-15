@@ -1,0 +1,26 @@
+{
+  "Status": "READ_CONFIRMED",
+  "StartUTC": "2026-10-13T12:04:38.3394219+00:00",
+  "EndUTC": "2026-10-13T12:09:19.7907562+00:00",
+  "Filter": {
+    "LogName": "Application",
+    "Providers": "Application Error / WER / .NET Runtime when present",
+    "MessageRegex": "CarlaUE4",
+    "Ids": [
+      1000,
+      1001,
+      1026
+    ]
+  },
+  "Events": [
+    {
+      "Message": "오류 버킷 1209123720581367285, 유형 5\r\n이벤트 이름: RADAR_PRE_LEAK_64\r\n응답: 사용할 수 없음\r\nCab ID: 0\r\n\r\n문제 서명:\r\nP1: CarlaUE4-Win64-Shipping.exe\r\nP2: 4.26.2.0\r\nP3: 10.0.26200.2.0.0\r\nP4: \r\nP5: \r\nP6: \r\nP7: \r\nP8: \r\nP9: \r\nP10: \r\n\r\n첨부 파일:\r\n\\\\?\\C:\\Users\\thk0631\\AppData\\Local\\Temp\\RDR778.tmp\\empty.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.7bf5138c-3c75-4a03-927a-ca4c657990c2.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.0dddc287-5c57-4032-955c-fa9579bb4bcf.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.5ee5bb8e-008e-45a5-84e7-204057be0e0f.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.455ee412-7c01-4f58-b813-fba34e0d47a6.tmp.xml\r\n\r\n이 파일은 다음에서 사용할 수 있습니다.\r\nNULL\r\n\r\n분석 기호: \r\n해결 방법 재확인: 0\r\n보고서 ID: 206a6325-440e-40d4-aa18-98f00174c1a0\r\n보고서 상태: 268435456\r\n해시된 패킷: f5ad9f6731bad581f0c7ab9e1ec045f5\r\nCab Guid: 0",
+      "TimeUTC": "2026-10-13T12:05:42.1360930Z",
+      "Provider": "Windows Error Reporting",
+      "XML": "<Event xmlns='http://schemas.microsoft.com/win/2004/08/events/event'><System><Provider Name='Windows Error Reporting' Guid='{0ead09bd-2157-539a-8d6d-c87f95b64d70}'/><EventID>1001</EventID><Version>0</Version><Level>4</Level><Task>0</Task><Opcode>0</Opcode><Keywords>0x8000000000000000</Keywords><TimeCreated SystemTime='2026-10-13T12:05:42.1360930Z'/><EventRecordID>44825</EventRecordID><Correlation ActivityID='{62bc5413-30dc-410e-9f7b-20ddbf7b982b}'/><Execution ProcessID='9276' ThreadID='20644'/><Channel>Application</Channel><Computer>Legends</Computer><Security UserID='S-1-5-21-3976180039-4192613390-853835148-1003'/></System><EventData><Data Name='Bucket'>1209123720581367285</Data><Data Name='BucketType'>5</Data><Data Name='EventName'>RADAR_PRE_LEAK_64</Data><Data Name='Response'>사용할 수 없음</Data><Data Name='CabId'>0</Data><Data Name='P1'>CarlaUE4-Win64-Shipping.exe</Data><Data Name='P2'>4.26.2.0</Data><Data Name='P3'>10.0.26200.2.0.0</Data><Data Name='P4'></Data><Data Name='P5'></Data><Data Name='P6'></Data><Data Name='P7'></Data><Data Name='P8'></Data><Data Name='P9'></Data><Data Name='P10'></Data><Data Name='AttachedFiles'>\r\n\\\\?\\C:\\Users\\thk0631\\AppData\\Local\\Temp\\RDR778.tmp\\empty.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.7bf5138c-3c75-4a03-927a-ca4c657990c2.tmp.WERInternalMetadata.xml\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.0dddc287-5c57-4032-955c-fa9579bb4bcf.tmp.csv\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.5ee5bb8e-008e-45a5-84e7-204057be0e0f.tmp.txt\r\n\\\\?\\C:\\ProgramData\\Microsoft\\Windows\\WER\\Temp\\WER.455ee412-7c01-4f58-b813-fba34e0d47a6.tmp.xml</Data><Data Name='StorePath'>NULL</Data><Data Name='AnalysisSymbol'></Data><Data Name='Rechecking'>0</Data><Data Name='ReportId'>206a6325-440e-40d4-aa18-98f00174c1a0</Data><Data Name='ReportStatus'>268435456</Data><Data Name='HashedBucket'>f5ad9f6731bad581f0c7ab9e1ec045f5</Data><Data Name='CabGuid'>0</Data></EventData></Event>",
+      "Id": 1001,
+      "RecordId": 44825
+    }
+  ],
+  "Error": null
+}

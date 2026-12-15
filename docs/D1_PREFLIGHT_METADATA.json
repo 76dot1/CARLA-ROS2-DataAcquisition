@@ -1,0 +1,79 @@
+{
+  "checked_at": "2026-09-10T22:45:04+09:00",
+  "observed": {
+    "free_gib": {
+      "C": 27.28,
+      "D": 161.45
+    },
+    "windows_features": {
+      "VirtualMachinePlatform": "Disabled (CIM InstallState=2)",
+      "Microsoft-Windows-Subsystem-Linux": "Disabled (CIM InstallState=2)"
+    },
+    "wslconfig_exists": false,
+    "temp_drive": "C:",
+    "tcp_2000_2001_listener_count": 0,
+    "vc_x64": "v14.51.36247.00 installed",
+    "bundled_python": "3.12.14 x64"
+  },
+  "artifacts": [
+    {
+      "item": "CARLA Windows",
+      "version": "0.9.16",
+      "bytes": 7812252810,
+      "source": "https://downloads.carlasim.com/Windows/CARLA_0.9.16.zip",
+      "method": "HEAD HTTP200",
+      "uncompressed_bytes": null
+    },
+    {
+      "item": "WSL MSI x64",
+      "version": "2.7.13",
+      "bytes": 258985984,
+      "source": "https://github.com/microsoft/WSL/releases/download/2.7.13/wsl.2.7.13.0.x64.msi",
+      "method": "GitHub release API",
+      "sha256": "a3505a50f4cc585551d11d9de824ba4375448d7a68f2e71d3fb315fa986fc754"
+    },
+    {
+      "item": "Ubuntu WSL amd64",
+      "version": "22.04.5",
+      "bytes": 360684292,
+      "source": "https://releases.ubuntu.com/jammy/ubuntu-22.04.5-wsl-amd64.wsl",
+      "method": "HEAD HTTP200 + Microsoft distribution manifest",
+      "sha256": "4499c4fe257f2fc83145b429ce211a0a43fd590e70d6261ede616210947d9f8f"
+    },
+    {
+      "item": "carla Python3.10 Linux",
+      "version": "0.9.16",
+      "bytes": 34199760,
+      "source": "https://pypi.org/project/carla/0.9.16/",
+      "method": "PyPI JSON",
+      "sha256": "52b1f2fafb0655e25954f9f6d1e97c211a4da404217fd1d0094b4b7350737c95"
+    },
+    {
+      "item": "carla Python3.12 Windows",
+      "version": "0.9.16",
+      "bytes": 5037190,
+      "source": "https://pypi.org/project/carla/0.9.16/",
+      "method": "PyPI JSON",
+      "sha256": "f1f22d153b1a43b579d90e816b7016ca19f1483ca64cbc5ebbcd4dbf325e3356"
+    }
+  ],
+  "not_run": [
+    "downloads of full installation artifacts",
+    "installation",
+    "configuration changes",
+    "CARLA",
+    "ROS2",
+    "ScenarioRunner",
+    "unit tests"
+  ],
+  "diagnostics": [
+    {
+      "action": "Remote ZIP directory via HTTP Range",
+      "result": "HTTP200 instead of required206; aborted before reading body",
+      "exit_code": 1,
+      "interpretation": "Uncompressed size unknown; not a CARLA execution or D1 compatibility failure"
+    }
+  ],
+  "total_listed_download_bytes": 8471160036,
+  "total_listed_download_gib": 7.88938257470727
+}

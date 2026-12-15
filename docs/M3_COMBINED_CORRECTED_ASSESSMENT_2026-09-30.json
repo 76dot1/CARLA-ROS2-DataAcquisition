@@ -1,0 +1,181 @@
+{
+  "verdict": "LIMITED ACTUAL PASS",
+  "run_id": "m3combined-20260930-lead-signal-02",
+  "actual_sessions": 1,
+  "retry": 0,
+  "runtime_original_status": "PASS_PENDING_SERVER_EXIT",
+  "command_call_attempts": 647,
+  "command_call_returns": 647,
+  "completed_cycles": 647,
+  "startup_cycles": 4,
+  "normal_cycles": 643,
+  "safety_cycle_calls": 0,
+  "finally_brake_counted": false,
+  "first_return_frame": 12257,
+  "first_normal_frame": 12261,
+  "runtime_frames": [
+    12257,
+    12903
+  ],
+  "observation_s": 32.350000482052565,
+  "phase_counts": {
+    "STARTUP": 3,
+    "APPROACH": 475,
+    "GREEN_LEAD_HOLD": 40,
+    "LEAD_MOVE": 57,
+    "EGO_RESTART": 72
+  },
+  "behavior_counts": {
+    "EMERGENCY_STOP": 5,
+    "CRUISE": 41,
+    "FOLLOW": 601
+  },
+  "GREEN_stationary_lead": {
+    "verdict": "PASS",
+    "frames_phase": [
+      12735,
+      12774
+    ],
+    "boundary_frame": 12775,
+    "duration_s": 2.0000000298023224,
+    "lead_cap_range_mps": [
+      0.0,
+      0.0009116343515464346
+    ],
+    "signal_cap_mps": 2,
+    "endpoint_cap_mps": 2,
+    "gt_speed_range_mps": [
+      0.0,
+      0.002183360978996626
+    ],
+    "harness_override": false
+  },
+  "lead_restart": {
+    "verdict": "PASS",
+    "motion_start_frame": 12775,
+    "motion_start_simtime_s": 48.799010433256626,
+    "sensor_distance_m": 2.1657434663698627,
+    "gt_distance_m": 2.165743466368167
+  },
+  "gap_gt_range_m": [
+    2.9827717986598112,
+    8.0000001867338
+  ],
+  "gap_estimate_range_m": [
+    2.991022283542379,
+    8.018044434130374
+  ],
+  "minimum_ego_line_margin_m": 12.380887036851444,
+  "minimum_lead_line_margin_m": 4.214696699025688,
+  "final_gt_gap_m": 3.266705635042434,
+  "final_ego_gt_speed_mps": 0.03507836915198379,
+  "final_ego_sensor_speed_mps": 0.05554534512698385,
+  "stop_criterion": "sensor/GT <=0.2m/s continuously >=1s; exact standstill NOT_VERIFIED",
+  "lead_age_range_s": [
+    0.0,
+    0.15000000223517418
+  ],
+  "signal_age_range_s": [
+    0.0,
+    0.05000000074505806
+  ],
+  "startup_missing_lead_cycles": 3,
+  "normal_invalid": 0,
+  "freshness_abort": 0,
+  "gt_decision_fallback": 0,
+  "signal_mutations": 0,
+  "collision": 0,
+  "RED_moving_lead_actual_frames": 0,
+  "RED_moving_lead_scope": "OFFLINE_ONLY",
+  "detector_counts": {
+    "camera_frames": 646,
+    "eligible": 323,
+    "scheduled": 323,
+    "processed": 323,
+    "success_empty": 0,
+    "success_detected": 323,
+    "failure": 0,
+    "superseded": 0,
+    "cancelled_pending": 0,
+    "not_scheduled": 323,
+    "rejected_input": 0,
+    "skipped_busy": 0,
+    "events": 1292,
+    "results_evicted": 0,
+    "candidate_count": 10193,
+    "abandoned_active": 0
+  },
+  "callbacks": {
+    "rgb": 677,
+    "radar": 677
+  },
+  "association_frames": 323,
+  "association_status": {
+    "SUCCESS": 323
+  },
+  "cleanup": true,
+  "owned_absence": "PASS",
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post_actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "server_exit": 0,
+  "ports": [],
+  "first_image": {
+    "frame": 12227,
+    "timestamp_s": 21.39901002496481,
+    "file": "00012227.bgra",
+    "width": 1280,
+    "height": 720,
+    "encoding": "BGRA8",
+    "bytes": 3686400,
+    "sha256": "ca45f36f26682d811c18984483a048ad9f4cb70ac51e1f2566680f130663356b"
+  },
+  "tick_interval_s": {
+    "min": 0.050072065,
+    "mean": 0.06962375215804598,
+    "max": 11.829790139,
+    "below50ms": 0
+  },
+  "timing_scope": "startup model pause included; no general real-time claim",
+  "evidence_total_bytes": 128551167,
+  "source_hashes_verified": 203,
+  "historical_hash_verification": [
+    {
+      "manifest": "results/m3/m3combined-20260929-lead-signal-01-checks/evidence-manifest.json",
+      "verified": 42
+    },
+    {
+      "manifest": "results/m3/m3signal-20260929-control-01-checks/evidence-manifest.json",
+      "verified": 331
+    }
+  ],
+  "front_drain": {
+    "state": "FINISHED",
+    "failure": null,
+    "active_callbacks": 0,
+    "quiescent": true,
+    "queued_packets": 0,
+    "occupied_packets": 0,
+    "reserved_payload_bytes": 0
+  },
+  "owned_actor_ids": [
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+  ]
+}

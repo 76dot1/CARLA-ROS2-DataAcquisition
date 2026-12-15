@@ -1,0 +1,62 @@
+{
+  "run_id": "m3signal-20260928-shadow-02-no-follow",
+  "status": "FAIL",
+  "actual_attempts": 1,
+  "started_at": "2026-09-28T01:25:50.276535+09:00",
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_signal_shadow.py\", line 34, in main\n    result['environment']=adapter.prepare(cfg);write(out/'prepare-snapshot.json',SessionObserver().snapshot('localhost'))\n                          ^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_adapter.py\", line 51, in prepare\n    env=super().prepare(config,offset,False)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m2_control_adapter.py\", line 66, in prepare\n    self.tap = ControlTap(self.folder, self.provider)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m2_shadow_adapter.py\", line 23, in __init__\n    folder.mkdir(parents=True, exist_ok=False)\n  File \"C:\\Users\\thk0631\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1311, in mkdir\n    os.mkdir(self, mode)\nFileExistsError: [WinError 183] \ud30c\uc77c\uc774 \uc774\ubbf8 \uc788\uc73c\ubbc0\ub85c \ub9cc\ub4e4 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4: 'results\\\\m3\\\\m3signal-20260928-shadow-02-no-follow'\n"
+  ],
+  "gt_decision_input": 0,
+  "drain_pending_frames": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "signal_restore_errors": []
+  },
+  "signal_group_saved": [
+    {
+      "id": 28,
+      "state": "Red",
+      "frozen": false,
+      "red": 2.0,
+      "yellow": 3.0,
+      "green": 10.0
+    },
+    {
+      "id": 29,
+      "state": "Green",
+      "frozen": false,
+      "red": 2.0,
+      "yellow": 3.0,
+      "green": 10.0
+    },
+    {
+      "id": 30,
+      "state": "Red",
+      "frozen": false,
+      "red": 2.0,
+      "yellow": 3.0,
+      "green": 10.0
+    }
+  ],
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "finished_at": "2026-09-28T01:25:57.874356+09:00"
+}

@@ -1,0 +1,18 @@
+{
+  "run_id": "m3b4b-20260923-single-lead-01",
+  "checkpoint": "85c79796380bb689a85e595e5d1d99f2b9ae2ba9",
+  "maximum_actual_runs": 1,
+  "server_pid": 16420,
+  "condition": "unchanged B3B4; Town02 N0 seed2042 ego/lead MKZ2020 same lane target20km/h gap30m ClearNoon; window8s",
+  "association_confidence": 0.1,
+  "raw_confidence": 0.05,
+  "criteria": [
+    "same-frame measurement only; no latest fallback",
+    "no systemic projection/contract failure",
+    "positive-IoU best selected Camera candidate against same-frame visible GT has Radar evidence in multiple frames, not just one; report IoU/temporal distribution without production ratio threshold",
+    "pipeline complete/stable, collision0, invalid0, drains/cleanup/restoration/server exit PASS"
+  ],
+  "evaluation": "GT is post-hoc only; best positive IoU among association candidates; report IoU>=0.3 and >=0.5 descriptively, not acceptance tuning",
+  "candidate_status": "0 containing points: NO_RADAR_EVIDENCE; unique membership points: ASSOCIATED; overlap-only: AMBIGUOUS; ambiguous points remain separately flagged even for ASSOCIATED candidate",
+  "overlays": "same five preselected evidence frames from original runner; add projected points offline; no selective re-inference"
+}

@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "resolution": 384,
+  "actual_carla": 0,
+  "inference_calls": 91,
+  "environment": {
+    "torch": "2.10.0+cu128",
+    "rfdetr": "1.10.1",
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "weights_sha256": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+  },
+  "load": {
+    "cpu_s": 2.086836317999996,
+    "transfer_s": 0.19864346299999625,
+    "config": {
+      "encoder": "dinov2_windowed_small",
+      "out_feature_indexes": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "dec_layers": 2,
+      "two_stage": true,
+      "projector_scale": [
+        "P4"
+      ],
+      "hidden_dim": 256,
+      "patch_size": 16,
+      "num_windows": 2,
+      "sa_nheads": 8,
+      "ca_nheads": 16,
+      "dec_n_points": 2,
+      "num_queries": 300,
+      "num_select": 300,
+      "postprocess_trace_alpha": 0.2,
+      "bbox_reparam": true,
+      "lite_refpoint_refine": true,
+      "layer_norm": true,
+      "amp": true,
+      "num_channels": 3,
+      "num_classes": 90,
+      "pretrain_weights": "/home/taeho/.cache/m3-perception-rfdetr/rf-detr-nano.pth",
+      "device": "cuda",
+      "resolution": 384,
+      "group_detr": 13,
+      "gradient_checkpointing": false,
+      "compile": false,
+      "fused_optimizer": true,
+      "positional_encoding_size": 24,
+      "ia_bce_loss": true,
+      "segmentation_head": false,
+      "use_grouppose_keypoints": false,
+      "keypoint_cross_attn": true,
+      "inter_instance_kp_attn": false,
+      "grouppose_keypoint_dim_downscale": 1,
+      "dual_projector": false,
+      "dual_projector_kp_only": false,
+      "num_keypoints_per_class": [],
+      "num_decoder_registers": 0,
+      "mask_downsample_ratio": 4,
+      "backbone_lora": false,
+      "freeze_encoder": false,
+      "license": "Apache-2.0",
+      "model_name": null
+    }
+  },
+  "first_inference_ms": 1249.1640080000082,
+  "warmup": {
+    "n": 10,
+    "mean_ms": 16.731842899997673,
+    "p50_ms": 15.075207999984741,
+    "p95_ms": 21.018962150003517,
+    "max_ms": 21.658418000015445
+  },
+  "accuracy_records": 20,
+  "file_png_write_ms": {
+    "n": 20,
+    "mean_ms": 243.69054034999778,
+    "p50_ms": 244.38686549999034,
+    "p95_ms": 253.39019744998268,
+    "max_ms": 254.56704699999477
+  },
+  "A": {
+    "n": 60,
+    "mean_ms": 21.047465683334583,
+    "p50_ms": 15.717609500001117,
+    "p95_ms": 49.03719364999972,
+    "max_ms": 52.36732000000188
+  },
+  "B": {
+    "n": 48,
+    "mean_ms": 3.2393449583321874,
+    "p50_ms": 3.1485490000022764,
+    "p95_ms": 4.701628750007103,
+    "max_ms": 5.730441999986624
+  },
+  "memory": {
+    "gpu_peak_allocated": 168234496,
+    "gpu_peak_reserved": 195035136,
+    "cpu_process_maxrss_bytes": 1955209216,
+    "cpu_current_status": [
+      "VmHWM:\t 1910164 kB",
+      "VmRSS:\t 1910164 kB"
+    ]
+  },
+  "forward_shapes": [
+    [
+      1,
+      3,
+      384,
+      384
+    ]
+  ],
+  "forward_calls": 91,
+  "post_target_sizes": [
+    [
+      720,
+      1280
+    ]
+  ]
+}

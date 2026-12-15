@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "categories": {
+    "WINDOWS_WSL_ENTRY": "PASS",
+    "PYTHON_BOOTSTRAP": "PASS",
+    "ROS2_ENVIRONMENT": "PASS",
+    "ACTUAL_DDS_READY": "PASS",
+    "ACTUAL_DDS_REQUEST_REPLY": "PASS",
+    "SINGLE_CORE_STEP": "PASS",
+    "COMMAND_TARGET_STATE_MATCH": "PASS",
+    "RTT_AND_STREAM_TIMING": "PASS",
+    "WORKER_CLEANUP": "PASS",
+    "WSL_FINAL_STATE": "PASS",
+    "TIMEOUT_AND_ABORT": {
+      "status": "PASS_NORMAL_SMOKE",
+      "violations": 0,
+      "fault_injection": "NOT_RUN",
+      "detection_lateness": "NOT_RUN"
+    },
+    "PRESERVATION": "PASS"
+  },
+  "metrics": {
+    "requests": 10,
+    "frames": [
+      112727,
+      112728,
+      112729,
+      112730,
+      112731,
+      112732,
+      112733,
+      112734,
+      112735,
+      112736
+    ],
+    "rtt": {
+      "count": 10,
+      "min_s": 0.009061560000001023,
+      "mean_s": 0.012488140100000145,
+      "max_s": 0.015499441000001113
+    },
+    "stream": {
+      "count": 9,
+      "min_s": 0.05008570900000109,
+      "mean_s": 0.050091157111111194,
+      "max_s": 0.050096309000000616
+    },
+    "core_compute": {
+      "count": 10,
+      "min_s": 0.0024621150000001535,
+      "mean_s": 0.0030816114000000285,
+      "max_s": 0.003406303999998528
+    },
+    "core_queue": {
+      "count": 10,
+      "min_s": 0.00022939700000002006,
+      "mean_s": 0.0006129909000000211,
+      "max_s": 0.0011548539999992613
+    },
+    "readiness": {
+      "peer_graph_to_ready_s": 0.010961201999998949,
+      "peer_hello_publish_to_ready_s": 0.006342914999999394,
+      "measurement": "same peer monotonic clock; excludes pre-graph process/import/discovery initialization"
+    },
+    "case_elapsed_s": 1.7915321979999996,
+    "rtt_over_02_count": 0,
+    "timeout_detection": "NOT_RUN_NO_TIMEOUT",
+    "abort_fault_injection": "NOT_RUN",
+    "cross_process_monotonic_subtraction": false
+  },
+  "binding": {
+    "run_id": "m4dds-resume33-4356c86dd98648e785ed1709e6a49286",
+    "session_id": "scenario-smoke-252659e3a00249d39ad13bfe77f68813",
+    "world_id": 17474855519469859596,
+    "ego_id": 112,
+    "core_config_sha256": "8e65e1ddcf595c757324d6c5cfbc2c7c62031e9d491969f3149cba0f5d54cfa3"
+  },
+  "entry_session": "m4dds-entry-resume35-21a4791dcfe14ac9bdd3f061ea584524",
+  "actual_wsl_boots": 1,
+  "automatic_retry": 0,
+  "script_argv_interpreter_verified": true,
+  "linux_getcwd_readback": "NOT_VERIFIED_NOT_RECORDED",
+  "linux_root_absolute_contract": "PASS",
+  "proposal_messages": 10,
+  "vehicle_apply": 0,
+  "carla": "NOT_RUN",
+  "source_policies_changed": false,
+  "actual_a_b_c": "NOT_RUN",
+  "namespace": [
+    [
+      "scenario_core",
+      "/m4_scenario/s_88bbd5956c4e853f4c2e156fa711c3d02ead76345149ab6526707c9dc0495262"
+    ],
+    [
+      "scenario_peer",
+      "/m4_scenario/s_88bbd5956c4e853f4c2e156fa711c3d02ead76345149ab6526707c9dc0495262"
+    ]
+  ],
+  "provenance": "Request/reply wire equality and IDs from actual timelines; values vs stored originals; Controller state vs direct reference",
+  "states_from_historical_raw": "Full internal state was not a historical raw field; compared to direct recomputation",
+  "scope_status": "SINGLE_ACTUAL_SMOKE_PASS"
+}

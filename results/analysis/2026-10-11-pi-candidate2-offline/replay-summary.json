@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "legacy_commands_and_stamps": 1119,
+  "command_mismatches": 0,
+  "original_pair_evaluation_exact": true,
+  "original_pair_performance": "FAIL",
+  "runs": {
+    "baseline": {
+      "count": 549,
+      "commands_and_stamps_exact": true,
+      "integral_state_exact": true,
+      "old_metrics_exact": true,
+      "first_suppression": {
+        "frame": 69213,
+        "sensor_timestamp_s": 47.312100768089294,
+        "relative_s": 1.1500000171363354,
+        "sensor_speed_mps": 3.9196780802088482,
+        "target_mps": 5.555555555555555,
+        "original_command": {
+          "steer": 0.00026412407721755187,
+          "throttle": 0.9144555087188093,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 47.312100768089294,
+            "frame": 69213,
+            "valid": true
+          }
+        },
+        "candidate2_recalculated_command": {
+          "steer": 0.00026412407721755187,
+          "throttle": 0.9058764235566422,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 47.312100768089294,
+            "frame": 69213,
+            "valid": true
+          }
+        },
+        "integral_trace": {
+          "sensor_dt_s": 0.05000000074505806,
+          "filtered_rise_mps2": 7.096559182414676,
+          "weight": 0.5668687222724564,
+          "error_mps": 1.6358774753467071,
+          "integral_before": 0.0,
+          "integral_trial": 0.03542748558304203,
+          "positive_decay": 0.0012951960499684992,
+          "integral_used": 0.03413228953307353,
+          "p_term": 0.899732611440689,
+          "i_term": 0.006143812115953236,
+          "effort": 0.9058764235566422,
+          "integral_stored": 0.03413228953307353
+        },
+        "integral_stored": 0.03413228953307353
+      },
+      "first_sensor_crossing": {
+        "frame": 69280,
+        "sensor_timestamp_s": 50.662100818008184,
+        "relative_s": 4.500000067055225,
+        "sensor_speed_mps": 5.78521727670992,
+        "target_mps": 5.555555555555555,
+        "original_command": {
+          "steer": -0.0011478925456536208,
+          "throttle": 0.195755816608168,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 50.662100818008184,
+            "frame": 69280,
+            "valid": true
+          }
+        },
+        "candidate2_recalculated_command": {
+          "steer": -0.0011478925456536208,
+          "throttle": 0.0924434693361505,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 50.662100818008184,
+            "frame": 69280,
+            "valid": true
+          }
+        },
+        "integral_trace": {
+          "sensor_dt_s": 0.05000000074505806,
+          "filtered_rise_mps2": 5.016091758013026,
+          "weight": 1.0,
+          "error_mps": -0.22966172115436478,
+          "integral_before": 1.3105850686508924,
+          "integral_trial": 1.2991019824220629,
+          "positive_decay": 0.0837830048051121,
+          "integral_used": 1.2153189776169508,
+          "p_term": -0.12631394663490064,
+          "i_term": 0.21875741597105114,
+          "effort": 0.0924434693361505,
+          "integral_stored": 1.2153189776169508
+        },
+        "integral_stored": 1.2153189776169508
+      },
+      "suppressed_cycles": 193
+    },
+    "candidate": {
+      "count": 570,
+      "commands_and_stamps_exact": true,
+      "integral_state_exact": true,
+      "old_metrics_exact": true,
+      "first_suppression": {
+        "frame": 64312,
+        "sensor_timestamp_s": 38.52279331535101,
+        "relative_s": 1.1500000171363354,
+        "sensor_speed_mps": 3.9196780802088482,
+        "target_mps": 5.555555555555555,
+        "original_command": {
+          "steer": 0.00026412407721755187,
+          "throttle": 0.9144555087188093,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 38.52279331535101,
+            "frame": 64312,
+            "valid": true
+          }
+        },
+        "candidate2_recalculated_command": {
+          "steer": 0.00026412407721755187,
+          "throttle": 0.9058764235566422,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 38.52279331535101,
+            "frame": 64312,
+            "valid": true
+          }
+        },
+        "integral_trace": {
+          "sensor_dt_s": 0.05000000074505806,
+          "filtered_rise_mps2": 7.096559182414676,
+          "weight": 0.5668687222724564,
+          "error_mps": 1.6358774753467071,
+          "integral_before": 0.0,
+          "integral_trial": 0.03542748558304203,
+          "positive_decay": 0.0012951960499684992,
+          "integral_used": 0.03413228953307353,
+          "p_term": 0.899732611440689,
+          "i_term": 0.006143812115953236,
+          "effort": 0.9058764235566422,
+          "integral_stored": 0.03413228953307353
+        },
+        "integral_stored": 0.03413228953307353
+      },
+      "first_sensor_crossing": {
+        "frame": 64379,
+        "sensor_timestamp_s": 41.8727933652699,
+        "relative_s": 4.500000067055225,
+        "sensor_speed_mps": 5.78521727670992,
+        "target_mps": 5.555555555555555,
+        "original_command": {
+          "steer": -0.0011478925456536208,
+          "throttle": 0.0,
+          "brake": 0.12838090212528994,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 41.8727933652699,
+            "frame": 64379,
+            "valid": true
+          }
+        },
+        "candidate2_recalculated_command": {
+          "steer": -0.0011478925456536208,
+          "throttle": 0.0924434693361505,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 41.8727933652699,
+            "frame": 64379,
+            "valid": true
+          }
+        },
+        "integral_trace": {
+          "sensor_dt_s": 0.05000000074505806,
+          "filtered_rise_mps2": 5.016091758013026,
+          "weight": 1.0,
+          "error_mps": -0.22966172115436478,
+          "integral_before": 1.3105850686508924,
+          "integral_trial": 1.2991019824220629,
+          "positive_decay": 0.0837830048051121,
+          "integral_used": 1.2153189776169508,
+          "p_term": -0.12631394663490064,
+          "i_term": 0.21875741597105114,
+          "effort": 0.0924434693361505,
+          "integral_stored": 1.2153189776169508
+        },
+        "integral_stored": 1.2153189776169508
+      },
+      "suppressed_cycles": 161
+    }
+  },
+  "candidate2_actual_performance": "NOT_RUN_NOT_VERIFIED",
+  "runtime_imports": []
+}

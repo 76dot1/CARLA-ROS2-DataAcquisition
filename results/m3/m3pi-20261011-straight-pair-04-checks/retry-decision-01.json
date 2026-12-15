@@ -1,0 +1,27 @@
+{
+  "reason": "CONFIRMED_UTC_LOCAL_COMPARISON_ERROR_IN_WINDOW_HELPER",
+  "old_attempt": "m3pi-20261011-straight-baseline-04",
+  "runner_attempts": 0,
+  "source_changes": {
+    "scripts/m3_pi_window.ps1": {
+      "before": "5927efbb497c70ad456fdc0a3641601f041e0eb04e618c4c47371ad0e12fb1a6",
+      "after": "a7d7a309b012a466d7237c590a099c4c6bb221b7aeaf5473502882e05359a4c3"
+    },
+    "tests/test_m3_pi_session.py": {
+      "before": "a33791230c476895dda287a5baae623deb58f77a5205ab41cec620899194aa7a",
+      "after": "2cdb3e71e9889aed72e212ad5063294d4464625b027956527564f761a2fe5dcc"
+    }
+  },
+  "tests": 18,
+  "pass_count": 18,
+  "exit_code": 0,
+  "previous_server_and_supervisor_exit": 0,
+  "ports_and_processes_absent": true,
+  "new_ids": [
+    "m3pi-20261011-straight-baseline-05",
+    "m3pi-20261011-straight-candidate-05"
+  ],
+  "measurement_or_controller_change": false,
+  "remaining_server_budget": 3,
+  "remaining_runner_budget": 4
+}

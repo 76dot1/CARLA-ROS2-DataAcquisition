@@ -1,0 +1,103 @@
+{
+  "ActiveRules": [
+    {
+      "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "TCP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    },
+    {
+      "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "UDP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    }
+  ],
+  "Status": "APPLIED",
+  "UTC": "2026-10-13T10:33:34.7130038+00:00",
+  "DumpACL": "BUILTIN\\Administrators Allow  FullControl\nBUILTIN\\Administrators Allow  268435456\nNT AUTHORITY\\SYSTEM Allow  FullControl\nNT AUTHORITY\\SYSTEM Allow  268435456\nNT AUTHORITY\\Authenticated Users Allow  Modify, Synchronize\nNT AUTHORITY\\Authenticated Users Allow  -536805376\nBUILTIN\\Users Allow  ReadAndExecute, Synchronize\nBUILTIN\\Users Allow  -1610612736",
+  "TaskId": "m4sr-20261013-brake-only-08",
+  "WER": {
+    "DumpFolder": "D:\\CARLA\\diagnostics\\dumps\\m4sr-20261013-brake-only-08",
+    "DumpType": 1,
+    "DumpCount": 2
+  },
+  "Rules": [
+    {
+      "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "TCP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    },
+    {
+      "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "UDP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    }
+  ]
+}

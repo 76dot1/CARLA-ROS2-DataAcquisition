@@ -1,0 +1,37 @@
+{
+  "status": "FAIL",
+  "prepare_returned": false,
+  "actual_attempts": 1,
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_signal_prepare_smoke.py\", line 25, in main\n    result['actual_attempts']=1;a.setup_signal(target);result['environment']=a.prepare(config);result['prepare_returned']=True;result['iterations']=a.iteration;a.safe()\n                                                                             ^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_prepare_smoke.py\", line 35, in prepare\n    result=CarlaAdapter.prepare(self,config,offset,False)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py\", line 104, in prepare\n    for _ in range(20):self.tick()\n                       ^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_prepare_smoke.py\", line 46, in tick\n    self._snapshot=snapshot;self.follow_view();return frame\n                            ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_prepare_smoke.py\", line 50, in follow_view\n    spectator=self.call('world.get_spectator',self._world.get_spectator,lambda a:a.id)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_prepare_smoke.py\", line 23, in call\n    result=fn();self.record(name,'SUCCESS',elapsed_ns=time.monotonic_ns()-start,result=describe(result));return result\n           ^^^^\nRuntimeError: time-out of 10000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000\n",
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_signal_prepare_smoke.py\", line 31, in main\n    post=SessionObserver().snapshot('localhost');write(out/'post.json',post);result['restoration']=compare_snapshots(before,post)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_session_adapter.py\", line 87, in snapshot\n    sv = call('server_version', client.get_server_version)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_session_adapter.py\", line 69, in call\n    result = operation()\n             ^^^^^^^^^^^\nRuntimeError: time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000\n"
+  ],
+  "static_target_preflight": {
+    "candidate_count": 1,
+    "semantic_match": true,
+    "actor_id": 28,
+    "road": 5,
+    "lane": -1,
+    "stop_s": 61.383682250976584,
+    "geometry_count": 8
+  },
+  "group_ids_order": [
+    28,
+    29,
+    30
+  ],
+  "cleanup": {
+    "errors": [
+      "restore_view: time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+      "restore_settings: time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000"
+    ],
+    "collision_query_ok": true,
+    "destroy_136": false,
+    "destroy_135": false,
+    "cleanup_error": "time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+    "restore_error": "time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+    "collisions": [],
+    "ok": false,
+    "signal_restore_errors": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-09-17T20:40:22.0788609+09:00",
+  "server_pid": 11004,
+  "server_start": "2026-09-17T19:55:30.056947+09:00",
+  "ports": {
+    "2000": 11004,
+    "2001": 11004,
+    "2002": 11004
+  },
+  "windows_related_python_scenario_ros2_clients": [],
+  "windows_candidates": [
+    {
+      "pid": 26500,
+      "classification": "existing server launcher supervisor; start_m1_town02.ps1 WaitForExit; no CARLA API client"
+    },
+    {
+      "pid": 12004,
+      "classification": "this one-time read-only process inspection"
+    }
+  ],
+  "wsl": {
+    "observed_at": "2026-09-17T20:41:07.943284+09:00",
+    "self_pid": 303,
+    "candidates": []
+  },
+  "limitation": "One-time local process-name/command inspection, not proof that no external or differently named client exists"
+}

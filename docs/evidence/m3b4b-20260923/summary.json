@@ -1,0 +1,178 @@
+{
+  "at": "2026-09-23T11:24:40.718770+09:00",
+  "run_id": "m3b4b-20260923-single-lead-01",
+  "checkpoint": "85c79796380bb689a85e595e5d1d99f2b9ae2ba9",
+  "runtime_status": "RUNTIME_PASS_PENDING_SERVER_EXIT",
+  "actual_runs": 1,
+  "processed_camera_frames": 79,
+  "same_frame_radar_available": 79,
+  "missing_radar_frames": 0,
+  "camera_candidates_total": 1443,
+  "camera_candidates_per_frame": {
+    "n": 79,
+    "min": 4,
+    "mean": 18.265822784810126,
+    "p50": 18.0,
+    "p95": 28.0,
+    "max": 32
+  },
+  "projected_radar_points_per_frame": {
+    "n": 79,
+    "min": 37,
+    "mean": 49.11392405063291,
+    "p50": 49.0,
+    "p95": 56.0,
+    "max": 58
+  },
+  "candidate_status": {
+    "AMBIGUOUS": 750,
+    "NO_RADAR_EVIDENCE": 643,
+    "ASSOCIATED": 50
+  },
+  "point_status": {
+    "UNMATCHED": 2916,
+    "AMBIGUOUS": 902,
+    "UNIQUE": 62
+  },
+  "candidates_with_points_per_frame": {
+    "n": 79,
+    "min": 2,
+    "mean": 10.126582278481013,
+    "p50": 10.0,
+    "p95": 15.099999999999994,
+    "max": 17
+  },
+  "gt_visible_frames": 79,
+  "gt_best_positive_iou_frames": 79,
+  "gt_best_iou": {
+    "n": 79,
+    "min": 0.07175651821009231,
+    "mean": 0.7934999353849975,
+    "p50": 0.8495516050286885,
+    "p95": 0.9291899232458407,
+    "max": 0.9526715376117804
+  },
+  "gt_best_radar_evidence_frames": 79,
+  "gt_best_radar_evidence_ratio": 1.0,
+  "gt_best_unique_evidence_frames": 1,
+  "gt_best_ambiguous_evidence_frames": 79,
+  "gt_best_point_count_all_frames": {
+    "n": 79,
+    "min": 5,
+    "mean": 10.430379746835444,
+    "p50": 10.0,
+    "p95": 15.099999999999994,
+    "max": 20
+  },
+  "gt_best_point_count_supported_frames": {
+    "n": 79,
+    "min": 5,
+    "mean": 10.430379746835444,
+    "p50": 10.0,
+    "p95": 15.099999999999994,
+    "max": 20
+  },
+  "lead_point_status": {
+    "AMBIGUOUS": 822,
+    "UNIQUE": 2
+  },
+  "lead_raw_depth_m": {
+    "n": 824,
+    "min": 30.377017974853516,
+    "mean": 36.323324393300176,
+    "p50": 36.52743339538574,
+    "p95": 37.91266098022461,
+    "max": 59.763187408447266
+  },
+  "lead_forward_depth_m": {
+    "n": 824,
+    "min": 30.376994386408985,
+    "mean": 36.31949154410226,
+    "p50": 36.524880835073034,
+    "p95": 37.90320663894471,
+    "max": 59.73555693546386
+  },
+  "lead_azimuth_rad": {
+    "n": 824,
+    "min": -0.027637340128421783,
+    "mean": -0.0009105025316422999,
+    "p50": -0.0005980199784971774,
+    "p95": 0.018503240961581454,
+    "max": 0.029304025694727898
+  },
+  "lead_altitude_rad": {
+    "n": 824,
+    "min": -0.03370106220245361,
+    "mean": -0.002000518032931705,
+    "p50": -0.0006487671053037047,
+    "p95": 0.01158218877390027,
+    "max": 0.020365998148918152
+  },
+  "lead_raw_radial_velocity_mps": {
+    "n": 824,
+    "min": -6.043703556060791,
+    "mean": 0.9656516086615408,
+    "p50": 0.7427980899810791,
+    "p95": 5.7878471374511715,
+    "max": 5.795035362243652
+  },
+  "lead_velocity_eligibility": {
+    "True": 824
+  },
+  "temporal_evidence": {
+    "first": 6.915588639676571,
+    "last": 14.715588755905628,
+    "first_frame": 19398,
+    "last_frame": 19554
+  },
+  "diagnostic_iou": {
+    "0.3": {
+      "matched_frames": 78,
+      "radar_supported_frames": 78
+    },
+    "0.5": {
+      "matched_frames": 73,
+      "radar_supported_frames": 73
+    },
+    "0.7": {
+      "matched_frames": 64,
+      "radar_supported_frames": 64
+    }
+  },
+  "original_file_count": 57,
+  "original_bytes": 99373968,
+  "initial_gap_m": 29.99727337318245,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 191
+  },
+  "server_exit": 0,
+  "post_settings": {
+    "synchronous_mode": false,
+    "no_rendering_mode": false,
+    "fixed_delta_seconds": null,
+    "substepping": true,
+    "max_substep_delta_time": 0.01,
+    "max_substeps": 10,
+    "max_culling_distance": 0.0,
+    "deterministic_ragdolls": true,
+    "tile_stream_distance": 3000.0,
+    "actor_active_distance": 2000.0,
+    "spectator_as_ego": true
+  },
+  "post_actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "checks": {
+    "runtime": true,
+    "same_frame": true,
+    "repeat_gt_matched_evidence": true,
+    "post_actor0": true,
+    "post_async": true,
+    "server_exit0": true,
+    "budget_with_analysis_pending": true
+  },
+  "verdict": "PASS"
+}

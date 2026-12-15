@@ -1,0 +1,437 @@
+{
+  "run_id": "m3signal-20260928-rgb-recovery-03",
+  "status": "FAIL",
+  "started_at": "2026-09-28T12:59:11.873869+09:00",
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_signal_recovery.py\", line 112, in main\n    result['environment']=a.prepare(cfg);result['prepare_returned']=True\n                          ^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_adapter.py\", line 53, in prepare\n    env=super().prepare(config,offset,False)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m2_control_adapter.py\", line 62, in prepare\n    environment = super().prepare(config, offset, capture)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py\", line 77, in prepare\n    self.metadata['route_map_validation']=validate_route_map(\n                                          ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\route_map_validation.py\", line 60, in validate_route_map\n    reject('canonical lane/s/junction/width')\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\route_map_validation.py\", line 37, in reject\n    raise RuntimeError(f'Route map mismatch: point {index}: {reason}')\nRuntimeError: Route map mismatch: point 0: canonical lane/s/junction/width\n"
+  ],
+  "actual_attempts": 1,
+  "gt_decision_input": 0,
+  "rhi": {
+    "renderer_requested": "dx11",
+    "renderer_observed": null,
+    "renderer_verification": "UNVERIFIED",
+    "rhi_evidence_policy": "RECORD_ONLY",
+    "process_id": 9200,
+    "command_line": "\"D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe\" /Game/Carla/Maps/Town02 -windowed -ResX=1280 -ResY=720 -quality-level=Low -nosound -carla-rpc-port=2000 -NoSplash -dx11 -log -stdout -FullStdOutLogOutput -FORCELOGFLUSH -abslog=\"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\results\\m3\\m3signal-20260928-rgb-recovery-03-server\\Unreal.log\"",
+    "reason": "No active RHI declaration in startup log"
+  },
+  "rhi_evidence_policy": "RECORD_ONLY",
+  "static_target_match": true,
+  "drain_pending_frames": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "signal_restore_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "global_signal_restoration": {
+    "saved": [
+      {
+        "id": 25,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 26,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 27,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 28,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 29,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 30,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 31,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 32,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 33,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 34,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 35,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 36,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 37,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 38,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 39,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 40,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 41,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 42,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 43,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 44,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 45,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 46,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 47,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 48,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      }
+    ],
+    "post": [
+      {
+        "id": 25,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 26,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 27,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 28,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 29,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 30,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 31,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 32,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 33,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 34,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 35,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 36,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 37,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 38,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 39,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 40,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 41,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 42,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 43,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 44,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 45,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 46,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 47,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 48,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      }
+    ],
+    "ok": true
+  },
+  "rgb_callbacks": 0,
+  "rgb_listen_calls": 0,
+  "finished_at": "2026-09-28T12:59:18.290539+09:00"
+}

@@ -1,0 +1,18 @@
+{
+  "failed_unique_test_methods": [
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_corridor_aborts_and_attempts_cleanup",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_default_b_stop_still_ends_at_red",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_forever_red_is_timeout_not_endpoint_success",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_gt_evaluation_cannot_change_control_commands",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_primary_command_error_and_secondary_cleanup_errors_preserved",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_red_boundary_crossing_is_not_retirement_success",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_red_wait_green_two_then_endpoint_and_real_apply",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_is_safe_stop_not_abort_or_success"
+  ],
+  "failure_events": 21,
+  "passed_unique_methods": 57,
+  "cause": "New test compared in-memory tuples with JSON arrays; runner already uses tuples in MotionTarget reasons. Normalize through JSON exactly as existing regression test does. Original tests and policy unchanged."
+}

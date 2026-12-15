@@ -1,0 +1,202 @@
+# M4 재개17 — Town02 정지 선행차 센서 기반 FOLLOW 단일 실제시험
+
+## 1. 실행 목표 및 승인
+
+재개16 BRAKE_ONLY 실제 진단 PASS를 확인했습니다.
+
+이번 지시문을 사용자가 직접 전달한 경우, 아래 조건의 **정지 선행차 FOLLOW 실제시험 1회**를 새롭게 승인합니다.
+
+목표는 실제 CARLA 환경에서 다음 폐루프를 검증하는 것입니다.
+
+GNSS/IMU → EgoState
+RGB/Radar → WorldState 및 LeadSelection
+→ FOLLOW/Behavior → MotionTarget
+→ 기존 Baseline PI Controller
+→ 실제 throttle/brake/steer 적용
+→ 센서·GT 독립 평가
+
+이번에는 양의 throttle 적용을 허용하지만, 반드시 모든 사전 준비와 센서 유효성 검사를 통과한 이후여야 합니다.
+
+새 Run ID와 승인·실행 영수증을 생성하고 과거 실행 예산은 재사용하지 마세요.
+
+## 2. 고정 시험 조건
+
+기존 Town02 정지 선행차 XOSC 시나리오를 그대로 사용합니다.
+
+- 요청 목표속도 상한: 10km/h
+- 초기 차량 간 범퍼 간격: 10±0.5m
+- 정상 접근량: 최소 1m
+- 목표 최종 간격: 3m
+- 허용 최종 GT 간격: 2.5~4.5m
+- GT 간격 2m 미만: 즉시 안전중단
+- 최종 Ego 센서속도와 GT 속도: 각각 0.2m/s 이하
+- 정지 상태 유지: 연속 1초 이상
+- 선행차 준비 제한: 기존 2초
+- 정상 FOLLOW 관측창: 최대 18 simulation초
+- 충돌: 0회
+
+초기 간격은 물리적 안정화 후, 정상 FOLLOW 시작 전 실제 GT 범퍼 간격으로 검증합니다.
+
+접근량은 실제 전진 거리와 범퍼 간격 감소량을 구분해 기록하고, 기존 평가 계약의 정상 접근 조건을 적용하세요.
+
+선행차는 시험 내내 정지 상태를 유지해야 합니다.
+
+18초 관측창은 실제 FOLLOW 활성화 시점부터 측정하고, Actor 생성·물리 안정화·센서 준비 시간과 구분하세요.
+
+시험 중 기준을 완화하거나 관측창을 연장하지 않습니다.
+
+## 3. 실행 전 필수 게이트
+
+다음 조건을 모두 확인하기 전에는 양의 throttle을 적용하지 마세요.
+
+1. 실제 초기 지도 Town02
+2. ScenarioRunner와 프로젝트의 동일 World 유지
+3. 기존 ActorPreparation PASS
+4. Ego·lead 초기 배치 및 간격 정상
+5. 실제 GNSS/IMU/RGB/Radar 준비 PASS
+6. SensorEgoProvider의 기존 4-origin 계약 PASS
+7. 첫 실제 RGB 추론 및 front readiness PASS
+8. 선행차 관측의 source/frame/time/freshness/유효성 PASS
+9. LeadSelection 대상·거리·속도 검증 PASS
+10. 기존 안전감독과 최종 actuation 경계 정상
+
+초기 센서 준비에 사용한 오래된 RGB 추론 결과를 정상 FOLLOW의 현재 관측으로 재사용하지 마세요.
+
+RF-DETR의 기존 응답 제한 2초는 유지합니다. 2초 안에 응답했다는 사실만으로 freshness가 유효하다고 판정하지 않습니다.
+
+LeadSelection이 모호하거나 관측이 INVALID/STALE/UNKNOWN이라면 임의로 안전한 선행차 상태를 만들어내지 마세요.
+
+모든 조건을 통과한 경우에만 BRAKE_ONLY 준비 상태에서 FOLLOW_ACTIVE로 명시적으로 전환하세요.
+
+## 4. 실제 FOLLOW 제어
+
+기존 센서 기반 FOLLOW/Behavior/Baseline Controller를 사용합니다.
+
+- 기존 Kp=0.55, Ki=0.18 및 적분 제한 유지
+- 기존 steering·throttle·brake 정책 유지
+- 새 PI 후보 적용 금지
+- 정상 제어 입력에 GT 사용 금지
+- GT는 독립 평가·안전중단 판단에만 사용
+- ScenarioRunner가 World와 tick 단독 소유
+- 다른 Runner·Controller의 중복 명령 적용 금지
+
+목표속도 요청은 10km/h를 초과하지 않도록 제한하되, 기존의 더 낮은 안전속도 제약이 있다면 그대로 우선 적용합니다.
+
+실제 센서·GT 최고속도를 기록하세요. 목표속도 요청이 10km/h였다는 이유만으로 실제 최고속도도 10km/h 이내였다고 판단하지 마세요.
+
+실제 명령에 대해 다음을 기록합니다.
+
+- frame 및 simulation time
+- 센서 Ego 속도와 위치
+- GT Ego·lead 위치와 속도
+- 센서 기반 선행차 거리·상태
+- 실제 GT 범퍼 간격
+- Behavior 상태 및 MotionTarget
+- PI Controller 계산 결과
+- throttle/brake/steer 요청·적용·readback
+- 안전감독 판단 및 개입 이유
+
+기록은 정상 FOLLOW의 시작·접근·감속·정지 과정을 재구성할 수 있어야 합니다.
+
+## 5. 안전중단 및 성공 판정
+
+다음 상황에서는 즉시 기존 안전정지 정책으로 전환하고 정상 성공으로 판정하지 마세요.
+
+- GT 범퍼 간격 2m 미만
+- 충돌 발생
+- 선행차 정지 조건 위반
+- 센서 INVALID/STALE 또는 필수 관측 소실
+- 인지 worker 응답 timeout
+- LeadSelection 실패 또는 유효 대상 소실
+- 명령 적용·readback 불일치
+- World ID 변경 또는 예상치 못한 지도 재로딩
+- 기존 독립 안전감독의 중단 조건 발생
+
+정상 FOLLOW 성공은 다음 근거가 모두 있어야 합니다.
+
+1. 실제 센서 기반 FOLLOW 제어 활성화
+2. 실제 유효한 양의 throttle 명령 적용 및 전진
+3. 정상 접근량 1m 이상
+4. 충돌 및 위험 간격 침범 0회
+5. GT 최종 범퍼 간격 2.5~4.5m
+6. Ego 센서·GT 속도 모두 0.2m/s 이하
+7. 연속 1초 이상 정지
+8. 모든 필수 센서·인지·제어 데이터 유효
+9. 안전감독의 비정상 개입 없이 정상 정지 완료
+
+초기 전제동 상태, 안전중단 후 정지, 관측창 만료만으로 성공 처리하지 마세요.
+
+실제 차량이 움직였지만 최종 정지 조건을 만족하지 못했다면 FOLLOW 주행 부분 성과와 전체 실패를 구분합니다.
+
+## 6. 정리·World 복원·서버 종료
+
+재개16에서 실제 검증된 정리 구조를 그대로 유지하세요.
+
+- 프로젝트 센서·인지 worker 정리
+- ScenarioRunner manager/provider 정리
+- 등록된 마찰 Actor 단일 destroy
+- 최종 전체 신규 Actor 잔존 0 확인
+- 초기 Actor 누락 0 확인
+- 동일 World에서 settings/weather/view 복원
+- 지도 load/reload 없이 복원
+- CARLA 서버 정상 종료
+- Windows 방화벽·WER 독립 원복 확인
+
+Actor destroy 반환 성공만으로 실제 제거 성공을 판정하지 않습니다.
+
+World 복원 결과와 서버 exit code, Windows 원복은 각각 독립적으로 평가합니다.
+
+서버 충돌이 발생하면 새 덤프를 보존하고 재시작하지 마세요.
+
+## 7. 실행 예산과 금지 범위
+
+이번 승인 예산:
+
+- Windows 관리자 Apply 최대 1회와 필요한 Restore
+- CARLA 서버 시작 최대 1회
+- 정상 FOLLOW 주행 시도 최대 1회
+- 자동 재시도 0회
+- 조건 변경 후 재시험 0회
+
+사전검사 실패 시 정상 FOLLOW를 시작하지 않습니다.
+
+실행 중 소스·파라미터·평가기준을 수정하여 결과를 개선하려 하지 마세요.
+
+기존 공식 ScenarioRunner·XOSC, 센서 계약, RF-DETR, Controller, 안전감독, World 복원 구조를 유지합니다.
+
+ROS2 실제 CARLA 연동 확대, 환경 B, 차선변경, PI 튜닝, 25/30/35km/h 시험은 포함하지 않습니다.
+
+Git commit/push와 Notion 수정도 수행하지 않습니다.
+
+## 8. 최종 보고
+
+첫 문장에서 다음 질문에 답하세요.
+
+**“ScenarioRunner 기반 실제 센서 FOLLOW로 차량이 정상 접근하고, 안전 간격을 유지하며 정지했는가?”**
+
+이후 다음 내용을 보고합니다.
+
+1. 새 Run ID, 서버·주행 실제 실행 횟수
+2. 초기 지도·World ID 및 초기 간격
+3. ActorPreparation·센서 readiness 결과
+4. 정상 FOLLOW 활성화 시점과 적용 명령 수
+5. 실제 최고속도 및 전진 거리
+6. 최소 GT 범퍼 간격과 충돌 횟수
+7. 최종 GT 간격 및 센서·GT 정지속도
+8. 연속 정지 시간 및 완료 판정
+9. 안전감독 개입·INVALID/STALE·timeout 여부
+10. 인지 worker 종료 결과
+11. 마찰 Actor 및 전체 신규 Actor 정리 결과
+12. World 복원·서버 종료·Windows 원복 결과
+
+실제 주행·안전·정리 판정은 PASS / FAIL / NOT_VERIFIED / NOT_RUN으로 구분합니다.
+
+시나리오 성공 판정과 외부 서버 종료·원복 판정이 모두 확보돼야 전체 단일시험 PASS입니다.
+
+성공하더라도 한 차례 제한된 정지 선행차 시험의 PASS일 뿐입니다. M4 전체 완료, ROS2–CARLA 실제 통합 완료, 모든 환경의 주행 성공으로 확대하지 마세요.
+
+과거 재개06·08·12·14 실패 원본과 재개16 무가속 PASS를 유지합니다. 재개12의 RGB timeout 원인과 Unreal 충돌 근본 원인도 OPEN으로 보존합니다.
+
+V1·과거 HANDOFF V2·기존 미커밋 작업·원본 실행 결과와 덤프를 보존하고, 새 결과를 M4 보고서 및 HANDOFF V2 최상단에 추가하세요.
+
+**이번 작업은 정지 선행차 FOLLOW 실제시험 1회만 수행하고, 결과 확보 후 추가 실행 없이 종료하세요.**

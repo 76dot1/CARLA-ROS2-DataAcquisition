@@ -1,0 +1,134 @@
+{
+  "run_id": "m3signal-20260929-b2b-natural-01",
+  "verdicts": {
+    "B2B-based signal-scene RGB acquisition": "PASS stationary60s one run",
+    "Natural-cycle color data collection": "PASS R/Y/G present; snapshot-bracketed cached evaluation labels",
+    "Signal ROI": "PASS sensor-pose ROI in bounds 1200/1200; representative overlays visually aligned",
+    "Temporary HSV policy": "PASS same-run temporal holdout only; production NOT_VERIFIED",
+    "Lifecycle/cleanup": "PASS"
+  },
+  "actual_runs": 1,
+  "signal_mutation_calls": 0,
+  "source_manifest_count": 187,
+  "source_unchanged": true,
+  "observation_elapsed_sim_s": 60.00000089406967,
+  "tick_interval_ms": {
+    "min": 62.0,
+    "mean": 62.5,
+    "max": 63.0,
+    "under50": 0
+  },
+  "image_integrity": {
+    "first-image": {
+      "count": 1,
+      "bytes": 3686400,
+      "hashes_match": true
+    },
+    "front/images": {
+      "count": 22,
+      "bytes": 81100800,
+      "hashes_match": true
+    },
+    "samples": {
+      "count": 13,
+      "bytes": 47923200,
+      "hashes_match": true
+    }
+  },
+  "visual_review": "First full original is intact road15 scene. R18994/Y19354/G19155 crops show top red/middle yellow/bottom green lamps within projected 8x30 ROI, no GT pose correction.",
+  "server_exit": 0,
+  "ports_after": [],
+  "new_crash_artifacts": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_140": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true
+  },
+  "post_actor0": true,
+  "received_callbacks": {
+    "rgb": 1230,
+    "radar": 1230
+  },
+  "paired_frames": 1230,
+  "drain_counts": {
+    "received": 2460,
+    "enqueued": 2460,
+    "events": 2460,
+    "consumed": 2460,
+    "accepted_late": 1
+  },
+  "evidence_bytes": 149898874,
+  "budget_bytes": 209715200,
+  "natural_counts": {
+    "RED": 920,
+    "GREEN": 219,
+    "YELLOW": 61
+  },
+  "calibration": {
+    "saturation": 0.5,
+    "value": 0.3,
+    "calibration": {
+      "confusion": {
+        "RED": {
+          "RED": 455
+        },
+        "YELLOW": {
+          "YELLOW": 28
+        },
+        "GREEN": {
+          "GREEN": 104
+        }
+      },
+      "counts": {
+        "RED": 455,
+        "YELLOW": 28,
+        "GREEN": 104
+      },
+      "balanced_accuracy": 1.0
+    }
+  },
+  "holdout": {
+    "confusion": {
+      "RED": {
+        "RED": 455
+      },
+      "YELLOW": {
+        "YELLOW": 28
+      },
+      "GREEN": {
+        "GREEN": 105
+      }
+    },
+    "counts": {
+      "RED": 455,
+      "YELLOW": 28,
+      "GREEN": 105
+    },
+    "balanced_accuracy": 1.0
+  },
+  "limitations": [
+    "server exact same-frame signal timing not independently proven",
+    "same scene/run time split only",
+    "dynamic pose ROI and RED stop/GREEN restart NOT_RUN",
+    "historical root cause NOT_CONFIRMED"
+  ]
+}

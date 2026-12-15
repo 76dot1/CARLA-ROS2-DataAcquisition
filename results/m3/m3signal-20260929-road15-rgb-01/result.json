@@ -1,0 +1,44 @@
+{
+  "run_id": "m3signal-20260929-road15-rgb-01",
+  "status": "FAIL",
+  "started_at": "2026-09-29T20:45:38.778583+09:00",
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_signal_recovery.py\", line 108, in main\n    write(out/'runtime-route-addresses.json',a.route_diagnostics(target))\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m3_signal_recovery.py\", line 17, in route_diagnostics\n    return route_address_diagnostics(self._road_map,target['route'])\n                                     ^^^^^^^^^^^^^^\nAttributeError: 'SignalRecoveryAdapter' object has no attribute '_road_map'\n"
+  ],
+  "actual_attempts": 1,
+  "gt_decision_input": 0,
+  "rhi": {
+    "rhi_evidence_policy": "RECORD_ONLY",
+    "renderer_verification": "UNVERIFIED",
+    "renderer_requested": "dx11",
+    "renderer_observed": null,
+    "reason": "No active RHI declaration confirmed in startup log",
+    "process_id": 13840,
+    "command_line": "\"D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe\" /Game/Carla/Maps/Town02 -windowed -ResX=1280 -ResY=720 -quality-level=Low -nosound -carla-rpc-port=2000 -NoSplash -dx11 -log -stdout -FullStdOutLogOutput -FORCELOGFLUSH -abslog=\"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\results\\m3\\m3signal-20260929-road15-rgb-01-server\\Unreal.log\""
+  },
+  "rhi_evidence_policy": "RECORD_ONLY",
+  "drain_pending_frames": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "collisions": [],
+    "ok": true,
+    "signal_restore_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "global_signal_restoration": {
+    "saved": [],
+    "post": [],
+    "ok": true
+  },
+  "rgb_callbacks": 0,
+  "rgb_listen_calls": 0,
+  "finished_at": "2026-09-29T20:45:45.000046+09:00"
+}

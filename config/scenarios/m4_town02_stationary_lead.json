@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "m4_town02_stationary_lead",
+  "status": "OFFLINE_ONLY",
+  "actual": "NOT_RUN",
+  "actuation_enabled": false,
+  "scenario_runner_tag": "v0.9.16",
+  "scenario_runner_commit": "94ff3b8af752bad2b9d464ad5105868906aa34c0",
+  "carla_version": "0.9.16",
+  "map": "Town02",
+  "road_id": 12,
+  "lane_id": -1,
+  "route_file": "config/m1_route.json",
+  "route_sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171",
+  "route_coordinate_system": "project right-handed; CARLA y/yaw negated",
+  "dt_s": 0.05,
+  "seed": 2042,
+  "requested_speed_mps": 5.555555555555555,
+  "initial_speed_mps": 0,
+  "lead_target_speed_mps": 0,
+  "timeout_s": 18,
+  "wheelbase_m": 2.86046875,
+  "max_steer_rad": 1.2217303432379762,
+  "controller_policy": "baseline",
+  "initial_gap_m": 9.997270921730317,
+  "initial_gap_tolerance_m": 0.5,
+  "spawn_height_m": 0.5,
+  "geometry_evidence": {
+    "run": "m3d2-20260927-stopped-lead-04",
+    "frame": 5455,
+    "file": "results/m3/m3d2-20260927-stopped-lead-04/gt-projection.json",
+    "sha256": "b36bc3eeeac6b0b828a1e31e74c973b757ed95f8137510eae5b025d9d6b2202c"
+  },
+  "actors": {
+    "hero": {
+      "blueprint": "vehicle.lincoln.mkz_2020",
+      "carla_x_m": 136.50137329101562,
+      "carla_y_m": 105.44943237304688,
+      "carla_spawn_z_m": 0.5,
+      "carla_yaw_rad": -3.140912482247387
+    },
+    "lead": {
+      "blueprint": "vehicle.lincoln.mkz_2020",
+      "carla_x_m": 121.61172485351562,
+      "carla_y_m": 105.43930053710938,
+      "carla_spawn_z_m": 0.5,
+      "carla_yaw_rad": -3.140912482247387
+    }
+  },
+  "owners": {
+    "world": "scenario_runner",
+    "vehicles": "scenario_runner",
+    "tick": "scenario_runner",
+    "sensors": "project_sensor_adapter",
+    "server": "existing_session_launcher"
+  },
+  "evaluation_contract": {
+    "normal_sensor_and_gt_stop_mps": 0.2,
+    "continuous_hold_s": 1.0,
+    "collision_count": 0,
+    "require_positive_normal_motion_before_stop": true,
+    "timeout_is_success": false,
+    "window_end_braking_counts_as_success": false,
+    "gt_input_to_core": false,
+    "approach_min_m_proposed": 1.0,
+    "final_gt_gap_min_m_proposed": 3.0,
+    "new_thresholds_approved": false
+  },
+  "live_blockers": [
+    "CARLA server crash evidence capture and new approval",
+    "official runtime parser and actual sensor mounting NOT_RUN",
+    "model worker/live sensor latency and explicit session supervisor NOT_RUN",
+    "actuation disabled; existing safety supervisor and restoration evidence required",
+    "new approach/final-gap evaluation proposals require pre-actual confirmation"
+  ],
+  "osc_hook": "autonomy.adapters.scenario_controller"
+}

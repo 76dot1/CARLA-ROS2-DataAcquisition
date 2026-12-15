@@ -1,0 +1,26 @@
+test_bad_dt_duplicate_gap_and_reversal_rejected_and_trend_cleared (test_controller_approach_integral.ApproachIntegralTests.test_bad_dt_duplicate_gap_and_reversal_rejected_and_trend_cleared) ... ok
+test_crossing_has_no_zero_reset_and_small_perturbation_is_continuous (test_controller_approach_integral.ApproachIntegralTests.test_crossing_has_no_zero_reset_and_small_perturbation_is_continuous) ... ok
+test_current_sensor_time_interval_not_fixed_fifty_ms (test_controller_approach_integral.ApproachIntegralTests.test_current_sensor_time_interval_not_fixed_fifty_ms) ... ok
+test_explicit_policy_parameters_and_finite_bounds (test_controller_approach_integral.ApproachIntegralTests.test_explicit_policy_parameters_and_finite_bounds) ... ok
+test_far_target_and_nonrising_recovery_keep_normal_integration (test_controller_approach_integral.ApproachIntegralTests.test_far_target_and_nonrising_recovery_keep_normal_integration) ... FAIL
+test_rise_filter_relaxes_after_speed_falls (test_controller_approach_integral.ApproachIntegralTests.test_rise_filter_relaxes_after_speed_falls) ... ok
+test_rising_approach_matches_documented_formula (test_controller_approach_integral.ApproachIntegralTests.test_rising_approach_matches_documented_formula) ... ok
+test_small_sensor_jitter_bounded_terms_and_rate_limited_decay (test_controller_approach_integral.ApproachIntegralTests.test_small_sensor_jitter_bounded_terms_and_rate_limited_decay) ... ok
+test_stop_invalid_and_gt_clear_new_state_without_changing_legacy (test_controller_approach_integral.ApproachIntegralTests.test_stop_invalid_and_gt_clear_new_state_without_changing_legacy) ... ok
+test_target_change_resets_trend_and_preserves_drop_integral_contract (test_controller_approach_integral.ApproachIntegralTests.test_target_change_resets_trend_and_preserves_drop_integral_contract) ... ok
+test_cli_default_validation_has_no_external_calls (test_controller_approach_integral.Candidate2ConnectionTests.test_cli_default_validation_has_no_external_calls) ... ok
+test_real_runner_step_writer_evaluator_and_failure_gates (test_controller_approach_integral.Candidate2ConnectionTests.test_real_runner_step_writer_evaluator_and_failure_gates) ... ok
+test_schema_and_pair_only_allow_policy_specific_difference (test_controller_approach_integral.Candidate2ConnectionTests.test_schema_and_pair_only_allow_policy_specific_difference) ... ok
+
+======================================================================
+FAIL: test_far_target_and_nonrising_recovery_keep_normal_integration (test_controller_approach_integral.ApproachIntegralTests.test_far_target_and_nonrising_recovery_keep_normal_integration)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_controller_approach_integral.py", line 65, in test_far_target_and_nonrising_recovery_keep_normal_integration
+    self.assertEqual(a.integral,b.integral)
+AssertionError: 0.10500000000000001 != 0.10500000000000007
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.562s
+
+FAILED (failures=1)

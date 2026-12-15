@@ -1,0 +1,18 @@
+{
+  "method": "scipy.ndimage.watershed_ift RGB Sobel gradient",
+  "roi": "largest >=90% containing eligible bbox + max(8px,15%) margin",
+  "foreground": "automatic center 5% ellipse",
+  "background": "two pixel ROI border",
+  "radar_seeds": false,
+  "heights_m": [
+    1.2,
+    2.2
+  ],
+  "ground_offsets_m": [
+    -0.15,
+    0.15
+  ],
+  "widths": "witness feasible minimum and 2.2 maximum",
+  "geometry_scope": "new diagnostic sedan height and road-plane assumptions, NOT measured; yaw-only pose",
+  "scores": "observed mask coverage by projected volume; NOT silhouette IoU; no hard rejection"
+}

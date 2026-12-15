@@ -1,0 +1,41 @@
+{
+  "verdict": "M3 SIGNAL RGB-SPAWN-NO-LISTEN ISOLATION FAIL",
+  "actual_attempts": 1,
+  "settling_count": 20,
+  "settling_frames": [
+    14375,
+    14394
+  ],
+  "runtime_count": 2,
+  "runtime_frames": [
+    14395,
+    14396
+  ],
+  "pair_count": 2,
+  "settling_interval_ms": {
+    "min": 62.0,
+    "mean": 62.473684210526315,
+    "max": 63.0
+  },
+  "runtime_intervals_ms": [
+    63.0
+  ],
+  "prepare_to_runtime_ms": 2078.0,
+  "follow_count": 22,
+  "historical_files": 191,
+  "historical_changed": [],
+  "source_changed": [],
+  "server_exit": -1073741819,
+  "os_after": {
+    "time": "2026-09-28T11:28:51.4804671+09:00",
+    "process_count": 0,
+    "port_count": 0,
+    "new_crashes": [
+      {
+        "Name": "UE4CC-Windows-B77D80304BBC043D090C09AC8D4288CE_0000",
+        "CreationTime": "2026-09-28T11:25:31.8123822+09:00"
+      }
+    ]
+  },
+  "interpretation": "active listen is NOT NECESSARY for reproduction; RGB actor/render-resource initialization stronger candidate; exact trigger NOT_CONFIRMED"
+}

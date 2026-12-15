@@ -1,0 +1,632 @@
+{
+  "provenance": "Derived from actual peer/core/manifest; original hashes below",
+  "source_sha256": {
+    "results/analysis/2026-10-12-m4-system-integration/resume-35/actual-01/peer-result.json": "bd2e3cf4536c5e9be606cbaadda0ce675e905ab14aae8f2cff8326339b66f860",
+    "results/analysis/2026-10-12-m4-system-integration/resume-35/actual-01/core-result.json": "40e979a73fcdfd618cf5592118ccd642836b154d7c07950ebf80931ff6242d06",
+    "results/analysis/2026-10-12-m4-system-integration/resume-35/actual-01/manifest.json": "4ef6410118853ea168efab4ef8ce4809e88e19e18fa7f522da4b9449cc81c3a2"
+  },
+  "source_code_scope": "Actual verdict applies to sources at this run; resume38 protection changes were NOT yet exercised",
+  "actual_car_apply": 0,
+  "rows": [
+    {
+      "index": 0,
+      "request_id": "request-1",
+      "frame": 112727,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.16983122751117,
+          "frame": 112727,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.16983122751117,
+          "frame": 112727,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-1",
+        "frame": 112727,
+        "request_to_enqueue_s": 0.0021252790000012567,
+        "request_to_callback_s": 0.010136657000000326,
+        "request_to_consume_s": 0.014237695000000272
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 1,
+      "request_id": "request-2",
+      "frame": 112728,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.2198312282562,
+          "frame": 112728,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.2198312282562,
+          "frame": 112728,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-2",
+        "frame": 112728,
+        "request_to_enqueue_s": 0.002157661000000033,
+        "request_to_callback_s": 0.008109240999999656,
+        "request_to_consume_s": 0.009130664999998928
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 2,
+      "request_id": "request-3",
+      "frame": 112729,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.2698312290013,
+          "frame": 112729,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.2698312290013,
+          "frame": 112729,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-3",
+        "frame": 112729,
+        "request_to_enqueue_s": 0.002224748999999804,
+        "request_to_callback_s": 0.010888962000001001,
+        "request_to_consume_s": 0.014162345000000798
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 3,
+      "request_id": "request-4",
+      "frame": 112730,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.31983122974634,
+          "frame": 112730,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.31983122974634,
+          "frame": 112730,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-4",
+        "frame": 112730,
+        "request_to_enqueue_s": 0.002039414999998712,
+        "request_to_callback_s": 0.008311697999999978,
+        "request_to_consume_s": 0.014243363000000286
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 4,
+      "request_id": "request-5",
+      "frame": 112731,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.3698312304914,
+          "frame": 112731,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.3698312304914,
+          "frame": 112731,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-5",
+        "frame": 112731,
+        "request_to_enqueue_s": 0.001968421999999137,
+        "request_to_callback_s": 0.007880508999999591,
+        "request_to_consume_s": 0.014319717999999426
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 5,
+      "request_id": "request-6",
+      "frame": 112732,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.41983123123646,
+          "frame": 112732,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.41983123123646,
+          "frame": 112732,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-6",
+        "frame": 112732,
+        "request_to_enqueue_s": 0.002066328000001505,
+        "request_to_callback_s": 0.009951173000001035,
+        "request_to_consume_s": 0.01372111900000128
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 6,
+      "request_id": "request-7",
+      "frame": 112733,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.4698312319815,
+          "frame": 112733,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.4698312319815,
+          "frame": 112733,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-7",
+        "frame": 112733,
+        "request_to_enqueue_s": 0.0024312850000001163,
+        "request_to_callback_s": 0.008582521999999315,
+        "request_to_consume_s": 0.010086642999999285
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 7,
+      "request_id": "request-8",
+      "frame": 112734,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.5198312327266,
+          "frame": 112734,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.5198312327266,
+          "frame": 112734,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-8",
+        "frame": 112734,
+        "request_to_enqueue_s": 0.0022299600000010855,
+        "request_to_callback_s": 0.008676323999999624,
+        "request_to_consume_s": 0.015499441000001113
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 8,
+      "request_id": "request-9",
+      "frame": 112735,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.56983123347163,
+          "frame": 112735,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.56983123347163,
+          "frame": 112735,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-9",
+        "frame": 112735,
+        "request_to_enqueue_s": 0.002770354999999114,
+        "request_to_callback_s": 0.00901921200000011,
+        "request_to_consume_s": 0.010418851999999035
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    },
+    {
+      "index": 9,
+      "request_id": "request-10",
+      "frame": 112736,
+      "command": {
+        "steer": 1.1305131280261318e-06,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.6198312342167,
+          "frame": 112736,
+          "valid": true
+        }
+      },
+      "target": {
+        "target": {
+          "x_m": 132.50137421220913,
+          "y_m": -105.44671630921925,
+          "z_m": 0.0
+        },
+        "speed_mps": 2.7777777777777777,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "lead_gap_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 265.6198312342167,
+          "frame": 112736,
+          "valid": true
+        }
+      },
+      "direct_state": {
+        "wheelbase": 2.86046875,
+        "max_steer": 1.2217303432379762,
+        "integral_policy": "baseline",
+        "integral_parameters": null,
+        "output_parameters": null,
+        "output_policy": "baseline",
+        "_throttle_damping": null,
+        "integral": 0.0,
+        "previous_target": 2.7777777777777777,
+        "_rise_previous": null,
+        "_rise_acceleration": 0.0,
+        "last_integral_trace": null
+      },
+      "step_count": 1,
+      "controller_call_count": 1,
+      "consume_count": 1,
+      "roundtrip": {
+        "request_id": "request-10",
+        "frame": 112736,
+        "request_to_enqueue_s": 0.0017874020000014923,
+        "request_to_callback_s": 0.00776603100000095,
+        "request_to_consume_s": 0.009061560000001023
+      },
+      "stored_comparison": "PASS per original assessment",
+      "state_reference": "direct recomputation, not historical vehicle raw internal state"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "status": "FAIL",
+  "errors": [
+    {
+      "stage": "prepare",
+      "type": "RuntimeError",
+      "message": "Route map mismatch",
+      "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/m2_closed_loop.py\", line 111, in drive\n    result['environment']=adapter.prepare(config,offset,True)\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/adapters/m2_control_adapter.py\", line 62, in prepare\n    environment = super().prepare(config, offset, capture)\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/adapters/m1_adapter.py\", line 81, in prepare\n    raise RuntimeError('Route map mismatch')\nRuntimeError: Route map mismatch\n"
+    }
+  ],
+  "collisions": [],
+  "images": [],
+  "sample_count": 0,
+  "sensor_finish": false,
+  "supervisor_intervention": false,
+  "sensor_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 0,
+    "first_timestamp": null,
+    "last_timestamp": null,
+    "duration_s": 0.0,
+    "sample_count_20_pass": false,
+    "elapsed_time_pass": false,
+    "status": "FAIL",
+    "consecutive_stop_samples": 0,
+    "stop_start_timestamp_s": null,
+    "stop_end_timestamp_s": null,
+    "stop_hold_duration_s": 0.0,
+    "time_tolerance_s": 0.0
+  },
+  "gt_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 0,
+    "first_timestamp": null,
+    "last_timestamp": null,
+    "duration_s": 0.0,
+    "sample_count_20_pass": false,
+    "elapsed_time_pass": false,
+    "status": "FAIL",
+    "consecutive_stop_samples": 0,
+    "stop_start_timestamp_s": null,
+    "stop_end_timestamp_s": null,
+    "stop_hold_duration_s": 0.0,
+    "time_tolerance_s": 0.0
+  },
+  "sensor_stop_ticks": 0,
+  "last_stage": "prepare",
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true
+  },
+  "capture_ledger": {
+    "bytes": 0,
+    "file_count": 0,
+    "entries": []
+  },
+  "final_capture_bytes": 0,
+  "final_capture_file_count": 0,
+  "capture_counter_origin": "LIVE_COMPLETED_IMAGE_COMMITS",
+  "final_capture": {
+    "status": "FAIL"
+  }
+}

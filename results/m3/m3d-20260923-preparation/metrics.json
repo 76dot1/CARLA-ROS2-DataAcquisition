@@ -1,0 +1,152 @@
+{
+  "states": {
+    "EMERGENCY_STOP": 3,
+    "CRUISE": 120,
+    "FOLLOW": 37
+  },
+  "validity": {
+    "WAITING": 3,
+    "VALID_LEAD": 157
+  },
+  "transitions": [
+    {
+      "frame": 6032,
+      "simulation_time": 6.189898177981377,
+      "elapsed": 0.15000000223517418,
+      "from_state": "EMERGENCY_STOP",
+      "to_state": "CRUISE"
+    },
+    {
+      "frame": 6152,
+      "simulation_time": 12.189898267388344,
+      "elapsed": 6.150000091642141,
+      "from_state": "CRUISE",
+      "to_state": "FOLLOW"
+    }
+  ],
+  "age": {
+    "min": 0.05000000074505806,
+    "mean": 0.08694267645478249,
+    "max": 0.15000000223517418,
+    "first": 0.05000000074505806,
+    "last": 0.05000000074505806
+  },
+  "gap": {
+    "min": 10.371567622742063,
+    "mean": 13.237015334449303,
+    "max": 16.057390408532182,
+    "first": 12.345873014166242,
+    "last": 10.371567622742063
+  },
+  "relative_speed": {
+    "min": -1.8773272633552551,
+    "mean": -0.2095242455649148,
+    "max": 4.165681838989258,
+    "first": 2.8178484439849854,
+    "last": -0.26443079113960266
+  },
+  "gtgap": {
+    "min": 10.343771925104415,
+    "mean": 13.168202039013766,
+    "max": 15.999595718605477,
+    "first": 11.997271363330105,
+    "last": 10.343771925104415
+  },
+  "target": {
+    "min": 4.914378415161376,
+    "mean": 5.450909636553186,
+    "max": 5.555555555555555,
+    "first": 5.555555555555555,
+    "last": 4.914378415161376
+  },
+  "gt_speed": {
+    "min": 0.0,
+    "mean": 4.346399490998013,
+    "max": 6.0479899685336225,
+    "first": 0.0,
+    "last": 4.419795547249314
+  },
+  "follow_gt_speed": {
+    "min": 3.565289299351014,
+    "mean": 4.676913702994192,
+    "max": 5.745458930058099,
+    "first": 5.160780656266336,
+    "last": 4.419795547249314
+  },
+  "follow_target": {
+    "min": 4.914378415161376,
+    "mean": 5.111517466815773,
+    "max": 5.549949943236284,
+    "first": 5.549949943236284,
+    "last": 4.914378415161376
+  },
+  "follow_gt_gap": {
+    "min": 10.343771925104415,
+    "mean": 10.607174358314438,
+    "max": 11.256751649870752,
+    "first": 11.256751649870752,
+    "last": 10.343771925104415
+  },
+  "stop": {
+    "sensor": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 14.639898303896189,
+      "last_timestamp": 15.63989831879735,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 14.639898303896189,
+      "stop_end_timestamp_s": 15.63989831879735,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 3.9968028886505635e-15
+    },
+    "gt": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 14.639898303896189,
+      "last_timestamp": 15.63989831879735,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 14.639898303896189,
+      "stop_end_timestamp_s": 15.63989831879735,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 3.9968028886505635e-15
+    }
+  },
+  "runtime_checks": {
+    "environment": true,
+    "sensor_control": true,
+    "no_invalid": true,
+    "intentional_stop": true,
+    "eight_seconds": true,
+    "collision": true,
+    "raw_front": true,
+    "warmup": true,
+    "detector": true,
+    "bounded_full_diagnostics": true,
+    "detector_drain": true,
+    "same_frame_gt": true,
+    "overlays": true,
+    "cleanup": true,
+    "restoration": true,
+    "association_same_frame": true,
+    "association_point_observed": true,
+    "gap_relative_speed_same_frame": true,
+    "sensor_lead_complete": true,
+    "sensor_follow_entered": true,
+    "perception_control_no_abort": true,
+    "budget": true
+  },
+  "states_readiness": {
+    "INITIALIZING": 1,
+    "READY": 193
+  }
+}

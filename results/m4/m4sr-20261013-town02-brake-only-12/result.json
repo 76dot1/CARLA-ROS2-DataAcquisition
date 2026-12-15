@@ -1,0 +1,78 @@
+{
+  "run_id": "m4sr-20261013-town02-brake-only-12",
+  "status": "FAILED_OR_INCOMPLETE",
+  "runtime_parser": "PASS",
+  "actual_driving": "NOT_RUN",
+  "ros2_in_control_path": false,
+  "errors": [
+    "LIVE_SENSOR_READINESS_NOT_PASSED",
+    "RuntimeError:DETECTOR:BACKEND_TIMEOUT",
+    "WORKER_CLEANUP_NOT_NORMAL"
+  ],
+  "pacing_scope": "SR manager ticks after world preparation; official initialization/batch ticks are not claimed paced",
+  "server_exit": "EXTERNAL_CONFIRMATION_REQUIRED",
+  "ports": "EXTERNAL_CONFIRMATION_REQUIRED",
+  "official_runner_return": false,
+  "remaining_actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "normal_frames": 28,
+  "scope": "BRAKE_ONLY",
+  "actor_preparation": {
+    "state": "PRE_DRIVE_READY",
+    "ready": true,
+    "reason": null,
+    "start_frame": 118823,
+    "stable_since_frame": 118829,
+    "speed_limit_mps": 0.2,
+    "hold_s": 1.0,
+    "timeout_s": 2.0,
+    "scope": "GT preparation veto only; no ground-contact or normal FOLLOW success claim"
+  },
+  "sensor_diagnostic": null,
+  "pending_evaluation": {
+    "status": "NOT_RUN",
+    "reason": "NORMAL_FOLLOW_NOT_AUTHORIZED"
+  },
+  "diagnostic_cleanup": {
+    "reason": "ABORTED:RuntimeError:DETECTOR:BACKEND_TIMEOUT",
+    "sensors": {
+      "errors": [],
+      "owned_sensor_ids": [
+        117,
+        118,
+        119,
+        120
+      ]
+    },
+    "core": {
+      "state": "CLOSED",
+      "reason": "ABORTED:RuntimeError:DETECTOR:BACKEND_TIMEOUT",
+      "sensor_cleanup_errors": [],
+      "scenario_performance": "NOT_EVALUATED",
+      "world_vehicle_cleanup": "EXTERNAL_OWNER_MUST_CONFIRM",
+      "actuation_enabled": false
+    },
+    "boundary": {
+      "errors": [],
+      "owned_collision_sensors_clean": true,
+      "borrowed_actors_destroyed": false
+    },
+    "scenario_actors_destroyed_by_project": false,
+    "world_restored": "EXTERNAL_CONFIRMATION_REQUIRED",
+    "server_exit": "EXTERNAL_CONFIRMATION_REQUIRED",
+    "performance": "NOT_RUN"
+  },
+  "worker_cleanup": {
+    "session_id": "m4sr-20261013-town02-brake-only-12",
+    "pid": 420,
+    "exit_code": -9,
+    "forced_kill": true,
+    "failure": "TimeoutError:WORKER_RESPONSE_TIMEOUT",
+    "errors": [],
+    "alive": false
+  },
+  "world_restored": true
+}

@@ -1,0 +1,87 @@
+{
+  "environment": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "torch": "2.10.0+cu128",
+    "torchvision": "0.25.0+cu128",
+    "rfdetr": "1.10.1",
+    "transformers": "5.17.0",
+    "cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "total_vram_bytes": 8585216000
+  },
+  "load": {
+    "cpu_instantiate_weight_load_s": 2.211981174,
+    "cuda_transfer_s": 0.19881913599999912,
+    "total_s": 2.410800309999999,
+    "device": "cuda:0",
+    "parameter_dtype": "torch.float32",
+    "parameters": 30467298,
+    "training": false,
+    "precision": "high",
+    "config": {
+      "encoder": "dinov2_windowed_small",
+      "out_feature_indexes": [
+        3,
+        6,
+        9,
+        12
+      ],
+      "dec_layers": 2,
+      "two_stage": true,
+      "projector_scale": [
+        "P4"
+      ],
+      "hidden_dim": 256,
+      "patch_size": 16,
+      "num_windows": 2,
+      "sa_nheads": 8,
+      "ca_nheads": 16,
+      "dec_n_points": 2,
+      "num_queries": 300,
+      "num_select": 300,
+      "postprocess_trace_alpha": 0.2,
+      "bbox_reparam": true,
+      "lite_refpoint_refine": true,
+      "layer_norm": true,
+      "amp": true,
+      "num_channels": 3,
+      "num_classes": 90,
+      "pretrain_weights": "/home/taeho/.cache/m3-perception-rfdetr/rf-detr-nano.pth",
+      "device": "cuda",
+      "resolution": 384,
+      "group_detr": 13,
+      "gradient_checkpointing": false,
+      "compile": false,
+      "fused_optimizer": true,
+      "positional_encoding_size": 24,
+      "ia_bce_loss": true,
+      "segmentation_head": false,
+      "use_grouppose_keypoints": false,
+      "keypoint_cross_attn": true,
+      "inter_instance_kp_attn": false,
+      "grouppose_keypoint_dim_downscale": 1,
+      "dual_projector": false,
+      "dual_projector_kp_only": false,
+      "num_keypoints_per_class": [],
+      "num_decoder_registers": 0,
+      "mask_downsample_ratio": 4,
+      "backbone_lora": false,
+      "freeze_encoder": false,
+      "license": "Apache-2.0",
+      "model_name": null
+    }
+  },
+  "memory_before": {
+    "allocated_bytes": 0,
+    "reserved_bytes": 0,
+    "peak_allocated_bytes": 0,
+    "peak_reserved_bytes": 0
+  },
+  "memory_after": {
+    "allocated_bytes": 122735616,
+    "reserved_bytes": 140509184,
+    "peak_allocated_bytes": 122735616,
+    "peak_reserved_bytes": 140509184
+  }
+}

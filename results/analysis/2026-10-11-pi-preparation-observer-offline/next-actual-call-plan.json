@@ -1,0 +1,32 @@
+{
+  "status": "PLAN_ONLY_NO_ACTUAL_AUTHORIZATION",
+  "server_start": "Existing canonical launcher and owned supervisor, unchanged; fresh session paths/receipts",
+  "preparation_entry": "scripts/observe_m3_pi_preparation.ps1",
+  "preparation_argv_template": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "scripts/observe_m3_pi_preparation.ps1",
+    "-Mode",
+    "Live",
+    "-ActualAuthorized",
+    "-ReceiptPath",
+    "<new-server>/server-started.json",
+    "-SupervisorReceiptPath",
+    "<new-checks>/supervisor-start.json",
+    "-BeforePath",
+    "<new-checks>/os-before-launch.json",
+    "-OutputDirectory",
+    "<new-checks>/preparation"
+  ],
+  "gate": [
+    "observer process ExitCode=0",
+    "passive-ready.json Status=SERVER_PROCESS_READY_FOR_RPC_PROBE",
+    "new source/helper/config/evaluator manifest unchanged",
+    "fresh user observation confirmation"
+  ],
+  "next": "Separate approved live RPC/map checks, then existing scripts/run_m3_pi_straight.py with --host 127.0.0.1 --port 2000 --connect-timeout 30",
+  "do_not_call": "Historical results/m3/m3pi-20261011-straight-pair-01-checks/start_session.ps1",
+  "max_runs": "Baseline <=1 then Candidate <=1 only after baseline safety/data/cleanup/server-exit gate",
+  "new_approval_required": true
+}

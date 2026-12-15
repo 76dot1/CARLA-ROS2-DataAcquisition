@@ -1,0 +1,96 @@
+{
+  "scope": "ACTUAL_CARLA",
+  "date_kst": "2026-10-12",
+  "comparison_validity": "PASS",
+  "baseline_functional": "PASS",
+  "candidate3_functional": "PASS",
+  "candidate3_performance": "FAIL",
+  "failed_absolute": [
+    "spatial_peak",
+    "spatial_gt_overspeed",
+    "spatial_crossings",
+    "temporal_peak",
+    "temporal_gt_overspeed",
+    "temporal_crossings"
+  ],
+  "tracking_checks": {
+    "spatial_sensor_mae_kmh": false,
+    "spatial_sensor_rmse_kmh": false,
+    "spatial_gt_mae_kmh": false,
+    "spatial_gt_rmse_kmh": false,
+    "temporal_sensor_mae_kmh": false,
+    "temporal_sensor_rmse_kmh": false,
+    "temporal_gt_mae_kmh": false,
+    "temporal_gt_rmse_kmh": false
+  },
+  "server_starts": 2,
+  "baseline_runs": 1,
+  "candidate3_runs": 1,
+  "retries": 0,
+  "raw_status_preserved": "FUNCTIONAL_PASS_PENDING_SERVER_EXIT",
+  "combined_with": "completion-gate.json and lifecycle.json",
+  "next_decision": "STOP_ADDING_INTEGRAL_POLICIES_REVIEW_PI_GAINS_OUTPUT_MAPPING_AND_VEHICLE_RESPONSE",
+  "default_policy": "baseline",
+  "runs": {
+    "baseline": {
+      "run_id": "m3pi-20261012-candidate3-baseline-01",
+      "runner": {
+        "RunId": "m3pi-20261012-candidate3-baseline-01",
+        "argv": [
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\run_m3_pi_straight.py",
+          "--config",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\config\\m3_pi_straight_baseline.json",
+          "--output",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261012-candidate3-baseline-01",
+          "--actual-authorized",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "2000",
+          "--connect-timeout",
+          "30"
+        ],
+        "pid": 22464,
+        "started": "2026-10-11T15:39:07.163916+00:00",
+        "runner_invoked": 1,
+        "watchdog_fired": false,
+        "exit_code": 0,
+        "wall_s": 38.32799999999406,
+        "finished": "2026-10-11T15:39:45.505812+00:00"
+      },
+      "server_exit": 0,
+      "functional_gate": "BASELINE_VALID_FOR_COMPARISON",
+      "commands_exact": 549
+    },
+    "candidate": {
+      "run_id": "m3pi-20261012-candidate3-candidate-01",
+      "runner": {
+        "RunId": "m3pi-20261012-candidate3-candidate-01",
+        "argv": [
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\run_m3_pi_straight.py",
+          "--config",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\config\\m3_pi_straight_candidate3.json",
+          "--output",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261012-candidate3-candidate-01",
+          "--actual-authorized",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "2000",
+          "--connect-timeout",
+          "30"
+        ],
+        "pid": 8612,
+        "started": "2026-10-11T15:45:44.193263+00:00",
+        "runner_invoked": 1,
+        "watchdog_fired": false,
+        "exit_code": 0,
+        "wall_s": 39.0,
+        "finished": "2026-10-11T15:46:23.208000+00:00"
+      },
+      "server_exit": 0,
+      "functional_gate": "CANDIDATE_FUNCTIONAL_PASS",
+      "commands_exact": 559
+    }
+  }
+}

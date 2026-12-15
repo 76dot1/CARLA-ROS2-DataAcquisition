@@ -1,0 +1,16 @@
+{
+  "status": "BLOCKED",
+  "n1": "NOT_RUN",
+  "exit_code": 1,
+  "error_output": "MetadataError: \r\nLine |\r\n   8 |  $mode='NEW'\r\n     |  ~~~~~~~~~~~\r\n     | The variable cannot be validated because the value NEW is not a valid value for the Mode variable.\r\n",
+  "last_successful_step": "40-file code hash comparison and Get-M1Environment returned without exception",
+  "failed_step": "Assigning NEW to diagnostic $mode after dot-sourcing start_m1_town02.ps1",
+  "cause": "PowerShell variable names are case-insensitive. Existing Mode parameter retains ValidateSet(PlanOnly,Start). Diagnostic $mode reused that name.",
+  "new_server_starts": 0,
+  "carla_connections": 0,
+  "map_loads": 0,
+  "drive_attempts": 0,
+  "retries": 0,
+  "code_changes": false,
+  "server_identity": "Not reached; current state not confirmed"
+}

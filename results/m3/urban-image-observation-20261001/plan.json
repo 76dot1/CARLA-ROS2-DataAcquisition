@@ -1,0 +1,32 @@
+{
+  "seed_offsets_px": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      -2
+    ]
+  ],
+  "tie": 0.05,
+  "score": "mean residual/.15 + quality * mean over 5 seeds and 8 nuisance cases of (missed mask fraction + median side edge error / donor width)/2",
+  "nuisance": "same feasible minimum/2.2 width,1.2/2.2 height,-.15/.15 ground endpoints; equal average; not probability",
+  "budget": "all archived per-support extrema only; no pose generation; <=128 archived poses per candidate; incomplete if exceeded",
+  "official_valid_intervals": 0,
+  "official_confirmed_selection": 0,
+  "control_valid": false,
+  "gt_input": false
+}

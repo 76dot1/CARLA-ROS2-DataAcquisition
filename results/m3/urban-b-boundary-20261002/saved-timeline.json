@@ -1,0 +1,200 @@
+{
+  "status": "STRUCTURAL_REPLAY_ONLY",
+  "source_before_matches_actual": {
+    "src/autonomy/adapters/m3_urban_ego.py": true,
+    "src/autonomy/m3_urban_ego.py": true
+  },
+  "recorded_actual_status": "FAIL",
+  "actual_assessment_status": "FAIL",
+  "tick_count": 746,
+  "timeline": [
+    {
+      "frame": 13736,
+      "time": 34.397667560726404,
+      "actual_mode": "CRUISE",
+      "actual_relevant": "467",
+      "actual_front_s": 52.17742509565591,
+      "retired": 0,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB"
+    },
+    {
+      "frame": 13737,
+      "time": 34.44766756147146,
+      "actual_mode": "CRUISE",
+      "actual_relevant": null,
+      "actual_front_s": 52.36584070052312,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB"
+    },
+    {
+      "frame": 13738,
+      "time": 34.49766756221652,
+      "actual_mode": "CRUISE",
+      "actual_relevant": null,
+      "actual_front_s": 52.57180386006869,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB"
+    },
+    {
+      "frame": 13914,
+      "time": 43.29766769334674,
+      "actual_mode": "TURN",
+      "actual_relevant": null,
+      "actual_front_s": 82.5744711308264,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB",
+      "replay_mode": "TURN",
+      "replay_relevant": null,
+      "replay_source": null,
+      "replay_age": null,
+      "replay_color": null
+    },
+    {
+      "frame": 13915,
+      "time": 43.3476676940918,
+      "actual_mode": "TURN",
+      "actual_relevant": null,
+      "actual_front_s": 82.71538579989142,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB",
+      "replay_mode": "TURN",
+      "replay_relevant": null,
+      "replay_source": null,
+      "replay_age": null,
+      "replay_color": null
+    },
+    {
+      "frame": 13916,
+      "time": 43.397667694836855,
+      "actual_mode": "TURN",
+      "actual_relevant": null,
+      "actual_front_s": 82.8563295363711,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB",
+      "replay_mode": "TURN",
+      "replay_relevant": null,
+      "replay_source": null,
+      "replay_age": null,
+      "replay_color": null
+    },
+    {
+      "frame": 13917,
+      "time": 43.44766769558191,
+      "actual_mode": "TURN",
+      "actual_relevant": null,
+      "actual_front_s": 82.99705178734656,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB",
+      "replay_mode": "TURN",
+      "replay_relevant": null,
+      "replay_source": null,
+      "replay_age": null,
+      "replay_color": null
+    },
+    {
+      "frame": 13918,
+      "time": 43.49766769632697,
+      "actual_mode": "TURN",
+      "actual_relevant": null,
+      "actual_front_s": 83.13783313414754,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB",
+      "replay_mode": "TURN",
+      "replay_relevant": null,
+      "replay_source": null,
+      "replay_age": null,
+      "replay_color": null
+    },
+    {
+      "frame": 13919,
+      "time": 43.54766769707203,
+      "actual_mode": "ABORT",
+      "actual_relevant": "461",
+      "actual_front_s": 83.27836474863055,
+      "retired": 1,
+      "saved_rgb": false,
+      "preobservation": "NOT_RECONSTRUCTIBLE_NO_RGB",
+      "replay_mode": "ABORT",
+      "replay_relevant": "461",
+      "replay_source": null,
+      "replay_age": null,
+      "replay_color": null
+    }
+  ],
+  "available_raw_frames": [
+    13194,
+    13203,
+    13204,
+    13223,
+    13253,
+    13254,
+    13255,
+    13256,
+    13257,
+    13258,
+    13259,
+    13260,
+    13261,
+    13262,
+    13263,
+    13264,
+    13265,
+    13266,
+    13267,
+    13268,
+    13269,
+    13270,
+    13271,
+    13272,
+    13703
+  ],
+  "b_saved_signal": [
+    {
+      "frame": 13919,
+      "time": 43.54766769707203,
+      "signal_id": "461",
+      "observation": {
+        "relevant": true,
+        "state": "yellow",
+        "stop_line_distance_m": 20.98828908288456,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 43.54766769707203,
+          "frame": 13919,
+          "valid": true
+        }
+      },
+      "roi": [
+        522,
+        334,
+        530,
+        363
+      ],
+      "support": {
+        "RED": 2,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "error": null
+    }
+  ],
+  "b_saved_signal_availability": "AFTER_CONTROL_OR_NOT_CONSUMED; exact monotonic NOT_RECORDED",
+  "rgb13918_available": false,
+  "post13919_control_frames": 0,
+  "corrected_pixel_replay": "NOT_RUN_NO_RAW_AFTER_A_RETIREMENT",
+  "original_hashes": {
+    "results\\m3\\m3urban-20261002-ego-only-01\\control.jsonl": "82b7305b0e12b619ebfee4718b088876db4b08a3829531ee96f9afe5f78a7a1c",
+    "results\\m3\\m3urban-20261002-ego-only-01\\signal-frames.jsonl": "46b48d6df930c54dede17e0a5b562c06fca7d1509363105f5f14932304127ab3",
+    "results\\m3\\m3urban-20261002-ego-only-01\\signal-ticks.jsonl": "b9b3daa6c70eac36e7bc4ae88d17735f7730079d151ac0e5c453b308279c90fc",
+    "results\\m3\\m3urban-20261002-ego-only-01\\result.json": "fa88cde2932ed712d83fb71bb578ceea630f93ffef3d5563863e5d8cec1b82e6",
+    "results\\m3\\m3urban-20261002-ego-only-01\\tick-requests.json": "ed652017abedf4044061aaabef99b65d82ccb2bda817ac9b04a305e8737777f2"
+  }
+}

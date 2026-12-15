@@ -1,0 +1,289 @@
+{
+  "horizontal_position": {
+    "count": 430,
+    "mean": 0.002773695746861038,
+    "min": 5.3200027005939584e-05,
+    "max": 0.007351754162991498,
+    "p95": 0.005229430317451231,
+    "rmse": 0.0031139184385086103
+  },
+  "heading_abs_rad": {
+    "count": 430,
+    "mean": 1.7957758017247132e-07,
+    "min": 1.493289936149722e-09,
+    "max": 6.80243382955581e-07,
+    "p95": 4.40344690044725e-07,
+    "rmse": 2.244621478605204e-07
+  },
+  "state_age_s": {
+    "count": 430,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "state_frame_difference_max": 0,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 430
+  },
+  "initialization_s": 0.05000000074505806,
+  "ready_ratio": 0.9976798143851509,
+  "longest_invalid_s": 0.05,
+  "steady_longest_invalid_s": 0.0,
+  "raw_counts": {
+    "duplicate": 0,
+    "out_of_order": 0,
+    "missing": 0,
+    "callback_error": 0
+  },
+  "unconsumed": 0,
+  "row_count": 431,
+  "callback_count": 862,
+  "speed": {
+    "2D": {
+      "all": {
+        "mae": 0.06669741820974397,
+        "bias": 0.007450528372545401,
+        "max_abs": 0.5455931440153439,
+        "count": 430,
+        "p95": 0.1591938938896666
+      },
+      "phases": {
+        "cruise": {
+          "errors": {
+            "mae": 0.057818646002414556,
+            "bias": 0.0010503052757990876,
+            "max_abs": 0.24710736382801102,
+            "count": 216,
+            "p95": 0.13866211481363155
+          },
+          "estimate": {
+            "count": 216,
+            "mean": 5.446481516157683,
+            "min": 4.829216586373957,
+            "max": 6.173728838826862,
+            "p95": 5.977247026022285,
+            "rmse": 5.452033238139632
+          }
+        },
+        "deceleration": {
+          "errors": {
+            "mae": 0.06257677413043258,
+            "bias": 0.02368393639346404,
+            "max_abs": 0.5455931440153439,
+            "count": 79,
+            "p95": 0.13417773193460775
+          },
+          "estimate": {
+            "count": 79,
+            "mean": 2.566781383536842,
+            "min": 0.2553733876106589,
+            "max": 5.465444475346576,
+            "p95": 5.316231524433378,
+            "rmse": 2.9341527348323933
+          }
+        },
+        "departure": {
+          "errors": {
+            "mae": 0.08121891560787177,
+            "bias": -0.016413531313137834,
+            "max_abs": 0.2608386786107575,
+            "count": 98,
+            "p95": 0.2165361911056178
+          },
+          "estimate": {
+            "count": 98,
+            "mean": 4.240889803896224,
+            "min": 0.005244250137920111,
+            "max": 6.061666133143161,
+            "p95": 5.530323644224339,
+            "rmse": 4.582723339840903
+          }
+        },
+        "endpoint_stop": {
+          "errors": {
+            "mae": 0.08886603804845275,
+            "bias": 0.0733609825466424,
+            "max_abs": 0.21773835455643153,
+            "count": 37,
+            "p95": 0.19461897276943307
+          },
+          "estimate": {
+            "count": 37,
+            "mean": 0.11141309727421002,
+            "min": 0.006986574992319956,
+            "max": 0.22691808720049056,
+            "p95": 0.20838264268084475,
+            "rmse": 0.12877719517536246
+          }
+        }
+      }
+    },
+    "3D": {
+      "all": {
+        "mae": 0.12165794612146465,
+        "bias": 0.08305372133816175,
+        "max_abs": 1.2010594285292155,
+        "count": 430,
+        "p95": 0.427895813360981
+      },
+      "phases": {
+        "cruise": {
+          "errors": {
+            "mae": 0.07091408946330126,
+            "bias": 0.033375411619958634,
+            "max_abs": 0.5792526526749127,
+            "count": 216,
+            "p95": 0.19600400016476582
+          },
+          "estimate": {
+            "count": 216,
+            "mean": 5.478806622501843,
+            "min": 4.841125341999198,
+            "max": 6.324094341490365,
+            "p95": 6.034615095332082,
+            "rmse": 5.48500052284541
+          }
+        },
+        "deceleration": {
+          "errors": {
+            "mae": 0.11277030732150864,
+            "bias": 0.09572713686632577,
+            "max_abs": 0.5521634886798887,
+            "count": 79,
+            "p95": 0.3137434483991519
+          },
+          "estimate": {
+            "count": 79,
+            "mean": 2.6388245840097038,
+            "min": 0.26334054716091754,
+            "max": 5.540974465616231,
+            "p95": 5.321149818264537,
+            "rmse": 2.977869258078772
+          }
+        },
+        "departure": {
+          "errors": {
+            "mae": 0.11485841030333324,
+            "bias": 0.04194971870436603,
+            "max_abs": 0.7555156179829233,
+            "count": 98,
+            "p95": 0.3529047995973586
+          },
+          "estimate": {
+            "count": 98,
+            "mean": 4.299253053913728,
+            "min": 0.15589057235737094,
+            "max": 6.064435547224481,
+            "p95": 5.5470683487378345,
+            "rmse": 4.61353943847586
+          }
+        },
+        "endpoint_stop": {
+          "errors": {
+            "mae": 0.4548782437846184,
+            "bias": 0.4548782437846184,
+            "max_abs": 1.2010594285292155,
+            "count": 37,
+            "p95": 0.963437858356273
+          },
+          "estimate": {
+            "count": 37,
+            "mean": 0.4929303585121861,
+            "min": 0.055501341902339664,
+            "max": 1.2010594285292155,
+            "p95": 1.0393202178362142,
+            "rmse": 0.5828336227734969
+          }
+        }
+      }
+    }
+  },
+  "speed_sample_count": 430,
+  "capture_status": "COMPLETED",
+  "collector_contract": "PASS",
+  "cleanup_ok": true,
+  "restoration_ok": true,
+  "noise": {
+    "profile": "N1",
+    "seed": 1042,
+    "label": "low synthetic noise",
+    "angular_std_deg": 2e-08,
+    "altitude_std_m": 0.02,
+    "accel_std_mps2": 0.01,
+    "gyro_std_radps": 0.001,
+    "local_axis_std_approx_m": 0.0022254992599391255,
+    "local_conversion_scope": "near Town02 lat0=0, lon0=0; per-axis first-order conversion",
+    "units": {
+      "noise_lat_stddev": "degree",
+      "noise_lon_stddev": "degree",
+      "noise_alt_stddev": "m",
+      "noise_lat_bias": "degree",
+      "noise_lon_bias": "degree",
+      "noise_alt_bias": "m",
+      "noise_accel_stddev_xyz": "m/s^2",
+      "noise_gyro_stddev_xyz": "rad/s",
+      "noise_gyro_bias_xyz": "rad/s",
+      "sensor_tick": "simulation seconds"
+    },
+    "raw": {
+      "gnss": {
+        "sensor_tick": "0.0",
+        "noise_seed": "1042",
+        "noise_lat_bias": "0.0",
+        "noise_lat_stddev": "2e-08",
+        "noise_lon_bias": "0.0",
+        "noise_lon_stddev": "2e-08",
+        "noise_alt_bias": "0.0",
+        "noise_alt_stddev": "0.02"
+      },
+      "imu": {
+        "sensor_tick": "0.0",
+        "noise_seed": "1042",
+        "noise_accel_stddev_x": "0.01",
+        "noise_gyro_stddev_x": "0.001",
+        "noise_gyro_bias_x": "0.0",
+        "noise_accel_stddev_y": "0.01",
+        "noise_gyro_stddev_y": "0.001",
+        "noise_gyro_bias_y": "0.0",
+        "noise_accel_stddev_z": "0.01",
+        "noise_gyro_stddev_z": "0.001",
+        "noise_gyro_bias_z": "0.0"
+      }
+    },
+    "compass_noise": "NOT AFFECTED by accel/gyro noise in CARLA0.9.16 ComputeCompass; heading-noise robustness NOT_TESTED"
+  },
+  "speed_reference": "M1 3D GT velocity magnitude; 2D differs on vertical motion",
+  "phase_definition": "M1 elapsed<5 departure; target=20/3.6 cruise; GT<=.2 endpoint_stop; remaining deceleration; stationary file all stationary",
+  "first_ready_position": {
+    "sensor": {
+      "x_m": 136.50123468821923,
+      "y_m": -104.95100774646471,
+      "z_m": 0.24984746798872948
+    },
+    "gt": {
+      "x_m": 136.501708984375,
+      "y_m": -104.94943237304688,
+      "z_m": 0.2135542631149292
+    },
+    "frame": 1298272
+  },
+  "analyzed_at": "2026-09-16T15:08:22.129820+00:00",
+  "input_sha256": "e32497fb4932dd816c904f9504904ca1ffb20baa541c1d8f587d2cdaf98ad1dc",
+  "gate_sha256": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044",
+  "entry_evaluation": {
+    "checks": {
+      "position": true,
+      "speed": true,
+      "heading": true,
+      "timing": true,
+      "availability": true,
+      "contract": true,
+      "cleanup": true
+    },
+    "overall": true,
+    "estimator": "2D"
+  }
+}

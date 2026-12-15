@@ -1,0 +1,38 @@
+test_actual_callback_path_double_stops_sr_without_starting_core (test_scenario_resume08.BrakeOnlyTests.test_actual_callback_path_double_stops_sr_without_starting_core) ... ok
+test_diagnostic_approval_requires_zero_motion_single_start (test_scenario_resume08.BrakeOnlyTests.test_diagnostic_approval_requires_zero_motion_single_start) ... ok
+test_final_boundary_forces_brake_and_rejects_ready_or_other_writer (test_scenario_resume08.BrakeOnlyTests.test_final_boundary_forces_brake_and_rejects_ready_or_other_writer) ... FAIL
+test_no_live_inference_never_marks_sensor_ready (test_scenario_resume08.BrakeOnlyTests.test_no_live_inference_never_marks_sensor_ready) ... ok
+test_cleanup_timeout_does_not_retry_manager_or_use_stale_world (test_scenario_resume07.LifecycleTests.test_cleanup_timeout_does_not_retry_manager_or_use_stale_world) ... ok
+test_manager_provider_and_runner_cleanup_are_once_and_skip_absent_ego (test_scenario_resume07.LifecycleTests.test_manager_provider_and_runner_cleanup_are_once_and_skip_absent_ego) ... ok
+test_native_abort_leaves_started_stage_without_fabricated_return (test_scenario_resume07.LifecycleTests.test_native_abort_leaves_started_stage_without_fabricated_return) ... ok
+test_remaining_actor_prevents_map_change (test_scenario_resume07.LifecycleTests.test_remaining_actor_prevents_map_change) ... ok
+test_response_loss_and_previous_timeout_never_retry_or_verify (test_scenario_resume07.LifecycleTests.test_response_loss_and_previous_timeout_never_retry_or_verify) ... ok
+test_restore_reacquires_world_and_requires_readback (test_scenario_resume07.LifecycleTests.test_restore_reacquires_world_and_requires_readback) ... ok
+test_continuous_one_second_both_actors_and_normal_guard_returns (test_scenario_resume07.PreparationTests.test_continuous_one_second_both_actors_and_normal_guard_returns) ... ok
+test_ready_proposal_cannot_bypass_settling (test_scenario_resume07.PreparationTests.test_ready_proposal_cannot_bypass_settling) ... ok
+test_recorded_fall_brakes_without_normal_stationary_lead_abort (test_scenario_resume07.PreparationTests.test_recorded_fall_brakes_without_normal_stationary_lead_abort) ... ok
+test_session_defers_sensors_and_returns_each_tick_then_uses_existing_gate (test_scenario_resume07.PreparationTests.test_session_defers_sensors_and_returns_each_tick_then_uses_existing_gate) ... ok
+test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed (test_scenario_resume07.PreparationTests.test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed) ... ok
+test_same_process_registration_first_tick_core_delivery_and_cleanup (test_scenario_runtime.RuntimeTests.test_same_process_registration_first_tick_core_delivery_and_cleanup) ... ok
+test_localization_callback_after_close_is_discarded (test_scenario_runtime.RuntimeTests.test_localization_callback_after_close_is_discarded) ... ok
+test_partial_sensor_spawn_failure_cleans_only_owned (test_scenario_hook.HookTests.test_partial_sensor_spawn_failure_cleans_only_owned) ... ok
+test_stop_failure_still_destroys_all_owned_sensors (test_scenario_hook.HookTests.test_stop_failure_still_destroys_all_owned_sensors) ... ok
+test_arm_brakes_before_sensors_then_proposal_supervisor_apply_and_response (test_scenario_actuation.ScenarioActuationTests.test_arm_brakes_before_sensors_then_proposal_supervisor_apply_and_response) ... ok
+
+======================================================================
+FAIL: test_final_boundary_forces_brake_and_rejects_ready_or_other_writer (test_scenario_resume08.BrakeOnlyTests.test_final_boundary_forces_brake_and_rejects_ready_or_other_writer)
+----------------------------------------------------------------------
+RuntimeError: ACTUATION_CLOCK_GAP
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume08.py", line 40, in test_final_boundary_forces_brake_and_rejects_ready_or_other_writer
+    with self.assertRaisesRegex(RuntimeError,'READBACK_VIOLATION'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "READBACK_VIOLATION" does not match "ACTUATION_CLOCK_GAP"
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.398s
+
+FAILED (failures=1)

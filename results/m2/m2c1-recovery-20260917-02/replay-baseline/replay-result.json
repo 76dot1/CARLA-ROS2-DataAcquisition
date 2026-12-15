@@ -1,0 +1,65 @@
+{
+  "scope": "OFFLINE TRACE REPLAY; no new physics/sensor run; original FAIL preserved",
+  "original_status": "FAIL",
+  "replay_status": "COMPLETED",
+  "sensor_finish": true,
+  "sensor_stop_ticks": 20,
+  "cycle_count": 426,
+  "commands_compared": 426,
+  "max_command_difference": 6.354916592954396e-13,
+  "last_sensor_progress": {
+    "segment": 44,
+    "progress_m": 89.7604896632628,
+    "remaining_m": 0.24809179886671018,
+    "endpoint_distance_m": 0.248092723323752,
+    "target": {
+      "target": {
+        "x_m": 46.49282455444336,
+        "y_m": -105.39946746826172,
+        "z_m": 0.0
+      },
+      "speed_mps": 0.0,
+      "stop_required": true,
+      "behavior": "CRUISE",
+      "reasons": [
+        "m2_fixed_cruise_dry_run",
+        "endpoint_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 25.04177374392748,
+        "frame": 6643,
+        "valid": true
+      }
+    },
+    "stopped": true
+  },
+  "evaluation": {
+    "pass": true,
+    "checks": {
+      "endpoint_stop": true,
+      "cross_track_rmse": true,
+      "cross_track_max": true,
+      "lane_footprint": true,
+      "speed_mae": true,
+      "cruise_samples": true,
+      "speed_peak": true,
+      "frames": true,
+      "recovery": true
+    },
+    "sample_count": 425,
+    "cruise_sample_count": 219,
+    "cruise_speed_mae_mps": 0.3944927991925398,
+    "cross_track_rmse_m": 0.0012898603081454353,
+    "cross_track_max_m": 0.004116445507306894,
+    "min_lane_margin_m": 1.074293338036966,
+    "peak_speed_mps": 6.1227844637273074,
+    "final_speed_mps": 0.0,
+    "remaining_m": 0.2480918002290764,
+    "endpoint_distance_m": 0.24809272468613205,
+    "simulation_seconds": 21.300000317394733
+  },
+  "actual_retry": "NOT_RUN",
+  "carla_connections": 0,
+  "pass": true
+}

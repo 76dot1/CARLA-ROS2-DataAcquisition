@@ -1,0 +1,34 @@
+{
+  "run_id": "m3d-20260923-follow-01",
+  "attempts_max": 1,
+  "checkpoint": "e2cbbd70ee331d274796d8b5ed5658fbd3773332",
+  "scenario": {
+    "map": "Town02",
+    "ego_kmh": 20,
+    "lead_kmh": 15,
+    "initial_bumper_gap_m": 12,
+    "initial_tolerance_m": 0.5,
+    "observation_s": 8,
+    "profile": "N0",
+    "seed": 2042,
+    "weather": "ClearNoon",
+    "support": 6,
+    "association_confidence": 0.1,
+    "detector_confidence": 0.05
+  },
+  "timing": {
+    "max_age_s": 0.25,
+    "basis": "B4G maxage .10 + nominal detector cadence .10 + control .05; M3A explicit policy; no measurement restamp"
+  },
+  "behavior": "unchanged BehaviorConfig/decide; gap3/headway1.5/decel2/cruise20",
+  "supervision": "12m shadow-only GT gap guard excluded for FOLLOW; existing collision/route safety retained; no GT lead input",
+  "pass_criteria": [
+    "CRUISE to sensor FOLLOW",
+    "reduced MotionTarget",
+    "actual ego response",
+    "no collision",
+    "fresh valid observations or safe invalid handling",
+    "stop/drain/cleanup/restoration/postactor0/serverexit0"
+  ],
+  "prohibited": "no tuning/no retry/no further Perception heuristics/no Notion"
+}

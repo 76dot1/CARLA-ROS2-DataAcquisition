@@ -1,0 +1,189 @@
+{
+  "status": "M3 SIGNAL PREPARE ISOLATION A PASS",
+  "run_id": "m3signal-20260928-prepare-03-no-follow",
+  "actual_attempts": 1,
+  "server_pid": 2772,
+  "server_exit": 0,
+  "native_exit": {
+    "exit_code": 0,
+    "kst": "2026-09-28T01:15:37.4949201+09:00"
+  },
+  "static_target": {
+    "candidate_count": 1,
+    "semantic_match": true,
+    "actor_id": 28,
+    "road": 5,
+    "lane": -1,
+    "stop_s": 61.383682250976584,
+    "geometry_count": 8
+  },
+  "group": [
+    28,
+    29,
+    30
+  ],
+  "vehicle": 135,
+  "sensors": [
+    136
+  ],
+  "ticks": 20,
+  "frames": [
+    8670,
+    8671,
+    8672,
+    8673,
+    8674,
+    8675,
+    8676,
+    8677,
+    8678,
+    8679,
+    8680,
+    8681,
+    8682,
+    8683,
+    8684,
+    8685,
+    8686,
+    8687,
+    8688,
+    8689
+  ],
+  "interval_ms": {
+    "count": 19,
+    "min": 62.0,
+    "mean": 62.473684210526315,
+    "max": 63.0,
+    "below50": 0
+  },
+  "follow_skipped": 20,
+  "settling_spectator_rpc_count": 0,
+  "prepare_returned": true,
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "signal_restore_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post": {
+    "observed_at": "2026-09-28T01:15:37.467474+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    },
+    "simulation_snapshot": {
+      "id": 3032150400964011157,
+      "frame": 9583,
+      "timestamp": {
+        "elapsed_seconds": 10.004374988377094,
+        "delta_seconds": 0.0023079030215740204,
+        "platform_timestamp": 16789203.3870412
+      }
+    }
+  },
+  "signal_post": {
+    "kst": "2026-09-28T01:16:16.852013+09:00",
+    "members": [
+      {
+        "id": 28,
+        "state": "Green",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 29,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      },
+      {
+        "id": 30,
+        "state": "Red",
+        "frozen": false,
+        "red": 2.0,
+        "yellow": 3.0,
+        "green": 10.0
+      }
+    ]
+  },
+  "os_after": {
+    "kst": "2026-09-28T01:17:15.2285175+09:00",
+    "processes": [],
+    "ports": [],
+    "new_crashes": []
+  },
+  "protected_files": 22,
+  "protected_changed": [],
+  "tests": {
+    "signal": 35,
+    "pacing": 8,
+    "full_suite": "NOT_RUN"
+  }
+}

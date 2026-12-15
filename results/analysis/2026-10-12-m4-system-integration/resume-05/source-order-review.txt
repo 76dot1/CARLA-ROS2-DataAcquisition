@@ -1,0 +1,4 @@
+Saved resume04: exception at tuple equality; API values not persisted. Launcher MapEvidence/Arguments are requested Town02, not observed map.
+Official pinned SR: ScenarioRunner._run_openscenario -> OpenScenarioConfiguration._set_carla_town -> load_world(self.town) only if current basename differs -> _load_and_run_scenario -> _load_and_wait_for_world -> _prepare_ego_vehicles.
+M4 resume04: observer.snapshot -> validate_snapshot Town02 -> write world-before -> runner.run. Therefore validation occurred before official map load; actual mismatch field still requires evidence.
+Read-only diagnostic uses one client; identity API calls then SessionObserver default prepare_town02=False. No ScenarioRunner constructor/run, model process, settings writes, map load, actor changes, ticks or control.

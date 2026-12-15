@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-14T05:06:03.064689+00:00",
+  "scope": "OFFLINE_PREFLIGHT_ONLY",
+  "status": "BLOCKED",
+  "reason": "FRESH_FOLLOW_APPROVAL_DISPATCH_NOT_BOUND",
+  "run_id": null,
+  "actual_approval_created": false,
+  "core_boundary_tests": {
+    "scope": "OFFLINE_DOUBLES_NO_CARLA_NO_INFERENCE",
+    "total": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0
+  },
+  "powershell_selection_checks": {
+    "confirmed": 2,
+    "exit_code": 0
+  },
+  "historical_readback": {
+    "requests": 64,
+    "confirmed": 64,
+    "CRUISE": 40,
+    "FOLLOW": 24,
+    "normal_follow": "NOT_PASSED"
+  },
+  "weather_actual_evidence": "resume26_BRAKE_ONLY_PASS_not_normal_FOLLOW",
+  "windows_restore": "resume26_separate_recovery_PASS_initial_failure_preserved",
+  "current_wsl_state": "Stopped",
+  "current_linux_address_and_plan": "NOT_RUN_NO_WSL_START",
+  "counts": {
+    "carla_server": 0,
+    "client_rpc": 0,
+    "wsl_start": 0,
+    "uac": 0,
+    "scenario_runner_actual": 0,
+    "new_model_inference": 0,
+    "follow_actual": 0,
+    "system_change": 0,
+    "actual_run_id_created": 0,
+    "git_commit": 0,
+    "git_push": 0,
+    "notion": 0
+  },
+  "operational_source_changes": [],
+  "documentation_changes": [
+    "CHATGPT_HANDOFF_V2.md",
+    "STATUS.md",
+    "NEXT_ACTIONS.md",
+    "docs/M4_SYSTEM_INTEGRATION_2026-10-12.md",
+    "docs/DEVELOPMENT_LOG.md"
+  ],
+  "next_required": [
+    "new authorization and exact FOLLOW dispatch binding",
+    "new-run orchestration using proven Process.ExitCode restore pattern",
+    "fresh runtime network/Plan/diagnostic readiness checks under new approval"
+  ]
+}

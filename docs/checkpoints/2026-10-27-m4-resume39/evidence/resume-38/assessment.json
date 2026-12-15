@@ -1,0 +1,55 @@
+{
+  "status": "OFFLINE_DEADLINE_FIXED",
+  "categories": {
+    "STREAM_TIMEOUT_INGRESS_GUARD": "PASS_OFFLINE",
+    "WATCHDOG_RACE_TEST": "PASS_OFFLINE",
+    "PRE_CORE_MUTATION_GUARD": "PASS_OFFLINE",
+    "CONTROLLER_STEP_ADMISSION": "PASS_OFFLINE",
+    "ABORT_LATCH": "PASS_OFFLINE",
+    "NORMAL_A163_REGRESSION": "PASS_OFFLINE",
+    "SMOKE10_REGRESSION": "PASS_OFFLINE",
+    "DIRECT_PATH_REGRESSION": "PASS_OFFLINE",
+    "DEADLOCK_CHECK": "PASS_OFFLINE",
+    "B_REPLAY_OFFLINE": "PASS_OFFLINE",
+    "ACTUAL_B_DDS": "NOT_RUN",
+    "ACTUAL_CARLA_INTEGRATION": "NOT_RUN"
+  },
+  "unique_tests_pass": 107,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "unchanged_old_two_tests": {
+    "before_fail": 2,
+    "before_exit": 1,
+    "after_pass": 2,
+    "after_exit": 0
+  },
+  "results": [
+    "tests-07.json",
+    "tests-03.json",
+    "tests-04.json",
+    "tests-08.json",
+    "tests-06.json",
+    "a163-driver-tests.json"
+  ],
+  "actual_B_readiness": "NOT_READY: B-specific actual supervisor/expected-timeout assessment still disabled; separate preparation and authorization required",
+  "admission": "Receiver-local final check and stage commit under guard.lock; already admitted stage may overrun",
+  "preserved_limits": {
+    "timeout_s": 0.2,
+    "guard_period_s": 0.05,
+    "comparison": ">",
+    "outstanding_max": 1
+  },
+  "busy_close_limit": "Existing core NOT_CLOSED/CORE_CALL_STILL_RUNNING result preserved; no concurrent disposal or false cleanup PASS",
+  "real_calls": {
+    "wsl": 0,
+    "ros_dds": 0,
+    "carla": 0,
+    "inference": 0,
+    "uac": 0,
+    "install": 0,
+    "commit": 0,
+    "push": 0,
+    "notion": 0
+  }
+}

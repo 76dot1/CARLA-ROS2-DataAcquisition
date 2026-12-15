@@ -1,0 +1,106 @@
+{
+  "status": "M3 TRAFFIC-SIGNAL RGB SHADOW FAIL",
+  "checkpoint": "8f9bad58ea9f0706cdb238027fb26fc30fcba056",
+  "actual_attempts": 1,
+  "failure_layer": "signal harness output-directory ownership",
+  "direct_cause": "SensorTap.mkdir(exist_ok=False) on existing runner output directory",
+  "base_prepare": "PASS",
+  "full_sensor_prepare": "FAIL",
+  "ticks": 20,
+  "tick_frames": [
+    14573,
+    14592
+  ],
+  "follow_view_skipped": 20,
+  "dynamic_follow_rpc_count": 0,
+  "tick_intervals_ms": {
+    "min": 62.0,
+    "mean": 62.526315789473685,
+    "max": 63.0,
+    "below50": 0
+  },
+  "phase_a_frames": {
+    "RED": 0,
+    "YELLOW": 0,
+    "GREEN": 0
+  },
+  "calibration_frames": 0,
+  "holdout_frames": 0,
+  "phase_b_frames": 0,
+  "images": 0,
+  "HSV": "NOT_RUN",
+  "temporary_policy": "INSUFFICIENT_EVIDENCE",
+  "red_green_closed_loop": "NOT_READY",
+  "historical_files": 31,
+  "historical_hash_changes": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "signal_restore_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "server": {
+    "State": "EXIT_OBSERVED",
+    "Plan": {
+      "Executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "WorkingDirectory": "D:\\CARLA\\0.9.16",
+      "MapEvidence": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\Town02.umap",
+      "Arguments": [
+        "/Game/Carla/Maps/Town02",
+        "-windowed",
+        "-ResX=1280",
+        "-ResY=720",
+        "-quality-level=Low",
+        "-nosound",
+        "-carla-rpc-port=2000",
+        "-NoSplash"
+      ],
+      "Blockers": [],
+      "CanStart": true,
+      "EngineLogCandidate": "C:\\Users\\thk0631\\AppData\\Local\\CarlaUE4\\Saved\\Logs",
+      "DirectMapStart": "NOT_RUN",
+      "Environment": {
+        "CFree": 67993702400,
+        "ProcessCount": 0,
+        "PortCount": 0,
+        "DFree": 194354958336
+      }
+    },
+    "ObservedAt": "2026-09-28T01:26:40.9228033+09:00",
+    "ExitCode": 0,
+    "ServerPid": 17384,
+    "CreatedAt": "2026-09-27T16:24:53.9986866Z"
+  },
+  "os_after": {
+    "kst": "2026-09-28T01:27:16.6256202+09:00",
+    "processes": [],
+    "ports": [],
+    "new_crashes": []
+  },
+  "native_exit": {
+    "exit_code": 1,
+    "kst": "2026-09-28T01:25:57.9021452+09:00"
+  },
+  "tests": {
+    "signal": 38,
+    "m3": 723
+  }
+}

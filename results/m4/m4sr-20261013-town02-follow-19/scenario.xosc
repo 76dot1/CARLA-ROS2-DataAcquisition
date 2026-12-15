@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='utf8'?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="0" date="2026-10-12T00:00:00" description="CARLA:M4Town02StationaryLead_OFFLINE_NOT_RUN" author="Project" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="projectSession" parameterType="string" value="m4sr-20261013-town02-follow-19" />
+  <ParameterDeclaration name="projectExternalTerminationHold" parameterType="integer" value="0" /></ParameterDeclarations>
+  <CatalogLocations />
+  <RoadNetwork>
+    <LogicFile filepath="Town02" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="hero">
+      <Vehicle name="vehicle.lincoln.mkz_2020" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="-0.006289005279541016" y="4.291534423828125e-06" z="0.7488451898097992" />
+          <Dimensions width="1.8367133140563965" length="4.89238166809082" height="1.4902775883674622" />
+        </BoundingBox>
+        <Performance maxSpeed="0" maxAcceleration="0" maxDeceleration="0" />
+        <Axles>
+          <FrontAxle maxSteering="0" wheelDiameter="0" trackWidth="0" positionX="0" positionZ="0" />
+          <RearAxle maxSteering="0" wheelDiameter="0" trackWidth="0" positionX="0" positionZ="0" />
+        </Axles>
+        <Properties>
+          <Property name="type" value="ego_vehicle" />
+        </Properties>
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="lead">
+      <Vehicle name="vehicle.lincoln.mkz_2020" vehicleCategory="car">
+        <ParameterDeclarations />
+        <BoundingBox>
+          <Center x="-0.006289005279541016" y="4.291534423828125e-06" z="0.7488451898097992" />
+          <Dimensions width="1.8367133140563965" length="4.89238166809082" height="1.4902775883674622" />
+        </BoundingBox>
+        <Performance maxSpeed="0" maxAcceleration="0" maxDeceleration="0" />
+        <Axles>
+          <FrontAxle maxSteering="0" wheelDiameter="0" trackWidth="0" positionX="0" positionZ="0" />
+          <RearAxle maxSteering="0" wheelDiameter="0" trackWidth="0" positionX="0" positionZ="0" />
+        </Axles>
+        <Properties>
+          <Property name="type" value="simulation" />
+        </Properties>
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="hero">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="136.50137329101562" y="105.44943237304688" z="0.5" h="-3.140912482247387" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <ControllerAction>
+              <AssignControllerAction>
+                <Controller name="ProjectExternalControl">
+                  <Properties>
+                    <Property name="module" value="autonomy.adapters.scenario_controller" />
+                    <Property name="session_id" value="m4sr-20261013-town02-follow-19" />
+                    <Property name="actuation_enabled" value="true" />
+                  </Properties>
+                </Controller>
+              </AssignControllerAction>
+              <OverrideControllerValueAction>
+                <Throttle value="0" active="false" />
+                <Brake value="0" active="false" />
+                <Clutch value="0" active="false" />
+                <ParkingBrake value="0" active="false" />
+                <SteeringWheel value="0" active="false" />
+                <Gear number="0" active="false" />
+              </OverrideControllerValueAction>
+            </ControllerAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="lead">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="121.61172485351562" y="105.43930053710938" z="0.5" h="-3.140912482247387" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+          <PrivateAction>
+            <LongitudinalAction>
+              <SpeedAction>
+                <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                <SpeedActionTarget>
+                  <AbsoluteTargetSpeed value="0" />
+                </SpeedActionTarget>
+              </SpeedAction>
+            </LongitudinalAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Story name="StationaryLeadWindow">
+      <Act name="Observe18Seconds">
+        <ManeuverGroup name="HoldLead" maximumExecutionCount="1">
+          <Actors selectTriggeringEntities="false">
+            <EntityRef entityRef="lead" />
+          </Actors>
+          <Maneuver name="Stationary">
+            <Event name="FinishWindow" priority="overwrite">
+              <Action name="KeepLeadStopped">
+                <PrivateAction>
+                  <LongitudinalAction>
+                    <SpeedAction>
+                      <SpeedActionDynamics dynamicsShape="step" value="0" dynamicsDimension="time" />
+                      <SpeedActionTarget>
+                        <AbsoluteTargetSpeed value="0" />
+                      </SpeedActionTarget>
+                    </SpeedAction>
+                  </LongitudinalAction>
+                </PrivateAction>
+              </Action>
+              <StartTrigger>
+                <ConditionGroup>
+                  <Condition name="WindowElapsed" delay="0" conditionEdge="rising">
+                    <ByValueCondition>
+                      <ParameterCondition parameterRef="projectExternalTerminationHold" value="1" rule="equalTo" /></ByValueCondition>
+                  </Condition>
+                </ConditionGroup>
+              </StartTrigger>
+            </Event>
+          </Maneuver>
+        </ManeuverGroup>
+        <StartTrigger>
+          <ConditionGroup>
+            <Condition name="Start" delay="0" conditionEdge="rising">
+              <ByValueCondition>
+                <SimulationTimeCondition value="0" rule="greaterThan" />
+              </ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StartTrigger>
+        <StopTrigger>
+          <ConditionGroup>
+            <Condition name="WindowEndNotSuccess" delay="0" conditionEdge="rising">
+              <ByValueCondition>
+                <ParameterCondition parameterRef="projectExternalTerminationHold" value="1" rule="equalTo" /></ByValueCondition>
+            </Condition>
+          </ConditionGroup>
+        </StopTrigger>
+      </Act>
+    </Story>
+    <StopTrigger>
+      <ConditionGroup>
+        <Condition name="TimeoutNotSuccess" delay="0" conditionEdge="rising">
+          <ByValueCondition>
+            <ParameterCondition parameterRef="projectExternalTerminationHold" value="1" rule="equalTo" /></ByValueCondition>
+        </Condition>
+      </ConditionGroup>
+    </StopTrigger>
+  </Storyboard>
+</OpenSCENARIO>

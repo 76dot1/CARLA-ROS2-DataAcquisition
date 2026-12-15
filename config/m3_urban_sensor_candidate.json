@@ -1,0 +1,19 @@
+{
+  "name": "urban-left-single-pair-160",
+  "status": "OFFLINE_CANDIDATE_NOT_LIVE",
+  "route_file": "config/m3_urban_town02_candidate.json",
+  "camera": {"width": 1280, "height": 720, "horizontal_fov_deg": 160.0},
+  "radar": {"horizontal_fov_deg": 160.0, "vertical_fov_deg": 10.0, "range_m": 60.0, "points_per_second": 5000},
+  "camera_mount_m": [1.5, 0.0, 2.0],
+  "radar_mount_m": [2.539901828765869, 0.0, 0.8],
+  "mount_rotation_deg": [0.0, 0.0, 0.0],
+  "fixed_delta_s": 0.05,
+  "minimum_support": 6,
+  "history_max_detections": 256,
+  "geometry_gap_range_m": [3.0, 20.0],
+  "straight_request_mps": 5.555555555555555,
+  "turn_request_mps": 2.8472071064904974,
+  "body_prior": {"front_m": 2.439901828765869, "rear_m": 2.452479839324951, "half_width_m": 0.9183651804924011, "height_m": 1.49, "path_extent_bound_m": 5.5},
+  "doppler": {"minimum_abs_los_tangent": 0.35, "radial_error_bound_mps": 0.1, "maximum_speed_interval_width_mps": 0.5},
+  "assumptions": ["single frame-local vehicle candidate, all support from that body", "target velocity parallel to static route tangent at unknown body center", "5.5m route extent is a conditional static prior, not a measured bbox", "no live FOLLOW conversion before assumptions and actual sensing are validated"]
+}

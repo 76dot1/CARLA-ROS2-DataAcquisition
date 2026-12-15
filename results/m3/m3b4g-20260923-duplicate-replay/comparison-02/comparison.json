@@ -1,0 +1,580 @@
+{
+  "source_run": "m3b4g-20260923-sensor-only-lead-01",
+  "frames": 79,
+  "original_status": "FAIL",
+  "baseline_exact_match_frames": 79,
+  "candidate_count": {
+    "count": 79,
+    "mean": 18.670886075949365,
+    "min": 6,
+    "max": 38,
+    "p95": 28.19999999999999,
+    "rmse": 19.59494897458158
+  },
+  "confidence": {
+    "count": 1475,
+    "mean": 0.17705154179516486,
+    "min": 0.10006734728813171,
+    "max": 0.7922460436820984,
+    "p95": 0.4100849241018293,
+    "rmse": 0.2061205198903972
+  },
+  "area_px2": {
+    "count": 1475,
+    "mean": 951.3769515639899,
+    "min": 94.42492560297251,
+    "max": 8963.353345310898,
+    "p95": 3626.169280540198,
+    "rmse": 1520.3326527443262
+  },
+  "pair_iou": {
+    "count": 14429,
+    "mean": 0.11257581654642176,
+    "min": 0.0,
+    "max": 1.0,
+    "p95": 0.6619810477263449,
+    "rmse": 0.25313911556709223
+  },
+  "overlap": {
+    "0.3": {
+      "pairs": 1917,
+      "frames": 79
+    },
+    "0.5": {
+      "pairs": 1170,
+      "frames": 79
+    },
+    "0.7": {
+      "pairs": 648,
+      "frames": 79
+    }
+  },
+  "frame7289_pair": {
+    "wrong": {
+      "index": 10,
+      "confidence": 0.1677161455154419,
+      "bbox": [
+        599.6940307617188,
+        326.3267822265625,
+        664.0655517578125,
+        379.960693359375
+      ],
+      "area_px2": 3452.496436588466,
+      "p10_gap_m": 22.677373258757346,
+      "support": 5,
+      "gt_iou": 0.0924525110710366
+    },
+    "gt_best": {
+      "index": 1,
+      "confidence": 0.31021130084991455,
+      "bbox": [
+        618.8731689453125,
+        375.0570983886719,
+        663.9781494140625,
+        406.86553955078125
+      ],
+      "area_px2": 1434.719117358327,
+      "p10_gap_m": 26.526933674690447,
+      "support": 15,
+      "gt_iou": 0.8092121356186917
+    },
+    "mutual_iou": 0.047401351649262215
+  },
+  "variants": {
+    "existing": {
+      "frames": 79,
+      "valid_lead_frames": 79,
+      "valid_absence_frames": 0,
+      "invalid_frames": 0,
+      "failure_reasons": {},
+      "gt_visible_frames": 79,
+      "selected_gt_overlap_frames": 79,
+      "selected_gt_iou": {
+        "count": 79,
+        "mean": 0.5959894834149012,
+        "min": 0.0924525110710366,
+        "max": 0.9434954875189322,
+        "p95": 0.9240888212341003,
+        "rmse": 0.6357357616610758
+      },
+      "frame_local_index_changes": 72,
+      "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+      "gap": {
+        "valid_frames": 79,
+        "bias": -0.026522407549066068,
+        "mae": 0.07582714393116517,
+        "rmse": 0.4329599533939134,
+        "p95_absolute_error": 0.08302112003878138,
+        "max_absolute_error": 3.832207526768496,
+        "max_adjacent_change": 3.951513034119717
+      },
+      "relative_speed": {
+        "valid_frames": 79,
+        "bias": 0.014178092255229431,
+        "mae": 0.03314542594043505,
+        "rmse": 0.052917112143781295,
+        "p95_absolute_error": 0.10449806903034271,
+        "max_absolute_error": 0.20710893793550467,
+        "max_adjacent_change": 1.348098635673523
+      },
+      "supporting_points": {
+        "count": 79,
+        "mean": 9.936708860759493,
+        "min": 3,
+        "max": 20,
+        "p95": 17.099999999999994,
+        "rmse": 10.746209222708622
+      },
+      "ambiguity_frames": 79,
+      "measurement_age_s": {
+        "count": 79,
+        "mean": 0.06012658317443691,
+        "min": 0.05000000074505806,
+        "max": 0.10000000149011612,
+        "p95": 0.10000000149011612,
+        "rmse": 0.06339548455171953
+      },
+      "gt_role": "evaluation only after sensor selection persisted; no feedback",
+      "production_estimators": "NOT_VERIFIED",
+      "follow_control": "NOT_IMPLEMENTED / NOT_RUN",
+      "iou_frame_counts": {
+        "0.3": 71,
+        "0.5": 52,
+        "0.7": 28
+      },
+      "changed_selection_vs_baseline": 0,
+      "frame7289": {
+        "camera_frame": 7289,
+        "radar_frame": 7289,
+        "timestamp_s": 13.45742079988122,
+        "valid": true,
+        "exists": true,
+        "candidate_index": 10,
+        "selected_bbox": [
+          599.6940307617188,
+          326.3267822265625,
+          664.0655517578125,
+          379.960693359375
+        ],
+        "selected_gt_iou": 0.0924525110710366,
+        "gt_visible": true,
+        "gap_estimate_m": 22.677373258757346,
+        "relative_speed_estimate_mps": -1.0413413047790527,
+        "gt_gap_m": 26.50958078552584,
+        "gt_longitudinal_relative_speed_mps": -1.048143599881422,
+        "diagnostics": {
+          "reason": null,
+          "confidence": 0.1677161455154419,
+          "supporting_point_count": 5,
+          "velocity_supporting_point_count": 5,
+          "ambiguity_present": true,
+          "eligible_candidate_count": 4,
+          "route_rejected_indices": [
+            2,
+            30
+          ],
+          "measurement_age_s": 0.05000000074505806
+        }
+      },
+      "gap_worsened_frames_excluding_7289": []
+    },
+    "nms_0.3": {
+      "frames": 79,
+      "valid_lead_frames": 79,
+      "valid_absence_frames": 0,
+      "invalid_frames": 0,
+      "failure_reasons": {},
+      "gt_visible_frames": 79,
+      "selected_gt_overlap_frames": 79,
+      "selected_gt_iou": {
+        "count": 79,
+        "mean": 0.8352864644916849,
+        "min": 0.0924525110710366,
+        "max": 0.957018761795806,
+        "p95": 0.9269932357770883,
+        "rmse": 0.8486915778054831
+      },
+      "frame_local_index_changes": 42,
+      "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+      "gap": {
+        "valid_frames": 79,
+        "bias": -0.021080524567069155,
+        "mae": 0.07593738750301934,
+        "rmse": 0.43249560799677494,
+        "p95_absolute_error": 0.07140432459453754,
+        "max_absolute_error": 3.832207526768496,
+        "max_adjacent_change": 3.960129026166083
+      },
+      "relative_speed": {
+        "valid_frames": 79,
+        "bias": 0.014168835569015782,
+        "mae": 0.03314532045341735,
+        "rmse": 0.05290085676715292,
+        "p95_absolute_error": 0.10447257724135937,
+        "max_absolute_error": 0.20710893793550467,
+        "max_adjacent_change": 1.3479074239730835
+      },
+      "supporting_points": {
+        "count": 79,
+        "mean": 12.810126582278482,
+        "min": 3,
+        "max": 22,
+        "p95": 18.099999999999994,
+        "rmse": 13.344510083442128
+      },
+      "ambiguity_frames": 79,
+      "measurement_age_s": {
+        "count": 79,
+        "mean": 0.06012658317443691,
+        "min": 0.05000000074505806,
+        "max": 0.10000000149011612,
+        "p95": 0.10000000149011612,
+        "rmse": 0.06339548455171953
+      },
+      "gt_role": "evaluation only after sensor selection persisted; no feedback",
+      "production_estimators": "NOT_VERIFIED",
+      "follow_control": "NOT_IMPLEMENTED / NOT_RUN",
+      "iou_frame_counts": {
+        "0.3": 76,
+        "0.5": 75,
+        "0.7": 75
+      },
+      "changed_selection_vs_baseline": 56,
+      "frame7289": {
+        "camera_frame": 7289,
+        "radar_frame": 7289,
+        "timestamp_s": 13.45742079988122,
+        "valid": true,
+        "exists": true,
+        "candidate_index": 10,
+        "selected_bbox": [
+          599.6940307617188,
+          326.3267822265625,
+          664.0655517578125,
+          379.960693359375
+        ],
+        "selected_gt_iou": 0.0924525110710366,
+        "gt_visible": true,
+        "gap_estimate_m": 22.677373258757346,
+        "relative_speed_estimate_mps": -1.0413413047790527,
+        "gt_gap_m": 26.50958078552584,
+        "gt_longitudinal_relative_speed_mps": -1.048143599881422,
+        "diagnostics": {
+          "reason": null,
+          "confidence": 0.1677161455154419,
+          "supporting_point_count": 5,
+          "velocity_supporting_point_count": 5,
+          "ambiguity_present": true,
+          "eligible_candidate_count": 3,
+          "route_rejected_indices": [
+            2
+          ],
+          "measurement_age_s": 0.05000000074505806
+        }
+      },
+      "gap_worsened_frames_excluding_7289": [
+        7139,
+        7149,
+        7151,
+        7153,
+        7155,
+        7159,
+        7161,
+        7163,
+        7165,
+        7169,
+        7171,
+        7175,
+        7183,
+        7185,
+        7187,
+        7189,
+        7193,
+        7195,
+        7197,
+        7199,
+        7201,
+        7203,
+        7207,
+        7209,
+        7211,
+        7213,
+        7215,
+        7217,
+        7219,
+        7221,
+        7223,
+        7225,
+        7233,
+        7235,
+        7237,
+        7239,
+        7245,
+        7247,
+        7251,
+        7253,
+        7257,
+        7261,
+        7263,
+        7265,
+        7267,
+        7269,
+        7271,
+        7277,
+        7279,
+        7281,
+        7283,
+        7285,
+        7287,
+        7291,
+        7293
+      ]
+    },
+    "nms_0.5": {
+      "frames": 79,
+      "valid_lead_frames": 79,
+      "valid_absence_frames": 0,
+      "invalid_frames": 0,
+      "failure_reasons": {},
+      "gt_visible_frames": 79,
+      "selected_gt_overlap_frames": 79,
+      "selected_gt_iou": {
+        "count": 79,
+        "mean": 0.7064375133204904,
+        "min": 0.0924525110710366,
+        "max": 0.957018761795806,
+        "p95": 0.9268570227764337,
+        "rmse": 0.7507544570746768
+      },
+      "frame_local_index_changes": 58,
+      "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+      "gap": {
+        "valid_frames": 79,
+        "bias": -0.022101870750228177,
+        "mae": 0.07491604131986032,
+        "rmse": 0.43244082783936083,
+        "p95_absolute_error": 0.07140432459453754,
+        "max_absolute_error": 3.832207526768496,
+        "max_adjacent_change": 3.951513034119717
+      },
+      "relative_speed": {
+        "valid_frames": 79,
+        "bias": 0.01417367938951525,
+        "mae": 0.033145868212557945,
+        "rmse": 0.05290820224249259,
+        "p95_absolute_error": 0.10447257724135937,
+        "max_absolute_error": 0.20710893793550467,
+        "max_adjacent_change": 1.348098635673523
+      },
+      "supporting_points": {
+        "count": 79,
+        "mean": 11.278481012658228,
+        "min": 3,
+        "max": 22,
+        "p95": 18.0,
+        "rmse": 12.112865845345674
+      },
+      "ambiguity_frames": 79,
+      "measurement_age_s": {
+        "count": 79,
+        "mean": 0.06012658317443691,
+        "min": 0.05000000074505806,
+        "max": 0.10000000149011612,
+        "p95": 0.10000000149011612,
+        "rmse": 0.06339548455171953
+      },
+      "gt_role": "evaluation only after sensor selection persisted; no feedback",
+      "production_estimators": "NOT_VERIFIED",
+      "follow_control": "NOT_IMPLEMENTED / NOT_RUN",
+      "iou_frame_counts": {
+        "0.3": 71,
+        "0.5": 56,
+        "0.7": 55
+      },
+      "changed_selection_vs_baseline": 37,
+      "frame7289": {
+        "camera_frame": 7289,
+        "radar_frame": 7289,
+        "timestamp_s": 13.45742079988122,
+        "valid": true,
+        "exists": true,
+        "candidate_index": 10,
+        "selected_bbox": [
+          599.6940307617188,
+          326.3267822265625,
+          664.0655517578125,
+          379.960693359375
+        ],
+        "selected_gt_iou": 0.0924525110710366,
+        "gt_visible": true,
+        "gap_estimate_m": 22.677373258757346,
+        "relative_speed_estimate_mps": -1.0413413047790527,
+        "gt_gap_m": 26.50958078552584,
+        "gt_longitudinal_relative_speed_mps": -1.048143599881422,
+        "diagnostics": {
+          "reason": null,
+          "confidence": 0.1677161455154419,
+          "supporting_point_count": 5,
+          "velocity_supporting_point_count": 5,
+          "ambiguity_present": true,
+          "eligible_candidate_count": 3,
+          "route_rejected_indices": [
+            2
+          ],
+          "measurement_age_s": 0.05000000074505806
+        }
+      },
+      "gap_worsened_frames_excluding_7289": [
+        7149,
+        7151,
+        7153,
+        7159,
+        7161,
+        7163,
+        7165,
+        7171,
+        7175,
+        7181,
+        7183,
+        7185,
+        7199,
+        7201,
+        7211,
+        7213,
+        7217,
+        7219,
+        7221,
+        7223,
+        7233,
+        7235,
+        7237,
+        7245,
+        7247,
+        7251,
+        7253,
+        7261,
+        7263,
+        7265,
+        7267,
+        7269,
+        7271,
+        7277,
+        7281,
+        7293
+      ]
+    },
+    "nms_0.7": {
+      "frames": 79,
+      "valid_lead_frames": 79,
+      "valid_absence_frames": 0,
+      "invalid_frames": 0,
+      "failure_reasons": {},
+      "gt_visible_frames": 79,
+      "selected_gt_overlap_frames": 79,
+      "selected_gt_iou": {
+        "count": 79,
+        "mean": 0.6061229465862877,
+        "min": 0.0924525110710366,
+        "max": 0.9434954875189322,
+        "p95": 0.9240888212341003,
+        "rmse": 0.6483581153988485
+      },
+      "frame_local_index_changes": 70,
+      "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+      "gap": {
+        "valid_frames": 79,
+        "bias": -0.023325399357185295,
+        "mae": 0.07369251271290321,
+        "rmse": 0.4323475525900491,
+        "p95_absolute_error": 0.06671427670247485,
+        "max_absolute_error": 3.832207526768496,
+        "max_adjacent_change": 3.951513034119717
+      },
+      "relative_speed": {
+        "valid_frames": 79,
+        "bias": 0.014179071582177767,
+        "mae": 0.03314261395928216,
+        "rmse": 0.052914853817352406,
+        "p95_absolute_error": 0.10449806903034271,
+        "max_absolute_error": 0.20710893793550467,
+        "max_adjacent_change": 1.348098635673523
+      },
+      "supporting_points": {
+        "count": 79,
+        "mean": 10.075949367088608,
+        "min": 3,
+        "max": 20,
+        "p95": 18.0,
+        "rmse": 10.931316063771826
+      },
+      "ambiguity_frames": 79,
+      "measurement_age_s": {
+        "count": 79,
+        "mean": 0.06012658317443691,
+        "min": 0.05000000074505806,
+        "max": 0.10000000149011612,
+        "p95": 0.10000000149011612,
+        "rmse": 0.06339548455171953
+      },
+      "gt_role": "evaluation only after sensor selection persisted; no feedback",
+      "production_estimators": "NOT_VERIFIED",
+      "follow_control": "NOT_IMPLEMENTED / NOT_RUN",
+      "iou_frame_counts": {
+        "0.3": 71,
+        "0.5": 52,
+        "0.7": 30
+      },
+      "changed_selection_vs_baseline": 11,
+      "frame7289": {
+        "camera_frame": 7289,
+        "radar_frame": 7289,
+        "timestamp_s": 13.45742079988122,
+        "valid": true,
+        "exists": true,
+        "candidate_index": 10,
+        "selected_bbox": [
+          599.6940307617188,
+          326.3267822265625,
+          664.0655517578125,
+          379.960693359375
+        ],
+        "selected_gt_iou": 0.0924525110710366,
+        "gt_visible": true,
+        "gap_estimate_m": 22.677373258757346,
+        "relative_speed_estimate_mps": -1.0413413047790527,
+        "gt_gap_m": 26.50958078552584,
+        "gt_longitudinal_relative_speed_mps": -1.048143599881422,
+        "diagnostics": {
+          "reason": null,
+          "confidence": 0.1677161455154419,
+          "supporting_point_count": 5,
+          "velocity_supporting_point_count": 5,
+          "ambiguity_present": true,
+          "eligible_candidate_count": 3,
+          "route_rejected_indices": [
+            2
+          ],
+          "measurement_age_s": 0.05000000074505806
+        }
+      },
+      "gap_worsened_frames_excluding_7289": [
+        7151,
+        7153,
+        7163,
+        7175,
+        7181,
+        7183,
+        7245,
+        7253,
+        7265,
+        7281
+      ]
+    }
+  },
+  "protected_files": 63,
+  "protected_changed": [],
+  "actual_run_count": 0,
+  "inference_count": 0,
+  "selection_scope": "offline calibration on one existing run; not holdout",
+  "policy": "greedy confidence-ordered direct IoU suppression; no transitive grouping; no default threshold"
+}

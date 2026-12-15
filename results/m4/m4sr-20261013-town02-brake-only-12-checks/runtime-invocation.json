@@ -1,0 +1,20 @@
+{
+  "RunId": "m4sr-20261013-town02-brake-only-12",
+  "WorkingDirectory": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+  "Executable": "wsl.exe",
+  "Arguments": [
+    "-d",
+    "Ubuntu-22.04",
+    "--",
+    "/home/taeho/.venvs/m4-scenario-runner-0916/bin/python",
+    "-u",
+    "-B",
+    "-c",
+    "import json,os,sys\r\nfrom pathlib import Path\r\nroot,approval,output,identity,preparation=sys.argv[1:]\r\nargv=[sys.executable,'-u','-B',str(Path(root)/'scripts/run_m4_scenario.py'),'--execute','--approval',approval,'--output',output,'--preparation-receipt',preparation]\r\nscope=json.loads(Path(approval).read_text(encoding='utf-8-sig')).get('scope')\r\nif scope=='SESSION_IDENTITY_READ_ONLY':argv[4]='--read-only-diagnostic'\r\nrecord={'pid':os.getpid(),'start_ticks':Path('/proc/self/stat').read_text().split()[21],'argv':argv}\r\nwith Path(identity).open('x') as f:json.dump(record,f)\r\nos.chdir(root);os.execv(sys.executable,argv)",
+    "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex",
+    "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/analysis/2026-10-12-m4-system-integration/resume-12/approval.json",
+    "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/m4/m4sr-20261013-town02-brake-only-12",
+    "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/m4/m4sr-20261013-town02-brake-only-12-checks/wsl-runner-identity.json",
+    "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/m4/m4sr-20261013-town02-brake-only-12-checks/runtime-dispatch.json"
+  ]
+}

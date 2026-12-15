@@ -1,0 +1,47 @@
+{
+  "at": "2026-09-14T21:30:35.784434+09:00",
+  "scope": "read-only diagnostics; no main/execute/runner/CARLA API",
+  "success_observation": {
+    "python": "3.10.12",
+    "resolved": "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/powershell.exe",
+    "magic": "4d5a",
+    "size": 495616,
+    "WSLInterop": "enabled; interpreter /init; flags PF; magic 4d5a",
+    "simple_before_import_exit": 0,
+    "simple_after_import_exit": 0,
+    "carla_loaded": false
+  },
+  "failure_observations": {
+    "check_server_only": "OSError errno8 Exec format error",
+    "same_process_before_actual_after": [
+      "errno8",
+      "errno8",
+      "errno8"
+    ],
+    "WSLInterop": "MISSING",
+    "binfmt_entries": [
+      "register",
+      "status"
+    ],
+    "binfmt_status": "enabled",
+    "binfmt_mounted": true,
+    "absolute_path_execution": "errno8",
+    "carla_loaded": false
+  },
+  "config": {
+    "wsl_conf": "[boot]\nsystemd=true\n",
+    "pid1": "systemd",
+    "usr_lib_WSLInterop_conf": "absent",
+    "etc_WSLInterop_conf": "absent",
+    "systemd_binfmt": "inactive/dead; Result=success; timestamps n/a",
+    "journal": "condition check skipped; no direct removal cause recorded"
+  },
+  "limitations": [
+    "Registration disappearance/removal mechanism not identified",
+    "Initial success and later failure observed, not the exact transition",
+    "/proc/1/ns/mnt read denied; no privilege expansion for this"
+  ],
+  "code_hash_differences": [],
+  "settings_changed": false,
+  "n1_retried": false
+}

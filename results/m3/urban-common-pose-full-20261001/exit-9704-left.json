@@ -1,0 +1,96 @@
+{
+  "setup": "exit",
+  "frame": 9704,
+  "direction": "left",
+  "candidates": [
+    {
+      "index": 0,
+      "bbox": [
+        1159.1334228515625,
+        397.84661865234375,
+        1280.0,
+        543.9903564453125
+      ],
+      "identity": {
+        "coordinate_frame": "project_world_y_left",
+        "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+        "sensor_id": "179",
+        "camera_id": "178",
+        "setup": "exit",
+        "direction": "left",
+        "source": "derived",
+        "frame": 9704,
+        "time": 35.42032906413078,
+        "camera_frame": 9704,
+        "camera_time": 35.42032906413078,
+        "valid": true
+      },
+      "point_ids": [],
+      "original_reason": "SUPPORT_BELOW_6",
+      "search": {
+        "status": "INSUFFICIENT_SUPPORT_OR_INVALID_SOURCE",
+        "original_interval_m": null,
+        "retained_outer_interval_m": null,
+        "hypotheses": [],
+        "evaluations": 0,
+        "feasible_poses": 0,
+        "numerical_range_m": null,
+        "common_cell_disk_range_m": null,
+        "numerical_plus_ego_outer_m": null,
+        "certified": false,
+        "selector_eligible": false,
+        "unsearched_continuous": true,
+        "unsearched_support_subsets": true,
+        "termination": "GRID_COMPLETE_NOT_CONTINUOUS_COMPLETE",
+        "grid_budget": {
+          "method": "ONE_FIXED_LATTICE_COMMON_RECTANGLE",
+          "lateral_samples": 5,
+          "heading_samples": 9,
+          "length_samples": 7,
+          "max_pose_evaluations_per_candidate": 50000,
+          "max_seconds_per_candidate": 10.0,
+          "center_samples": "existing envelope cell midpoints; no adaptive refinement",
+          "width": "2.2m upper bound; smaller widths cannot add containment poses or change rear center",
+          "unsearched": "continuous inter-grid positions, offsets, headings and lengths; support subsets",
+          "stage1": [
+            [
+              "straight",
+              6017,
+              "front"
+            ],
+            [
+              "entry",
+              6927,
+              "left"
+            ],
+            [
+              "middle",
+              7855,
+              "left"
+            ],
+            [
+              "difficult",
+              8790,
+              "left"
+            ]
+          ]
+        },
+        "elapsed_s": 4.173000007767769e-06
+      },
+      "reused_identical_geometry": false,
+      "evaluation": {
+        "reference_m": 7.3000011906777615,
+        "inside_sampled_range": null,
+        "iou": 0.6425234722766759,
+        "limit": "yaw-only approximate GT; finite grid not a coverage guarantee"
+      }
+    }
+  ],
+  "old_selection": {
+    "status": "INVALID",
+    "candidate": null,
+    "reason": "NO_VALID_INTERVAL"
+  },
+  "new_selection": "UNRESOLVED_NONCERTIFIED_SEARCH",
+  "unique_geometric_computations": 1
+}

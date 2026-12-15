@@ -1,0 +1,413 @@
+{
+  "run_id": "m2c3-20260917-N0-offset-plus05",
+  "status": "RETRY_PASS",
+  "failure_kind": null,
+  "checks": {
+    "runtime_pass": true,
+    "one_attempt": true,
+    "errors_empty": true,
+    "sensor_duration": true,
+    "gt_duration": true,
+    "stop_fields_consistent": true,
+    "first_eligible_sensor_cycle_terminates": true,
+    "initializing_braked": true,
+    "sensor_control": true,
+    "invalid_zero": true,
+    "localization_gate": true,
+    "independent_control_log": true,
+    "progress": true,
+    "sensor_termination": true,
+    "driving": true,
+    "collision_zero": true,
+    "numeric_recalculation": true,
+    "evidence": true,
+    "png_inventory": true,
+    "budget": true,
+    "no_post_termination_frames": true,
+    "final_drain_no_extra_bytes": true,
+    "cleanup": true,
+    "restoration": true,
+    "actors_absent": true,
+    "final_environment": true,
+    "originals_preserved": true,
+    "execution_code_unchanged": true,
+    "fresh_condition": true,
+    "fresh_code_hashes": true,
+    "fresh_sensor_settings": true,
+    "fresh_first_cycle_initializing": true,
+    "fresh_initial_projection": true,
+    "fresh_initial_stop_timer": true,
+    "fresh_current_sensor_ids": true,
+    "fresh_callbacks_stopped": true,
+    "fresh_collector_drained": true,
+    "offset_recorded": true,
+    "offset_gt_direction": true,
+    "offset_sensor_direction": true,
+    "gt_recovery": true
+  },
+  "failed_checks": [],
+  "checkpoint": "1940813fe8c421dd1c092bf94d2ac59c6dfce073",
+  "raw_runtime_status": "FIRST_RUN_PASS",
+  "condition": {
+    "map": "Town02",
+    "speed_kmh": 20,
+    "offset_m": 0.5,
+    "capture": true,
+    "profile": "N0",
+    "seed": 2042,
+    "dt": 0.05,
+    "sensor_tick": 0,
+    "speed_estimator": "2D",
+    "route_sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+  },
+  "sensor_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 1821.2481685727835,
+    "last_timestamp": 1822.2481685876846,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 1821.2481685727835,
+    "stop_end_timestamp_s": 1822.2481685876846,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 4.551914400963142e-13
+  },
+  "gt_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 1821.2481685727835,
+    "last_timestamp": 1822.2481685876846,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 1821.2481685727835,
+    "stop_end_timestamp_s": 1822.2481685876846,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 4.551914400963142e-13
+  },
+  "termination": {
+    "frame": 730420,
+    "cycle": 427,
+    "step": 426,
+    "progress_m": 89.76047384193714,
+    "segment": 44,
+    "first_eligible_frame": 730420
+  },
+  "localization": {
+    "horizontal_position": {
+      "count": 426,
+      "mean": 7.487059531293308e-10,
+      "min": 2.6432189770275727e-12,
+      "max": 1.41186973230891e-09,
+      "p95": 1.3886669592011458e-09,
+      "rmse": 8.627720055556765e-10
+    },
+    "heading_abs_rad": {
+      "count": 426,
+      "mean": 1.7652313306960687e-07,
+      "min": 3.5237510687124995e-09,
+      "max": 6.954291502658805e-07,
+      "p95": 4.0089927544340043e-07,
+      "rmse": 2.1383096307663552e-07
+    },
+    "speed": {
+      "2D": {
+        "all": {
+          "mae": 0.030497633743363537,
+          "bias": -0.00039664244606489623,
+          "max_abs": 0.24386939206245906,
+          "count": 426,
+          "p95": 0.11238667868978408
+        },
+        "phases": {
+          "endpoint_stop": {
+            "estimate": {
+              "count": 37,
+              "mean": 0.03525732425485239,
+              "min": 0.0,
+              "max": 0.21685339054930977,
+              "p95": 0.12213165537452006,
+              "rmse": 0.06383203591993669
+            }
+          }
+        }
+      }
+    },
+    "state_age_s": {
+      "count": 426,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0,
+      "rmse": 0.0
+    },
+    "state_frame_difference_max": 0,
+    "states": {
+      "INITIALIZING": 1,
+      "READY": 426
+    },
+    "row_count": 427,
+    "ready_ratio": 0.9976580796252927,
+    "initialization_s": 0.05000000074505806,
+    "longest_invalid_s": 0.05,
+    "steady_longest_invalid_s": 0.0,
+    "invalid_count": 0,
+    "raw_counts": {
+      "duplicate": 0,
+      "out_of_order": 0,
+      "missing": 0,
+      "callback_error": 0
+    },
+    "unconsumed": 0,
+    "collector_contract": "PASS",
+    "cleanup_ok": true,
+    "restoration_ok": true,
+    "capture_status": "COMPLETED",
+    "noise": {
+      "profile": "N0",
+      "seed": 2042
+    },
+    "speed_reference": "independent GT 3D velocity magnitude"
+  },
+  "driving": {
+    "pass": true,
+    "checks": {
+      "endpoint_stop": true,
+      "cross_track_rmse": true,
+      "cross_track_max": true,
+      "lane_footprint": true,
+      "speed_mae": true,
+      "cruise_samples": true,
+      "speed_peak": true,
+      "frames": true,
+      "recovery": true
+    },
+    "sample_count": 426,
+    "cruise_sample_count": 220,
+    "cruise_speed_mae_mps": 0.3959722078417103,
+    "cross_track_rmse_m": 0.13058134249754302,
+    "cross_track_max_m": 0.5000001333973895,
+    "min_lane_margin_m": 0.558067747834667,
+    "peak_speed_mps": 6.13765999251808,
+    "final_speed_mps": 0.0,
+    "remaining_m": 0.24810761948137383,
+    "endpoint_distance_m": 0.24810815836951497,
+    "simulation_seconds": 21.35000031813979,
+    "gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 1821.2481685727835,
+      "last_timestamp": 1822.2481685876846,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 1821.2481685727835,
+      "stop_end_timestamp_s": 1822.2481685876846,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 4.551914400963142e-13
+    }
+  },
+  "initialization_from_arming_s": 0.10000000149011612,
+  "control": {
+    "initializing": 1,
+    "ready": 426,
+    "gt_fallback_count": 0
+  },
+  "evidence": {
+    "sample_count": 426,
+    "image_count": 223,
+    "image_bytes": 105681413,
+    "matched_drive_frames": 213,
+    "capture": true,
+    "inventory_count": 223,
+    "max_image_frame": 730419,
+    "post_termination_frame_count": 0,
+    "final_drain_bytes": 0,
+    "capture_call_note": "Drive breaks at sensor termination. Existing finalizer calls save_images once to drain already received queue; no total-call-zero claim."
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_154": true,
+    "destroy_153": true,
+    "destroy_152": true,
+    "destroy_151": true,
+    "destroy_150": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "after": {
+    "observed_at": "2026-09-17T12:58:44.531854+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    }
+  },
+  "numeric_comparison": {
+    "abs_tol": 1e-15,
+    "rel_tol": 1e-14,
+    "metric_differences": [],
+    "evaluation_differences": []
+  },
+  "changed_originals": [],
+  "changed_code": [],
+  "actual_drive_attempts": 1,
+  "repeated_validation": "INDIVIDUAL_RUN_ASSESSMENT",
+  "fresh_state_checks": {
+    "condition": true,
+    "code_hashes": true,
+    "sensor_settings": true,
+    "first_cycle_initializing": true,
+    "initial_projection": true,
+    "initial_stop_timer": true,
+    "current_sensor_ids": true,
+    "callbacks_stopped": true,
+    "collector_drained": true
+  },
+  "offset_recovery": {
+    "requested_offset_m": 0.5,
+    "sensor": {
+      "initial_lateral_m": 0.5000001126745386,
+      "initial_elapsed_s": 0.10000000149011612,
+      "first_band_entry_s": 1.8500000275671482,
+      "first_band_hold_duration_s": 19.500000290572643,
+      "qualifying_interval": {
+        "start_elapsed_s": 1.8500000275671482,
+        "end_elapsed_s": 21.35000031813979,
+        "duration_s": 19.500000290572643,
+        "samples": 391,
+        "hold_pass": true,
+        "last_frame": 730420
+      },
+      "band_held_to_finish": true,
+      "maximum_absolute_lateral_m": 0.5000001333973259,
+      "maximum_opposite_direction_m": 0.0059808405377883575,
+      "lateral_rmse_m": 0.1305813424974897,
+      "initial_direction_and_outside_band": true,
+      "recovery_pass": true,
+      "intervals": [
+        {
+          "start_elapsed_s": 1.8500000275671482,
+          "end_elapsed_s": 21.35000031813979,
+          "duration_s": 19.500000290572643,
+          "samples": 391,
+          "hold_pass": true,
+          "last_frame": 730420
+        }
+      ]
+    },
+    "gt": {
+      "initial_lateral_m": 0.500000112675467,
+      "initial_elapsed_s": 0.10000000149011612,
+      "first_band_entry_s": 1.8500000275671482,
+      "first_band_hold_duration_s": 19.500000290572643,
+      "qualifying_interval": {
+        "start_elapsed_s": 1.8500000275671482,
+        "end_elapsed_s": 21.35000031813979,
+        "duration_s": 19.500000290572643,
+        "samples": 391,
+        "hold_pass": true,
+        "last_frame": 730420
+      },
+      "band_held_to_finish": true,
+      "maximum_absolute_lateral_m": 0.5000001333973895,
+      "maximum_opposite_direction_m": 0.005980840537580011,
+      "lateral_rmse_m": 0.13058134249754302,
+      "initial_direction_and_outside_band": true,
+      "recovery_pass": true,
+      "intervals": [
+        {
+          "start_elapsed_s": 1.8500000275671482,
+          "end_elapsed_s": 21.35000031813979,
+          "duration_s": 19.500000290572643,
+          "samples": 391,
+          "hold_pass": true,
+          "last_frame": 730420
+        }
+      ]
+    },
+    "criterion": "PROJECT INTERNAL, NOT COURSE STANDARD: GT band <=0.25m entered <=5s, contiguous elapsed hold >=1s; existing completion gates unchanged",
+    "timeline": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m2\\m2c3-20260917-N0-audit\\m2c3-20260917-N0-offset-plus05-lateral-timeline.csv",
+    "maximum_sensor_gt_lateral_difference_m": 4.896855056862881e-12
+  },
+  "parsed_json_files": [
+    "after.json",
+    "before.json",
+    "localization-metrics.json",
+    "result.json",
+    "started.json",
+    "run\\result.json",
+    "sensors\\collector.json",
+    "sensors\\sensor-settings.json"
+  ]
+}

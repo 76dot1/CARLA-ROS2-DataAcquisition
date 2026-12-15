@@ -1,0 +1,45 @@
+{
+  "additional_process_role": "UNKNOWN",
+  "observed_parent": 12884,
+  "additional_pid": 12804,
+  "additional_executable": null,
+  "additional_command_line": null,
+  "normal_child_exemption": "NOT_JUSTIFIED_GUARD_UNCHANGED",
+  "original_server_pid": 12884,
+  "crash_event_pid_and_creation_match": true,
+  "exception": "0xc0000409",
+  "exception_data": 7,
+  "faulting_module": "C:/WINDOWS/System32/ucrtbase.dll",
+  "module_version": "10.0.26100.9444",
+  "offset": "0xa527e",
+  "mechanism": "FAST_FAIL_FATAL_APP_EXIT",
+  "root_cause": "UNKNOWN_NO_CALL_STACK",
+  "event_time_utc": "2026-10-12T07:51:41.1625200Z",
+  "precheck_time_utc": "2026-10-12T07:51:41.5998500Z",
+  "connection": {
+    "owner_pid": 12884,
+    "local": "218.150.138.222:2000",
+    "remote": "156.225.1.109:44446",
+    "first_observed_utc": "2026-10-12T07:51:41.5998500Z",
+    "previous_sample_utc": "2026-10-12T07:51:21.4124974Z",
+    "causal_role": "UNKNOWN"
+  },
+  "successful_sessions_compared": 3,
+  "launcher_args_equal_except_output_paths": true,
+  "tests": {
+    "Total": 68,
+    "Passed": 68,
+    "Failures": 0,
+    "Errors": 0,
+    "Skipped": 0,
+    "ExitCode": 0
+  },
+  "actual_server_starts": 0,
+  "actual_client_rpc": 0,
+  "previous_actual_evidence_unchanged": true,
+  "radar_resume": "NOT_READY_FOR_UNCONDITIONAL_RETRY",
+  "sources": [
+    "https://learn.microsoft.com/en-us/cpp/intrinsics/fastfail?view=msvc-170",
+    "https://devblogs.microsoft.com/oldnewthing/20190108-00/?p=100655/"
+  ]
+}

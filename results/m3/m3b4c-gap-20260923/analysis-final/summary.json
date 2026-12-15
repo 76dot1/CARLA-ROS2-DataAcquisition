@@ -1,0 +1,419 @@
+{
+  "status": "INSUFFICIENT_EVIDENCE",
+  "recommended_estimator": null,
+  "reason": "79 same-frame GT bumper gaps absent; no estimator automatically selected",
+  "run_id": "m3b4b-20260923-single-lead-01",
+  "processed_frames": 79,
+  "gt_reference_missing": {
+    "SAME_FRAME_LEAD_3D_GEOMETRY_NOT_RECORDED": 79
+  },
+  "reference_definition": "ego-forward-axis: min(projected lead world bbox vertices) - max(projected ego world bbox vertices)",
+  "sensor_definition": "ego-local hit x minus max ego local bbox x; rigid extrinsics from recorded sensor config",
+  "ego_front_x_m": 2.439901828765869,
+  "radar_mount": {
+    "translation_m": [
+      2.5399018287658692,
+      0.0,
+      0.8
+    ],
+    "rotation_deg": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "initial_gap_evidence": {
+    "ego_id": 135,
+    "lead_id": 139,
+    "ego_blueprint": "vehicle.lincoln.mkz_2020",
+    "lead_blueprint": "vehicle.lincoln.mkz_2020",
+    "ego_road_lane": [
+      12,
+      -1
+    ],
+    "lead_road_lane": [
+      12,
+      -1
+    ],
+    "bumper_gap_m": 29.99727337318245,
+    "requested_gap_m": 30.0,
+    "initial_condition_tolerance_m": 0.5,
+    "frame": 19394,
+    "timestamp_s": 6.715588636696339
+  },
+  "comparisons": [
+    {
+      "subset": "all_bbox_points",
+      "estimator": "minimum",
+      "valid_frame_count": 79,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 79,
+        "min": 30.476994386408983,
+        "mean": 35.930540182112445,
+        "p95": 37.149779961604786,
+        "max": 37.29934213142072
+      },
+      "cycle_change_distribution": {
+        "count": 78,
+        "min": 0.0006890722047998565,
+        "mean": 0.12158563916438553,
+        "p95": 0.5549161187226666,
+        "max": 0.9922631845163821
+      },
+      "largest_changes": [
+        {
+          "from_frame": 19426,
+          "to_frame": 19428,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.9922631845163821
+        },
+        {
+          "from_frame": 19424,
+          "to_frame": 19426,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.9193103532453435
+        },
+        {
+          "from_frame": 19404,
+          "to_frame": 19406,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.5680766468748999
+        }
+      ]
+    },
+    {
+      "subset": "all_bbox_points",
+      "estimator": "P10",
+      "valid_frame_count": 79,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 79,
+        "min": 30.48647816027394,
+        "mean": 35.949087303469156,
+        "p95": 37.15752457354197,
+        "max": 37.30305945616339
+      },
+      "cycle_change_distribution": {
+        "count": 78,
+        "min": 0.0027340002621656367,
+        "mean": 0.10774652702234314,
+        "p95": 0.5108768628398251,
+        "max": 0.5759219888011273
+      },
+      "largest_changes": [
+        {
+          "from_frame": 19400,
+          "to_frame": 19402,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.5759219888011273
+        },
+        {
+          "from_frame": 19404,
+          "to_frame": 19406,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.5688929593640566
+        },
+        {
+          "from_frame": 19398,
+          "to_frame": 19400,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.546663248636964
+        }
+      ]
+    },
+    {
+      "subset": "all_bbox_points",
+      "estimator": "P25",
+      "valid_frame_count": 79,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 79,
+        "min": 30.51725381682493,
+        "mean": 35.972276469618,
+        "p95": 37.17382315871887,
+        "max": 37.326679084307784
+      },
+      "cycle_change_distribution": {
+        "count": 78,
+        "min": 0.0033356311957604134,
+        "mean": 0.09980812100134151,
+        "p95": 0.5136956629996445,
+        "max": 0.5863115524678086
+      },
+      "largest_changes": [
+        {
+          "from_frame": 19400,
+          "to_frame": 19402,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.5863115524678086
+        },
+        {
+          "from_frame": 19404,
+          "to_frame": 19406,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.5733085695152127
+        },
+        {
+          "from_frame": 19398,
+          "to_frame": 19400,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.5250866694766607
+        }
+      ]
+    },
+    {
+      "subset": "all_bbox_points",
+      "estimator": "median",
+      "valid_frame_count": 79,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 79,
+        "min": 30.57525491436748,
+        "mean": 36.039669672700086,
+        "p95": 37.24347690529338,
+        "max": 37.3652937763988
+      },
+      "cycle_change_distribution": {
+        "count": 78,
+        "min": 0.005111872832117115,
+        "mean": 0.1310319514729188,
+        "p95": 0.5291104560316734,
+        "max": 0.7362472592258271
+      },
+      "largest_changes": [
+        {
+          "from_frame": 19412,
+          "to_frame": 19414,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.7362472592258271
+        },
+        {
+          "from_frame": 19416,
+          "to_frame": 19418,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.6701306895836154
+        },
+        {
+          "from_frame": 19404,
+          "to_frame": 19406,
+          "delta_s": 0.10000000149011612,
+          "absolute_change_m": 0.6110791498342749
+        }
+      ]
+    },
+    {
+      "subset": "unique_only",
+      "estimator": "minimum",
+      "valid_frame_count": 1,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 1,
+        "min": 36.81715865307967,
+        "mean": 36.81715865307967,
+        "p95": 36.81715865307967,
+        "max": 36.81715865307967
+      },
+      "cycle_change_distribution": {
+        "count": 0,
+        "min": null,
+        "mean": null,
+        "p95": null,
+        "max": null
+      },
+      "largest_changes": []
+    },
+    {
+      "subset": "unique_only",
+      "estimator": "P10",
+      "valid_frame_count": 1,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 1,
+        "min": 36.83621710200803,
+        "mean": 36.83621710200803,
+        "p95": 36.83621710200803,
+        "max": 36.83621710200803
+      },
+      "cycle_change_distribution": {
+        "count": 0,
+        "min": null,
+        "mean": null,
+        "p95": null,
+        "max": null
+      },
+      "largest_changes": []
+    },
+    {
+      "subset": "unique_only",
+      "estimator": "P25",
+      "valid_frame_count": 1,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 1,
+        "min": 36.86480477540056,
+        "mean": 36.86480477540056,
+        "p95": 36.86480477540056,
+        "max": 36.86480477540056
+      },
+      "cycle_change_distribution": {
+        "count": 0,
+        "min": null,
+        "mean": null,
+        "p95": null,
+        "max": null
+      },
+      "largest_changes": []
+    },
+    {
+      "subset": "unique_only",
+      "estimator": "median",
+      "valid_frame_count": 1,
+      "error": {
+        "valid_reference_frames": 0,
+        "bias": null,
+        "mae": null,
+        "rmse": null,
+        "p95_absolute_error": null,
+        "max_absolute_error": null
+      },
+      "gap_distribution": {
+        "count": 1,
+        "min": 36.91245089772144,
+        "mean": 36.91245089772144,
+        "p95": 36.91245089772144,
+        "max": 36.91245089772144
+      },
+      "cycle_change_distribution": {
+        "count": 0,
+        "min": null,
+        "mean": null,
+        "p95": null,
+        "max": null
+      },
+      "largest_changes": []
+    }
+  ],
+  "max_minus_median_distribution": {
+    "count": 79,
+    "min": 0.053372298605602,
+    "mean": 3.8854462032776014,
+    "p95": 14.48242501907154,
+    "max": 23.78609162035447
+  },
+  "largest_tail_frames": [
+    {
+      "frame": 19446,
+      "minimum": 35.79518402122294,
+      "p10": 35.823256284819855,
+      "p25": 35.852161481161104,
+      "median": 36.049465315109394,
+      "maximum": 59.83555693546386,
+      "max_minus_median": 23.78609162035447,
+      "max_adjacent_sorted_gap": 21.44258409423105,
+      "gt_gap_m": null
+    },
+    {
+      "frame": 19512,
+      "minimum": 36.88133498113408,
+      "p10": 36.89830801197696,
+      "p25": 36.902372167730164,
+      "median": 36.94001516517621,
+      "maximum": 53.22765221963173,
+      "max_minus_median": 16.287637054455516,
+      "max_adjacent_sorted_gap": 15.687839875025787,
+      "gt_gap_m": null
+    },
+    {
+      "frame": 19484,
+      "minimum": 36.68035267390654,
+      "p10": 36.68374376278241,
+      "p25": 36.69833440502249,
+      "median": 36.74004809089331,
+      "maximum": 52.91954798903016,
+      "max_minus_median": 16.179499898136847,
+      "max_adjacent_sorted_gap": 11.065559122799094,
+      "gt_gap_m": null
+    },
+    {
+      "frame": 19434,
+      "minimum": 35.463723381340095,
+      "p10": 35.47260698183673,
+      "p25": 35.485363816788514,
+      "median": 35.555271585260634,
+      "maximum": 50.981706401402995,
+      "max_minus_median": 15.426434816142361,
+      "max_adjacent_sorted_gap": 14.59359318025571,
+      "gt_gap_m": null
+    },
+    {
+      "frame": 19480,
+      "minimum": 36.5952343473796,
+      "p10": 36.5955717060222,
+      "p25": 36.62686970914893,
+      "median": 36.673510586228126,
+      "maximum": 51.05104562784736,
+      "max_minus_median": 14.377535041619232,
+      "max_adjacent_sorted_gap": 13.394021241040264,
+      "gt_gap_m": null
+    }
+  ],
+  "source_sha256": {
+    "radar-camera-association.jsonl": "ae0dd55c440ba4e20d5c4cda20c3f255d0216e2801ad5fd611a5b56af3ec13ed",
+    "detections.jsonl": "a54450830305163cc9bbfd96af82cad1c91b7ffff78e0179358d13d2898aaf14",
+    "gt-projection.json": "595fb00a9834c4397033d86877ebbc336b9b8a60b722f3240366027e847e7c08",
+    "lead-initial.json": "3385348ddd7be3766151e9fdb75cabfc7dc826b272de14a517ce25d3a482972f",
+    "front/config.json": "e4e0556a4330d9c2ea7dabbf90b0f55712e7b112e773277cccb07db579fb2528"
+  },
+  "production_lead_selection": "NOT_IMPLEMENTED; GT best candidate is evaluation-only oracle",
+  "actual_runs": 0
+}

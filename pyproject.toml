@@ -1,0 +1,11 @@
+[project]
+name = "carla-autonomy"
+version = "0.0.1"
+description = "M0 pure Python core for a CARLA course project"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.autonomy]
+milestone = "M0"
+test-command = "python scripts/run_tests.py"
+# Run from source; package installation/build is not required or verified in M0.

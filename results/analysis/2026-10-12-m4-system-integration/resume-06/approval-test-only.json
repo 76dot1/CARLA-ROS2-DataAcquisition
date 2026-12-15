@@ -1,0 +1,31 @@
+{
+  "approval_id": "m4-resume06",
+  "run_id": "m4sr-20261012-stopped-lead-06",
+  "scenario": "m4_town02_stationary_lead",
+  "execution_authorized": true,
+  "observation_ready": false,
+  "observation_status": "NOT_CONFIRMED",
+  "observation_confirmation_waiver": {
+    "authorized": true,
+    "run_id": "m4sr-20261012-stopped-lead-06",
+    "instruction_sha256": "fbb6fd54a0715e731e8c818cf1020f0fd226f823989daf8400c845f39a95be3c"
+  },
+  "criteria_confirmed": true,
+  "diagnostics_ready": true,
+  "host": "172.29.80.1",
+  "port": 2000,
+  "dt_s": 0.05,
+  "observation_s": 18,
+  "requested_speed_kmh": 10.0,
+  "lead_ready_timeout_s": 2.0,
+  "criteria": {
+    "approved": true,
+    "initial_gap_min_m": 9.5,
+    "initial_gap_max_m": 10.5,
+    "approach_m": 1.0,
+    "minimum_safe_gap_m": 2.0,
+    "final_gap_min_m": 2.5,
+    "final_gap_max_m": 4.5
+  },
+  "authorization": "Fresh resume06 actual Town02 stopped-lead one driving attempt, maximum two servers with confirmed pre-driving minor recovery only; prepare and restore approved"
+}

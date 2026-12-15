@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scope": "OFFLINE STARTUP POLICY; not new actual validation",
+  "actual_runs": 0,
+  "raw_packets": 914,
+  "radar_packets": 457,
+  "detections": 19606,
+  "reasons": {
+    "STARTUP_NO_PREDECESSOR": 1,
+    "STARTUP_ELIGIBLE": 456
+  },
+  "pair_reasons": {
+    "STARTUP_NO_PREDECESSOR": 1,
+    "STARTUP_ELIGIBLE": 456
+  },
+  "raw_status_same": true,
+  "raw_values_unchanged": true,
+  "first": {
+    "frame": 13461,
+    "generation": {
+      "session_reference": "m3b2b-20260922-front-empty-geometry-03",
+      "sensor_id": "140",
+      "config_reference": "m3b2b-20260922-front-empty-geometry-03-radar-140"
+    },
+    "stamp": {
+      "source": "sensor",
+      "timestamp_s": 18.691299077123404,
+      "frame": 13461,
+      "valid": true
+    },
+    "raw_packet_valid": true,
+    "raw_velocity_field_valid": true,
+    "geometry_usable": true,
+    "startup_eligible": false,
+    "reason": "STARTUP_NO_PREDECESSOR",
+    "predecessor": null,
+    "raw_rejection_reason": null
+  },
+  "second": {
+    "frame": 13462,
+    "generation": {
+      "session_reference": "m3b2b-20260922-front-empty-geometry-03",
+      "sensor_id": "140",
+      "config_reference": "m3b2b-20260922-front-empty-geometry-03-radar-140"
+    },
+    "stamp": {
+      "source": "sensor",
+      "timestamp_s": 18.74129907786846,
+      "frame": 13462,
+      "valid": true
+    },
+    "raw_packet_valid": true,
+    "raw_velocity_field_valid": true,
+    "geometry_usable": true,
+    "startup_eligible": true,
+    "reason": "STARTUP_ELIGIBLE",
+    "predecessor": {
+      "source": "sensor",
+      "timestamp_s": 18.691299077123404,
+      "frame": 13461,
+      "valid": true
+    },
+    "raw_rejection_reason": null
+  },
+  "maximum_pending_decisions": 1,
+  "remaining": 0,
+  "fixture_values_match": true,
+  "historical_runtime_status": "RUNTIME_PASS_PENDING_SERVER_EXIT"
+}

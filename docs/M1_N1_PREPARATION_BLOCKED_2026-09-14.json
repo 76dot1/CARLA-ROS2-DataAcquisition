@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-09-14T20:51:58.619326+09:00",
+  "status": "PREPARATION_BLOCKED",
+  "drive_status": "NOT_RUN",
+  "server_start_attempts": 0,
+  "drive_attempts": 0,
+  "wsl_start_attempts": 0,
+  "plan_only": {
+    "CanStart": true,
+    "ProcessCount": 0,
+    "PortCount": 0,
+    "CFree": 63908368384,
+    "DFree": 143138828288
+  },
+  "code_hashes_checked": 38,
+  "code_hash_differences": [],
+  "blocker": {
+    "command": "wsl.exe --list --verbose",
+    "error": "Wsl/EnumerateDistros/Service/E_ACCESSDENIED",
+    "individual_exit_code": "NOT_CAPTURED: following Python command returned 0 in the same shell"
+  },
+  "action": "Stopped without retry, escalation, WSL start, CARLA start or connection",
+  "head": "fa7a84e2563e647027b7603a5f437e207397c081"
+}

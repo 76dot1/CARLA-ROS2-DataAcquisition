@@ -1,0 +1,172 @@
+{
+  "diagnostic": "ORACLE_WIDTH_DIAGNOSTIC",
+  "gt_input": "EVALUATOR_WIDTH_AND_REFERENCE_ONLY; sensor-only baseline unchanged",
+  "total": 200,
+  "evaluated": 164,
+  "not_evaluated": 36,
+  "oracle_width_m": 1.8367133140563965,
+  "metrics": {
+    "gap": {
+      "baseline": {
+        "n": 164,
+        "bias": 0.10448980221033415,
+        "mae": 0.10448980221033415,
+        "max_abs": 0.31721919353844896,
+        "min": 0.012284575639725404,
+        "max": 0.31721919353844896
+      },
+      "oracle": {
+        "n": 164,
+        "bias": 0.12597954271754924,
+        "mae": 0.12597954271754924,
+        "max_abs": 0.3294762744238682,
+        "min": 0.037445665647169335,
+        "max": 0.3294762744238682
+      },
+      "improved": 4,
+      "worsened": 159,
+      "unchanged": 1
+    },
+    "lateral": {
+      "baseline": {
+        "n": 164,
+        "bias": 0.050604710737480026,
+        "mae": 0.0829667146157526,
+        "max_abs": 0.5154931953646816,
+        "min": -0.2786169454168327,
+        "max": 0.5154931953646816
+      },
+      "oracle": {
+        "n": 164,
+        "bias": -0.06812838520517721,
+        "mae": 0.10000525774041115,
+        "max_abs": 0.5253965421823951,
+        "min": -0.5253965421823951,
+        "max": 0.308792990699207
+      },
+      "improved": 63,
+      "worsened": 101,
+      "unchanged": 0
+    }
+  },
+  "cases": [
+    {
+      "frame": 1513,
+      "state": "REAR_UPDATE",
+      "status": "EVALUATED",
+      "control_valid": false,
+      "diagnostic": "ORACLE_WIDTH_DIAGNOSTIC",
+      "gt_width_used": true,
+      "oracle_width_m": 1.8367133140563965,
+      "original_width_m": 1.4232515784263684,
+      "selected": {
+        "sensor": "143",
+        "candidate": 0,
+        "model": 1,
+        "point_ids": [
+          3,
+          4,
+          43,
+          53,
+          92,
+          127,
+          7,
+          12,
+          24,
+          114,
+          122
+        ],
+        "heading": -2.57108800593072,
+        "a": 62.97879352649336,
+        "b": 185.0714450431256,
+        "sign": 1
+      },
+      "original_xy": [
+        46.56003173481488,
+        -189.17461466655874
+      ],
+      "oracle_xy": [
+        46.44838531491795,
+        -189.00062406729614
+      ],
+      "reference_rear_xy": [
+        46.43790097788505,
+        -188.6515463097721
+      ],
+      "original_gap_error": 0.1857963463811103,
+      "oracle_gap_error": 0.1822358550089831,
+      "original_lateral_error": 0.5154931953646816,
+      "oracle_lateral_error": 0.308792990699207,
+      "heading_error_deg_unchanged": -11.756018718216712,
+      "oracle_gap": 9.184569537324968,
+      "oracle_lateral": 0.27093635511412645,
+      "residual_at_true_rear_plane": -0.17969791450407513,
+      "residual_at_true_side_plane": -0.2994559427426964
+    },
+    {
+      "frame": 1757,
+      "state": "REAR_UPDATE",
+      "status": "EVALUATED",
+      "control_valid": false,
+      "diagnostic": "ORACLE_WIDTH_DIAGNOSTIC",
+      "gt_width_used": true,
+      "oracle_width_m": 1.8367133140563965,
+      "original_width_m": 1.4881100468361923,
+      "selected": {
+        "sensor": "143",
+        "candidate": 0,
+        "model": 0,
+        "point_ids": [
+          17,
+          120,
+          122,
+          0,
+          30,
+          31,
+          46,
+          51,
+          62,
+          95,
+          97,
+          105,
+          115,
+          116,
+          121,
+          127,
+          133,
+          138
+        ],
+        "heading": -1.9819672495015446,
+        "a": 159.3424029065159,
+        "b": 117.71437769301554,
+        "sign": 1
+      },
+      "original_xy": [
+        43.534811433855616,
+        -192.8128054431832
+      ],
+      "oracle_xy": [
+        43.37503723945688,
+        -192.7431400551962
+      ],
+      "reference_rear_xy": [
+        43.383542161716214,
+        -192.5489109128781
+      ],
+      "original_gap_error": 0.1624787512545396,
+      "oracle_gap_error": 0.1756427756887433,
+      "original_lateral_error": 0.25714152964241305,
+      "oracle_lateral_error": 0.08333770937415197,
+      "heading_error_deg_unchanged": -3.590882638477429,
+      "oracle_gap": 14.26284770062265,
+      "oracle_lateral": 0.43423170316368104,
+      "residual_at_true_rear_plane": -0.18144008634118336,
+      "residual_at_true_side_plane": -0.06983400673566109
+    }
+  ],
+  "automatic_image_observation": "NOT_RUN_DIAGNOSTIC_GATE_C",
+  "compute_s": 0.05913358899999821,
+  "records_write_s": 0.013866024000000365,
+  "decision": "C",
+  "decision_reason": "Width-only evaluator substitution worsens matched gap/lateral MAE; fixed surface/heading mismatch remains. No image width observer or shape persistence implemented."
+}

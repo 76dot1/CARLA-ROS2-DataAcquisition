@@ -1,0 +1,76 @@
+{
+  "horizontal_position": {
+    "count": 426,
+    "mean": 7.060659335825032e-10,
+    "min": 4.618527782440651e-12,
+    "max": 1.4136247728661486e-09,
+    "p95": 1.3296315160005179e-09,
+    "rmse": 8.201751590999761e-10
+  },
+  "heading_abs_rad": {
+    "count": 426,
+    "mean": 1.945952937504403e-07,
+    "min": 6.0076006391796e-09,
+    "max": 6.921994719633062e-07,
+    "p95": 4.6003985731957187e-07,
+    "rmse": 2.393668527556339e-07
+  },
+  "speed": {
+    "2D": {
+      "all": {
+        "mae": 0.03244109222966893,
+        "bias": -0.0008864950847628814,
+        "max_abs": 0.4926471735336384,
+        "count": 426,
+        "p95": 0.11582460567912412
+      },
+      "phases": {
+        "endpoint_stop": {
+          "estimate": {
+            "count": 36,
+            "mean": 0.03197601593457876,
+            "min": 0.0,
+            "max": 0.21636985196943237,
+            "p95": 0.11379244548195279,
+            "rmse": 0.05747097304647245
+          }
+        }
+      }
+    }
+  },
+  "state_age_s": {
+    "count": 426,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "state_frame_difference_max": 0,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 426
+  },
+  "row_count": 427,
+  "ready_ratio": 0.9976580796252927,
+  "initialization_s": 0.05000000074505806,
+  "longest_invalid_s": 0.05,
+  "steady_longest_invalid_s": 0.0,
+  "invalid_count": 0,
+  "raw_counts": {
+    "duplicate": 0,
+    "out_of_order": 0,
+    "missing": 0,
+    "callback_error": 0
+  },
+  "unconsumed": 0,
+  "collector_contract": "PASS",
+  "cleanup_ok": true,
+  "restoration_ok": true,
+  "capture_status": "COMPLETED",
+  "noise": {
+    "profile": "N0",
+    "seed": 2042
+  },
+  "speed_reference": "independent GT 3D velocity magnitude"
+}

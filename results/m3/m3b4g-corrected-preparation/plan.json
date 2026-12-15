@@ -1,0 +1,37 @@
+{
+  "recorded_at": "2026-09-23T13:38:00.5119008+09:00",
+  "run_id": "m3b4g-20260923-sensor-only-lead-02",
+  "attempts_max": 1,
+  "checkpoint": "006879451da60df4263f9f3a7e32c1465d3df7ce",
+  "conditions": {
+    "profile": "N0",
+    "raw_confidence": 0.05,
+    "dt_s": 0.05,
+    "association_confidence": 0.1,
+    "ego_kmh": 20,
+    "seed": 2042,
+    "map": "Town02",
+    "lead_kmh": 15,
+    "initial_gap_m": 30,
+    "observation_s": 8
+  },
+  "selection": "sensor-only nearest positive P10, route relevance, eligible median",
+  "tie": "1e-6m numeric tie then confidence/support/frame-local index",
+  "gt": "evaluation only; no feedback",
+  "max_shadow_age_s": 3.2,
+  "pass": [
+    "8s same-frame sensor-only observations",
+    "stable actual lead selection; no new accuracy threshold",
+    "report errors vs B4F",
+    "collision/invalid/fallback0",
+    "stop/drain/cleanup/restoration/post actor0/server exit0"
+  ],
+  "tests": {
+    "related_m3": 651
+  },
+  "limitation": "FOLLOW freshness/control NOT_VALIDATED",
+  "minimum_support": 6,
+  "production_support": "NOT_VERIFIED",
+  "change": "support>=6 only; P10/median/confidence/route unchanged",
+  "actual_attempts": 0
+}

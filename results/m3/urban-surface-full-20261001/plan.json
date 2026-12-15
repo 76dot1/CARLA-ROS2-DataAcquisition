@@ -1,0 +1,36 @@
+{
+  "policy": {
+    "error_m": 0.15,
+    "minimum_support": 6,
+    "minimum_face_span_m": 0.3,
+    "length_max_m": 5.5,
+    "width_max_m": 2.2,
+    "heading_bound_deg": 10.0,
+    "initializations": 6,
+    "max_nfev": 120,
+    "maximum_points": 300,
+    "note": "Uncalibrated planar surface approximation; diagnostic only"
+  },
+  "core": [
+    [
+      "middle",
+      7855,
+      "left"
+    ],
+    [
+      "straight",
+      6037,
+      "front"
+    ]
+  ],
+  "extension": true,
+  "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+  "method": "bounded six-start soft_l1 visible orthogonal finite surface fitting",
+  "surface": "rear max width2.2; side max length5.5 are domains not measurements",
+  "rear_center": "intersection of fitted rear plane with nominal route, unresolved center deviation +/-0.25",
+  "initialization": "route mean tangent +/-8deg,0deg; forward 10/50 percentile; sensor-near lateral quantile",
+  "gate": "both core sources have >=1 candidate with >=6 adopted and identifiable rear before evaluating GT",
+  "actual": 0,
+  "inference": 0,
+  "model_error_calibrated": false
+}

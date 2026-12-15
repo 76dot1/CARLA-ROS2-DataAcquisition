@@ -1,0 +1,103 @@
+{
+  "UTC": "2026-10-12T13:31:09.5451969+00:00",
+  "WER": {
+    "DumpFolder": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\analysis\\2026-10-12-m4-system-integration\\resume-04\\offline-policy-02\\dump-1",
+    "DumpType": 1,
+    "DumpCount": 2
+  },
+  "Status": "APPLIED",
+  "ActiveRules": [
+    {
+      "Name": "TCP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "TCP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    },
+    {
+      "Name": "UDP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "UDP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    }
+  ],
+  "TaskId": "m4sr-offline",
+  "DumpACL": "EXPLICIT_TEST_DOUBLE",
+  "Rules": [
+    {
+      "Name": "TCP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "TCP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    },
+    {
+      "Name": "UDP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "Block",
+      "Protocol": "UDP",
+      "LocalAddress": [
+        "172.29.80.1"
+      ],
+      "RemoteAddress": [
+        "172.29.86.81"
+      ],
+      "LocalPort": [
+        "2000-2002"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    }
+  ]
+}

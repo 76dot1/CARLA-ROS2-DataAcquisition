@@ -1,0 +1,6 @@
+{
+  "actual-stored-01": "FAIL: warmup RESULT serialized DetectionBatch.backend but parent expected metadata key; PID382 killed and no result accepted",
+  "fix": "Retain backend and include metadata key explicitly; rejected-response evidence added; serialization regression test added",
+  "actual-stored-02": "PASS real model stored RGB2, worker exit0; this result used exactly same serialization body later factored into tested result_message helper",
+  "CARLA_calls": 0
+}

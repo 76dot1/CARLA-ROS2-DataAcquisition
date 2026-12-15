@@ -1,0 +1,24 @@
+test_initial_map_is_restoration_state_and_final_map_is_strict (test_session_identity.IdentityTests.test_initial_map_is_restoration_state_and_final_map_is_strict) ... ok
+test_invalid_fields_not_normalized_to_success (test_session_identity.IdentityTests.test_invalid_fields_not_normalized_to_success) ... ok
+test_partial_failure_preserved (test_session_identity.IdentityTests.test_partial_failure_preserved) ... ok
+test_raw_values_and_classification (test_session_identity.IdentityTests.test_raw_values_and_classification) ... ok
+test_read_only_approval_cannot_enable_driving (test_session_identity.IdentityTests.test_read_only_approval_cannot_enable_driving) ... ok
+test_versions_actors_and_settings_still_block_initial_world (test_session_identity.IdentityTests.test_versions_actors_and_settings_still_block_initial_world) ... FAIL
+test_wrong_map_blocks_before_official_settings_tick_or_actor_calls (test_session_identity.IdentityTests.test_wrong_map_blocks_before_official_settings_tick_or_actor_calls) ... ok
+test_rejected_initial_snapshot_is_saved_without_weakening_guard (test_scenario_runtime.RuntimeTests.test_rejected_initial_snapshot_is_saved_without_weakening_guard) ... ok
+test_same_process_registration_first_tick_core_delivery_and_cleanup (test_scenario_runtime.RuntimeTests.test_same_process_registration_first_tick_core_delivery_and_cleanup) ... ok
+test_preparation_requires_same_run_identity_hash_and_unconsumed_receipt (test_scenario_runtime.RuntimeTests.test_preparation_requires_same_run_identity_hash_and_unconsumed_receipt) ... ok
+
+======================================================================
+FAIL: test_versions_actors_and_settings_still_block_initial_world (test_session_identity.IdentityTests.test_versions_actors_and_settings_still_block_initial_world)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_session_identity.py", line 100, in test_versions_actors_and_settings_still_block_initial_world
+    self.assertIsInstance(result,ValueError);self.assertIn('CLIENT_SERVER_VERSION_MISMATCH',str(result))
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'CLIENT_SERVER_VERSION_MISMATCH' not found in 'BOTH_MISMATCH:{"run_id": "synthetic", "session_id": "synthetic", "python_executable": "D:\\\\CARLA\\\\client-check\\\\Scripts\\\\python.exe", "carla_module_path": "carla", "expected_version": "0.9.16", "expected_map": "Town02", "phase": "BEFORE_SCENARIO_MAP_LOADING", "client_version": "0.9.16-other", "server_version": "0.9.16", "map_raw": "Carla/Maps/Town10HD_Opt", "errors": [], "events": [{"api": "client_version", "ok": true}, {"api": "server_version", "ok": true}, {"api": "map_raw", "ok": true}], "world_mutation_calls": [], "observed_utc": "2026-10-12T14:09:12.119162+00:00", "classification": "BOTH_MISMATCH", "map_identifier": "Town10HD_Opt"}'
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.115s
+
+FAILED (failures=1)

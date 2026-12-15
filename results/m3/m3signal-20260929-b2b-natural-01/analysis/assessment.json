@@ -1,0 +1,338 @@
+{
+  "scope": "same-run temporal split, not independent scene/run verification",
+  "label_scope": "read-only client cached state bracketed by same snapshot frame; exact server timing NOT_INDEPENDENTLY_PROVEN",
+  "natural_counts": {
+    "RED": 920,
+    "GREEN": 219,
+    "YELLOW": 61
+  },
+  "roi_status": {
+    "IN_BOUNDS": 1200
+  },
+  "segments": [
+    {
+      "label": "RED",
+      "start": 18875,
+      "end": 19149,
+      "count": 275
+    },
+    {
+      "label": "GREEN",
+      "start": 19150,
+      "end": 19349,
+      "count": 200
+    },
+    {
+      "label": "YELLOW",
+      "start": 19350,
+      "end": 19410,
+      "count": 61
+    },
+    {
+      "label": "RED",
+      "start": 19411,
+      "end": 20055,
+      "count": 645
+    },
+    {
+      "label": "GREEN",
+      "start": 20056,
+      "end": 20074,
+      "count": 19
+    }
+  ],
+  "split_counts": {
+    "transition": 25,
+    "calibration": 587,
+    "holdout": 588
+  },
+  "calibration_candidates": [
+    {
+      "saturation": 0.3,
+      "value": 0.3,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "UNKNOWN": 28
+          },
+          "GREEN": {
+            "UNKNOWN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 0.3333333333333333
+      }
+    },
+    {
+      "saturation": 0.3,
+      "value": 0.5,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "UNKNOWN": 28
+          },
+          "GREEN": {
+            "UNKNOWN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 0.3333333333333333
+      }
+    },
+    {
+      "saturation": 0.3,
+      "value": 0.7,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "UNKNOWN": 28
+          },
+          "GREEN": {
+            "UNKNOWN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 0.3333333333333333
+      }
+    },
+    {
+      "saturation": 0.5,
+      "value": 0.3,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "YELLOW": 28
+          },
+          "GREEN": {
+            "GREEN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 1.0
+      }
+    },
+    {
+      "saturation": 0.5,
+      "value": 0.5,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "YELLOW": 28
+          },
+          "GREEN": {
+            "GREEN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 1.0
+      }
+    },
+    {
+      "saturation": 0.5,
+      "value": 0.7,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "YELLOW": 28
+          },
+          "GREEN": {
+            "GREEN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 1.0
+      }
+    },
+    {
+      "saturation": 0.7,
+      "value": 0.3,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "YELLOW": 28
+          },
+          "GREEN": {
+            "GREEN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 1.0
+      }
+    },
+    {
+      "saturation": 0.7,
+      "value": 0.5,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "YELLOW": 28
+          },
+          "GREEN": {
+            "GREEN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 1.0
+      }
+    },
+    {
+      "saturation": 0.7,
+      "value": 0.7,
+      "calibration": {
+        "confusion": {
+          "RED": {
+            "RED": 455
+          },
+          "YELLOW": {
+            "YELLOW": 28
+          },
+          "GREEN": {
+            "GREEN": 104
+          }
+        },
+        "counts": {
+          "RED": 455,
+          "YELLOW": 28,
+          "GREEN": 104
+        },
+        "balanced_accuracy": 1.0
+      }
+    }
+  ],
+  "selected": {
+    "saturation": 0.5,
+    "value": 0.3,
+    "calibration": {
+      "confusion": {
+        "RED": {
+          "RED": 455
+        },
+        "YELLOW": {
+          "YELLOW": 28
+        },
+        "GREEN": {
+          "GREEN": 104
+        }
+      },
+      "counts": {
+        "RED": 455,
+        "YELLOW": 28,
+        "GREEN": 104
+      },
+      "balanced_accuracy": 1.0
+    }
+  },
+  "holdout": {
+    "confusion": {
+      "RED": {
+        "RED": 455
+      },
+      "YELLOW": {
+        "YELLOW": 28
+      },
+      "GREEN": {
+        "GREEN": 105
+      }
+    },
+    "counts": {
+      "RED": 455,
+      "YELLOW": 28,
+      "GREEN": 105
+    },
+    "balanced_accuracy": 1.0
+  },
+  "sufficient_all_colors": true,
+  "representatives": [
+    {
+      "label": "RED",
+      "frame": 18994,
+      "roi": [
+        694,
+        333,
+        702,
+        363
+      ],
+      "full_raw": "samples/00018994.bgra"
+    },
+    {
+      "label": "YELLOW",
+      "frame": 19354,
+      "roi": [
+        694,
+        333,
+        702,
+        363
+      ],
+      "full_raw": "samples/00019354.bgra"
+    },
+    {
+      "label": "GREEN",
+      "frame": 19155,
+      "roi": [
+        694,
+        333,
+        702,
+        363
+      ],
+      "full_raw": "samples/00019155.bgra"
+    }
+  ],
+  "visual_alignment": "PENDING_HUMAN_IMAGE_REVIEW",
+  "production_policy": "NOT_VERIFIED"
+}

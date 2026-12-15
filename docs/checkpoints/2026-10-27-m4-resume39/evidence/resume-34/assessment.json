@@ -1,0 +1,63 @@
+{
+  "status": "OFFLINE_ENTRY_FIXED",
+  "historical_root_cause": "LIKELY_ADDITIONAL_SHELL_EXPANSION",
+  "exact_historical_argument_transition": "UNKNOWN",
+  "local_nested_shell_reproduction": "CONFIRMED",
+  "local_model": {
+    "case": "legacy_shell_model_NOT_historical_WSL_trace",
+    "modeled_shell": "/bin/bash --noprofile --norc -c \"set -e; source /opt/ros/humble/setup.bash; exec /usr/bin/python3 -u -B \\\"$1\\\"\" resume33 [WSL_PROJECT_ROOT]/results/analysis/2026-10-12-m4-system-integration/resume-33/run_phase2_linux.py",
+    "substitutions": {
+      "shell": "/usr/bin/sh",
+      "setup": "/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/analysis/2026-10-12-m4-system-integration/resume-34/bash-748/noop.bash",
+      "python_recorder": "/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/analysis/2026-10-12-m4-system-integration/resume-34/bash-748/python-argv.bash"
+    },
+    "outer_exit": 0,
+    "outer_stdout": "ARGC=3\nARG=<-u>\nARG=<-B>\nARG=<>\n",
+    "outer_stderr": "",
+    "direct_exit": 0,
+    "direct_stdout": "ARGC=3\nARG=<-u>\nARG=<-B>\nARG=<[WSL_PROJECT_ROOT]/results/analysis/2026-10-12-m4-system-integration/resume-33/run_phase2_linux.py>\n",
+    "direct_stderr": ""
+  },
+  "tests": {
+    "tests": 51,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "actual_WSL": 0,
+    "actual_DDS": "NOT_RUN",
+    "selected": [
+      "test_m4_dds_entry",
+      "test_scenario_dds_smoke",
+      "test_scenario_dds"
+    ]
+  },
+  "powershell_tests": 14,
+  "powershell_failures": 0,
+  "unique_related_checks": 65,
+  "preserved_existing_checks": 39,
+  "normal_command_target_state_replay": 163,
+  "v1_byte_equal": 329,
+  "actual_wsl_calls": 0,
+  "actual_wsl_boots": 0,
+  "actual_ros_children": 0,
+  "actual_dds": "NOT_RUN",
+  "carla": 0,
+  "uac": 0,
+  "system_changes": 0,
+  "inference": 0,
+  "installation": 0,
+  "git_commit_push": 0,
+  "notion": 0,
+  "new_actual_approval": "REQUIRED_NOT_CREATED",
+  "future_plan": "NEXT_ACTUAL_PLAN.md",
+  "preservation": "PASS",
+  "source_manifest": {
+    "scripts/m4_dds_entry.ps1": "4b0e2efcbaf26d24de9dc63bbccd3cede1bf4f47f97b3aa73b6e7e8716d159bf",
+    "scripts/invoke_m4_scenario_dds.ps1": "818046600242210f3ff2bb57cdec84da785e9acdbe7b32a8e87c872b62fe16f5",
+    "scripts/m4_scenario_dds_bootstrap.bash": "30f89f3484c543d9ac0039024c31222e1977ea24dbec833daeadd71600926088",
+    "scripts/run_m4_scenario_dds_environment.py": "cfd62c6a2c6d7453d25de5e3e305e8c33c1a27129488381a98b0890e7c4862a4",
+    "tests/check_m4_dds_entry.ps1": "4399c31ff5e9bae34a83ef313578e50cacb37608598b0fc3904714440150fc66",
+    "tests/test_m4_dds_entry.py": "846fabce84913c9acf239bb672cc366ec97aea6bd0e245ab697b8680d375009d"
+  }
+}

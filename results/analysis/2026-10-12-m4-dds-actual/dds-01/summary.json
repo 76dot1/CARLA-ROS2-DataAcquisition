@@ -1,0 +1,61 @@
+[
+  {
+    "case": "normal",
+    "core_pid": 372,
+    "peer_pid": 373,
+    "normal_matches": 24,
+    "world_wire_preserved": true,
+    "rmw": "rmw_fastrtps_cpp",
+    "status": "PASS"
+  },
+  {
+    "case": "invalid",
+    "core_pid": 396,
+    "peer_pid": 397,
+    "normal_matches": 2,
+    "world_wire_preserved": true,
+    "rmw": "rmw_fastrtps_cpp",
+    "status": "PASS",
+    "fault": "INVALID_SOURCE_OR_STAMP",
+    "stopped_outputs": 21,
+    "first_fault_monotonic_s": 42.915178419
+  },
+  {
+    "case": "stale",
+    "core_pid": 420,
+    "peer_pid": 421,
+    "normal_matches": 2,
+    "world_wire_preserved": true,
+    "rmw": "rmw_fastrtps_cpp",
+    "status": "PASS",
+    "fault": "STALE_INPUT",
+    "stopped_outputs": 21,
+    "first_fault_monotonic_s": 44.482200627
+  },
+  {
+    "case": "missing",
+    "core_pid": 444,
+    "peer_pid": 445,
+    "normal_matches": 2,
+    "world_wire_preserved": true,
+    "rmw": "rmw_fastrtps_cpp",
+    "status": "PASS",
+    "fault": "MISSING_OR_TIMEOUT",
+    "stopped_outputs": 21,
+    "first_fault_monotonic_s": 46.246270644
+  },
+  {
+    "case": "publisher_exit",
+    "core_pid": 470,
+    "peer_pid": 471,
+    "normal_matches": 2,
+    "world_wire_preserved": true,
+    "rmw": "rmw_fastrtps_cpp",
+    "status": "PASS",
+    "fault": "MISSING_OR_TIMEOUT",
+    "stopped_outputs": 14,
+    "first_fault_monotonic_s": 48.012790269,
+    "timeout_after_last_good_s": 0.24415969900000078,
+    "timeout_after_publisher_shutdown_s": 0.19291779800000342
+  }
+]

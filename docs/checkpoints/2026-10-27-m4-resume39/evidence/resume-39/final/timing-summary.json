@@ -1,0 +1,57 @@
+{
+  "source": "results/analysis/2026-10-12-m4-system-integration/resume-39/phase2/timing-summary.json",
+  "source_sha256": "372721d05109da560e6c5ef5e115ca7250051eaadb0df8afb825b4e4596154e2",
+  "result": {
+    "request_to_consume_rtt": {
+      "count": 4,
+      "mean_s": 0.01406307075000024,
+      "p50_s": 0.013988766000000652,
+      "p95_s": 0.014497419849999726,
+      "p99_s": 0.01456782156999969,
+      "max_s": 0.014585421999999681
+    },
+    "actual_publish_intervals": {
+      "count": 4,
+      "mean_s": 0.13970750150000022,
+      "p50_s": 0.13797669349999975,
+      "p95_s": 0.19694526735000029,
+      "p99_s": 0.19830317907000056,
+      "max_s": 0.1986426570000006
+    },
+    "interval_error": {
+      "count": 4,
+      "mean_s": 0.0037608684999970166,
+      "p50_s": 0.003663597000005403,
+      "p95_s": 0.005011982150000449,
+      "p99_s": 0.0051063212299962395,
+      "max_s": 0.005129905999995188
+    },
+    "cumulative_drift": {
+      "count": 5,
+      "mean_s": 0.007834303000007026,
+      "p50_s": 0.007327194000010806,
+      "p95_s": 0.014526199199991652,
+      "p99_s": 0.014940019039988784,
+      "max_s": 0.015043473999988066
+    },
+    "timeouts": [
+      {
+        "role": "peer",
+        "anchor": 12.414817305,
+        "pending": 12.601221142,
+        "reason": "STREAM_TIMEOUT",
+        "deadline": 12.614817304999999,
+        "detected": 12.614851575,
+        "closed": false
+      }
+    ],
+    "detection_lateness_s": [
+      3.4270000000447e-05
+    ],
+    "case_elapsed_s": 3.723212362,
+    "original_full_gap_sum_s": 21.33561221299999,
+    "measured_publish_intervals": 4,
+    "measurement": "Durations within each receiver-local clock only; peer RTT is submit to valid consume",
+    "decode_timing": "NOT_VERIFIED"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "run": "m3d2-20260923-stopped-lead-03",
+  "actual_attempt_limit": 1,
+  "checkpoint": "048fcc43c1e48cdba093d977b1de479b706a4596",
+  "frozen_at": "2026-09-23T23:01:26.623260+09:00",
+  "scenario": "identical run02 Town02 N0 seed2042 ClearNoon gap10m ego20 lead15 km/h decel+7s 1m/s2 to0 window18s",
+  "freshness": "inclusive0.25s; 5tick numeric correction only; meaningful stale ABORT",
+  "change": "approved early consume plus diagnostic timing fields only; pre-control consume retained",
+  "pass_criteria": [
+    "lead stop",
+    "normal FOLLOW ego stop before ABORT/finalization",
+    "positivegap",
+    "collision0",
+    "freshnessINVALID0",
+    "GTdecision0",
+    "hold/drain/cleanup/restoration/serverexit PASS"
+  ]
+}

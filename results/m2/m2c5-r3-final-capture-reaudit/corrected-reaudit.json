@@ -1,0 +1,1436 @@
+{
+  "original_runtime_status": "FIRST_RUN_PASS",
+  "original_auxiliary_audit": "FAIL",
+  "corrected_semantics_reaudit": "PASS",
+  "run_id": "m2c5-20260917-N1-R3",
+  "checks": {
+    "runtime_pass": true,
+    "one_attempt": true,
+    "errors_empty": true,
+    "sensor_duration": true,
+    "gt_duration": true,
+    "stop_fields_consistent": true,
+    "first_eligible_sensor_cycle_terminates": true,
+    "initializing_braked": true,
+    "sensor_control": true,
+    "invalid_zero": true,
+    "localization_gate": true,
+    "independent_control_log": true,
+    "progress": true,
+    "sensor_termination": true,
+    "driving": true,
+    "collision_zero": true,
+    "numeric_recalculation": true,
+    "evidence": true,
+    "png_inventory": true,
+    "budget": true,
+    "no_post_termination_frames": true,
+    "cleanup": true,
+    "restoration": true,
+    "actors_absent": true,
+    "final_environment": true,
+    "originals_preserved": true,
+    "execution_code_unchanged": true,
+    "fresh_condition": true,
+    "fresh_code_hashes": true,
+    "fresh_sensor_settings": true,
+    "fresh_first_cycle_initializing": true,
+    "fresh_initial_projection": true,
+    "fresh_initial_stop_timer": true,
+    "fresh_current_sensor_ids": true,
+    "fresh_callbacks_stopped": true,
+    "fresh_collector_drained": true,
+    "offset_zero": true,
+    "noise_metadata": true,
+    "final_capture_consistent": true,
+    "final_budget": true,
+    "final_frame_included": true,
+    "cycle_to_final_explained": true,
+    "final_evidence_rechecked": true,
+    "original_runtime_pass": true,
+    "evaluation_recomputed": true,
+    "localization_recomputed": true,
+    "original_hashes_unchanged": true,
+    "previous_run_hashes_unchanged": true
+  },
+  "failed_checks": [],
+  "preserved_files": 267,
+  "historical_evidence_files": 1883,
+  "counter_origin": "OFFLINE_RECONSTRUCTED_COMPLETED_IMAGE_COMMITS_NOT_LIVE_MEASUREMENT",
+  "historical_live_final_counter": "NOT_RECORDED",
+  "counter_limit": "Replay validates immutable PNG payload lengths; independent inventory stat/glob totals are integrity crosschecks, not independent acquisition-time measurements.",
+  "capture_bytes_at_last_cycle": 106663293,
+  "final_drain_reconstructed_bytes": 480477,
+  "final_capture": {
+    "status": "PASS",
+    "final_capture_bytes": 107143770,
+    "final_capture_file_count": 225,
+    "subsystem_counter_bytes": 107143770,
+    "ledger_entry_bytes": 107143770,
+    "inventory_bytes": 107143770,
+    "actual_png_bytes": 107143770,
+    "budget_bytes": 209715200,
+    "budget_pass": true,
+    "post_termination_frame_count": 0,
+    "termination_frame_included": true
+  },
+  "capture_ledger_reconstructed": {
+    "bytes": 107143770,
+    "file_count": 225,
+    "entries": [
+      {
+        "frame": 7651,
+        "simulation_seconds": 7.786827098578215,
+        "file": "00007651.png",
+        "bytes": 451167
+      },
+      {
+        "frame": 7654,
+        "simulation_seconds": 7.936827100813389,
+        "file": "00007654.png",
+        "bytes": 447915
+      },
+      {
+        "frame": 7656,
+        "simulation_seconds": 8.036827102303505,
+        "file": "00007656.png",
+        "bytes": 447396
+      },
+      {
+        "frame": 7658,
+        "simulation_seconds": 8.136827103793621,
+        "file": "00007658.png",
+        "bytes": 445466
+      },
+      {
+        "frame": 7660,
+        "simulation_seconds": 8.236827105283737,
+        "file": "00007660.png",
+        "bytes": 445985
+      },
+      {
+        "frame": 7662,
+        "simulation_seconds": 8.336827106773853,
+        "file": "00007662.png",
+        "bytes": 445342
+      },
+      {
+        "frame": 7664,
+        "simulation_seconds": 8.43682710826397,
+        "file": "00007664.png",
+        "bytes": 446053
+      },
+      {
+        "frame": 7666,
+        "simulation_seconds": 8.536827109754086,
+        "file": "00007666.png",
+        "bytes": 446201
+      },
+      {
+        "frame": 7668,
+        "simulation_seconds": 8.636827111244202,
+        "file": "00007668.png",
+        "bytes": 445790
+      },
+      {
+        "frame": 7670,
+        "simulation_seconds": 8.736827112734318,
+        "file": "00007670.png",
+        "bytes": 447467
+      },
+      {
+        "frame": 7672,
+        "simulation_seconds": 8.836827114224434,
+        "file": "00007672.png",
+        "bytes": 450886
+      },
+      {
+        "frame": 7674,
+        "simulation_seconds": 8.93682711571455,
+        "file": "00007674.png",
+        "bytes": 450957
+      },
+      {
+        "frame": 7676,
+        "simulation_seconds": 9.036827117204666,
+        "file": "00007676.png",
+        "bytes": 450991
+      },
+      {
+        "frame": 7678,
+        "simulation_seconds": 9.136827118694782,
+        "file": "00007678.png",
+        "bytes": 450779
+      },
+      {
+        "frame": 7680,
+        "simulation_seconds": 9.236827120184898,
+        "file": "00007680.png",
+        "bytes": 452066
+      },
+      {
+        "frame": 7682,
+        "simulation_seconds": 9.336827121675014,
+        "file": "00007682.png",
+        "bytes": 452449
+      },
+      {
+        "frame": 7684,
+        "simulation_seconds": 9.43682712316513,
+        "file": "00007684.png",
+        "bytes": 463661
+      },
+      {
+        "frame": 7686,
+        "simulation_seconds": 9.536827124655247,
+        "file": "00007686.png",
+        "bytes": 462645
+      },
+      {
+        "frame": 7688,
+        "simulation_seconds": 9.636827126145363,
+        "file": "00007688.png",
+        "bytes": 462529
+      },
+      {
+        "frame": 7690,
+        "simulation_seconds": 9.736827127635479,
+        "file": "00007690.png",
+        "bytes": 462549
+      },
+      {
+        "frame": 7692,
+        "simulation_seconds": 9.836827129125595,
+        "file": "00007692.png",
+        "bytes": 462298
+      },
+      {
+        "frame": 7694,
+        "simulation_seconds": 9.936827130615711,
+        "file": "00007694.png",
+        "bytes": 461226
+      },
+      {
+        "frame": 7696,
+        "simulation_seconds": 10.036827132105827,
+        "file": "00007696.png",
+        "bytes": 458864
+      },
+      {
+        "frame": 7698,
+        "simulation_seconds": 10.136827133595943,
+        "file": "00007698.png",
+        "bytes": 457364
+      },
+      {
+        "frame": 7700,
+        "simulation_seconds": 10.23682713508606,
+        "file": "00007700.png",
+        "bytes": 457238
+      },
+      {
+        "frame": 7702,
+        "simulation_seconds": 10.336827136576176,
+        "file": "00007702.png",
+        "bytes": 456084
+      },
+      {
+        "frame": 7704,
+        "simulation_seconds": 10.436827138066292,
+        "file": "00007704.png",
+        "bytes": 455640
+      },
+      {
+        "frame": 7706,
+        "simulation_seconds": 10.536827139556408,
+        "file": "00007706.png",
+        "bytes": 455988
+      },
+      {
+        "frame": 7708,
+        "simulation_seconds": 10.636827141046524,
+        "file": "00007708.png",
+        "bytes": 456101
+      },
+      {
+        "frame": 7710,
+        "simulation_seconds": 10.73682714253664,
+        "file": "00007710.png",
+        "bytes": 456128
+      },
+      {
+        "frame": 7712,
+        "simulation_seconds": 10.836827144026756,
+        "file": "00007712.png",
+        "bytes": 456316
+      },
+      {
+        "frame": 7714,
+        "simulation_seconds": 10.936827145516872,
+        "file": "00007714.png",
+        "bytes": 456038
+      },
+      {
+        "frame": 7716,
+        "simulation_seconds": 11.036827147006989,
+        "file": "00007716.png",
+        "bytes": 458635
+      },
+      {
+        "frame": 7718,
+        "simulation_seconds": 11.136827148497105,
+        "file": "00007718.png",
+        "bytes": 464728
+      },
+      {
+        "frame": 7720,
+        "simulation_seconds": 11.23682714998722,
+        "file": "00007720.png",
+        "bytes": 463643
+      },
+      {
+        "frame": 7722,
+        "simulation_seconds": 11.336827151477337,
+        "file": "00007722.png",
+        "bytes": 461890
+      },
+      {
+        "frame": 7724,
+        "simulation_seconds": 11.436827152967453,
+        "file": "00007724.png",
+        "bytes": 461024
+      },
+      {
+        "frame": 7726,
+        "simulation_seconds": 11.53682715445757,
+        "file": "00007726.png",
+        "bytes": 461239
+      },
+      {
+        "frame": 7728,
+        "simulation_seconds": 11.636827155947685,
+        "file": "00007728.png",
+        "bytes": 460498
+      },
+      {
+        "frame": 7730,
+        "simulation_seconds": 11.736827157437801,
+        "file": "00007730.png",
+        "bytes": 460381
+      },
+      {
+        "frame": 7732,
+        "simulation_seconds": 11.836827158927917,
+        "file": "00007732.png",
+        "bytes": 460560
+      },
+      {
+        "frame": 7734,
+        "simulation_seconds": 11.936827160418034,
+        "file": "00007734.png",
+        "bytes": 461669
+      },
+      {
+        "frame": 7736,
+        "simulation_seconds": 12.03682716190815,
+        "file": "00007736.png",
+        "bytes": 462030
+      },
+      {
+        "frame": 7738,
+        "simulation_seconds": 12.136827163398266,
+        "file": "00007738.png",
+        "bytes": 463066
+      },
+      {
+        "frame": 7740,
+        "simulation_seconds": 12.236827164888382,
+        "file": "00007740.png",
+        "bytes": 466058
+      },
+      {
+        "frame": 7742,
+        "simulation_seconds": 12.336827166378498,
+        "file": "00007742.png",
+        "bytes": 466478
+      },
+      {
+        "frame": 7744,
+        "simulation_seconds": 12.436827167868614,
+        "file": "00007744.png",
+        "bytes": 468069
+      },
+      {
+        "frame": 7746,
+        "simulation_seconds": 12.53682716935873,
+        "file": "00007746.png",
+        "bytes": 469450
+      },
+      {
+        "frame": 7748,
+        "simulation_seconds": 12.636827170848846,
+        "file": "00007748.png",
+        "bytes": 469603
+      },
+      {
+        "frame": 7750,
+        "simulation_seconds": 12.736827172338963,
+        "file": "00007750.png",
+        "bytes": 468875
+      },
+      {
+        "frame": 7752,
+        "simulation_seconds": 12.836827173829079,
+        "file": "00007752.png",
+        "bytes": 469622
+      },
+      {
+        "frame": 7754,
+        "simulation_seconds": 12.936827175319195,
+        "file": "00007754.png",
+        "bytes": 467727
+      },
+      {
+        "frame": 7756,
+        "simulation_seconds": 13.036827176809311,
+        "file": "00007756.png",
+        "bytes": 465837
+      },
+      {
+        "frame": 7758,
+        "simulation_seconds": 13.136827178299427,
+        "file": "00007758.png",
+        "bytes": 466389
+      },
+      {
+        "frame": 7760,
+        "simulation_seconds": 13.236827179789543,
+        "file": "00007760.png",
+        "bytes": 467501
+      },
+      {
+        "frame": 7762,
+        "simulation_seconds": 13.33682718127966,
+        "file": "00007762.png",
+        "bytes": 467634
+      },
+      {
+        "frame": 7764,
+        "simulation_seconds": 13.436827182769775,
+        "file": "00007764.png",
+        "bytes": 467894
+      },
+      {
+        "frame": 7766,
+        "simulation_seconds": 13.536827184259892,
+        "file": "00007766.png",
+        "bytes": 468813
+      },
+      {
+        "frame": 7768,
+        "simulation_seconds": 13.636827185750008,
+        "file": "00007768.png",
+        "bytes": 470776
+      },
+      {
+        "frame": 7770,
+        "simulation_seconds": 13.736827187240124,
+        "file": "00007770.png",
+        "bytes": 471877
+      },
+      {
+        "frame": 7772,
+        "simulation_seconds": 13.83682718873024,
+        "file": "00007772.png",
+        "bytes": 471898
+      },
+      {
+        "frame": 7774,
+        "simulation_seconds": 13.936827190220356,
+        "file": "00007774.png",
+        "bytes": 471421
+      },
+      {
+        "frame": 7776,
+        "simulation_seconds": 14.036827191710472,
+        "file": "00007776.png",
+        "bytes": 473484
+      },
+      {
+        "frame": 7778,
+        "simulation_seconds": 14.136827193200588,
+        "file": "00007778.png",
+        "bytes": 475639
+      },
+      {
+        "frame": 7780,
+        "simulation_seconds": 14.236827194690704,
+        "file": "00007780.png",
+        "bytes": 475249
+      },
+      {
+        "frame": 7782,
+        "simulation_seconds": 14.33682719618082,
+        "file": "00007782.png",
+        "bytes": 476754
+      },
+      {
+        "frame": 7784,
+        "simulation_seconds": 14.436827197670937,
+        "file": "00007784.png",
+        "bytes": 477067
+      },
+      {
+        "frame": 7786,
+        "simulation_seconds": 14.536827199161053,
+        "file": "00007786.png",
+        "bytes": 477864
+      },
+      {
+        "frame": 7788,
+        "simulation_seconds": 14.636827200651169,
+        "file": "00007788.png",
+        "bytes": 478689
+      },
+      {
+        "frame": 7790,
+        "simulation_seconds": 14.736827202141285,
+        "file": "00007790.png",
+        "bytes": 478468
+      },
+      {
+        "frame": 7792,
+        "simulation_seconds": 14.836827203631401,
+        "file": "00007792.png",
+        "bytes": 479621
+      },
+      {
+        "frame": 7794,
+        "simulation_seconds": 14.936827205121517,
+        "file": "00007794.png",
+        "bytes": 479788
+      },
+      {
+        "frame": 7796,
+        "simulation_seconds": 15.036827206611633,
+        "file": "00007796.png",
+        "bytes": 479972
+      },
+      {
+        "frame": 7798,
+        "simulation_seconds": 15.13682720810175,
+        "file": "00007798.png",
+        "bytes": 480673
+      },
+      {
+        "frame": 7800,
+        "simulation_seconds": 15.236827209591866,
+        "file": "00007800.png",
+        "bytes": 481460
+      },
+      {
+        "frame": 7802,
+        "simulation_seconds": 15.336827211081982,
+        "file": "00007802.png",
+        "bytes": 480765
+      },
+      {
+        "frame": 7804,
+        "simulation_seconds": 15.436827212572098,
+        "file": "00007804.png",
+        "bytes": 480043
+      },
+      {
+        "frame": 7806,
+        "simulation_seconds": 15.536827214062214,
+        "file": "00007806.png",
+        "bytes": 480479
+      },
+      {
+        "frame": 7808,
+        "simulation_seconds": 15.63682721555233,
+        "file": "00007808.png",
+        "bytes": 479573
+      },
+      {
+        "frame": 7810,
+        "simulation_seconds": 15.736827217042446,
+        "file": "00007810.png",
+        "bytes": 478729
+      },
+      {
+        "frame": 7812,
+        "simulation_seconds": 15.836827218532562,
+        "file": "00007812.png",
+        "bytes": 479878
+      },
+      {
+        "frame": 7814,
+        "simulation_seconds": 15.936827220022678,
+        "file": "00007814.png",
+        "bytes": 479862
+      },
+      {
+        "frame": 7816,
+        "simulation_seconds": 16.036827221512794,
+        "file": "00007816.png",
+        "bytes": 481272
+      },
+      {
+        "frame": 7818,
+        "simulation_seconds": 16.13682722300291,
+        "file": "00007818.png",
+        "bytes": 480187
+      },
+      {
+        "frame": 7820,
+        "simulation_seconds": 16.236827224493027,
+        "file": "00007820.png",
+        "bytes": 479542
+      },
+      {
+        "frame": 7822,
+        "simulation_seconds": 16.336827225983143,
+        "file": "00007822.png",
+        "bytes": 479386
+      },
+      {
+        "frame": 7824,
+        "simulation_seconds": 16.43682722747326,
+        "file": "00007824.png",
+        "bytes": 478527
+      },
+      {
+        "frame": 7826,
+        "simulation_seconds": 16.536827228963375,
+        "file": "00007826.png",
+        "bytes": 479663
+      },
+      {
+        "frame": 7828,
+        "simulation_seconds": 16.63682723045349,
+        "file": "00007828.png",
+        "bytes": 481070
+      },
+      {
+        "frame": 7830,
+        "simulation_seconds": 16.736827231943607,
+        "file": "00007830.png",
+        "bytes": 482199
+      },
+      {
+        "frame": 7832,
+        "simulation_seconds": 16.836827233433723,
+        "file": "00007832.png",
+        "bytes": 483153
+      },
+      {
+        "frame": 7834,
+        "simulation_seconds": 16.93682723492384,
+        "file": "00007834.png",
+        "bytes": 484981
+      },
+      {
+        "frame": 7836,
+        "simulation_seconds": 17.036827236413956,
+        "file": "00007836.png",
+        "bytes": 487396
+      },
+      {
+        "frame": 7838,
+        "simulation_seconds": 17.136827237904072,
+        "file": "00007838.png",
+        "bytes": 488811
+      },
+      {
+        "frame": 7840,
+        "simulation_seconds": 17.236827239394188,
+        "file": "00007840.png",
+        "bytes": 489299
+      },
+      {
+        "frame": 7842,
+        "simulation_seconds": 17.336827240884304,
+        "file": "00007842.png",
+        "bytes": 487972
+      },
+      {
+        "frame": 7844,
+        "simulation_seconds": 17.43682724237442,
+        "file": "00007844.png",
+        "bytes": 485684
+      },
+      {
+        "frame": 7846,
+        "simulation_seconds": 17.536827243864536,
+        "file": "00007846.png",
+        "bytes": 485428
+      },
+      {
+        "frame": 7848,
+        "simulation_seconds": 17.636827245354652,
+        "file": "00007848.png",
+        "bytes": 486911
+      },
+      {
+        "frame": 7850,
+        "simulation_seconds": 17.73682724684477,
+        "file": "00007850.png",
+        "bytes": 488701
+      },
+      {
+        "frame": 7852,
+        "simulation_seconds": 17.836827248334885,
+        "file": "00007852.png",
+        "bytes": 490437
+      },
+      {
+        "frame": 7854,
+        "simulation_seconds": 17.936827249825,
+        "file": "00007854.png",
+        "bytes": 491161
+      },
+      {
+        "frame": 7856,
+        "simulation_seconds": 18.036827251315117,
+        "file": "00007856.png",
+        "bytes": 490273
+      },
+      {
+        "frame": 7858,
+        "simulation_seconds": 18.136827252805233,
+        "file": "00007858.png",
+        "bytes": 490181
+      },
+      {
+        "frame": 7860,
+        "simulation_seconds": 18.23682725429535,
+        "file": "00007860.png",
+        "bytes": 488988
+      },
+      {
+        "frame": 7862,
+        "simulation_seconds": 18.336827255785465,
+        "file": "00007862.png",
+        "bytes": 489693
+      },
+      {
+        "frame": 7864,
+        "simulation_seconds": 18.43682725727558,
+        "file": "00007864.png",
+        "bytes": 490337
+      },
+      {
+        "frame": 7866,
+        "simulation_seconds": 18.536827258765697,
+        "file": "00007866.png",
+        "bytes": 487016
+      },
+      {
+        "frame": 7868,
+        "simulation_seconds": 18.636827260255814,
+        "file": "00007868.png",
+        "bytes": 483445
+      },
+      {
+        "frame": 7870,
+        "simulation_seconds": 18.73682726174593,
+        "file": "00007870.png",
+        "bytes": 483781
+      },
+      {
+        "frame": 7872,
+        "simulation_seconds": 18.836827263236046,
+        "file": "00007872.png",
+        "bytes": 482323
+      },
+      {
+        "frame": 7874,
+        "simulation_seconds": 18.936827264726162,
+        "file": "00007874.png",
+        "bytes": 480015
+      },
+      {
+        "frame": 7876,
+        "simulation_seconds": 19.036827266216278,
+        "file": "00007876.png",
+        "bytes": 483842
+      },
+      {
+        "frame": 7878,
+        "simulation_seconds": 19.136827267706394,
+        "file": "00007878.png",
+        "bytes": 485994
+      },
+      {
+        "frame": 7880,
+        "simulation_seconds": 19.23682726919651,
+        "file": "00007880.png",
+        "bytes": 487808
+      },
+      {
+        "frame": 7882,
+        "simulation_seconds": 19.336827270686626,
+        "file": "00007882.png",
+        "bytes": 487760
+      },
+      {
+        "frame": 7884,
+        "simulation_seconds": 19.436827272176743,
+        "file": "00007884.png",
+        "bytes": 487572
+      },
+      {
+        "frame": 7886,
+        "simulation_seconds": 19.53682727366686,
+        "file": "00007886.png",
+        "bytes": 485938
+      },
+      {
+        "frame": 7888,
+        "simulation_seconds": 19.636827275156975,
+        "file": "00007888.png",
+        "bytes": 482859
+      },
+      {
+        "frame": 7890,
+        "simulation_seconds": 19.73682727664709,
+        "file": "00007890.png",
+        "bytes": 480352
+      },
+      {
+        "frame": 7892,
+        "simulation_seconds": 19.836827278137207,
+        "file": "00007892.png",
+        "bytes": 480534
+      },
+      {
+        "frame": 7894,
+        "simulation_seconds": 19.936827279627323,
+        "file": "00007894.png",
+        "bytes": 481080
+      },
+      {
+        "frame": 7896,
+        "simulation_seconds": 20.03682728111744,
+        "file": "00007896.png",
+        "bytes": 480001
+      },
+      {
+        "frame": 7898,
+        "simulation_seconds": 20.136827282607555,
+        "file": "00007898.png",
+        "bytes": 478816
+      },
+      {
+        "frame": 7900,
+        "simulation_seconds": 20.23682728409767,
+        "file": "00007900.png",
+        "bytes": 480263
+      },
+      {
+        "frame": 7902,
+        "simulation_seconds": 20.336827285587788,
+        "file": "00007902.png",
+        "bytes": 479586
+      },
+      {
+        "frame": 7904,
+        "simulation_seconds": 20.436827287077904,
+        "file": "00007904.png",
+        "bytes": 482025
+      },
+      {
+        "frame": 7906,
+        "simulation_seconds": 20.53682728856802,
+        "file": "00007906.png",
+        "bytes": 482189
+      },
+      {
+        "frame": 7908,
+        "simulation_seconds": 20.636827290058136,
+        "file": "00007908.png",
+        "bytes": 481852
+      },
+      {
+        "frame": 7910,
+        "simulation_seconds": 20.736827291548252,
+        "file": "00007910.png",
+        "bytes": 484370
+      },
+      {
+        "frame": 7912,
+        "simulation_seconds": 20.83682729303837,
+        "file": "00007912.png",
+        "bytes": 487400
+      },
+      {
+        "frame": 7914,
+        "simulation_seconds": 20.936827294528484,
+        "file": "00007914.png",
+        "bytes": 492735
+      },
+      {
+        "frame": 7916,
+        "simulation_seconds": 21.0368272960186,
+        "file": "00007916.png",
+        "bytes": 490010
+      },
+      {
+        "frame": 7918,
+        "simulation_seconds": 21.136827297508717,
+        "file": "00007918.png",
+        "bytes": 493041
+      },
+      {
+        "frame": 7920,
+        "simulation_seconds": 21.236827298998833,
+        "file": "00007920.png",
+        "bytes": 495449
+      },
+      {
+        "frame": 7922,
+        "simulation_seconds": 21.33682730048895,
+        "file": "00007922.png",
+        "bytes": 489259
+      },
+      {
+        "frame": 7924,
+        "simulation_seconds": 21.436827301979065,
+        "file": "00007924.png",
+        "bytes": 485823
+      },
+      {
+        "frame": 7926,
+        "simulation_seconds": 21.53682730346918,
+        "file": "00007926.png",
+        "bytes": 481574
+      },
+      {
+        "frame": 7928,
+        "simulation_seconds": 21.636827304959297,
+        "file": "00007928.png",
+        "bytes": 480996
+      },
+      {
+        "frame": 7930,
+        "simulation_seconds": 21.736827306449413,
+        "file": "00007930.png",
+        "bytes": 479460
+      },
+      {
+        "frame": 7932,
+        "simulation_seconds": 21.83682730793953,
+        "file": "00007932.png",
+        "bytes": 475929
+      },
+      {
+        "frame": 7934,
+        "simulation_seconds": 21.936827309429646,
+        "file": "00007934.png",
+        "bytes": 474200
+      },
+      {
+        "frame": 7936,
+        "simulation_seconds": 22.03682731091976,
+        "file": "00007936.png",
+        "bytes": 474687
+      },
+      {
+        "frame": 7938,
+        "simulation_seconds": 22.136827312409878,
+        "file": "00007938.png",
+        "bytes": 476216
+      },
+      {
+        "frame": 7940,
+        "simulation_seconds": 22.236827313899994,
+        "file": "00007940.png",
+        "bytes": 476809
+      },
+      {
+        "frame": 7942,
+        "simulation_seconds": 22.33682731539011,
+        "file": "00007942.png",
+        "bytes": 478773
+      },
+      {
+        "frame": 7944,
+        "simulation_seconds": 22.436827316880226,
+        "file": "00007944.png",
+        "bytes": 475980
+      },
+      {
+        "frame": 7946,
+        "simulation_seconds": 22.536827318370342,
+        "file": "00007946.png",
+        "bytes": 475706
+      },
+      {
+        "frame": 7948,
+        "simulation_seconds": 22.63682731986046,
+        "file": "00007948.png",
+        "bytes": 480207
+      },
+      {
+        "frame": 7950,
+        "simulation_seconds": 22.736827321350574,
+        "file": "00007950.png",
+        "bytes": 478906
+      },
+      {
+        "frame": 7952,
+        "simulation_seconds": 22.83682732284069,
+        "file": "00007952.png",
+        "bytes": 477242
+      },
+      {
+        "frame": 7954,
+        "simulation_seconds": 22.936827324330807,
+        "file": "00007954.png",
+        "bytes": 474412
+      },
+      {
+        "frame": 7956,
+        "simulation_seconds": 23.036827325820923,
+        "file": "00007956.png",
+        "bytes": 473210
+      },
+      {
+        "frame": 7958,
+        "simulation_seconds": 23.13682732731104,
+        "file": "00007958.png",
+        "bytes": 471000
+      },
+      {
+        "frame": 7960,
+        "simulation_seconds": 23.236827328801155,
+        "file": "00007960.png",
+        "bytes": 471238
+      },
+      {
+        "frame": 7962,
+        "simulation_seconds": 23.33682733029127,
+        "file": "00007962.png",
+        "bytes": 470494
+      },
+      {
+        "frame": 7964,
+        "simulation_seconds": 23.436827331781387,
+        "file": "00007964.png",
+        "bytes": 471265
+      },
+      {
+        "frame": 7966,
+        "simulation_seconds": 23.536827333271503,
+        "file": "00007966.png",
+        "bytes": 473565
+      },
+      {
+        "frame": 7968,
+        "simulation_seconds": 23.63682733476162,
+        "file": "00007968.png",
+        "bytes": 475648
+      },
+      {
+        "frame": 7970,
+        "simulation_seconds": 23.736827336251736,
+        "file": "00007970.png",
+        "bytes": 477392
+      },
+      {
+        "frame": 7972,
+        "simulation_seconds": 23.836827337741852,
+        "file": "00007972.png",
+        "bytes": 475699
+      },
+      {
+        "frame": 7974,
+        "simulation_seconds": 23.936827339231968,
+        "file": "00007974.png",
+        "bytes": 477035
+      },
+      {
+        "frame": 7976,
+        "simulation_seconds": 24.036827340722084,
+        "file": "00007976.png",
+        "bytes": 478736
+      },
+      {
+        "frame": 7978,
+        "simulation_seconds": 24.1368273422122,
+        "file": "00007978.png",
+        "bytes": 478671
+      },
+      {
+        "frame": 7980,
+        "simulation_seconds": 24.236827343702316,
+        "file": "00007980.png",
+        "bytes": 481468
+      },
+      {
+        "frame": 7982,
+        "simulation_seconds": 24.336827345192432,
+        "file": "00007982.png",
+        "bytes": 482779
+      },
+      {
+        "frame": 7984,
+        "simulation_seconds": 24.43682734668255,
+        "file": "00007984.png",
+        "bytes": 482502
+      },
+      {
+        "frame": 7986,
+        "simulation_seconds": 24.536827348172665,
+        "file": "00007986.png",
+        "bytes": 484216
+      },
+      {
+        "frame": 7988,
+        "simulation_seconds": 24.63682734966278,
+        "file": "00007988.png",
+        "bytes": 484534
+      },
+      {
+        "frame": 7990,
+        "simulation_seconds": 24.736827351152897,
+        "file": "00007990.png",
+        "bytes": 486793
+      },
+      {
+        "frame": 7992,
+        "simulation_seconds": 24.836827352643013,
+        "file": "00007992.png",
+        "bytes": 487358
+      },
+      {
+        "frame": 7994,
+        "simulation_seconds": 24.93682735413313,
+        "file": "00007994.png",
+        "bytes": 487333
+      },
+      {
+        "frame": 7996,
+        "simulation_seconds": 25.036827355623245,
+        "file": "00007996.png",
+        "bytes": 487510
+      },
+      {
+        "frame": 7998,
+        "simulation_seconds": 25.13682735711336,
+        "file": "00007998.png",
+        "bytes": 488253
+      },
+      {
+        "frame": 8000,
+        "simulation_seconds": 25.236827358603477,
+        "file": "00008000.png",
+        "bytes": 489051
+      },
+      {
+        "frame": 8002,
+        "simulation_seconds": 25.336827360093594,
+        "file": "00008002.png",
+        "bytes": 490016
+      },
+      {
+        "frame": 8004,
+        "simulation_seconds": 25.43682736158371,
+        "file": "00008004.png",
+        "bytes": 489089
+      },
+      {
+        "frame": 8006,
+        "simulation_seconds": 25.536827363073826,
+        "file": "00008006.png",
+        "bytes": 487103
+      },
+      {
+        "frame": 8008,
+        "simulation_seconds": 25.636827364563942,
+        "file": "00008008.png",
+        "bytes": 486368
+      },
+      {
+        "frame": 8010,
+        "simulation_seconds": 25.736827366054058,
+        "file": "00008010.png",
+        "bytes": 487761
+      },
+      {
+        "frame": 8012,
+        "simulation_seconds": 25.836827367544174,
+        "file": "00008012.png",
+        "bytes": 489665
+      },
+      {
+        "frame": 8014,
+        "simulation_seconds": 25.93682736903429,
+        "file": "00008014.png",
+        "bytes": 489204
+      },
+      {
+        "frame": 8016,
+        "simulation_seconds": 26.036827370524406,
+        "file": "00008016.png",
+        "bytes": 489925
+      },
+      {
+        "frame": 8018,
+        "simulation_seconds": 26.136827372014523,
+        "file": "00008018.png",
+        "bytes": 489215
+      },
+      {
+        "frame": 8020,
+        "simulation_seconds": 26.23682737350464,
+        "file": "00008020.png",
+        "bytes": 490619
+      },
+      {
+        "frame": 8022,
+        "simulation_seconds": 26.336827374994755,
+        "file": "00008022.png",
+        "bytes": 489876
+      },
+      {
+        "frame": 8024,
+        "simulation_seconds": 26.43682737648487,
+        "file": "00008024.png",
+        "bytes": 489796
+      },
+      {
+        "frame": 8026,
+        "simulation_seconds": 26.536827377974987,
+        "file": "00008026.png",
+        "bytes": 490177
+      },
+      {
+        "frame": 8028,
+        "simulation_seconds": 26.636827379465103,
+        "file": "00008028.png",
+        "bytes": 487612
+      },
+      {
+        "frame": 8030,
+        "simulation_seconds": 26.73682738095522,
+        "file": "00008030.png",
+        "bytes": 486416
+      },
+      {
+        "frame": 8032,
+        "simulation_seconds": 26.836827382445335,
+        "file": "00008032.png",
+        "bytes": 485784
+      },
+      {
+        "frame": 8034,
+        "simulation_seconds": 26.93682738393545,
+        "file": "00008034.png",
+        "bytes": 486954
+      },
+      {
+        "frame": 8036,
+        "simulation_seconds": 27.036827385425568,
+        "file": "00008036.png",
+        "bytes": 485183
+      },
+      {
+        "frame": 8038,
+        "simulation_seconds": 27.136827386915684,
+        "file": "00008038.png",
+        "bytes": 485697
+      },
+      {
+        "frame": 8040,
+        "simulation_seconds": 27.2368273884058,
+        "file": "00008040.png",
+        "bytes": 485140
+      },
+      {
+        "frame": 8042,
+        "simulation_seconds": 27.336827389895916,
+        "file": "00008042.png",
+        "bytes": 484362
+      },
+      {
+        "frame": 8044,
+        "simulation_seconds": 27.436827391386032,
+        "file": "00008044.png",
+        "bytes": 483548
+      },
+      {
+        "frame": 8046,
+        "simulation_seconds": 27.53682739287615,
+        "file": "00008046.png",
+        "bytes": 483405
+      },
+      {
+        "frame": 8048,
+        "simulation_seconds": 27.636827394366264,
+        "file": "00008048.png",
+        "bytes": 482433
+      },
+      {
+        "frame": 8050,
+        "simulation_seconds": 27.73682739585638,
+        "file": "00008050.png",
+        "bytes": 481655
+      },
+      {
+        "frame": 8052,
+        "simulation_seconds": 27.836827397346497,
+        "file": "00008052.png",
+        "bytes": 482107
+      },
+      {
+        "frame": 8054,
+        "simulation_seconds": 27.936827398836613,
+        "file": "00008054.png",
+        "bytes": 480833
+      },
+      {
+        "frame": 8056,
+        "simulation_seconds": 28.03682740032673,
+        "file": "00008056.png",
+        "bytes": 480454
+      },
+      {
+        "frame": 8058,
+        "simulation_seconds": 28.136827401816845,
+        "file": "00008058.png",
+        "bytes": 480443
+      },
+      {
+        "frame": 8060,
+        "simulation_seconds": 28.23682740330696,
+        "file": "00008060.png",
+        "bytes": 480369
+      },
+      {
+        "frame": 8062,
+        "simulation_seconds": 28.336827404797077,
+        "file": "00008062.png",
+        "bytes": 480609
+      },
+      {
+        "frame": 8064,
+        "simulation_seconds": 28.436827406287193,
+        "file": "00008064.png",
+        "bytes": 481179
+      },
+      {
+        "frame": 8066,
+        "simulation_seconds": 28.53682740777731,
+        "file": "00008066.png",
+        "bytes": 480710
+      },
+      {
+        "frame": 8068,
+        "simulation_seconds": 28.636827409267426,
+        "file": "00008068.png",
+        "bytes": 481094
+      },
+      {
+        "frame": 8070,
+        "simulation_seconds": 28.73682741075754,
+        "file": "00008070.png",
+        "bytes": 480400
+      },
+      {
+        "frame": 8072,
+        "simulation_seconds": 28.836827412247658,
+        "file": "00008072.png",
+        "bytes": 481065
+      },
+      {
+        "frame": 8074,
+        "simulation_seconds": 28.936827413737774,
+        "file": "00008074.png",
+        "bytes": 480574
+      },
+      {
+        "frame": 8076,
+        "simulation_seconds": 29.03682741522789,
+        "file": "00008076.png",
+        "bytes": 480982
+      },
+      {
+        "frame": 8078,
+        "simulation_seconds": 29.136827416718006,
+        "file": "00008078.png",
+        "bytes": 480985
+      },
+      {
+        "frame": 8080,
+        "simulation_seconds": 29.236827418208122,
+        "file": "00008080.png",
+        "bytes": 481012
+      },
+      {
+        "frame": 8082,
+        "simulation_seconds": 29.33682741969824,
+        "file": "00008082.png",
+        "bytes": 480593
+      },
+      {
+        "frame": 8084,
+        "simulation_seconds": 29.436827421188354,
+        "file": "00008084.png",
+        "bytes": 480519
+      },
+      {
+        "frame": 8086,
+        "simulation_seconds": 29.53682742267847,
+        "file": "00008086.png",
+        "bytes": 480724
+      },
+      {
+        "frame": 8088,
+        "simulation_seconds": 29.636827424168587,
+        "file": "00008088.png",
+        "bytes": 480897
+      },
+      {
+        "frame": 8090,
+        "simulation_seconds": 29.736827425658703,
+        "file": "00008090.png",
+        "bytes": 480770
+      },
+      {
+        "frame": 8092,
+        "simulation_seconds": 29.83682742714882,
+        "file": "00008092.png",
+        "bytes": 480643
+      },
+      {
+        "frame": 8094,
+        "simulation_seconds": 29.936827428638935,
+        "file": "00008094.png",
+        "bytes": 480378
+      },
+      {
+        "frame": 8096,
+        "simulation_seconds": 30.03682743012905,
+        "file": "00008096.png",
+        "bytes": 480577
+      },
+      {
+        "frame": 8098,
+        "simulation_seconds": 30.136827431619167,
+        "file": "00008098.png",
+        "bytes": 480215
+      },
+      {
+        "frame": 8100,
+        "simulation_seconds": 30.236827433109283,
+        "file": "00008100.png",
+        "bytes": 480477
+      }
+    ]
+  },
+  "original_audit_sha256": "f197ff4dbc436ea369b27ecace329f073730d5a049f9dc5da825f573d1c32432",
+  "inherited_checks": "Original non-byte checks are retained only after raw logs and original assessment hashes match. Numeric evaluation and evidence are recomputed above.",
+  "actual_carla_runs": 0
+}

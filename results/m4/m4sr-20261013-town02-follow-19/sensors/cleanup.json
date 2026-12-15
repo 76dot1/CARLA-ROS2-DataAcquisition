@@ -1,0 +1,45 @@
+{
+  "reason": "OSC_CONTROLLER_RESET",
+  "sensors": {
+    "errors": [],
+    "owned_sensor_ids": [
+      117,
+      118,
+      119,
+      120
+    ]
+  },
+  "core": {
+    "state": "CLOSED",
+    "reason": "OSC_CONTROLLER_RESET",
+    "sensor_cleanup_errors": [],
+    "scenario_performance": "NOT_EVALUATED",
+    "world_vehicle_cleanup": "EXTERNAL_OWNER_MUST_CONFIRM",
+    "actuation_enabled": false
+  },
+  "follow_termination": {
+    "reason": "SAFETY_ABORT:RuntimeError:READINESS_LOST_AFTER_START",
+    "clock": {
+      "timestamp_s": 273.3686921708286,
+      "frame": 114220
+    },
+    "follow_active_start": {
+      "timestamp_s": 270.16869212314487,
+      "frame": 114156
+    },
+    "elapsed_follow_s": 3.200000047683716,
+    "brake_confirmed": true,
+    "error": null,
+    "status": "NOT_PASSED",
+    "follow": "EXERCISED"
+  },
+  "boundary": {
+    "errors": [],
+    "owned_collision_sensors_clean": true,
+    "borrowed_actors_destroyed": false
+  },
+  "scenario_actors_destroyed_by_project": false,
+  "world_restored": "EXTERNAL_CONFIRMATION_REQUIRED",
+  "server_exit": "EXTERNAL_CONFIRMATION_REQUIRED",
+  "performance": "NOT_RUN"
+}

@@ -1,0 +1,33 @@
+{
+  "HEAD": "1a41596742b8e3f911b3768eb3d0894581fc3fce",
+  "V1_bytes": 519340,
+  "V1_sha256": "fc18118726a656bd3100cb5d3694be8b72ca5ba8fceceba1870f64bc0a0fde94",
+  "V1_unchanged": true,
+  "previous_documents_bytes_preserved": true,
+  "previous_git_status_entries_preserved": true,
+  "new_git_entries": [
+    "?? config/scenarios/m4_m3_clear_noon.json",
+    "?? scripts/check_m4_weather_boundary.py",
+    "?? src/autonomy/adapters/scenario_weather.py",
+    "?? tests/test_scenario_resume22.py"
+  ],
+  "source_preservation": {
+    "protected_previous_sources_unchanged": 219,
+    "expected_modified_previous_sources": [
+      "src/autonomy/adapters/scenario_runtime.py",
+      "src/autonomy/adapters/scenario_session.py"
+    ],
+    "weather_raw_original_XOSC_official_sources_unchanged": true
+  },
+  "final_changed_source_hashes": {
+    "src/autonomy/adapters/scenario_weather.py": "690522dd88081694934eee3da1b6003e0ac3fc8fed6e0f3400d6a6874751b5b0",
+    "src/autonomy/adapters/scenario_runtime.py": "2a2ac14abd42461fc7defbcfa4dcff935c3d443949c3dc750b2eb0f04e77146a",
+    "src/autonomy/adapters/scenario_session.py": "2355ac8179fe5c7329df7c550961ae2f6203a02707c8f1524c8968b544ead588",
+    "config/scenarios/m4_m3_clear_noon.json": "7ede05943f4ec54975aca67e452da88f28731d27d03aa6a8c7ea8df7e4948e02",
+    "tests/test_scenario_resume22.py": "2a7e24c7dc76e3298feebb81788a100a4913b7f360b040a73cdb31846eeebe75",
+    "tests/test_scenario_resume15.py": "63379bee9d8d3235c2cb9fbc167577fd7d77881d4a9e13c1c81e3964ee0abba4",
+    "scripts/check_m4_weather_boundary.py": "158928f1f74bf76a7e7e1f86d693cc1c2fdf3174824556bd6d9cf8ec7712749d"
+  },
+  "actual_server_client_rpc_inference": "NOT_RUN",
+  "commit_push_notion": 0
+}

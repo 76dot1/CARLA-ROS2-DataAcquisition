@@ -1,0 +1,9 @@
+{
+  "stage": "auxiliary offline preservation audit",
+  "error": "AttributeError: 'str' object has no attribute 'read_bytes'",
+  "cause": "audit hash helper accepted Paths but historical unrelated manifest keys are strings",
+  "fix": "normalize local helper argument with Path(p)",
+  "production_code_changed": false,
+  "actual_retry": 0,
+  "original_evidence_changed": false
+}

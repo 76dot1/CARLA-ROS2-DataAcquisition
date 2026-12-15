@@ -1,0 +1,275 @@
+[
+  {
+    "signal": "467",
+    "gt_front_s": 52.462869306339684,
+    "stop_s": 52.318105474843506,
+    "fresh_green2_evidence": true,
+    "control": {
+      "frame": 36180,
+      "time_s": 125.25867896154523,
+      "elapsed_from_first_control_s": 47.40000070631504,
+      "mode": "CRUISE",
+      "signal_id": null,
+      "source_signal_id": "467",
+      "raw_color": "green",
+      "source_frame": 36179,
+      "source_timestamp_s": 125.20867896080017,
+      "source_age_s": 0.05000000074505806,
+      "signal": {
+        "relevant": false,
+        "state": "unknown",
+        "stop_line_distance_m": null,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 125.25867896154523,
+          "frame": 36180,
+          "valid": true
+        }
+      },
+      "green_count": 0,
+      "retired_signals": 1,
+      "progress_m": 50.02297030234281,
+      "front_s": 52.46286930808581,
+      "remaining_m": 59.117036947113846,
+      "sensor_ego": {
+        "position": {
+          "x_m": 67.67793273793608,
+          "y_m": -187.58203125,
+          "z_m": 0.21420405805110931
+        },
+        "speed_mps": 3.31985744911008,
+        "yaw_rad": 3.139572759462764,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 125.25867896154523,
+          "frame": 36180,
+          "valid": true
+        }
+      },
+      "gt_ego": {
+        "position": {
+          "x_m": 67.67793273925781,
+          "y_m": -187.58203125,
+          "z_m": 0.21420405805110931
+        },
+        "speed_mps": 3.4287663170578586,
+        "yaw_rad": 3.1395726459029683,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 125.25867896154523,
+          "frame": 36180,
+          "valid": true
+        }
+      },
+      "caps": {
+        "request": 5.555555555555555,
+        "lead": null,
+        "signal": null,
+        "curvature": 5.555555555555555,
+        "endpoint": 13.28913506746551
+      },
+      "target": {
+        "target": {
+          "x_m": 62.6819754659174,
+          "y_m": -187.58096972662582,
+          "z_m": 0.0
+        },
+        "speed_mps": 5.555555555555555,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 125.25867896154523,
+          "frame": 36180,
+          "valid": true
+        }
+      },
+      "command": {
+        "steer": 0.0016940706703141534,
+        "throttle": 1.0,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 125.25867896154523,
+          "frame": 36180,
+          "valid": true
+        }
+      },
+      "endpoint": {
+        "scope": "EVALUATION_ONLY_NO_CONTROL_FEEDBACK",
+        "sensor_remaining_m": 59.117036947113846,
+        "gt_remaining_m": 59.11703694843558,
+        "sensor_endpoint_distance_m": 45.3012600184533,
+        "gt_endpoint_distance_m": 45.30126001920678,
+        "position_tolerance_m": 0.5,
+        "position_ok": false,
+        "signals_passed": false,
+        "normal_endpoint_stop": false,
+        "command_applied": true,
+        "sensor_speed_mps": 3.31985744911008,
+        "gt_speed_mps": 3.4287663170578586,
+        "stop_speed_mps": 0.2,
+        "both_speeds_ok": false,
+        "whole_body_margin_m": 1.0765459036474279,
+        "hold": {
+          "criterion": "elapsed_time_v1",
+          "required_s": 1.0,
+          "samples": 0,
+          "first_timestamp": null,
+          "last_timestamp": null,
+          "duration_s": 0.0,
+          "sample_count_20_pass": false,
+          "elapsed_time_pass": false,
+          "status": "FAIL",
+          "consecutive_stop_samples": 0,
+          "stop_start_timestamp_s": null,
+          "stop_end_timestamp_s": null,
+          "stop_hold_duration_s": 0.0,
+          "time_tolerance_s": 0.0
+        },
+        "complete": false
+      }
+    },
+    "previous_green_count": 6
+  },
+  {
+    "signal": "461",
+    "gt_front_s": 104.45834427947973,
+    "stop_s": 104.26665518024325,
+    "fresh_green2_evidence": true,
+    "control": {
+      "frame": 37082,
+      "time_s": 170.3586796335876,
+      "elapsed_from_first_control_s": 92.50000137835741,
+      "mode": "ENDPOINT",
+      "signal_id": null,
+      "source_signal_id": "461",
+      "raw_color": "green",
+      "source_frame": 37081,
+      "source_timestamp_s": 170.30867963284254,
+      "source_age_s": 0.05000000074505806,
+      "signal": {
+        "relevant": false,
+        "state": "unknown",
+        "stop_line_distance_m": null,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 170.3586796335876,
+          "frame": 37082,
+          "valid": true
+        }
+      },
+      "green_count": 0,
+      "retired_signals": 2,
+      "progress_m": 102.01847045291402,
+      "front_s": 104.45834433031366,
+      "remaining_m": 7.121536796542642,
+      "sensor_ego": {
+        "position": {
+          "x_m": 41.846321106675404,
+          "y_m": -217.67985534667974,
+          "z_m": 0.21332278847694397
+        },
+        "speed_mps": 4.404626343347472,
+        "yaw_rad": -1.5659257610652109,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 170.3586796335876,
+          "frame": 37082,
+          "valid": true
+        }
+      },
+      "gt_ego": {
+        "position": {
+          "x_m": 41.84632110595703,
+          "y_m": -217.6798553466797,
+          "z_m": 0.21332278847694397
+        },
+        "speed_mps": 4.4059550878458404,
+        "yaw_rad": -1.5659214104195065,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 170.3586796335876,
+          "frame": 37082,
+          "valid": true
+        }
+      },
+      "caps": {
+        "request": 5.555555555555555,
+        "lead": null,
+        "signal": null,
+        "curvature": 5.555555555555555,
+        "endpoint": 4.540331528603162
+      },
+      "target": {
+        "target": {
+          "x_m": 41.85291441621588,
+          "y_m": -223.00124271503282,
+          "z_m": 0.0
+        },
+        "speed_mps": 4.540331528603162,
+        "stop_required": false,
+        "behavior": "CRUISE",
+        "reasons": [
+          "cruise_limit",
+          "endpoint_limit"
+        ],
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 170.3586796335876,
+          "frame": 37082,
+          "valid": true
+        }
+      },
+      "command": {
+        "steer": -0.0031956242999143583,
+        "throttle": 0.07585919855793101,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 170.3586796335876,
+          "frame": 37082,
+          "valid": true
+        }
+      },
+      "endpoint": {
+        "scope": "EVALUATION_ONLY_NO_CONTROL_FEEDBACK",
+        "sensor_remaining_m": 7.121536796542642,
+        "gt_remaining_m": 7.121536796542756,
+        "sensor_endpoint_distance_m": 7.121539455714265,
+        "gt_endpoint_distance_m": 7.121539455715003,
+        "position_tolerance_m": 0.5,
+        "position_ok": false,
+        "signals_passed": true,
+        "normal_endpoint_stop": false,
+        "command_applied": true,
+        "sensor_speed_mps": 4.404626343347472,
+        "gt_speed_mps": 4.4059550878458404,
+        "stop_speed_mps": 0.2,
+        "both_speeds_ok": false,
+        "whole_body_margin_m": 1.063779940051103,
+        "hold": {
+          "criterion": "elapsed_time_v1",
+          "required_s": 1.0,
+          "samples": 0,
+          "first_timestamp": null,
+          "last_timestamp": null,
+          "duration_s": 0.0,
+          "sample_count_20_pass": false,
+          "elapsed_time_pass": false,
+          "status": "FAIL",
+          "consecutive_stop_samples": 0,
+          "stop_start_timestamp_s": null,
+          "stop_end_timestamp_s": null,
+          "stop_hold_duration_s": 0.0,
+          "time_tolerance_s": 0.0
+        },
+        "complete": false
+      }
+    },
+    "previous_green_count": 25
+  }
+]

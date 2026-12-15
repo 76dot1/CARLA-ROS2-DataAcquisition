@@ -1,0 +1,40 @@
+{
+  "date": "2026-09-14",
+  "scope": "Windows Python unit tests with fake adapters; no CARLA run",
+  "command": "C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe -B -X utf8 -S scripts/run_tests.py",
+  "baseline_head": "fa7a84e2563e647027b7603a5f437e207397c081",
+  "red_phase": {
+    "tests": 47,
+    "failures": 5,
+    "errors": 2,
+    "seconds": 0.435,
+    "exit_code": 1,
+    "description": "New regression tests before production edits; existing 34 tests passed. Full red transcript remains in task tool output."
+  },
+  "intermediate": [
+    {
+      "tests": 47,
+      "seconds": 0.418,
+      "exit_code": 0
+    },
+    {
+      "tests": 62,
+      "seconds": 0.765,
+      "exit_code": 0
+    }
+  ],
+  "final": {
+    "exit_code": 0,
+    "output": "test_bad_numeric_and_missing_route (test_behavior.BehaviorTests.test_bad_numeric_and_missing_route) ... ok\r\ntest_close_lead_stops (test_behavior.BehaviorTests.test_close_lead_stops) ... ok\r\ntest_combined_constraints_in_both_orders (test_behavior.BehaviorTests.test_combined_constraints_in_both_orders) ... ok\r\ntest_cruise (test_behavior.BehaviorTests.test_cruise) ... ok\r\ntest_finished (test_behavior.BehaviorTests.test_finished) ... ok\r\ntest_follow (test_behavior.BehaviorTests.test_follow) ... ok\r\ntest_invalid_policy (test_behavior.BehaviorTests.test_invalid_policy) ... ok\r\ntest_off_route_lead_ignored (test_behavior.BehaviorTests.test_off_route_lead_ignored) ... ok\r\ntest_red_and_green (test_behavior.BehaviorTests.test_red_and_green) ... ok\r\ntest_stale_invalid_future_inputs (test_behavior.BehaviorTests.test_stale_invalid_future_inputs) ... ok\r\ntest_unknown_relevant_signal (test_behavior.BehaviorTests.test_unknown_relevant_signal) ... ok\r\ntest_adapter_never_fakes_success (test_config_adapter.ConfigAdapterTests.test_adapter_never_fakes_success) ... ok\r\ntest_bad_json (test_config_adapter.ConfigAdapterTests.test_bad_json) ... ok\r\ntest_cli_exit_codes_from_other_directory (test_config_adapter.ConfigAdapterTests.test_cli_exit_codes_from_other_directory) ... ok\r\ntest_drafts_not_runtime_ready (test_config_adapter.ConfigAdapterTests.test_drafts_not_runtime_ready) ... ok\r\ntest_import_does_not_load_carla_or_ros (test_config_adapter.ConfigAdapterTests.test_import_does_not_load_carla_or_ros) ... ok\r\ntest_invalid_config (test_config_adapter.ConfigAdapterTests.test_invalid_config) ... ok\r\ntest_invalid_scenario (test_config_adapter.ConfigAdapterTests.test_invalid_scenario) ... ok\r\ntest_brake_and_invalid_target (test_m1.M1Tests.test_brake_and_invalid_target) ... ok\r\ntest_coordinate_handedness (test_m1.M1Tests.test_coordinate_handedness) ... ok\r\ntest_empty_result_not_pass (test_m1.M1Tests.test_empty_result_not_pass) ... ok\r\ntest_endpoint_is_constraint_not_early_finish (test_m1.M1Tests.test_endpoint_is_constraint_not_early_finish) ... ok\r\ntest_evaluation_requires_full_stop_and_cruise_data (test_m1.M1Tests.test_evaluation_requires_full_stop_and_cruise_data) ... ok\r\ntest_pi_does_not_discard_integral_on_small_overspeed (test_m1.M1Tests.test_pi_does_not_discard_integral_on_small_overspeed) ... ok\r\ntest_projection_signed_progress_and_target (test_m1.M1Tests.test_projection_signed_progress_and_target) ... ok\r\ntest_steering_recovers_both_sides (test_m1.M1Tests.test_steering_recovers_both_sides) ... ok\r\ntest_subscription_binding_returns_plain_bool (test_m1.M1Tests.test_subscription_binding_returns_plain_bool) ... ok\r\ntest_bad_config_values_and_missing_fields (test_m1_cli.CLITests.test_bad_config_values_and_missing_fields) ... ok\r\ntest_default_arguments (test_m1_cli.CLITests.test_default_arguments) ... ok\r\ntest_execution_and_serialization_failures (test_m1_cli.CLITests.test_execution_and_serialization_failures) ... ok\r\ntest_missing_and_malformed_arguments (test_m1_cli.CLITests.test_missing_and_malformed_arguments) ... ok\r\ntest_missing_or_broken_config (test_m1_cli.CLITests.test_missing_or_broken_config) ... ok\r\ntest_rejected_numeric_inputs (test_m1_cli.CLITests.test_rejected_numeric_inputs) ... ok\r\ntest_result_exit_codes (test_m1_cli.CLITests.test_result_exit_codes) ... ok\r\ntest_valid_boundaries_forwarded (test_m1_cli.CLITests.test_valid_boundaries_forwarded) ... ok\r\ntest_events_queued_during_stop_are_returned (test_m1_runner.AdapterCloseTests.test_events_queued_during_stop_are_returned) ... ok\r\ntest_timeout_failure_still_destroys_vehicle (test_m1_runner.AdapterCloseTests.test_timeout_failure_still_destroys_vehicle) ... ok\r\ntest_weather_failure_still_restores_settings (test_m1_runner.AdapterCloseTests.test_weather_failure_still_restores_settings) ... ok\r\ntest_close_event_rejects_pass (test_m1_runner.RunnerTests.test_close_event_rejects_pass) ... ok\r\ntest_close_false (test_m1_runner.RunnerTests.test_close_false) ... ok\r\ntest_environment_version_mismatch (test_m1_runner.RunnerTests.test_environment_version_mismatch) ... ok\r\ntest_existing_output_preserved (test_m1_runner.RunnerTests.test_existing_output_preserved) ... ok\r\ntest_final_query_error_still_closes (test_m1_runner.RunnerTests.test_final_query_error_still_closes) ... ok\r\ntest_interrupt_with_collision_fails (test_m1_runner.RunnerTests.test_interrupt_with_collision_fails) ... ok\r\ntest_invalid_proof_never_connects (test_m1_runner.RunnerTests.test_invalid_proof_never_connects) ... ok\r\ntest_late_final_event_rejects_pass (test_m1_runner.RunnerTests.test_late_final_event_rejects_pass) ... ok\r\ntest_multiple_errors_preserved (test_m1_runner.RunnerTests.test_multiple_errors_preserved) ... ok\r\ntest_normal_flow (test_m1_runner.RunnerTests.test_normal_flow) ... ok\r\ntest_planned_interrupt (test_m1_runner.RunnerTests.test_planned_interrupt) ... ok\r\ntest_prepare_mismatch_never_controls (test_m1_runner.RunnerTests.test_prepare_mismatch_never_controls) ... ok\r\ntest_proof_failure_variants (test_m1_runner.RunnerTests.test_proof_failure_variants) ... ok\r\ntest_query_incomplete_at_close (test_m1_runner.RunnerTests.test_query_incomplete_at_close) ... ok\r\ntest_sample_write_failure_after_open_still_closes (test_m1_runner.RunnerTests.test_sample_write_failure_after_open_still_closes) ... ok\r\ntest_storage_failures_never_return_pass (test_m1_runner.RunnerTests.test_storage_failures_never_return_pass) ... ok\r\ntest_user_interrupt (test_m1_runner.RunnerTests.test_user_interrupt) ... ok\r\ntest_user_interrupt_is_not_injected_at_matching_count (test_m1_runner.RunnerTests.test_user_interrupt_is_not_injected_at_matching_count) ... ok\r\ntest_bad_commands (test_metrics.MetricTests.test_bad_commands) ... ok\r\ntest_empty_data (test_metrics.MetricTests.test_empty_data) ... ok\r\ntest_known_errors (test_metrics.MetricTests.test_known_errors) ... ok\r\ntest_nonfinite_errors (test_metrics.MetricTests.test_nonfinite_errors) ... ok\r\ntest_success_denominator (test_metrics.MetricTests.test_success_denominator) ... ok\r\ntest_ttc (test_metrics.MetricTests.test_ttc) ... ok\r\ntest_units (test_metrics.MetricTests.test_units) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 63 tests in 0.775s\r\n\r\nOK\r\n"
+  },
+  "protected_comparison": {
+    "prior_files": 269,
+    "changed": [
+      "src/autonomy/runner.py",
+      "src/autonomy/adapters/m1_adapter.py",
+      "scripts/run_m1.py"
+    ],
+    "unchanged": 266
+  },
+  "legacy_diagnostic_sha256": "60209e1e3b4e09f633f45fde6dbc43e784a7ac4c3c37950c361d53befbeffece"
+}

@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-09-21T12:01:22.356280+09:00",
+  "verdict": "CURVE SMOKE FAIL",
+  "failure_stage": "prepare / static route map consistency",
+  "actual_driving": "NOT_RUN",
+  "entry_invocations": 1,
+  "spawn_count": 0,
+  "control_cycles": 0,
+  "reason": "Route map mismatch",
+  "failed_point_count": 34,
+  "first_failure": {
+    "index": 14,
+    "requested": {
+      "x_m": -193.33717346191406,
+      "y_m": -435.5121765136719,
+      "z_m": 0.0,
+      "yaw_rad": 0.022187858225291564,
+      "pitch_deg": 0.0,
+      "road_id": 45,
+      "lane_id": -4,
+      "s": 408.0,
+      "lane_width_m": 3.5,
+      "is_junction": false
+    },
+    "found": true,
+    "road_id": 45,
+    "lane_id": -4,
+    "is_junction": false,
+    "lane_width": 3.5,
+    "s": 408.2919311523437,
+    "distance_m": 0.3150542676448822,
+    "location": {
+      "x": -193.02220153808594,
+      "y": 435.5049743652344,
+      "z": 0.0
+    },
+    "checks": {
+      "nonjunction": true,
+      "road": true,
+      "lane": true,
+      "distance": false,
+      "width": true
+    },
+    "pass": false,
+    "along_error_m": 0.31505418364107757,
+    "cross_error_m": -0.00021239670458967925
+  },
+  "max_distance_m": 0.5125421285629272,
+  "max_abs_cross_m": 0.0006292737827195416,
+  "server_exit": 0,
+  "source_changes_during_actual_attempt": []
+}

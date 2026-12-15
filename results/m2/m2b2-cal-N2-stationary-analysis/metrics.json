@@ -1,0 +1,173 @@
+{
+  "horizontal_position": {
+    "count": 99,
+    "mean": 0.028897518826760192,
+    "min": 0.0009489001865640475,
+    "max": 0.0624005916647079,
+    "p95": 0.0503025614233371,
+    "rmse": 0.032129846732364784
+  },
+  "heading_abs_rad": {
+    "count": 99,
+    "mean": 1.89629927760393e-07,
+    "min": 1.89629927760393e-07,
+    "max": 1.89629927760393e-07,
+    "p95": 1.89629927760393e-07,
+    "rmse": 1.89629927760393e-07
+  },
+  "state_age_s": {
+    "count": 99,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "state_frame_difference_max": 0,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 99
+  },
+  "initialization_s": 0.05000000074505806,
+  "ready_ratio": 0.99,
+  "longest_invalid_s": 0.05,
+  "steady_longest_invalid_s": 0.0,
+  "raw_counts": {
+    "duplicate": 0,
+    "out_of_order": 0,
+    "missing": 0,
+    "callback_error": 0
+  },
+  "unconsumed": 0,
+  "row_count": 100,
+  "callback_count": 200,
+  "speed": {
+    "2D": {
+      "all": {
+        "mae": 0.8015903527643546,
+        "bias": 0.8015903527643546,
+        "max_abs": 1.9626154455620466,
+        "count": 99,
+        "p95": 1.443533651997228
+      },
+      "phases": {
+        "stationary": {
+          "errors": {
+            "mae": 0.8015903527643546,
+            "bias": 0.8015903527643546,
+            "max_abs": 1.9626154455620466,
+            "count": 99,
+            "p95": 1.443533651997228
+          },
+          "estimate": {
+            "count": 99,
+            "mean": 0.8019101738024275,
+            "min": 0.06021983329482262,
+            "max": 1.9626154455620466,
+            "p95": 1.443533651997228,
+            "rmse": 0.8914132047353986
+          }
+        }
+      }
+    },
+    "3D": {
+      "all": {
+        "mae": 4.046634426933631,
+        "bias": 4.046634426933631,
+        "max_abs": 13.634493023828208,
+        "count": 99,
+        "p95": 10.208595831081533
+      },
+      "phases": {
+        "stationary": {
+          "errors": {
+            "mae": 4.046634426933631,
+            "bias": 4.046634426933631,
+            "max_abs": 13.634493023828208,
+            "count": 99,
+            "p95": 10.208595831081533
+          },
+          "estimate": {
+            "count": 99,
+            "mean": 4.046954247971703,
+            "min": 0.25288745400036267,
+            "max": 13.634493023828208,
+            "p95": 10.208595831081533,
+            "rmse": 5.122200438670768
+          }
+        }
+      }
+    }
+  },
+  "speed_sample_count": 99,
+  "capture_status": "COMPLETED",
+  "collector_contract": "PASS",
+  "cleanup_ok": true,
+  "restoration_ok": true,
+  "noise": {
+    "profile": "N2",
+    "seed": 42,
+    "label": "stress synthetic noise",
+    "angular_std_deg": 2e-07,
+    "altitude_std_m": 0.2,
+    "accel_std_mps2": 0.1,
+    "gyro_std_radps": 0.01,
+    "local_axis_std_approx_m": 0.022254992599391253,
+    "local_conversion_scope": "near Town02 lat0=0, lon0=0; per-axis first-order conversion",
+    "units": {
+      "noise_lat_stddev": "degree",
+      "noise_lon_stddev": "degree",
+      "noise_alt_stddev": "m",
+      "noise_lat_bias": "degree",
+      "noise_lon_bias": "degree",
+      "noise_alt_bias": "m",
+      "noise_accel_stddev_xyz": "m/s^2",
+      "noise_gyro_stddev_xyz": "rad/s",
+      "noise_gyro_bias_xyz": "rad/s",
+      "sensor_tick": "simulation seconds"
+    },
+    "raw": {
+      "gnss": {
+        "sensor_tick": "0.0",
+        "noise_seed": "42",
+        "noise_lat_bias": "0.0",
+        "noise_lat_stddev": "2e-07",
+        "noise_lon_bias": "0.0",
+        "noise_lon_stddev": "2e-07",
+        "noise_alt_bias": "0.0",
+        "noise_alt_stddev": "0.2"
+      },
+      "imu": {
+        "sensor_tick": "0.0",
+        "noise_seed": "42",
+        "noise_accel_stddev_x": "0.1",
+        "noise_gyro_stddev_x": "0.01",
+        "noise_gyro_bias_x": "0.0",
+        "noise_accel_stddev_y": "0.1",
+        "noise_gyro_stddev_y": "0.01",
+        "noise_gyro_bias_y": "0.0",
+        "noise_accel_stddev_z": "0.1",
+        "noise_gyro_stddev_z": "0.01",
+        "noise_gyro_bias_z": "0.0"
+      }
+    },
+    "compass_noise": "NOT AFFECTED by accel/gyro noise in CARLA0.9.16 ComputeCompass; heading-noise robustness NOT_TESTED"
+  },
+  "speed_reference": "M1 3D GT velocity magnitude; 2D differs on vertical motion",
+  "phase_definition": "M1 elapsed<5 departure; target=20/3.6 cruise; GT<=.2 endpoint_stop; remaining deceleration; stationary file all stationary",
+  "first_ready_position": {
+    "sensor": {
+      "x_m": 136.52680462826854,
+      "y_m": -105.48471172002714,
+      "z_m": 0.3249261900782585
+    },
+    "gt": {
+      "x_m": 136.50137329101562,
+      "y_m": -105.44943237304688,
+      "z_m": 0.2135542631149292
+    },
+    "frame": 1186247
+  },
+  "analyzed_at": "2026-09-16T15:00:58.951843+00:00",
+  "input_sha256": "4b4436b7bda5eb21f45b93e03a6f5b983112092e2f45c836c375813bb6f51aef"
+}

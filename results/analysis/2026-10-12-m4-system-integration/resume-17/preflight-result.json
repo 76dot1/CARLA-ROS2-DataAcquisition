@@ -1,0 +1,75 @@
+{
+  "run_id": "m4sr-20261013-town02-follow-17",
+  "preflight_status": "BLOCKED",
+  "actual_follow": "NOT_RUN",
+  "server_starts": 0,
+  "uac_requests": 0,
+  "client_rpc_calls": 0,
+  "positive_throttle_to_actual_vehicle": 0,
+  "checks": {
+    "normal_command_readback": {
+      "requirement_status": "FAIL",
+      "input": "Explicit synthetic valid EgoEstimate/LeadSelection, matching session and actual requested trial gap criteria",
+      "requested_control": {
+        "steer": 0.1,
+        "throttle": 0.2,
+        "brake": 0.0,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 1.0,
+          "frame": 20,
+          "valid": true
+        }
+      },
+      "synthetic_control_available_for_readback": {
+        "throttle": 0.9,
+        "brake": 0.0,
+        "steer": 0.8
+      },
+      "get_control_calls": 0,
+      "api_returned": true,
+      "normal_sensor_control": true,
+      "abort_reason": null,
+      "result": "NORMAL_PATH_HAS_NO_CONTROL_READBACK_OR_MISMATCH_ABORT",
+      "scope": "Offline boundary reproduction; not evidence any actual CARLA command mismatched"
+    },
+    "follow_window_origin": {
+      "requirement_status": "FAIL",
+      "xosc_stop_conditions": [
+        {
+          "value": "18",
+          "rule": "greaterThan"
+        },
+        {
+          "value": "18",
+          "rule": "greaterThan"
+        }
+      ],
+      "official_timer_origin": "SimulationTimeCondition.initialise() captures GameTime.get_time()",
+      "project_normal_start_attribute_lines": [
+        97,
+        196,
+        196
+      ],
+      "project_normal_start_read_lines": [
+        196
+      ],
+      "project_normal_start_usage": "Only checked for None then assigned; not used to drive timeout/stop",
+      "synthetic_timer_initialise_s": 0.0,
+      "synthetic_follow_activation_s": 1.4,
+      "synthetic_condition_evaluation_s": 18.05,
+      "official_stop_condition_status": "SUCCESS",
+      "elapsed_since_follow_activation_s": 16.650000000000002,
+      "result": "EXISTING_STOP_CLOCK_IS_NOT_BOUND_TO_FOLLOW_ACTIVATION",
+      "scope": "Exact pinned timer with synthetic time; no claim of measured resume17 window duration"
+    }
+  },
+  "reproduction_status": "Both saved-source gaps reproduced; no code correction or live retry",
+  "source_sha256": {
+    "src/autonomy/adapters/scenario_actuation.py": "ce790521867a099eb208299857614e2521cd730735ac7ec846bb2b4f03840583",
+    "src/autonomy/adapters/scenario_session.py": "5384a82667ff151e6034785c503b1d94dc970afb423f1e21e9f516a7a8a7ec7d",
+    "results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/timer.py": "8c8135443f0bbc8296873a2ddfb6e7a638aa38ebd6ebfe6ea673bac97caefe8a",
+    "config/scenarios/m4_town02_stationary_lead.xosc": "acc828c2801d0677381cbb9284627156fd8d02c434c487fc44814e1c54542a3b",
+    "results/dependencies/scenario_runner-v0.9.16/srunner/scenarios/open_scenario.py": "acf85ccd47cc5801f35003b217c7b05e5866c0c328ce6220f5575081c08dc4c0"
+  }
+}

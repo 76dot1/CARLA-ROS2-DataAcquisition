@@ -1,0 +1,79 @@
+{
+  "verdict": "M3 SIGNAL RGB-SPAWN-NO-LISTEN ISOLATION FAIL",
+  "failure_layer": "harness telemetry serialization",
+  "direct_cause": "Sensor.is_listening function stored without calling; method is not JSON serializable",
+  "actual_attempts": 1,
+  "runtime_ticks": 0,
+  "settling_ticks": 20,
+  "settling_frames": [
+    13880,
+    13899
+  ],
+  "interval_ms": {
+    "min": 62.0,
+    "mean": 62.473684210526315,
+    "max": 63.0
+  },
+  "rgb_actor_id": 139,
+  "rgb_listen_calls": 0,
+  "rgb_callbacks": 0,
+  "counter_evidence": "source listen_rgb=False, no queue/callback registration; final counter JSON NOT_SAVED",
+  "gnss_id": 137,
+  "imu_id": 138,
+  "gnss_imu_pairs": 0,
+  "ego_collision_ids": "NOT_RECORDED",
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "signal_restoration": "attempted; values NOT_SAVED",
+  "individual_destroy_results": "NOT_SAVED; post actor0 confirmed",
+  "server": {
+    "State": "EXIT_OBSERVED",
+    "Plan": {
+      "Executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "WorkingDirectory": "D:\\CARLA\\0.9.16",
+      "MapEvidence": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\Town02.umap",
+      "Arguments": [
+        "/Game/Carla/Maps/Town02",
+        "-windowed",
+        "-ResX=1280",
+        "-ResY=720",
+        "-quality-level=Low",
+        "-nosound",
+        "-carla-rpc-port=2000",
+        "-NoSplash"
+      ],
+      "Blockers": [],
+      "CanStart": true,
+      "EngineLogCandidate": "C:\\Users\\thk0631\\AppData\\Local\\CarlaUE4\\Saved\\Logs",
+      "DirectMapStart": "NOT_RUN",
+      "Environment": {
+        "CFree": 66471157760,
+        "DFree": 194354847744,
+        "ProcessCount": 0,
+        "PortCount": 0
+      }
+    },
+    "ObservedAt": "2026-09-28T11:00:48.3127381+09:00",
+    "ExitCode": 0,
+    "ServerPid": 15896,
+    "CreatedAt": "2026-09-28T01:59:05.4714362Z"
+  },
+  "os_after": {
+    "time": "2026-09-28T11:01:02.8485118+09:00",
+    "process_count": 0,
+    "port_count": 0,
+    "new_crashes": []
+  },
+  "historical_files": 72,
+  "historical_changed": [],
+  "source_changed": [],
+  "offline_tests": "new2/total47 PASS exit0; runner metadata serialization not covered",
+  "original_result_json": "NOT_CREATED",
+  "next_action": "minimal callable/property telemetry fix and real-binding-shaped JSON regression; no actual retry authorized by this outcome"
+}

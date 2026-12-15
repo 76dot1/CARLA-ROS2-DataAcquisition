@@ -1,0 +1,492 @@
+{
+  "run_id": "m4sr-20261013-brake-only-08",
+  "scope": "DERIVED_POSTRUN_ASSESSMENT; raw runtime result absent after native exit, not reconstructed",
+  "overall": "NOT_PASSED",
+  "normal_follow": "NOT_RUN",
+  "server_starts": 1,
+  "retries": 0,
+  "actor_preparation": {
+    "status": "PASS",
+    "frames": 27,
+    "first": {
+      "clock": {
+        "timestamp_s": 4.082524076104164,
+        "frame": 55090
+      },
+      "ego": {
+        "position_m": [
+          136.50137329101562,
+          105.44943237304688,
+          0.38150012493133545
+        ],
+        "velocity_world_mps": [
+          0.0,
+          0.0,
+          -2.450000286102295
+        ],
+        "speed_3d_mps": 2.450000286102295,
+        "horizontal_speed_mps": 0.0,
+        "vertical_speed_mps": -2.450000286102295
+      },
+      "lead": {
+        "position_m": [
+          121.61172485351562,
+          105.43929290771484,
+          0.5824000239372253
+        ],
+        "velocity_world_mps": [
+          0.0,
+          0.0,
+          -1.470000147819519
+        ],
+        "speed_3d_mps": 1.470000147819519,
+        "horizontal_speed_mps": 0.0,
+        "vertical_speed_mps": -1.470000147819519
+      }
+    },
+    "stable_start": {
+      "clock": {
+        "timestamp_s": 4.3825240805745125,
+        "frame": 55096
+      },
+      "ego": {
+        "position_m": [
+          136.50137329101562,
+          105.44943237304688,
+          0.14914821088314056
+        ],
+        "velocity_world_mps": [
+          -2.518255293182392e-08,
+          1.1745888883751832e-07,
+          0.15639856457710266
+        ],
+        "speed_3d_mps": 0.1563985645771488,
+        "horizontal_speed_mps": 1.20128063078985e-07,
+        "vertical_speed_mps": 0.15639856457710266
+      },
+      "lead": {
+        "position_m": [
+          121.61172485351562,
+          105.43929290771484,
+          0.14227184653282166
+        ],
+        "velocity_world_mps": [
+          6.20576372512005e-08,
+          4.9103441313036456e-09,
+          -0.10922428220510483
+        ],
+        "speed_3d_mps": 0.10922428220512256,
+        "horizontal_speed_mps": 6.225160094880626e-08,
+        "vertical_speed_mps": -0.10922428220510483
+      }
+    },
+    "ready": {
+      "clock": {
+        "timestamp_s": 5.382524095475674,
+        "frame": 55116
+      },
+      "ego": {
+        "position_m": [
+          136.50137329101562,
+          105.44943237304688,
+          0.21494190394878387
+        ],
+        "velocity_world_mps": [
+          -9.614122831180794e-09,
+          7.837799742560492e-09,
+          0.0022531698923557997
+        ],
+        "speed_3d_mps": 0.0022531698923899434,
+        "horizontal_speed_mps": 1.2404130869090067e-08,
+        "vertical_speed_mps": 0.0022531698923557997
+      },
+      "lead": {
+        "position_m": [
+          121.61172485351562,
+          105.43929290771484,
+          0.21464282274246216
+        ],
+        "velocity_world_mps": [
+          -1.070568789174331e-08,
+          8.996778433356667e-09,
+          0.0040861512534320354
+        ],
+        "speed_3d_mps": 0.004086151253455964,
+        "horizontal_speed_mps": 1.3984054326779875e-08,
+        "vertical_speed_mps": 0.0040861512534320354
+      }
+    },
+    "elapsed_simulation_s": 1.3000000193715096,
+    "continuous_stable_s": 1.0000000149011612,
+    "ego_spawn_return": {
+      "utc": "2026-10-13T10:39:06.806985+00:00",
+      "monotonic_ns": 34629886980,
+      "pid": 389,
+      "thread_id": 389,
+      "stage": "EGO_SPAWN_RETURN",
+      "state": "OBSERVED",
+      "actor_id": 135,
+      "frame": 55085,
+      "timestamp_s": 3.832524072378874,
+      "meaning": "RPC spawn returned at this world frame; first physical snapshot follows SR tick"
+    },
+    "lead_first_batch_observation": {
+      "utc": "2026-10-13T10:39:06.919366+00:00",
+      "monotonic_ns": 34742271484,
+      "pid": 389,
+      "thread_id": 389,
+      "stage": "SR_ACTOR_BATCH_FIRST_OBSERVATION",
+      "state": "OBSERVED",
+      "actor_id": 136,
+      "role": "lead",
+      "frame": 55089,
+      "timestamp_s": 4.032524075359106,
+      "in_snapshot": true,
+      "position_m": [
+        121.61172485351562,
+        105.43929290771484,
+        0.6461000442504883
+      ],
+      "velocity_world_mps": [
+        0.0,
+        0.0,
+        -0.9800000786781311
+      ],
+      "meaning": "First snapshot on official batch return, not a fabricated intra-batch creation timestamp"
+    },
+    "creation_time_limit": "Observed spawn-return/batch-return frame; no invented engine-internal birth timestamp",
+    "maximum_horizontal_displacement_m": {
+      "ego": 0.0,
+      "lead": 0.0
+    }
+  },
+  "sensors": {
+    "status": "PASS_LIMITED_TWO_FRAMES",
+    "callbacks": {
+      "gnss": {
+        "count": 2,
+        "last": {
+          "sensor_id": "140",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36417155552
+        }
+      },
+      "imu": {
+        "count": 2,
+        "last": {
+          "sensor_id": "141",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36417223318
+        }
+      },
+      "rgb": {
+        "count": 2,
+        "last": {
+          "sensor_id": "142",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36427729248
+        }
+      },
+      "radar": {
+        "count": 2,
+        "last": {
+          "sensor_id": "143",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36417382634
+        }
+      }
+    },
+    "expected_frames": [
+      55117,
+      55118
+    ],
+    "origin_contract": "PASS_FOUR_ORIGINS",
+    "localization_collector": {
+      "counts": {
+        "duplicate": 0,
+        "out_of_order": 0,
+        "missing": 0,
+        "callback_error": 0
+      },
+      "callback_count": 4,
+      "unconsumed_callback_count": 0,
+      "pending_frames": []
+    },
+    "radar_points": [
+      60,
+      67
+    ],
+    "live_inference": {
+      "count": 1,
+      "status": "SUCCESS",
+      "origin": {
+        "sensor_id": "142",
+        "config_reference": "m4sr-20261013-brake-only-08-rgb-142",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 5.48252409696579,
+          "frame": 55118,
+          "valid": true
+        },
+        "width": 1280,
+        "height": 720,
+        "horizontal_fov_deg": 90.0,
+        "encoding": "BGRA8",
+        "image_reference": null
+      },
+      "worker_elapsed_s": 0.037663909999999134,
+      "parent_elapsed_s": 0.066812812000002,
+      "input_sha_matches_saved_bgra_after_existing_rgb_channel_conversion": true,
+      "candidate_count": 25
+    },
+    "stored_warmup_separate": {
+      "iterations": 10,
+      "request_id": 1
+    },
+    "lead_selection": {
+      "observation": {
+        "exists": true,
+        "on_route": true,
+        "gap_m": 10.01815873379173,
+        "relative_speed_mps": 3.3297812933597015e-06,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 5.48252409696579,
+          "frame": 55118,
+          "valid": true
+        }
+      },
+      "evidence": {
+        "origins": [
+          {
+            "sensor_id": "142",
+            "stamp": {
+              "source": "sensor",
+              "timestamp_s": 5.48252409696579,
+              "frame": 55118,
+              "valid": true
+            }
+          },
+          {
+            "sensor_id": "143",
+            "stamp": {
+              "source": "sensor",
+              "timestamp_s": 5.48252409696579,
+              "frame": 55118,
+              "valid": true
+            }
+          }
+        ],
+        "coverage_valid": true,
+        "invalid_reason": null
+      },
+      "candidate_index": 0,
+      "bbox": [
+        586.446533203125,
+        384.01123046875,
+        690.8969116210938,
+        467.0489807128906
+      ],
+      "diagnostics": {
+        "reason": null,
+        "confidence": 0.8009787797927856,
+        "supporting_point_count": 37,
+        "velocity_supporting_point_count": 37,
+        "ambiguity_present": true,
+        "eligible_candidate_count": 4,
+        "route_rejected_indices": [],
+        "measurement_age_s": 0.0,
+        "minimum_support": 6,
+        "support_rejected": [
+          {
+            "candidate_index": 9,
+            "supporting_point_count": 5
+          }
+        ]
+      }
+    },
+    "normal_control": "NOT_RUN"
+  },
+  "actuation": {
+    "status": "PASS_BRAKE_ONLY",
+    "positive_throttle_applications": 0,
+    "boundary_full_brake_returns": 31,
+    "creation_full_brake_returns": 1,
+    "actual_control_readbacks": 29,
+    "normal_core_calls": 0,
+    "collisions": 0
+  },
+  "cleanup": {
+    "project_sensors": {
+      "reason": "OSC_CONTROLLER_RESET",
+      "sensors": {
+        "errors": [],
+        "owned_sensor_ids": [
+          140,
+          141,
+          142,
+          143
+        ]
+      },
+      "core": {
+        "state": "CLOSED",
+        "reason": "OSC_CONTROLLER_RESET",
+        "sensor_cleanup_errors": [],
+        "scenario_performance": "NOT_EVALUATED",
+        "world_vehicle_cleanup": "EXTERNAL_OWNER_MUST_CONFIRM",
+        "actuation_enabled": false
+      },
+      "boundary": {
+        "errors": [],
+        "owned_collision_sensors_clean": true,
+        "borrowed_actors_destroyed": false
+      },
+      "scenario_actors_destroyed_by_project": false,
+      "world_restored": "EXTERNAL_CONFIRMATION_REQUIRED",
+      "server_exit": "EXTERNAL_CONFIRMATION_REQUIRED",
+      "performance": "NOT_RUN"
+    },
+    "worker": {
+      "session_id": "m4sr-20261013-brake-only-08",
+      "pid": 408,
+      "exit_code": 0,
+      "forced_kill": false,
+      "failure": null,
+      "errors": [],
+      "alive": false
+    },
+    "immediate_ego_readback": [
+      {
+        "utc": "2026-10-13T10:39:10.518657+00:00",
+        "monotonic_ns": 38341559411,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_PROVIDER_EGO_REMOVAL_READBACK",
+        "state": "OBSERVED",
+        "remaining_ego_ids": [
+          135
+        ]
+      }
+    ],
+    "immediate_actor_cleanup": "NOT_VERIFIED_EGO_135_REMAINED",
+    "final_actor_absence": "PASS_PRE_MAP_RESTORE_READBACK",
+    "remaining_actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "stage_start_counts": {
+      "CREATION_EGO_FULL_BRAKE": 1,
+      "SR_ACTOR_BATCH_REQUEST": 1,
+      "SR_ACTOR_BATCH_SPAWN": 1,
+      "BRAKE_ONLY_SENSOR_COMPLETE_STOP_SR": 1,
+      "SR_MANAGER_PROVIDER_CLEANUP": 1,
+      "PROJECT_LOOP_CLOSE": 1,
+      "PROJECT_WORKER_CLOSE": 1,
+      "SR_CLEANUP_GET_WORLD": 1,
+      "SR_CLEANUP_ACTOR_READBACK": 1,
+      "SR_RUNNER_CLEANUP": 1,
+      "RESTORE_GET_CURRENT_WORLD": 1,
+      "RESTORE_GET_REMAINING_ACTORS": 1,
+      "RESTORE_GET_CURRENT_MAP": 1,
+      "RESTORE_LOAD_INITIAL_MAP": 1,
+      "COLLISION_STOP:138": 1,
+      "COLLISION_DESTROY:138": 1,
+      "COLLISION_STOP:137": 1,
+      "COLLISION_DESTROY:137": 1,
+      "SENSOR_STOP:143": 1,
+      "SENSOR_DESTROY:143": 1,
+      "SENSOR_STOP:142": 1,
+      "SENSOR_DESTROY:142": 1,
+      "SENSOR_STOP:141": 1,
+      "SENSOR_DESTROY:141": 1,
+      "SENSOR_STOP:140": 1,
+      "SENSOR_DESTROY:140": 1,
+      "RESOURCE_CLOSE:ScenarioDetectorProcess": 1,
+      "RESOURCE_CLOSE:ControlTap": 1,
+      "RESOURCE_CLOSE:TextIOWrapper": 1
+    },
+    "duplicate_start_stages": {}
+  },
+  "world_restore": {
+    "status": "NOT_VERIFIED",
+    "receipt": {
+      "owner": "project_runtime_final_world_restore",
+      "ok": false,
+      "status": "RESTORE_NOT_VERIFIED",
+      "last_stage": "RESTORE_LOAD_INITIAL_MAP",
+      "remaining_actors": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      }
+    },
+    "external": {
+      "source": "Existing runtime readback receipt only; no supervisor RPC",
+      "status": "RESTORE_NOT_VERIFIED_SERVER_UNAVAILABLE",
+      "server_exit_code": 3,
+      "ok": false,
+      "runtime_status": "INCOMPLETE_NO_RESULT"
+    },
+    "initial_map": "Town10HD_Opt",
+    "settings_weather_readback": "NOT_RUN"
+  },
+  "execution": {
+    "server_exit_code": 3,
+    "supervisor_exit_code": 1,
+    "run_id": "m4sr-20261013-brake-only-08",
+    "after": {
+      "ports": [],
+      "processes": []
+    },
+    "forced_termination": false,
+    "runtime_status": "INCOMPLETE_NO_RESULT",
+    "normal_run_entered": false,
+    "server_identity_matched": true,
+    "runner_exit_code": 139,
+    "utc": "2026-10-13T10:40:18.8130714+00:00",
+    "errors": [
+      "SERVER_OR_SUPERVISOR_EXIT_NOT_ZERO",
+      "RUNTIME_EXIT_139"
+    ],
+    "owned_wsl_exited": true
+  },
+  "crash": {
+    "exception_code": "0xc0000005",
+    "exception_parameters": [
+      "0x0",
+      "0xffffffffffffffff"
+    ],
+    "exception_address": "0x7ff7256a1d26",
+    "crash_thread_id": 24304,
+    "crash_thread_name": "TaskGraphThreadNP 4",
+    "module": {
+      "path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "base": "0x7ff723370000",
+      "offset": "0x2331d26",
+      "pdb_guid": "4d1d5fa3-51de-469f-99b3-cddee0ccb5dd",
+      "pdb_age": 1
+    },
+    "same_pdb_as_resume06": true,
+    "same_top_instruction_offset_as_resume06": true,
+    "previous_exact_pdb_symbol": {
+      "address": "0x7ff7ab281d26",
+      "offset": "0x2331d26",
+      "symbol": "FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask",
+      "displacement": 118,
+      "error": null
+    },
+    "dump_header_utc": "2026-10-13T10:39:17+00:00",
+    "scope": "Read-only new dump header/exception/module; reused prior exact-PDB symbol mapping only when GUID/age and offset match; root trigger OPEN"
+  },
+  "windows_restore": "RESTORED_READBACK_PASS",
+  "next": "No further actual execution. Review map restore native crash and immediate Actor readback warning; normal FOLLOW remains unapproved."
+}

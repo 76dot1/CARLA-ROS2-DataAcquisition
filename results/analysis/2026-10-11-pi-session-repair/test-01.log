@@ -1,0 +1,25 @@
+test_m3_pi_session (unittest.loader._FailedTest.test_m3_pi_session) ... ERROR
+
+======================================================================
+ERROR: test_m3_pi_session (unittest.loader._FailedTest.test_m3_pi_session)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_m3_pi_session
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_pi_session.py", line 15, in <module>
+    session=importlib.util.module_from_spec(spec);spec.loader.exec_module(session)
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\scripts\m3_pi_session.py", line 214
+    print(json.dumps(dict(status=gate['status'], reasons=gate['reasons'], performance=metrics['performance']))
+         ^
+SyntaxError: '(' was never closed
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)

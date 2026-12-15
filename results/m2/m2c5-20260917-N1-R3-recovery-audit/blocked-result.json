@@ -1,0 +1,340 @@
+{
+  "status": "BLOCKED",
+  "incident": "unexpected stale synchronous baseline",
+  "recovery_status": "FAIL: immediate independent verification",
+  "intended_run_id": "m2c5-20260917-N1-R3",
+  "seed": 4042,
+  "actual_runs": 0,
+  "settings_recovery_apply_count": 1,
+  "before": {
+    "observed_at": "2026-09-17T20:41:08.048696+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    "server_pid": 11004,
+    "events": [
+      {
+        "stage": "client",
+        "started_at": "2026-09-17T20:41:08.021303+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.022899+09:00",
+        "elapsed_s": 0.001613574000000284
+      },
+      {
+        "stage": "client_version",
+        "started_at": "2026-09-17T20:41:08.022916+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.022926+09:00",
+        "elapsed_s": 1.2713999999913739e-05
+      },
+      {
+        "stage": "server_version",
+        "started_at": "2026-09-17T20:41:08.022930+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.023479+09:00",
+        "elapsed_s": 0.0005619279999997673
+      },
+      {
+        "stage": "world",
+        "started_at": "2026-09-17T20:41:08.023493+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.025558+09:00",
+        "elapsed_s": 0.0020803350000000442
+      },
+      {
+        "stage": "map",
+        "started_at": "2026-09-17T20:41:08.025575+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.047252+09:00",
+        "elapsed_s": 0.021702571999999698,
+        "map_name": "Carla/Maps/Town02"
+      },
+      {
+        "stage": "actors",
+        "started_at": "2026-09-17T20:41:08.047286+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.047416+09:00",
+        "elapsed_s": 0.000138476000000054
+      },
+      {
+        "stage": "settings",
+        "started_at": "2026-09-17T20:41:08.047537+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.047957+09:00",
+        "elapsed_s": 0.0004307059999999474
+      },
+      {
+        "stage": "weather",
+        "started_at": "2026-09-17T20:41:08.047968+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.048313+09:00",
+        "elapsed_s": 0.0003554019999998381
+      },
+      {
+        "stage": "spectator",
+        "started_at": "2026-09-17T20:41:08.048332+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.048656+09:00",
+        "elapsed_s": 0.0003351620000002775
+      },
+      {
+        "stage": "view",
+        "started_at": "2026-09-17T20:41:08.048670+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:08.048680+09:00",
+        "elapsed_s": 1.3236000000027559e-05
+      }
+    ]
+  },
+  "application": {
+    "started_at": "2026-09-17T20:41:45.414761+09:00",
+    "apply_attempts": 1,
+    "mechanism": "Existing m1_adapter.close settings restoration API: world.apply_settings(WorldSettings); only approved baseline fields changed",
+    "before": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "target": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "returned_frame": 260165,
+    "finished_at": "2026-09-17T20:41:45.423948+09:00"
+  },
+  "after": {
+    "observed_at": "2026-09-17T20:41:45.452121+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    },
+    "server_pid": 11004,
+    "events": [
+      {
+        "stage": "client",
+        "started_at": "2026-09-17T20:41:45.428578+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.429924+09:00",
+        "elapsed_s": 0.0013626289999990604
+      },
+      {
+        "stage": "client_version",
+        "started_at": "2026-09-17T20:41:45.429940+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.429951+09:00",
+        "elapsed_s": 1.3897999998846444e-05
+      },
+      {
+        "stage": "server_version",
+        "started_at": "2026-09-17T20:41:45.429955+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.430348+09:00",
+        "elapsed_s": 0.0004026419999973996
+      },
+      {
+        "stage": "world",
+        "started_at": "2026-09-17T20:41:45.430359+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.432385+09:00",
+        "elapsed_s": 0.0020370249999999146
+      },
+      {
+        "stage": "map",
+        "started_at": "2026-09-17T20:41:45.432398+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.450803+09:00",
+        "elapsed_s": 0.018430287000001044,
+        "map_name": "Carla/Maps/Town02"
+      },
+      {
+        "stage": "actors",
+        "started_at": "2026-09-17T20:41:45.450836+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.450852+09:00",
+        "elapsed_s": 1.9508000001167147e-05
+      },
+      {
+        "stage": "settings",
+        "started_at": "2026-09-17T20:41:45.450982+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.451408+09:00",
+        "elapsed_s": 0.0004346249999969132
+      },
+      {
+        "stage": "weather",
+        "started_at": "2026-09-17T20:41:45.451418+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.451719+09:00",
+        "elapsed_s": 0.00031034999999945967
+      },
+      {
+        "stage": "spectator",
+        "started_at": "2026-09-17T20:41:45.451738+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.452084+09:00",
+        "elapsed_s": 0.0003549179999993157
+      },
+      {
+        "stage": "view",
+        "started_at": "2026-09-17T20:41:45.452095+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T20:41:45.452103+09:00",
+        "elapsed_s": 1.1331999999697473e-05
+      }
+    ]
+  },
+  "stability_30s": "NOT_RUN: immediate baseline failed",
+  "preflight": "NOT_RUN",
+  "r3": "NOT_RUN",
+  "error": {
+    "type": "ValueError",
+    "message": "Session must be asynchronous and rendered",
+    "exit_code": 1
+  },
+  "last_successful_stage": "apply_settings returned; independent snapshot saved",
+  "failed_stage": "immediate independent baseline validation",
+  "cause": "UNKNOWN: failed effect vs subsequent overwriter not distinguishable",
+  "performance": {
+    "R1": "PASS",
+    "R2": "PASS",
+    "R3": "NOT_RUN",
+    "C5": "INCOMPLETE"
+  },
+  "prohibited_operations": {
+    "additional_recovery": 0,
+    "load_world": 0,
+    "server_restart": 0,
+    "weather_change": 0,
+    "spectator_change": 0,
+    "drive": 0,
+    "commit": 0,
+    "push": 0,
+    "Notion": 0
+  },
+  "preservation": {
+    "evidence_count": 2359,
+    "development_count": 7,
+    "evidence_changed": [],
+    "historical_development_changed": [
+      "src\\autonomy\\m2_readiness.py"
+    ],
+    "execution_changed": [],
+    "passed": true
+  },
+  "git": {
+    "head": "8fa8e16386cee97e45bb53fe7e31e215806c4328",
+    "branch": "main",
+    "staged": "",
+    "status": " M NEXT_ACTIONS.md\n M STATUS.md\n M docs/DAILY_PROGRESS_2026-09-15.md\n M docs/DEVELOPMENT_LOG.md\n?? docs/DAILY_PROGRESS_2026-09-14.md\n?? docs/DAILY_PROGRESS_2026-09-16.md\n?? docs/M1_C_2026-09-14_RESULT.md\n?? docs/M1_C_2026-09-14_SUMMARY.json\n?? docs/M1_DEVELOPMENT_RECONSTRUCTION_2026-09-14.md\n?? docs/M1_HISTORY_EVIDENCE_2026-09-14.json\n?? docs/M1_MAP_RESTORE_ANALYSIS.md\n?? docs/M1_N1_APPROVAL_SCOPE.md\n?? docs/M1_N1_EXEC_FORMAT_BLOCKED_2026-09-14.md\n?? docs/M1_N1_EXISTING_SERVER_RESUME_SCOPE.md\n?? docs/M1_N1_INTEROP_BLOCKED_2026-09-14.json\n?? docs/M1_N1_INTEROP_BLOCKED_2026-09-14.md\n?? docs/M1_N1_MODE_PREFLIGHT_BLOCKED_2026-09-14.json\n?? docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.json\n?? docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.md\n?? docs/M1_N1_REOPEN_RESULT_2026-09-14.md\n?? docs/M1_N1_SERVER_ABSENT_2026-09-14.json\n?? docs/M1_N1_SITE_PREFLIGHT_BLOCKED_2026-09-14.json\n?? docs/M1_N1_TIMESTAMP_BLOCKED_2026-09-14.md\n?? docs/M1_PRE_C_FIX_PLAN.md\n?? docs/M1_PRE_C_FIX_RESULT.md\n?? docs/M1_PRE_C_TEST_EVIDENCE.json\n?? docs/M1_RESUME_A_RESULT.md\n?? docs/M1_RESUME_SCOPE.md\n?? docs/M1_TIMESTAMP_FIX_EVIDENCE.json\n?? docs/M1_TIMESTAMP_FIX_PLAN.md\n?? docs/M1_TIMESTAMP_FIX_RESULT.md\n?? docs/M1_TOWN02_API_PREP_EVIDENCE.json\n?? docs/M1_TOWN02_API_PREP_RESULT.md\n?? docs/M1_TOWN02_OPERATION_PLAN.md\n?? docs/M1_TOWN02_PREFLIGHT_PLAN.md\n?? docs/M1_TOWN02_PREFLIGHT_RESULT.md\n?? docs/M1_TOWN02_PREFLIGHT_TEST_EVIDENCE.json\n?? docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.json\n?? docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.md\n?? docs/M1_WINDOWS_SERVER_IDENTITY_2026-09-14.json\n?? docs/M2_C1_EVIDENCE_2026-09-17.json\n?? docs/M2_C1_FIRST_RUN_2026-09-17.md\n?? docs/M2_C1_RECOVERY_EVIDENCE_2026-09-17.json\n?? docs/M2_C1_RETRY01_2026-09-17.md\n?? docs/M2_C1_RETRY02_2026-09-17.md\n?? docs/M2_C5_N1_BLOCKED_2026-09-17.json\n?? docs/M2_C5_N1_BLOCKED_2026-09-17.md\n?? docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.json\n?? docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.md\n?? docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.json\n?? docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.md\n?? docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.json\n?? docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.md\n?? scripts/run_m1_windows_session.ps1\n?? tests/test_m1_windows_session.ps1\n",
+    "unchanged": true,
+    "changed_existing_files": []
+  }
+}

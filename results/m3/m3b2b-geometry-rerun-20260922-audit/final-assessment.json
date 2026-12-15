@@ -1,0 +1,242 @@
+{
+  "run_id": "m3b2b-20260922-front-empty-geometry-03",
+  "verdict": "PASS",
+  "checks": {
+    "runtime": true,
+    "raw_checks": true,
+    "no_errors": true,
+    "server_exit": true,
+    "baseline_restored": true,
+    "sensor_only": true,
+    "no_unexpected_invalid": true,
+    "raw_identity": true,
+    "stamp_preserved": true,
+    "geometry": true,
+    "config_same": true,
+    "windows_same_relative": true,
+    "actual_files_match": true,
+    "final_byte_agreement": true,
+    "final_count_agreement": true,
+    "ledger_audit": true,
+    "total_budget": true,
+    "final_summary": true,
+    "drained": true,
+    "all_callbacks_accounted": true,
+    "all_packets_accounted": true,
+    "no_stray": true,
+    "json_parse": true,
+    "historical_hashes": true,
+    "tested_source_unchanged": true
+  },
+  "original_runtime_status": "RUNTIME_PASS_PENDING_SERVER_EXIT",
+  "actual_raw_collection_verified": true,
+  "checkpoints": {
+    "code": "7c9e76faa6cd350c0677f6fa9add6124373bc76c",
+    "docs": "e445899367b7bfcbbf70b809bdb7e4ac455a4e3e"
+  },
+  "actual_attempts": 1,
+  "control_cycles": 426,
+  "state_counts": {
+    "INITIALIZING": 1,
+    "READY": 426
+  },
+  "gt_fallback_count": 0,
+  "final_progress_m": 89.76099712123823,
+  "final_segment": 44,
+  "driving": {
+    "pass": true,
+    "checks": {
+      "endpoint_stop": true,
+      "cross_track_rmse": true,
+      "cross_track_max": true,
+      "lane_footprint": true,
+      "speed_mae": true,
+      "cruise_samples": true,
+      "speed_peak": true,
+      "frames": true,
+      "recovery": true
+    },
+    "sample_count": 426,
+    "cruise_sample_count": 219,
+    "cruise_speed_mae_mps": 0.3867694359506176,
+    "cross_track_rmse_m": 0.0011845010626327197,
+    "cross_track_max_m": 0.004362273190166763,
+    "min_lane_margin_m": 1.0745024247789519,
+    "peak_speed_mps": 6.133108483927304,
+    "final_speed_mps": 0.0,
+    "remaining_m": 0.24758434182535893,
+    "endpoint_distance_m": 0.2475853484707225,
+    "simulation_seconds": 21.35000031813979,
+    "gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 40.49129940196872,
+      "last_timestamp": 41.49129941686988,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 40.49129940196872,
+      "stop_end_timestamp_s": 41.49129941686988,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 1.4654943925052066e-14
+    }
+  },
+  "sensor_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 40.49129940196872,
+    "last_timestamp": 41.49129941686988,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 40.49129940196872,
+    "stop_end_timestamp_s": 41.49129941686988,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 1.4654943925052066e-14
+  },
+  "gt_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 40.49129940196872,
+    "last_timestamp": 41.49129941686988,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 40.49129940196872,
+    "stop_end_timestamp_s": 41.49129941686988,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 1.4654943925052066e-14
+  },
+  "collisions": [],
+  "callbacks": {
+    "rgb": 457,
+    "radar": 457
+  },
+  "accepted": {
+    "rgb": 457,
+    "radar": 457
+  },
+  "pairs": 457,
+  "streams": {
+    "rgb": {
+      "received": 457,
+      "accepted": 457,
+      "rejected": 0,
+      "duplicates": 0,
+      "out_of_order_arrivals": 0,
+      "arrival_timestamp_regressions": 0,
+      "missing_frame_gaps": 0,
+      "recovered_gap_frames": 0,
+      "evicted_unpaired": 0,
+      "finalized_unpaired": 0,
+      "too_old": 0,
+      "unresolved_gap_frames": 0,
+      "pending_unpaired": 0,
+      "retained_stamp_count": 16,
+      "pending_frames": [],
+      "high_frame": 13917
+    },
+    "radar": {
+      "received": 457,
+      "accepted": 457,
+      "rejected": 0,
+      "duplicates": 0,
+      "out_of_order_arrivals": 0,
+      "arrival_timestamp_regressions": 0,
+      "missing_frame_gaps": 0,
+      "recovered_gap_frames": 0,
+      "evicted_unpaired": 0,
+      "finalized_unpaired": 0,
+      "too_old": 0,
+      "unresolved_gap_frames": 0,
+      "pending_unpaired": 0,
+      "retained_stamp_count": 16,
+      "pending_frames": [],
+      "high_frame": 13917
+    }
+  },
+  "radar_detection_count": 19606,
+  "raw_depth_m": {
+    "count": 19606,
+    "mean": 31.64813710295107,
+    "min": 8.207024574279785,
+    "max": 61.6550178527832,
+    "p95": 59.59712314605713,
+    "rmse": 35.382489372181475
+  },
+  "forward_depth_m": {
+    "count": 19606,
+    "mean": 31.40793148360201,
+    "min": 7.928605280548569,
+    "max": 59.999565441448496,
+    "p95": 59.43372375912378,
+    "rmse": 35.14362321480612
+  },
+  "raw_depth_above_range_count": 303,
+  "above_range_geometry_pass_count": 303,
+  "radar_geometry_reject_count": 0,
+  "static_packets_per_sensor": 30,
+  "armed_frame": 13460,
+  "final_frame": 13917,
+  "ingress_peak_packets": 1,
+  "ingress_peak_bytes": 3686400,
+  "in_flight_peak": 1,
+  "timing_samples_discarded": 786,
+  "pair_samples_discarded": 329,
+  "camera_count": 22,
+  "camera_bytes": 81100800,
+  "total_run_bytes": 90221375,
+  "json_file_count": 12,
+  "startup_radial_velocity_diagnostic": {
+    "first_frame": 13461,
+    "first_packet_mps": {
+      "count": 40,
+      "mean": 2679.068463134766,
+      "min": 2122.156005859375,
+      "max": 3070.813720703125,
+      "p95": 3042.452526855469,
+      "rmse": 2691.3172734071272
+    },
+    "subsequent_mps": {
+      "count": 19566,
+      "mean": -3.585728608258545,
+      "min": -6.127132892608643,
+      "max": 0.0009796913946047425,
+      "p95": 0.0,
+      "rmse": 4.2308024059717155
+    },
+    "packets_with_abs_velocity_above_100_mps": [
+      {
+        "frame": 13461,
+        "count": 40
+      }
+    ],
+    "threshold_is_diagnostic_only": true,
+    "cause": "UNCONFIRMED; not a longitudinal-speed estimate"
+  },
+  "historical_hashes": [
+    {
+      "run_id": "m3b2b-20260922-front-empty-01",
+      "count": 16,
+      "mismatch": []
+    },
+    {
+      "run_id": "m3b2b-20260922-front-empty-diagnostic-02",
+      "count": 16,
+      "mismatch": []
+    }
+  ],
+  "tested_source_mismatch": [],
+  "server_exit": 0,
+  "server_pid": 29156,
+  "note": "Normal FINAL core actual_file_integrity label remains NOT_VERIFIED; actual writer audit and independent file audit above verify persistence. Not Perception verification."
+}

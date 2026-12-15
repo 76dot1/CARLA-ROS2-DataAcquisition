@@ -1,0 +1,143 @@
+{
+  "observed_at": "2026-09-17T22:23:31.197078+09:00",
+  "client_version": "0.9.16",
+  "server_version": "0.9.16",
+  "map": "Town02",
+  "actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "settings": {
+    "synchronous_mode": false,
+    "no_rendering_mode": false,
+    "fixed_delta_seconds": null,
+    "substepping": true,
+    "max_substep_delta_time": 0.01,
+    "max_substeps": 10,
+    "max_culling_distance": 0.0,
+    "deterministic_ragdolls": true,
+    "tile_stream_distance": 3000.0,
+    "actor_active_distance": 2000.0,
+    "spectator_as_ego": true
+  },
+  "weather": {
+    "cloudiness": 10.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": 250.0,
+    "sun_altitude_angle": 30.0,
+    "fog_density": 10.0,
+    "fog_distance": 60.0,
+    "fog_falloff": 0.8999999761581421,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.029999999329447746,
+    "rayleigh_scattering_scale": 0.03310000151395798,
+    "dust_storm": 0.0
+  },
+  "view": {
+    "location": {
+      "x": 108.27999877929688,
+      "y": 307.8599853515625,
+      "z": 4.309999942779541
+    },
+    "rotation": {
+      "pitch": 0.0,
+      "yaw": -5.801944255828857,
+      "roll": 0.0
+    }
+  },
+  "simulation_snapshot": {
+    "id": 9599100367381963930,
+    "frame": 7377,
+    "timestamp": {
+      "elapsed_seconds": 6.259987596422434,
+      "delta_seconds": 0.003621600568294525,
+      "platform_timestamp": 16829009.9081301
+    }
+  },
+  "server_pid": 29180,
+  "server_process_start_time": "2026-09-17T22:22:05.453335+09:00",
+  "events": [
+    {
+      "stage": "client",
+      "started_at": "2026-09-17T22:23:31.115621+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.117878+09:00",
+      "elapsed_s": 0.002297994000000969
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-17T22:23:31.117921+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.117939+09:00",
+      "elapsed_s": 2.2562999999919953e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-17T22:23:31.117945+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.118460+09:00",
+      "elapsed_s": 0.0005302419999999586
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-17T22:23:31.118478+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.143839+09:00",
+      "elapsed_s": 0.025424713000001375
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-17T22:23:31.143911+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.178279+09:00",
+      "elapsed_s": 0.03442064299999892,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-17T22:23:31.178341+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.186160+09:00",
+      "elapsed_s": 0.007866104999999735
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-17T22:23:31.186309+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.188060+09:00",
+      "elapsed_s": 0.0017687580000007586
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-17T22:23:31.188079+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.191954+09:00",
+      "elapsed_s": 0.003924334000000584
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-17T22:23:31.192030+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.196973+09:00",
+      "elapsed_s": 0.004984670999998997
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-17T22:23:31.197022+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.197041+09:00",
+      "elapsed_s": 2.1972000000758385e-05
+    },
+    {
+      "stage": "snapshot",
+      "started_at": "2026-09-17T22:23:31.197060+09:00",
+      "ok": true,
+      "finished_at": "2026-09-17T22:23:31.197068+09:00",
+      "elapsed_s": 1.144099999983439e-05
+    }
+  ]
+}

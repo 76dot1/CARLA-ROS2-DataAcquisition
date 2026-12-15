@@ -1,0 +1,664 @@
+{
+  "status": "LIMITED ACTUAL PASS",
+  "run_id": "m3combined-20260930-red-moving-lead-512-01",
+  "actual_runs": 1,
+  "model": {
+    "load_s": 2.8851171470000168,
+    "weight_sha256": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d",
+    "device": "cuda:0",
+    "precision": "FP32 eager",
+    "resolution": 384,
+    "input_override": {
+      "default_resolution": 384,
+      "model_construction_resolution": 384,
+      "requested_resolution": 512,
+      "applied_shape": [
+        1,
+        3,
+        512,
+        512
+      ],
+      "dtype": "float32",
+      "forward_calls": 516,
+      "original_bbox_size": [
+        1280,
+        720
+      ]
+    },
+    "warmup": {
+      "phase": "DETECTOR_WARMING",
+      "sealed": false,
+      "failure": null,
+      "worker_alive": true,
+      "unfinished_frame_at_seal": null,
+      "failed_frames_total": 0,
+      "anchor": null,
+      "camera_hz": 20.0,
+      "nominal_detector_hz": 10.0,
+      "counts": {
+        "camera_frames": 0,
+        "eligible": 0,
+        "scheduled": 0,
+        "processed": 0,
+        "success_empty": 0,
+        "success_detected": 0,
+        "failure": 0,
+        "superseded": 0,
+        "cancelled_pending": 0,
+        "not_scheduled": 0,
+        "rejected_input": 0,
+        "skipped_busy": 0,
+        "events": 0,
+        "results_evicted": 0,
+        "candidate_count": 0,
+        "abandoned_active": 0
+      },
+      "pending_count": 0,
+      "active_frame": null,
+      "peak_pending": 0,
+      "warmup_completed": 10,
+      "warmup_recent_durations_s": [
+        2.0555716150000194,
+        0.028846557999997913,
+        0.01902005099998405,
+        0.021706322,
+        0.022097656999989113,
+        0.059163228999977946,
+        0.0352969999999857,
+        0.02879669500001114,
+        0.050944334999996954,
+        0.04791341999998622
+      ],
+      "retained_results": 0,
+      "event_samples_discarded": 0,
+      "durations": {
+        "completed": 0,
+        "retained": 0,
+        "discarded": 0,
+        "lifetime_mean_s": null,
+        "lifetime_max_s": null,
+        "recent_p50_s": null,
+        "recent_p95_s": null
+      },
+      "policy": {
+        "frame_stride": 2,
+        "fixed_delta_s": 0.05,
+        "event_capacity": 1024,
+        "result_capacity": 1240,
+        "duration_capacity": 1240
+      },
+      "actual_shadow": "NOT_RUN"
+    },
+    "warmup_forward_calls": 10
+  },
+  "commands": {
+    "command_call_attempts": 1014,
+    "command_call_returns": 1014,
+    "completed_control_cycles": 1014,
+    "safety_cycle_calls": 0
+  },
+  "modes": {
+    "STARTUP": 672,
+    "NORMAL": 342
+  },
+  "phase_edges": [
+    {
+      "action": "FAST",
+      "source_frame": 12655,
+      "source_time": 47.02767890319228,
+      "consume_frame": 12656,
+      "consume_time": 47.07767890393734,
+      "consume_monotonic": 208.240499885
+    },
+    {
+      "action": "SLOW",
+      "source_frame": 12915,
+      "source_time": 60.02767909690738,
+      "consume_frame": 12916,
+      "consume_time": 60.077679097652435,
+      "consume_monotonic": 222.094438003
+    },
+    {
+      "action": "STOP",
+      "source_frame": 13235,
+      "source_time": 76.02767933532596,
+      "consume_frame": 13236,
+      "consume_time": 76.07767933607101,
+      "consume_monotonic": 239.724988821
+    }
+  ],
+  "elapsed_s": 50.70000075548887,
+  "qualified_deceleration": [
+    {
+      "start": {
+        "frame": 13112,
+        "time": 69.87767924368382,
+        "ego_sensor_speed_mps": 1.9662515316213935,
+        "ego_gt_speed_mps": 1.964468098259726,
+        "target_mps": 1.954717356696494,
+        "lead_longitudinal_mps": 0.24562424308332992,
+        "lead_progress_m": 8.215312325162582,
+        "caps": {
+          "request_mps": 2.0,
+          "lead_effective_cap_mps": 2.0,
+          "signal_effective_cap_mps": 1.954717356696494,
+          "endpoint_effective_cap_mps": 2.0
+        }
+      },
+      "end": {
+        "frame": 13118,
+        "time": 70.17767924815416,
+        "ego_sensor_speed_mps": 1.2887586058195366,
+        "ego_gt_speed_mps": 0.8306454410277893,
+        "target_mps": 1.297178885128059,
+        "lead_longitudinal_mps": 0.24562424320937362,
+        "lead_progress_m": 8.275370863494611,
+        "caps": {
+          "request_mps": 2.0,
+          "lead_effective_cap_mps": 1.9145145438010065,
+          "signal_effective_cap_mps": 1.297178885128059,
+          "endpoint_effective_cap_mps": 2.0
+        }
+      },
+      "samples": 7,
+      "qualified": true,
+      "duration_s": 0.30000000447034836,
+      "lead_forward_displacement_m": 0.06005853833202934
+    }
+  ],
+  "dominant_moving_cycles": 124,
+  "first_normal_stop_start": {
+    "start_frame": 13133,
+    "end_frame": 13257,
+    "start_time": 70.92767925933003,
+    "end_time": 77.12767935171723,
+    "duration_s": 6.200000092387199,
+    "samples": 125
+  },
+  "first_red_hold_event": {
+    "name": "RED_HOLD",
+    "trigger_frame": 13153,
+    "trigger_time": 71.9276792742312,
+    "image_frame": 13153,
+    "image_time": 71.9276792742312,
+    "semantics": "next consumed actual RGB; trigger and image frames are separate"
+  },
+  "normal_stop_hold_s": 6.200000092387199,
+  "final_both_stop_hold_s": 1.0500000156462193,
+  "lead_age": {
+    "n": 1011,
+    "min": 0.0,
+    "max": 0.15000000223517418,
+    "mean": 0.08095944729936701,
+    "p50": 0.10000000149011612,
+    "p95": 0.15000000223517418
+  },
+  "signal_age": {
+    "n": 1014,
+    "min": 0.0,
+    "max": 0.05000000074505806,
+    "mean": 0.049358975094480395,
+    "p50": 0.05000000074505806,
+    "p95": 0.05000000074505806
+  },
+  "freshness_errors": [],
+  "gap": {
+    "n": 1014,
+    "min": 5.58911836437673,
+    "max": 21.024301098644127,
+    "mean": 10.622551019444256,
+    "p50": 8.0000001867338,
+    "p95": 19.873565291738682
+  },
+  "final_gt_gap": 6.562417333110336,
+  "ego_line_margin": {
+    "n": 1014,
+    "min": 1.9975116788433707,
+    "max": 19.563261664421926,
+    "mean": 15.612456113800814,
+    "p50": 19.563261664421926,
+    "p95": 19.563261664421926
+  },
+  "ego_endpoint_remaining": {
+    "n": 1014,
+    "min": 1.5006875631381007,
+    "max": 19.066435074546337,
+    "mean": 15.115629868915352,
+    "p50": 19.066435074546337,
+    "p95": 19.066435074546337
+  },
+  "lead_min_xodr_s": 2.253102594644512,
+  "lead_max_front_m": 9.459207661754817,
+  "support": {
+    "n": 506,
+    "min": 9,
+    "max": 63,
+    "mean": 38.351778656126484,
+    "p50": 42.0,
+    "p95": 56.0
+  },
+  "observations": 506,
+  "exists": 506,
+  "same_source_evaluation_n": 506,
+  "gt_bbox_method": "evaluation-only rigid camera mount from same-frame ego transform + stored GT lead vertices; geometric bbox, not occlusion truth",
+  "iou": {
+    "n": 506,
+    "min": 0.3853530954494175,
+    "max": 0.9626830297416177,
+    "mean": 0.8275792723572587,
+    "p50": 0.8116001061016571,
+    "p95": 0.9299957848643404
+  },
+  "iou_counts": {
+    "0.3": 506,
+    "0.5": 501,
+    "0.7": 484
+  },
+  "gap_error": {
+    "n": 506,
+    "bias": 0.017702255773875488,
+    "mae": 0.017702255773875488,
+    "rmse": 0.01858551199193131,
+    "p95_abs": 0.027248706773147724,
+    "max_abs": 0.06001528213623786
+  },
+  "relative_speed_error": {
+    "n": 506,
+    "bias": 0.0003996932058835566,
+    "mae": 0.0026238208060500195,
+    "rmse": 0.015836754762747752,
+    "p95_abs": 0.004444986858487446,
+    "max_abs": 0.23548097565925977
+  },
+  "worst_gap": {
+    "frame": 12867,
+    "timestamp": 57.62767906114459,
+    "candidate": 0,
+    "bbox": [
+      609.2791137695312,
+      373.0966796875,
+      670.8975830078125,
+      423.3450622558594
+    ],
+    "gt_bbox": [
+      609.9310526673526,
+      373.31123357912793,
+      670.4823832129587,
+      425.7924190772245
+    ],
+    "iou": 0.9337927005382024,
+    "confidence": 0.8496954441070557,
+    "support": 14,
+    "gap": 18.533361553858487,
+    "gt_gap": 18.47334627172225,
+    "gap_error": 0.06001528213623786,
+    "relative_speed": 0.9536743760108948,
+    "gt_relative_speed": 0.9540795382845727,
+    "relative_speed_error": -0.0004051622736779281
+  },
+  "worst_iou": {
+    "frame": 12799,
+    "timestamp": 54.22767901048064,
+    "candidate": 51,
+    "bbox": [
+      610.9696655273438,
+      378.45611572265625,
+      671.486328125,
+      408.4981689453125
+    ],
+    "gt_bbox": [
+      603.470388978154,
+      375.4746888106056,
+      676.8691241216671,
+      439.7519187968086
+    ],
+    "iou": 0.3853530954494175,
+    "confidence": 0.10483081638813019,
+    "support": 12,
+    "gap": 15.097428518867009,
+    "gt_gap": 15.075330040756832,
+    "gap_error": 0.022098478110176956,
+    "relative_speed": 0.953636109828949,
+    "gt_relative_speed": 0.9540794190948412,
+    "relative_speed_error": -0.0004433092658922
+  },
+  "max_adjacent_gap": 0.18509786991448252,
+  "detector": {
+    "phase": "DETECTOR_FINISHED",
+    "sealed": true,
+    "failure": null,
+    "worker_alive": false,
+    "unfinished_frame_at_seal": null,
+    "failed_frames_total": 0,
+    "anchor": {
+      "timestamp_s": 26.42767859622836,
+      "frame": 12243
+    },
+    "camera_hz": 20.0,
+    "nominal_detector_hz": 10.0,
+    "counts": {
+      "camera_frames": 1013,
+      "eligible": 506,
+      "scheduled": 506,
+      "processed": 506,
+      "success_empty": 0,
+      "success_detected": 506,
+      "failure": 0,
+      "superseded": 0,
+      "cancelled_pending": 0,
+      "not_scheduled": 507,
+      "rejected_input": 0,
+      "skipped_busy": 0,
+      "events": 2025,
+      "results_evicted": 0,
+      "candidate_count": 14247,
+      "abandoned_active": 0
+    },
+    "pending_count": 0,
+    "active_frame": null,
+    "peak_pending": 1,
+    "warmup_completed": 10,
+    "warmup_recent_durations_s": [
+      2.0555716150000194,
+      0.028846557999997913,
+      0.01902005099998405,
+      0.021706322,
+      0.022097656999989113,
+      0.059163228999977946,
+      0.0352969999999857,
+      0.02879669500001114,
+      0.050944334999996954,
+      0.04791341999998622
+    ],
+    "retained_results": 506,
+    "event_samples_discarded": 1001,
+    "durations": {
+      "completed": 506,
+      "retained": 506,
+      "discarded": 0,
+      "lifetime_mean_s": 0.024890386171936382,
+      "lifetime_max_s": 0.06043800599999827,
+      "recent_p50_s": 0.020626098500002854,
+      "recent_p95_s": 0.05227352949999897
+    },
+    "policy": {
+      "frame_stride": 2,
+      "fixed_delta_s": 0.05,
+      "event_capacity": 1024,
+      "result_capacity": 1240,
+      "duration_capacity": 1240
+    },
+    "actual_shadow": "NOT_RUN"
+  },
+  "callbacks": {
+    "rgb": 1044,
+    "radar": 1044
+  },
+  "loss_evidence": {
+    "loss": null,
+    "saved": [],
+    "missing": [],
+    "secondary_errors": [],
+    "capacity": 4,
+    "metadata_limit_per_frame": 524288,
+    "reserved_disk_bytes": 16859136,
+    "peak_rgb_bytes": 14745600,
+    "evicted": 502,
+    "scheduler_observer_errors": [],
+    "association_trace_errors": []
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_142": true,
+    "destroy_141": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true,
+    "scenario_cleanup": {
+      "owned_actor_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "requested_destroy_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "destroy_call_results": [
+        {
+          "actor_id": 140,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 139,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 135,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 136,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 137,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 138,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 141,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 142,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        }
+      ],
+      "action_verdict": "PASS",
+      "post_world_actor_ids": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      },
+      "enumeration_scope": [
+        "vehicle.*",
+        "walker.*",
+        "sensor.*"
+      ],
+      "owned_actor_ids_remaining": [],
+      "unexpected_actor_ids_remaining": [],
+      "all_dynamic_actors_absent": true,
+      "verification_error": null,
+      "absence_verdict": "PASS",
+      "handle_level_diagnostics": {},
+      "cleanup_verdict": "PASS"
+    },
+    "detector_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post": {
+    "observed_at": "2026-09-30T23:46:52.161085+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    },
+    "simulation_snapshot": {
+      "id": 5862107224272811928,
+      "frame": 13404,
+      "timestamp": {
+        "elapsed_seconds": 77.64314675331116,
+        "delta_seconds": 0.0024522989988327026,
+        "platform_timestamp": 16834011.1814466
+      }
+    }
+  },
+  "server": {
+    "State": "EXIT_OBSERVED",
+    "Plan": {
+      "Executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "WorkingDirectory": "D:\\CARLA\\0.9.16",
+      "MapEvidence": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\Town02.umap",
+      "Arguments": [
+        "/Game/Carla/Maps/Town02",
+        "-windowed",
+        "-ResX=1280",
+        "-ResY=720",
+        "-quality-level=Low",
+        "-nosound",
+        "-carla-rpc-port=2000",
+        "-NoSplash"
+      ],
+      "RequestedRenderer": "Default",
+      "Stdout": null,
+      "Stderr": null,
+      "Blockers": [],
+      "CanStart": true,
+      "EngineLogCandidate": "C:\\Users\\thk0631\\AppData\\Local\\CarlaUE4\\Saved\\Logs",
+      "DirectMapStart": "NOT_RUN",
+      "Environment": {
+        "DFree": 194317127680,
+        "ProcessCount": 0,
+        "CFree": 61240156160,
+        "PortCount": 0
+      }
+    },
+    "ObservedAt": "2026-09-30T23:47:19.8712731+09:00",
+    "ExitCode": 0,
+    "ServerPid": 20312,
+    "CreatedAt": "2026-09-30T14:44:52.4359481Z"
+  },
+  "server_close": {
+    "ports": [],
+    "request_at": "2026-09-30T23:47:18.6117799+09:00",
+    "close_messages": 3,
+    "exit_code": null,
+    "pid": 20312,
+    "forced_termination": false,
+    "exited": true,
+    "created_utc": "2026-09-30T14:44:52.4359481Z",
+    "identity_match": true,
+    "path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+    "finished_at": "2026-09-30T23:47:20.0250971+09:00"
+  },
+  "raw_bytes": 143934529,
+  "source_changes": [],
+  "startup_missing_lead_frames": [
+    12244,
+    12245,
+    12246
+  ],
+  "normal_stop_segments": [
+    {
+      "start_frame": 13119,
+      "end_frame": 13119,
+      "start_time": 70.22767924889922,
+      "end_time": 70.22767924889922,
+      "duration_s": 0.0,
+      "samples": 1
+    },
+    {
+      "start_frame": 13133,
+      "end_frame": 13257,
+      "start_time": 70.92767925933003,
+      "end_time": 77.12767935171723,
+      "duration_s": 6.200000092387199,
+      "samples": 125
+    }
+  ],
+  "final_speed": {
+    "sensor": 0.0,
+    "gt": 0.0
+  },
+  "normal_approach_m": 17.565747511408237
+}

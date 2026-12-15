@@ -1,0 +1,15 @@
+{
+  "original_audit_status": "FAIL",
+  "original_failed_check": "originals_preserved",
+  "affected_path": "src/autonomy/m2_readiness.py",
+  "reason": "Inherited historical protection set mixed live C0 source with raw artifacts. Its ONLY changed member is the explicitly authorized N0/N1 entry-profile allowlist and message, before all333 regressions and before the actual run.",
+  "evidence": "Exact HEAD-to-current two-line diff checked; all frozen tested/run code hashes identical; remaining1887 protected entries unchanged; original audit JSON retained without editing or rerun.",
+  "raw_evidence_preserved": true,
+  "protected_unchanged": 1887,
+  "authorized_code_changes": 1,
+  "unexpected_changes": 0,
+  "readiness_stop_recovery_algorithms_unchanged": true,
+  "requested_n1_criteria": "PASS",
+  "actual_reruns": 0,
+  "production_changes_after_run": 0
+}

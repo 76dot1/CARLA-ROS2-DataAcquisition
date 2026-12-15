@@ -1,0 +1,1387 @@
+{
+  "status": "PASS",
+  "controls": 13,
+  "unique_rgb_sources": 12,
+  "packet_sensor_id": "139",
+  "packet_pose_time_mismatches": 0,
+  "rows": [
+    {
+      "control_frame": 35245,
+      "source_frame": 35244,
+      "packet": {
+        "ingress_sequence": 86,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 78.45867826417089,
+          "frame": 35244,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25558953000000,
+        "enqueue_monotonic_ns": 25558968000000,
+        "consumed_monotonic_ns": 25558968000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": false,
+        "collector_sequence": 86,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35244,
+          "measurement_timestamp_s": 78.45867826417089,
+          "arrival_monotonic_s": 25558.953,
+          "collection_frame": 35244,
+          "collection_timestamp_s": 78.45867826417089,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35244,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 86,
+        "kind": "rgb",
+        "frame": 35244,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35244,
+        "sensor_timestamp_s": 78.45867826417089,
+        "latitude": 0.0016859695666224315,
+        "longitude": 0.0010577482489415669,
+        "altitude": 0.21507255733013153,
+        "arrival_sequence": 86,
+        "arrival_monotonic_s": 25558.953,
+        "collection_frame": 35244,
+        "collection_simulation_time_s": 78.45867826417089,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35244,
+        "sensor_timestamp_s": 78.45867826417089,
+        "compass": 4.712847709655762,
+        "accelerometer": [
+          0.0,
+          0.0,
+          9.80615234375
+        ],
+        "gyroscope": [
+          3.7343338021855743e-07,
+          1.6760795062964462e-07,
+          5.951017456595764e-12
+        ],
+        "arrival_sequence": 85,
+        "arrival_monotonic_s": 25558.953,
+        "collection_frame": 35244,
+        "collection_simulation_time_s": 78.45867826417089,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "source_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35244,
+        "request_monotonic_ns": 25558953000000,
+        "return_monotonic_ns": 25558953000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35245,
+        "request_monotonic_ns": 25559015000000,
+        "return_monotonic_ns": 25559015000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35257,
+      "source_frame": 35256,
+      "packet": {
+        "ingress_sequence": 110,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.05867827311158,
+          "frame": 35256,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25559703000000,
+        "enqueue_monotonic_ns": 25559703000000,
+        "consumed_monotonic_ns": 25559703000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": false,
+        "collector_sequence": 110,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35256,
+          "measurement_timestamp_s": 79.05867827311158,
+          "arrival_monotonic_s": 25559.703,
+          "collection_frame": 35256,
+          "collection_timestamp_s": 79.05867827311158,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35256,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 110,
+        "kind": "rgb",
+        "frame": 35256,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35256,
+        "sensor_timestamp_s": 79.05867827311158,
+        "latitude": 0.0016859662755802757,
+        "longitude": 0.0010520526837685153,
+        "altitude": 0.21350917220115662,
+        "arrival_sequence": 109,
+        "arrival_monotonic_s": 25559.703,
+        "collection_frame": 35256,
+        "collection_simulation_time_s": 79.05867827311158,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35256,
+        "sensor_timestamp_s": 79.05867827311158,
+        "compass": 4.712973117828369,
+        "accelerometer": [
+          5.831594467163086,
+          0.006662731058895588,
+          9.750560760498047
+        ],
+        "gyroscope": [
+          -1.3106740880175494e-05,
+          -0.011348389089107513,
+          -0.00020696507999673486
+        ],
+        "arrival_sequence": 110,
+        "arrival_monotonic_s": 25559.703,
+        "collection_frame": 35256,
+        "collection_simulation_time_s": 79.05867827311158,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "source_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35256,
+        "request_monotonic_ns": 25559703000000,
+        "return_monotonic_ns": 25559703000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35257,
+        "request_monotonic_ns": 25559765000000,
+        "return_monotonic_ns": 25559765000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35258,
+      "source_frame": 35257,
+      "packet": {
+        "ingress_sequence": 112,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.10867827385664,
+          "frame": 35257,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25559765000000,
+        "enqueue_monotonic_ns": 25559765000000,
+        "consumed_monotonic_ns": 25559765000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": false,
+        "collector_sequence": 112,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35257,
+          "measurement_timestamp_s": 79.10867827385664,
+          "arrival_monotonic_s": 25559.765,
+          "collection_frame": 35257,
+          "collection_timestamp_s": 79.10867827385664,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35257,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 112,
+        "kind": "rgb",
+        "frame": 35257,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35257,
+        "sensor_timestamp_s": 79.10867827385664,
+        "latitude": 0.0016859654528196249,
+        "longitude": 0.0010508314317297224,
+        "altitude": 0.2133764922618866,
+        "arrival_sequence": 111,
+        "arrival_monotonic_s": 25559.765,
+        "collection_frame": 35257,
+        "collection_simulation_time_s": 79.10867827385664,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35257,
+        "sensor_timestamp_s": 79.10867827385664,
+        "compass": 4.712984085083008,
+        "accelerometer": [
+          6.522884845733643,
+          -0.003812323557212949,
+          9.739906311035156
+        ],
+        "gyroscope": [
+          2.3490520106861368e-05,
+          -0.014171533286571503,
+          0.0005748664261773229
+        ],
+        "arrival_sequence": 112,
+        "arrival_monotonic_s": 25559.765,
+        "collection_frame": 35257,
+        "collection_simulation_time_s": 79.10867827385664,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "source_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35257,
+        "request_monotonic_ns": 25559765000000,
+        "return_monotonic_ns": 25559765000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35258,
+        "request_monotonic_ns": 25559828000000,
+        "return_monotonic_ns": 25559828000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35259,
+      "source_frame": 35258,
+      "packet": {
+        "ingress_sequence": 114,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.1586782746017,
+          "frame": 35258,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25559828000000,
+        "enqueue_monotonic_ns": 25559828000000,
+        "consumed_monotonic_ns": 25559828000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": false,
+        "collector_sequence": 114,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35258,
+          "measurement_timestamp_s": 79.1586782746017,
+          "arrival_monotonic_s": 25559.828,
+          "collection_frame": 35258,
+          "collection_timestamp_s": 79.1586782746017,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35258,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 114,
+        "kind": "rgb",
+        "frame": 35258,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35258,
+        "sensor_timestamp_s": 79.1586782746017,
+        "latitude": 0.0016859644929321663,
+        "longitude": 0.0010494654422636951,
+        "altitude": 0.21324656903743744,
+        "arrival_sequence": 113,
+        "arrival_monotonic_s": 25559.828,
+        "collection_frame": 35258,
+        "collection_simulation_time_s": 79.1586782746017,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35258,
+        "sensor_timestamp_s": 79.1586782746017,
+        "compass": 4.712981700897217,
+        "accelerometer": [
+          6.534114360809326,
+          -0.0037858884315937757,
+          9.748666763305664
+        ],
+        "gyroscope": [
+          3.4675504139158875e-05,
+          -0.009418925270438194,
+          -1.154098526967573e-06
+        ],
+        "arrival_sequence": 114,
+        "arrival_monotonic_s": 25559.828,
+        "collection_frame": 35258,
+        "collection_simulation_time_s": 79.1586782746017,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35258,
+        "request_monotonic_ns": 25559828000000,
+        "return_monotonic_ns": 25559828000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35259,
+        "request_monotonic_ns": 25559890000000,
+        "return_monotonic_ns": 25559890000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35260,
+      "source_frame": 35259,
+      "packet": {
+        "ingress_sequence": 116,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.20867827534676,
+          "frame": 35259,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25559890000000,
+        "enqueue_monotonic_ns": 25559890000000,
+        "consumed_monotonic_ns": 25559890000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": false,
+        "collector_sequence": 116,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35259,
+          "measurement_timestamp_s": 79.20867827534676,
+          "arrival_monotonic_s": 25559.89,
+          "collection_frame": 35259,
+          "collection_timestamp_s": 79.20867827534676,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35259,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 116,
+        "kind": "rgb",
+        "frame": 35259,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35259,
+        "sensor_timestamp_s": 79.20867827534676,
+        "latitude": 0.0016859636701716358,
+        "longitude": 0.0010480173823569287,
+        "altitude": 0.2132464200258255,
+        "arrival_sequence": 115,
+        "arrival_monotonic_s": 25559.89,
+        "collection_frame": 35259,
+        "collection_simulation_time_s": 79.20867827534676,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35259,
+        "sensor_timestamp_s": 79.20867827534676,
+        "compass": 4.712982177734375,
+        "accelerometer": [
+          3.749753713607788,
+          -0.007126219570636749,
+          9.826275825500488
+        ],
+        "gyroscope": [
+          1.189384056488052e-05,
+          0.007266320753842592,
+          7.441837169608334e-06
+        ],
+        "arrival_sequence": 116,
+        "arrival_monotonic_s": 25559.89,
+        "collection_frame": 35259,
+        "collection_simulation_time_s": 79.20867827534676,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35259,
+        "request_monotonic_ns": 25559890000000,
+        "return_monotonic_ns": 25559890000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35260,
+        "request_monotonic_ns": 25559953000000,
+        "return_monotonic_ns": 25559953000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35261,
+      "source_frame": 35260,
+      "packet": {
+        "ingress_sequence": 118,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.25867827609181,
+          "frame": 35260,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25559953000000,
+        "enqueue_monotonic_ns": 25559953000000,
+        "consumed_monotonic_ns": 25559953000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": false,
+        "collector_sequence": 118,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35260,
+          "measurement_timestamp_s": 79.25867827609181,
+          "arrival_monotonic_s": 25559.953,
+          "collection_frame": 35260,
+          "collection_timestamp_s": 79.25867827609181,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35260,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 118,
+        "kind": "rgb",
+        "frame": 35260,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35260,
+        "sensor_timestamp_s": 79.25867827609181,
+        "latitude": 0.0016859627102842189,
+        "longitude": 0.0010465706937190125,
+        "altitude": 0.2134464532136917,
+        "arrival_sequence": 117,
+        "arrival_monotonic_s": 25559.953,
+        "collection_frame": 35260,
+        "collection_simulation_time_s": 79.25867827609181,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35260,
+        "sensor_timestamp_s": 79.25867827609181,
+        "compass": 4.712982177734375,
+        "accelerometer": [
+          0.02076992765069008,
+          0.005080698058009148,
+          9.890270233154297
+        ],
+        "gyroscope": [
+          -2.849676093319431e-06,
+          0.026603810489177704,
+          -5.8598861869541e-06
+        ],
+        "arrival_sequence": 118,
+        "arrival_monotonic_s": 25559.953,
+        "collection_frame": 35260,
+        "collection_simulation_time_s": 79.25867827609181,
+        "arrival_since_tick_request_s": 0.06300000000192085
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35260,
+        "request_monotonic_ns": 25559953000000,
+        "return_monotonic_ns": 25559953000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35261,
+        "request_monotonic_ns": 25560015000000,
+        "return_monotonic_ns": 25560015000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35262,
+      "source_frame": 35261,
+      "packet": {
+        "ingress_sequence": 120,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.30867827683687,
+          "frame": 35261,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25560015000000,
+        "enqueue_monotonic_ns": 25560015000000,
+        "consumed_monotonic_ns": 25560015000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 120,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35261,
+          "measurement_timestamp_s": 79.30867827683687,
+          "arrival_monotonic_s": 25560.015,
+          "collection_frame": 35261,
+          "collection_timestamp_s": 79.30867827683687,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35261,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 120,
+        "kind": "rgb",
+        "frame": 35261,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35261,
+        "sensor_timestamp_s": 79.30867827683687,
+        "latitude": 0.001685961887523653,
+        "longitude": 0.0010451839295298891,
+        "altitude": 0.21381618082523346,
+        "arrival_sequence": 119,
+        "arrival_monotonic_s": 25560.015,
+        "collection_frame": 35261,
+        "collection_simulation_time_s": 79.30867827683687,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35261,
+        "sensor_timestamp_s": 79.30867827683687,
+        "compass": 4.712981700897217,
+        "accelerometer": [
+          -2.5965752601623535,
+          0.001621736097149551,
+          9.896068572998047
+        ],
+        "gyroscope": [
+          -1.06951774796471e-05,
+          0.03929001837968826,
+          -1.4616432054026518e-05
+        ],
+        "arrival_sequence": 120,
+        "arrival_monotonic_s": 25560.015,
+        "collection_frame": 35261,
+        "collection_simulation_time_s": 79.30867827683687,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35261,
+        "request_monotonic_ns": 25560015000000,
+        "return_monotonic_ns": 25560015000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35262,
+        "request_monotonic_ns": 25560078000000,
+        "return_monotonic_ns": 25560078000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35275,
+      "source_frame": 35274,
+      "packet": {
+        "ingress_sequence": 146,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 79.95867828652263,
+          "frame": 35274,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25560828000000,
+        "enqueue_monotonic_ns": 25560828000000,
+        "consumed_monotonic_ns": 25560828000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 146,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35274,
+          "measurement_timestamp_s": 79.95867828652263,
+          "arrival_monotonic_s": 25560.828,
+          "collection_frame": 35274,
+          "collection_timestamp_s": 79.95867828652263,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35274,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 146,
+        "kind": "rgb",
+        "frame": 35274,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35274,
+        "sensor_timestamp_s": 79.95867828652263,
+        "latitude": 0.0016859503688742398,
+        "longitude": 0.0010284112545775386,
+        "altitude": 0.21362395584583282,
+        "arrival_sequence": 146,
+        "arrival_monotonic_s": 25560.828,
+        "collection_frame": 35274,
+        "collection_simulation_time_s": 79.95867828652263,
+        "arrival_since_tick_request_s": 0.0470000000022992
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35274,
+        "sensor_timestamp_s": 79.95867828652263,
+        "compass": 4.712875843048096,
+        "accelerometer": [
+          6.9126362800598145,
+          0.0016273977234959602,
+          9.779019355773926
+        ],
+        "gyroscope": [
+          -6.927566573722288e-07,
+          -0.025452740490436554,
+          -0.00021458150877151638
+        ],
+        "arrival_sequence": 145,
+        "arrival_monotonic_s": 25560.828,
+        "collection_frame": 35274,
+        "collection_simulation_time_s": 79.95867828652263,
+        "arrival_since_tick_request_s": 0.0470000000022992
+      },
+      "source_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35274,
+        "request_monotonic_ns": 25560828000000,
+        "return_monotonic_ns": 25560828000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 47000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35275,
+        "request_monotonic_ns": 25560890000000,
+        "return_monotonic_ns": 25560890000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35276,
+      "source_frame": 35275,
+      "packet": {
+        "ingress_sequence": 148,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 80.00867828726768,
+          "frame": 35275,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25560906000000,
+        "enqueue_monotonic_ns": 25560906000000,
+        "consumed_monotonic_ns": 25560906000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 148,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35275,
+          "measurement_timestamp_s": 80.00867828726768,
+          "arrival_monotonic_s": 25560.906,
+          "collection_frame": 35275,
+          "collection_timestamp_s": 80.00867828726768,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999962165
+        },
+        "paired_frame": 35275,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 148,
+        "kind": "rgb",
+        "frame": 35275,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35275,
+        "sensor_timestamp_s": 80.00867828726768,
+        "latitude": 0.0016859494089871171,
+        "longitude": 0.0010263782799423194,
+        "altitude": 0.2133985161781311,
+        "arrival_sequence": 147,
+        "arrival_monotonic_s": 25560.89,
+        "collection_frame": 35275,
+        "collection_simulation_time_s": 80.00867828726768,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35275,
+        "sensor_timestamp_s": 80.00867828726768,
+        "compass": 4.712865829467773,
+        "accelerometer": [
+          6.488037586212158,
+          -0.00809414405375719,
+          9.780444145202637
+        ],
+        "gyroscope": [
+          2.0694260456366464e-06,
+          -0.01797991804778576,
+          -0.00021018338156864047
+        ],
+        "arrival_sequence": 148,
+        "arrival_monotonic_s": 25560.89,
+        "collection_frame": 35275,
+        "collection_simulation_time_s": 80.00867828726768,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "source_tick": {
+        "phase": "CRUISE",
+        "status": "RETURN",
+        "frame": 35275,
+        "request_monotonic_ns": 25560890000000,
+        "return_monotonic_ns": 25560890000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35276,
+        "request_monotonic_ns": 25560953000000,
+        "return_monotonic_ns": 25560953000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 47000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35277,
+      "source_frame": 35276,
+      "packet": {
+        "ingress_sequence": 150,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 80.05867828801274,
+          "frame": 35276,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25560953000000,
+        "enqueue_monotonic_ns": 25560953000000,
+        "consumed_monotonic_ns": 25560953000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 150,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35276,
+          "measurement_timestamp_s": 80.05867828801274,
+          "arrival_monotonic_s": 25560.953,
+          "collection_frame": 35276,
+          "collection_timestamp_s": 80.05867828801274,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35276,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 150,
+        "kind": "rgb",
+        "frame": 35276,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35276,
+        "sensor_timestamp_s": 80.05867828801274,
+        "latitude": 0.0016859485862269386,
+        "longitude": 0.0010242297759063934,
+        "altitude": 0.21327796578407288,
+        "arrival_sequence": 149,
+        "arrival_monotonic_s": 25560.953,
+        "collection_frame": 35276,
+        "collection_simulation_time_s": 80.05867828801274,
+        "arrival_since_tick_request_s": 0.0470000000022992
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35276,
+        "sensor_timestamp_s": 80.05867828801274,
+        "compass": 4.71286153793335,
+        "accelerometer": [
+          5.238654613494873,
+          -0.0024418153334409,
+          9.802495002746582
+        ],
+        "gyroscope": [
+          6.980371836107224e-05,
+          -0.005308336578309536,
+          -2.9599883418995887e-05
+        ],
+        "arrival_sequence": 150,
+        "arrival_monotonic_s": 25560.953,
+        "collection_frame": 35276,
+        "collection_simulation_time_s": 80.05867828801274,
+        "arrival_since_tick_request_s": 0.0470000000022992
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35276,
+        "request_monotonic_ns": 25560953000000,
+        "return_monotonic_ns": 25560953000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 47000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35277,
+        "request_monotonic_ns": 25561015000000,
+        "return_monotonic_ns": 25561015000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35278,
+      "source_frame": 35277,
+      "packet": {
+        "ingress_sequence": 152,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 80.1086782887578,
+          "frame": 35277,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25561015000000,
+        "enqueue_monotonic_ns": 25561031000000,
+        "consumed_monotonic_ns": 25561031000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 152,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35277,
+          "measurement_timestamp_s": 80.1086782887578,
+          "arrival_monotonic_s": 25561.015,
+          "collection_frame": 35277,
+          "collection_timestamp_s": 80.1086782887578,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35277,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 152,
+        "kind": "rgb",
+        "frame": 35277,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35277,
+        "sensor_timestamp_s": 80.1086782887578,
+        "latitude": 0.0016859476263398944,
+        "longitude": 0.0010220388996629662,
+        "altitude": 0.21334800124168396,
+        "arrival_sequence": 151,
+        "arrival_monotonic_s": 25561.015,
+        "collection_frame": 35277,
+        "collection_simulation_time_s": 80.1086782887578,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35277,
+        "sensor_timestamp_s": 80.1086782887578,
+        "compass": 4.712861061096191,
+        "accelerometer": [
+          1.9756577014923096,
+          -0.0008738560718484223,
+          9.868513107299805
+        ],
+        "gyroscope": [
+          3.533327981131151e-05,
+          0.016121184453368187,
+          -7.64365086070029e-06
+        ],
+        "arrival_sequence": 152,
+        "arrival_monotonic_s": 25561.015,
+        "collection_frame": 35277,
+        "collection_simulation_time_s": 80.1086782887578,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35277,
+        "request_monotonic_ns": 25561015000000,
+        "return_monotonic_ns": 25561015000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35278,
+        "request_monotonic_ns": 25561078000000,
+        "return_monotonic_ns": 25561078000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 63000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35279,
+      "source_frame": 35277,
+      "packet": {
+        "ingress_sequence": 152,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 80.1086782887578,
+          "frame": 35277,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25561015000000,
+        "enqueue_monotonic_ns": 25561031000000,
+        "consumed_monotonic_ns": 25561031000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 152,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35277,
+          "measurement_timestamp_s": 80.1086782887578,
+          "arrival_monotonic_s": 25561.015,
+          "collection_frame": 35277,
+          "collection_timestamp_s": 80.1086782887578,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        "paired_frame": 35277,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 152,
+        "kind": "rgb",
+        "frame": 35277,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35277,
+        "sensor_timestamp_s": 80.1086782887578,
+        "latitude": 0.0016859476263398944,
+        "longitude": 0.0010220388996629662,
+        "altitude": 0.21334800124168396,
+        "arrival_sequence": 151,
+        "arrival_monotonic_s": 25561.015,
+        "collection_frame": 35277,
+        "collection_simulation_time_s": 80.1086782887578,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35277,
+        "sensor_timestamp_s": 80.1086782887578,
+        "compass": 4.712861061096191,
+        "accelerometer": [
+          1.9756577014923096,
+          -0.0008738560718484223,
+          9.868513107299805
+        ],
+        "gyroscope": [
+          3.533327981131151e-05,
+          0.016121184453368187,
+          -7.64365086070029e-06
+        ],
+        "arrival_sequence": 152,
+        "arrival_monotonic_s": 25561.015,
+        "collection_frame": 35277,
+        "collection_simulation_time_s": 80.1086782887578,
+        "arrival_since_tick_request_s": 0.06199999999807915
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35277,
+        "request_monotonic_ns": 25561015000000,
+        "return_monotonic_ns": 25561015000000,
+        "previous_request_interval_ns": 62000000,
+        "pacer_wait_ns": 62000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35279,
+        "request_monotonic_ns": 25561171000000,
+        "return_monotonic_ns": 25561171000000,
+        "previous_request_interval_ns": 93000000,
+        "pacer_wait_ns": 0,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    },
+    {
+      "control_frame": 35280,
+      "source_frame": 35279,
+      "packet": {
+        "ingress_sequence": 156,
+        "kind": "rgb",
+        "sensor_id": "139",
+        "config_reference": "m3urban-20261010-endpoint-pi-release-01-rgb-139",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 80.20867829024792,
+          "frame": 35279,
+          "valid": true
+        },
+        "arrival_monotonic_ns": 25561187000000,
+        "enqueue_monotonic_ns": 25561187000000,
+        "consumed_monotonic_ns": 25561187000000,
+        "raw_payload_bytes": 3686400,
+        "selected_image": true,
+        "collector_sequence": 156,
+        "width": 1280,
+        "height": 720,
+        "encoding": "BGRA8",
+        "horizontal_fov_deg": 90.0,
+        "collection_status": "PAIRED",
+        "timing": {
+          "kind": "rgb",
+          "frame": 35279,
+          "measurement_timestamp_s": 80.20867829024792,
+          "arrival_monotonic_s": 25561.187,
+          "collection_frame": 35279,
+          "collection_timestamp_s": 80.20867829024792,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        "paired_frame": 35279,
+        "evicted": []
+      },
+      "callback": {
+        "sequence": 156,
+        "kind": "rgb",
+        "frame": 35279,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 137,
+        "sensor_frame": 35279,
+        "sensor_timestamp_s": 80.20867829024792,
+        "latitude": 0.0016859459808194629,
+        "longitude": 0.0010178592722047614,
+        "altitude": 0.21412871778011322,
+        "arrival_sequence": 155,
+        "arrival_monotonic_s": 25561.171,
+        "collection_frame": 35279,
+        "collection_simulation_time_s": 80.20867829024792,
+        "arrival_since_tick_request_s": 0.0
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 138,
+        "sensor_frame": 35279,
+        "sensor_timestamp_s": 80.20867829024792,
+        "compass": 4.712859153747559,
+        "accelerometer": [
+          -4.680975437164307,
+          0.00725315697491169,
+          9.905454635620117
+        ],
+        "gyroscope": [
+          -2.9171023925300688e-06,
+          0.0493064820766449,
+          -2.7800855605164543e-05
+        ],
+        "arrival_sequence": 156,
+        "arrival_monotonic_s": 25561.171,
+        "collection_frame": 35279,
+        "collection_simulation_time_s": 80.20867829024792,
+        "arrival_since_tick_request_s": 0.0
+      },
+      "source_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35279,
+        "request_monotonic_ns": 25561171000000,
+        "return_monotonic_ns": 25561171000000,
+        "previous_request_interval_ns": 93000000,
+        "pacer_wait_ns": 0,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      },
+      "control_tick": {
+        "phase": "SAFETY_STOP",
+        "status": "RETURN",
+        "frame": 35280,
+        "request_monotonic_ns": 25561234000000,
+        "return_monotonic_ns": 25561234000000,
+        "previous_request_interval_ns": 63000000,
+        "pacer_wait_ns": 47000000,
+        "period_ns": 50000000,
+        "policy": "NO_CATCH_UP"
+      }
+    }
+  ]
+}

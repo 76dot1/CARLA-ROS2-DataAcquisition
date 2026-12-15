@@ -1,0 +1,350 @@
+{
+  "run_id": "m3b3b4-20260923-single-lead-01",
+  "final_verdict": "FAIL",
+  "runtime_status": "COMPLETED_WINDOW",
+  "original_runner_status": "FAIL",
+  "failed_checks": [
+    "cleanup"
+  ],
+  "positive_vehicle_detection_observed": "YES",
+  "original_sha256": "9993a983ec938322275f250b627f565bfd2b8d80854042287344fe9a70fcc9f0",
+  "original_files": 55,
+  "original_bytes": 97577178,
+  "observation": {
+    "start": {
+      "timestamp_s": 35.11472387611866,
+      "frame": 22872
+    },
+    "end": {
+      "timestamp_s": 43.11472399532795,
+      "frame": 23032
+    },
+    "duration_s": 8.00000011920929,
+    "counts": {
+      "radar": 159,
+      "rgb": 159
+    },
+    "processed_first": 22874,
+    "processed_last": 23030
+  },
+  "scheduler": {
+    "phase": "DETECTOR_FINISHED",
+    "sealed": true,
+    "failure": null,
+    "worker_alive": false,
+    "unfinished_frame_at_seal": null,
+    "failed_frames_total": 0,
+    "anchor": {
+      "timestamp_s": 35.11472387611866,
+      "frame": 22872
+    },
+    "camera_hz": 20.0,
+    "nominal_detector_hz": 10.0,
+    "counts": {
+      "camera_frames": 159,
+      "eligible": 79,
+      "scheduled": 79,
+      "processed": 79,
+      "success_empty": 0,
+      "success_detected": 79,
+      "failure": 0,
+      "superseded": 0,
+      "cancelled_pending": 0,
+      "not_scheduled": 80,
+      "rejected_input": 0,
+      "skipped_busy": 0,
+      "events": 317,
+      "results_evicted": 0,
+      "candidate_count": 4795,
+      "abandoned_active": 0
+    },
+    "pending_count": 0,
+    "active_frame": null,
+    "peak_pending": 1,
+    "warmup_completed": 10,
+    "warmup_recent_durations_s": [
+      1.4584498440000004,
+      0.019044011999994837,
+      0.014717900000007944,
+      0.014917186000005245,
+      0.016390873000005968,
+      0.01500986399999249,
+      0.020277472000003627,
+      0.02189538899999377,
+      0.02083722000000421,
+      0.01764748200000099
+    ],
+    "retained_results": 79,
+    "event_samples_discarded": 0,
+    "durations": {
+      "completed": 79,
+      "retained": 79,
+      "discarded": 0,
+      "lifetime_mean_s": 0.020805963265823128,
+      "lifetime_max_s": 0.05227324300000191,
+      "recent_p50_s": 0.018158049999996706,
+      "recent_p95_s": 0.031494542400008624
+    },
+    "policy": {
+      "frame_stride": 2,
+      "fixed_delta_s": 0.05,
+      "event_capacity": 1024,
+      "result_capacity": 128,
+      "duration_capacity": 128
+    },
+    "actual_shadow": "NOT_RUN"
+  },
+  "visibility_counts": {
+    "VISIBLE": 79
+  },
+  "positive_frames": 79,
+  "all_candidate_confidence": {
+    "n": 4795,
+    "min": 0.050009019672870636,
+    "mean": 0.09976221316254176,
+    "p50": 0.07809228450059891,
+    "p95": 0.2162454545497895,
+    "max": 0.7132230997085571
+  },
+  "all_candidate_iou": {
+    "n": 4795,
+    "min": 0.0,
+    "mean": 0.13981211553151837,
+    "p50": 0.0,
+    "p95": 0.7419109820023734,
+    "max": 0.9429020902190204
+  },
+  "per_frame_best_iou": {
+    "n": 79,
+    "min": 0.06962984399678097,
+    "mean": 0.7962251328095596,
+    "p50": 0.8503569361128591,
+    "p95": 0.932673211591037,
+    "max": 0.9429020902190204
+  },
+  "per_frame_best_iou_candidate_confidence": {
+    "n": 79,
+    "min": 0.06816549599170685,
+    "mean": 0.37930976788077175,
+    "p50": 0.41547948122024536,
+    "p95": 0.6269865751266479,
+    "max": 0.7132230997085571
+  },
+  "inference_ms": {
+    "n": 79,
+    "min": 15.498317000009365,
+    "mean": 20.805963265823127,
+    "p50": 18.158049999996706,
+    "p95": 31.494542400008626,
+    "max": 52.27324300000191
+  },
+  "simulation_age_s": {
+    "count": 79,
+    "mean": 0.0012658228036723559,
+    "min": 0.0,
+    "max": 0.05000000074505806,
+    "p95": 0.0,
+    "rmse": 0.007955572960304575
+  },
+  "radar_validity_counts": {
+    "STARTUP_NO_PREDECESSOR": 1,
+    "STARTUP_ELIGIBLE": 221
+  },
+  "lead_motion_speed_mps": {
+    "n": 159,
+    "min": 4.199793502394156,
+    "mean": 5.534510269327432,
+    "p50": 5.319884567525274,
+    "p95": 5.7902575994837475,
+    "max": 5.795117773812034
+  },
+  "sensor_localization": {
+    "position_rmse_m": 8.358721878028431e-10,
+    "position": {
+      "n": 191,
+      "min": 3.319655661471188e-11,
+      "mean": 7.450506346166067e-10,
+      "p50": 8.242722061683628e-10,
+      "p95": 1.3400907052596793e-09,
+      "max": 1.4057945919184702e-09
+    },
+    "speed_mae_mps": 0.040392389892772225,
+    "speed_bias_mps": -0.0010869139620062977,
+    "heading_abs_rad": {
+      "n": 191,
+      "min": 2.2356471340856388e-08,
+      "mean": 1.4561242420090885e-07,
+      "p50": 1.2117567793623607e-07,
+      "p95": 3.846760781023306e-07,
+      "max": 5.249161327824936e-07
+    }
+  },
+  "ego_observation": {
+    "speed_mae_mps": 1.0393503093307022,
+    "lateral_rmse_m": 0.000635636884724621,
+    "lateral_max_m": 0.001772972458218254
+  },
+  "tests": {
+    "new-tests-final": {
+      "executed": 40,
+      "duration_s": 0.1,
+      "passed": true
+    },
+    "related-tests-final": {
+      "executed": 453,
+      "duration_s": 0.496,
+      "passed": true
+    },
+    "windows-all-final": {
+      "executed": 851,
+      "duration_s": 6.252,
+      "passed": true
+    },
+    "wsl-all-final": {
+      "executed": 851,
+      "duration_s": 42.522,
+      "passed": true
+    }
+  },
+  "source_changes_after_tests": [],
+  "unrelated_changed": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_142": true,
+    "destroy_141": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": false,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true,
+    "lead_absent": false,
+    "detector_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post_snapshot": {
+    "observed_at": "2026-09-23T01:35:25.996453+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    },
+    "simulation_snapshot": {
+      "id": 12835055165263393218,
+      "frame": 23110,
+      "timestamp": {
+        "elapsed_seconds": 44.89425091817975,
+        "delta_seconds": 0.0027040988206863403,
+        "platform_timestamp": 16840524.0084503
+      }
+    }
+  },
+  "server_exit": {
+    "State": "EXIT_OBSERVED",
+    "Plan": {
+      "Executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "WorkingDirectory": "D:\\CARLA\\0.9.16",
+      "MapEvidence": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\Town02.umap",
+      "Arguments": [
+        "/Game/Carla/Maps/Town02",
+        "-windowed",
+        "-ResX=1280",
+        "-ResY=720",
+        "-quality-level=Low",
+        "-nosound",
+        "-carla-rpc-port=2000",
+        "-NoSplash"
+      ],
+      "Blockers": [],
+      "CanStart": true,
+      "EngineLogCandidate": "C:\\Users\\thk0631\\AppData\\Local\\CarlaUE4\\Saved\\Logs",
+      "DirectMapStart": "NOT_RUN",
+      "Environment": {
+        "ProcessCount": 0,
+        "PortCount": 0,
+        "CFree": 76507414528,
+        "DFree": 131794518016
+      }
+    },
+    "ObservedAt": "2026-09-23T01:36:44.2753235+09:00",
+    "ExitCode": 0,
+    "ServerPid": 25676,
+    "CreatedAt": "2026-09-22T16:33:13.8247387Z"
+  },
+  "post_process_port": {
+    "observed_at": "2026-09-23T01:37:22.6432827+09:00",
+    "processes": [],
+    "ports": []
+  },
+  "diagnostic": {
+    "direct_failure": "lead_absent false from get_actor(id) is None; independent post actor0",
+    "hypothesis": "CARLA Episode actor-description cache makes get_actor(id) unsuitable as live absence check",
+    "evidence_level": "source-supported explanation; returned actor state/cache contents not separately logged",
+    "proposed_next": "Review offline lead cleanup validation semantics; preserve original FAIL, no rerun yet"
+  },
+  "core_scope_label_note": "scheduler.actual_shadow=NOT_RUN is inherited offline-core label; actual adapter run and raw evidence separately prove inference RUN; original unchanged"
+}

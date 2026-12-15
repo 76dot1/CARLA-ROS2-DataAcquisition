@@ -1,0 +1,13 @@
+{
+  "Cases": 5,
+  "Status": "PASS",
+  "Checks": [
+    "normal Block -> filters -> WER / filters -> DeferToUser -> WER removal",
+    "first rule changed / second rule fails / production finally rollback",
+    "WER-only partial apply recovery",
+    "both scoped rules + partial WER failure / production finally rollback",
+    "unrelated concurrent scope change refused before writes"
+  ],
+  "CarlaCalls": 0,
+  "Evidence": "EXPLICIT_POLICY_DOUBLES_NOT_WINDOWS_APPLY"
+}

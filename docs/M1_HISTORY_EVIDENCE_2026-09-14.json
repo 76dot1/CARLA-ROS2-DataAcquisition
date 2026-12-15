@@ -1,0 +1,522 @@
+{
+  "audit_date": "2026-09-14",
+  "scope": "Historical reconstruction only; no code edits or CARLA execution. Historical excerpts are exported during audit, not contemporaneously saved project logs.",
+  "head": "fa7a84e2563e647027b7603a5f437e207397c081",
+  "history_source": {
+    "thread_id": "01a08b23-0556-7da2-b67d-b18dcd2e7eee",
+    "turn_id": "01a09a93-0c75-7660-a07b-89ca09fc36e1",
+    "turn_status": "failed",
+    "source": "Codex read_thread includeOutputs; commandExecution and fileChange items only"
+  },
+  "historical_items": [
+    {
+      "type": "commandExecution",
+      "id": "exec-1b8dfd6e-79df-4b75-8204-f438aac14273",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'wsl -d Ubuntu-22.04 --exec /home/taeho/.venvs/carla-project/bin/python scripts/run_m1.py --host 172.29.80.1 --output results/m1/dev-20kph-01 --capture'",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 42207,
+      "output": {
+        "text": "READY: vehicle=137, camera follows vehicle; start in 3 seconds\nstep=0 s=0.0 v=0.01 cross=-0.000\nstep=100 s=21.2 v=5.98 cross=-0.000\nstep=200 s=47.0 v=5.11 cross=-0.003\nstep=300 s=72.3 v=4.98 cross=-0.001\nstep=400 s=89.5 v=0.41 cross=0.001\n{\"status\": \"FAIL\", \"started_at\": \"2026-09-13T20:55:48.090319+09:00\", \"scope\": \"M1 near-straight closed-loop; curved routes NOT_RUN\", \"offset_m\": 0, \"capture\": true, \"capture_spec\": \"640x360 RGB 10Hz, PNG; observation only; 200MiB limit\", \"planned_interrupt_step\": null, \"cruise_speed_mps\": 5.555555555555555, \"initial_state\": {\"position\": {\"x_m\": 136.50137329101562, \"y_m\": -105.44943237304688, \"z_m\": 0.21223635971546173}, \"speed_mps\": 0.017407475039768916, \"yaw_rad\": 3.140912482247387, \"stamp\": {\"source\": \"ground_truth\", \"timestamp_s\": 500.73906072974205, \"frame\": 165365, \"valid\": true}}, \"terminal_behavior\": \"FINISHED\", \"collisions\": [], \"evaluation\": {\"pass\": false, \"checks\": {\"endpoint_stop\": true, \"cross_track_rmse\": true, \"cross_track_max\": true, \"lane_footprint\": true, \"speed_mae\": false, \"cruise_samples\": true, \"speed_peak\": true, \"frames\": true, \"recovery\": true}, \"sample_count\": 429, \"cruise_sample_count\": 231, \"cruise_speed_mae_mps\": 0.5018910982103584, \"cross_track_rmse_m\": 0.0017144921303504236, \"cross_track_max_m\": 0.005305282678960107, \"min_lane_margin_m\": 1.074327955371972, \"peak_speed_mps\": 6.095134548615568, \"final_speed_mps\": 0.0, \"remaining_m\": 0.24766863835596098, \"endpoint_distance_m\": 0.2476693639215015, \"simulation_seconds\": 21.450000319629908}, \"cleanup\": {\"destroy_139\": true, \"destroy_138\": true, \"destroy_137\": true, \"actors_absent\": true, \"settings_restored\": true, \"weather_restored\": true, \"view_restored\": false, \"map_unchanged\": true, \"ok\": false}, \"sample_count\": 429, \"finished_at\": \"2026-09-13T20:56:27.772581+09:00\", \"wall_seconds\": 37.620895786999995}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-e14dca8a-c762-4c0c-8582-629f0798b76a",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"& 'D:/CARLA/client-check/Scripts/python.exe' scripts/inspect_m1_route.py\"",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 5064,
+      "output": {
+        "text": "INFO:  Found the required file in cache!  Carla/Maps/Nav/Town10HD_Opt.bin \nINFO:  Found the required file in cache!  Carla/Maps/Nav/Town02.bin \nTraceback (most recent call last):\r\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\���α׷���������Ʈ-Codex\\Codex\\scripts\\inspect_m1_route.py\", line 59, in <module>\r\n    result = inspect_adapter()\r\n             ^^^^^^^^^^^^^^^^^\r\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\���α׷���������Ʈ-Codex\\Codex\\scripts\\inspect_m1_route.py\", line 50, in inspect_adapter\r\n    world = client.load_world(original_map)\r\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\nRuntimeError: Map 'Carla/Maps/Town10HD_Opt' not found\r\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "fileChange",
+      "id": "exec-bbbff1e9-2272-4ef7-97b6-33c4772a3213",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\inspect_m1_route.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -49,3 +49,3 @@\n         if not original_map.endswith('Town02'):\n-            world = client.load_world(original_map)\n+            world = client.load_world(original_map.rsplit('/', 1)[-1])\n         world.set_weather(original_weather)\n",
+            "truncated": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "fileChange",
+      "id": "exec-4559c1d2-0c63-4017-8b0c-206e2ce8dc75",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\inspect_m1_route.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -48,6 +48,5 @@\n     finally:\n-        if not original_map.endswith('Town02'):\n-            world = client.load_world(original_map.rsplit('/', 1)[-1])\n+        # Keep the inspected map for the approved M1 work; do not reload mid-work.\n+        # Original map recorded in evidence; restore it at the end of the session.\n         world.set_weather(original_weather)\n-        world.get_spectator().set_transform(original_view)\n \n",
+            "truncated": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-fae1d82e-8a82-42fe-baea-4db0d32d85a3",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"& 'C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -X utf8 -S scripts/run_tests.py\"",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 1002,
+      "output": {
+        "text": "test_bad_numeric_and_missing_route (test_behavior.BehaviorTests.test_bad_numeric_and_missing_route) ... ok\r\ntest_close_lead_stops (test_behavior.BehaviorTests.test_close_lead_stops) ... ok\r\ntest_combined_constraints_in_both_orders (test_behavior.BehaviorTests.test_combined_constraints_in_both_orders) ... ok\r\ntest_cruise (test_behavior.BehaviorTests.test_cruise) ... ok\r\ntest_finished (test_behavior.BehaviorTests.test_finished) ... ok\r\ntest_follow (test_behavior.BehaviorTests.test_follow) ... ok\r\ntest_invalid_policy (test_behavior.BehaviorTests.test_invalid_policy) ... ok\r\ntest_off_route_lead_ignored (test_behavior.BehaviorTests.test_off_route_lead_ignored) ... ok\r\ntest_red_and_green (test_behavior.BehaviorTests.test_red_and_green) ... ok\r\ntest_stale_invalid_future_inputs (test_behavior.BehaviorTests.test_stale_invalid_future_inputs) ... ok\r\ntest_unknown_relevant_signal (test_behavior.BehaviorTests.test_unknown_relevant_signal) ... ok\r\ntest_adapter_never_fakes_success (test_config_adapter.ConfigAdapterTests.test_adapter_never_fakes_success) ... ok\r\ntest_bad_json (test_config_adapter.ConfigAdapterTests.test_bad_json) ... ok\r\ntest_cli_exit_codes_from_other_directory (test_config_adapter.ConfigAdapterTests.test_cli_exit_codes_from_other_directory) ... ok\r\ntest_drafts_not_runtime_ready (test_config_adapter.ConfigAdapterTests.test_drafts_not_runtime_ready) ... ok\r\ntest_import_does_not_load_carla_or_ros (test_config_adapter.ConfigAdapterTests.test_import_does_not_load_carla_or_ros) ... ok\r\ntest_invalid_config (test_config_adapter.ConfigAdapterTests.test_invalid_config) ... ok\r\ntest_invalid_scenario (test_config_adapter.ConfigAdapterTests.test_invalid_scenario) ... ok\r\ntest_brake_and_invalid_target (test_m1.M1Tests.test_brake_and_invalid_target) ... ok\r\ntest_coordinate_handedness (test_m1.M1Tests.test_coordinate_handedness) ... ok\r\ntest_empty_result_not_pass (test_m1.M1Tests.test_empty_result_not_pass) ... ok\r\ntest_endpoint_is_constraint_not_early_finish (test_m1.M1Tests.test_endpoint_is_constraint_not_early_finish) ... ok\r\ntest_projection_signed_progress_and_target (test_m1.M1Tests.test_projection_signed_progress_and_target) ... ok\r\ntest_steering_recovers_both_sides (test_m1.M1Tests.test_steering_recovers_both_sides) ... ok\r\ntest_bad_commands (test_metrics.MetricTests.test_bad_commands) ... ok\r\ntest_empty_data (test_metrics.MetricTests.test_empty_data) ... ok\r\ntest_known_errors (test_metrics.MetricTests.test_known_errors) ... ok\r\ntest_nonfinite_errors (test_metrics.MetricTests.test_nonfinite_errors) ... ok\r\ntest_success_denominator (test_metrics.MetricTests.test_success_denominator) ... ok\r\ntest_ttc (test_metrics.MetricTests.test_ttc) ... ok\r\ntest_units (test_metrics.MetricTests.test_units) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 31 tests in 0.369s\r\n\r\nOK\r\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-d1e3fe05-8beb-4408-927a-914dee8a6e16",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'wsl -d Ubuntu-22.04 --exec /home/taeho/.venvs/carla-project/bin/python scripts/run_m1.py --host 172.29.80.1 --output results/m1/dev-10kph-01 --speed-kmh 10'",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "failed",
+      "exitCode": 1,
+      "durationMs": 47442,
+      "output": {
+        "text": "READY: vehicle=135, camera follows vehicle; start in 3 seconds\nstep=0 s=0.0 v=0.01 cross=-0.000\nstep=100 s=10.7 v=2.63 cross=-0.001\nstep=200 s=24.2 v=2.74 cross=-0.001\nstep=300 s=37.9 v=2.74 cross=-0.001\nstep=400 s=51.6 v=2.74 cross=-0.001\nstep=500 s=65.3 v=2.74 cross=-0.001\nstep=600 s=79.0 v=2.74 cross=-0.001\nstep=700 s=89.7 v=0.38 cross=0.000\nTraceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/scripts/run_m1.py\", line 29, in <module>\n    if __name__=='__main__':raise SystemExit(main())\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/scripts/run_m1.py\", line 24, in main\n    result=run(config,args.output,args.host,args.speed_kmh/3.6,args.offset,args.interrupt_at,args.capture)\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/src/autonomy/runner.py\", line 117, in run\n    (output/'result.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')\n  File \"/usr/lib/python3.10/json/__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 201, in encode\n    chunks = list(chunks)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 431, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 405, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.10/json/encoder.py\", line 405, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.10/json/encoder.py\", line 438, in _iterencode\n    o = _default(o)\n  File \"/usr/lib/python3.10/json/encoder.py\", line 179, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type method is not JSON serializable\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "fileChange",
+      "id": "exec-6c30b5db-c068-44f0-89b5-19244ada78c7",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -19,2 +19,7 @@\n \n+def listening(sensor):\n+    value=sensor.is_listening\n+    return bool(value() if callable(value) else value)\n+\n+\n class CarlaAdapter:\n@@ -97,3 +102,3 @@\n             settings=settings_data(self._world.get_settings()),weather=str(self._world.get_weather()),\n-            sensor_ids=[s.id for s in self._sensors],collision_listening=collision.is_listening)\n+            sensor_ids=[s.id for s in self._sensors],collision_listening=listening(collision))\n         self._vehicle.apply_control(c.VehicleControl(brake=1))\n@@ -154,3 +159,3 @@\n             except queue.Empty:break\n-        if self._sensors and not self._sensors[0].is_listening:raise RuntimeError('Collision subscription lost')\n+        if self._sensors and not listening(self._sensors[0]):raise RuntimeError('Collision subscription lost')\n         return list(self._collisions)\n",
+            "truncated": false
+          }
+        },
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\tests\\test_m1.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -5,3 +5,3 @@\n from autonomy.evaluation import evaluate\n-from autonomy.adapters.m1_adapter import internal_pose\n+from autonomy.adapters.m1_adapter import internal_pose,listening\n from autonomy.types import Point,EgoState,MotionTarget,Behavior,Stamp,Source\n@@ -53 +53,9 @@\n         self.assertFalse(evaluate([],5)['pass'])\n+\n+    def test_subscription_binding_returns_plain_bool(self):\n+        class MethodSensor:\n+            def is_listening(self):return False\n+        class PropertySensor:\n+            is_listening=True\n+        self.assertIs(listening(MethodSensor()),False)\n+        self.assertIs(listening(PropertySensor()),True)\n",
+            "truncated": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-dcd02618-f9df-4513-888e-9e4c7d33844d",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"wsl -d Ubuntu-22.04 --exec /home/taeho/.venvs/carla-project/bin/python -c \\\"import carla; c=carla.Client('172.29.80.1',2000); c.set_timeout(10); w=c.get_world(); s=w.get_settings(); print('vehicles',len(w.get_actors().filter('vehicle.*')),'sensors',len(w.get_actors().filter('sensor.*')),'sync',s.synchronous_mode,'dt',s.fixed_delta_seconds)\\\"\n& 'C:/Users/thk0631/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe' -X utf8 -S scripts/run_tests.py\"",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 3556,
+      "output": {
+        "text": "vehicles 0 sensors 0 sync False dt None\ntest_bad_numeric_and_missing_route (test_behavior.BehaviorTests.test_bad_numeric_and_missing_route) ... ok\r\ntest_close_lead_stops (test_behavior.BehaviorTests.test_close_lead_stops) ... ok\r\ntest_combined_constraints_in_both_orders (test_behavior.BehaviorTests.test_combined_constraints_in_both_orders) ... ok\r\ntest_cruise (test_behavior.BehaviorTests.test_cruise) ... ok\r\ntest_finished (test_behavior.BehaviorTests.test_finished) ... ok\r\ntest_follow (test_behavior.BehaviorTests.test_follow) ... ok\r\ntest_invalid_policy (test_behavior.BehaviorTests.test_invalid_policy) ... ok\r\ntest_off_route_lead_ignored (test_behavior.BehaviorTests.test_off_route_lead_ignored) ... ok\r\ntest_red_and_green (test_behavior.BehaviorTests.test_red_and_green) ... ok\r\ntest_stale_invalid_future_inputs (test_behavior.BehaviorTests.test_stale_invalid_future_inputs) ... ok\r\ntest_unknown_relevant_signal (test_behavior.BehaviorTests.test_unknown_relevant_signal) ... ok\r\ntest_adapter_never_fakes_success (test_config_adapter.ConfigAdapterTests.test_adapter_never_fakes_success) ... ok\r\ntest_bad_json (test_config_adapter.ConfigAdapterTests.test_bad_json) ... ok\r\ntest_cli_exit_codes_from_other_directory (test_config_adapter.ConfigAdapterTests.test_cli_exit_codes_from_other_directory) ... ok\r\ntest_drafts_not_runtime_ready (test_config_adapter.ConfigAdapterTests.test_drafts_not_runtime_ready) ... ok\r\ntest_import_does_not_load_carla_or_ros (test_config_adapter.ConfigAdapterTests.test_import_does_not_load_carla_or_ros) ... ok\r\ntest_invalid_config (test_config_adapter.ConfigAdapterTests.test_invalid_config) ... ok\r\ntest_invalid_scenario (test_config_adapter.ConfigAdapterTests.test_invalid_scenario) ... ok\r\ntest_brake_and_invalid_target (test_m1.M1Tests.test_brake_and_invalid_target) ... ok\r\ntest_coordinate_handedness (test_m1.M1Tests.test_coordinate_handedness) ... ok\r\ntest_empty_result_not_pass (test_m1.M1Tests.test_empty_result_not_pass) ... ok\r\ntest_endpoint_is_constraint_not_early_finish (test_m1.M1Tests.test_endpoint_is_constraint_not_early_finish) ... ok\r\ntest_projection_signed_progress_and_target (test_m1.M1Tests.test_projection_signed_progress_and_target) ... ok\r\ntest_steering_recovers_both_sides (test_m1.M1Tests.test_steering_recovers_both_sides) ... ok\r\ntest_subscription_binding_returns_plain_bool (test_m1.M1Tests.test_subscription_binding_returns_plain_bool) ... ok\r\ntest_bad_commands (test_metrics.MetricTests.test_bad_commands) ... ok\r\ntest_empty_data (test_metrics.MetricTests.test_empty_data) ... ok\r\ntest_known_errors (test_metrics.MetricTests.test_known_errors) ... ok\r\ntest_nonfinite_errors (test_metrics.MetricTests.test_nonfinite_errors) ... ok\r\ntest_success_denominator (test_metrics.MetricTests.test_success_denominator) ... ok\r\ntest_ttc (test_metrics.MetricTests.test_ttc) ... ok\r\ntest_units (test_metrics.MetricTests.test_units) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 32 tests in 0.372s\r\n\r\nOK\r\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "fileChange",
+      "id": "exec-e36dd669-d53d-4da1-b105-c7d8533da74c",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\src\\autonomy\\adapters\\m1_adapter.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -244,3 +244,6 @@\n                 report['weather_restored']=str(self._world.get_weather())==str(self._original_weather)\n-                report['view_restored']=str(self._world.get_spectator().get_transform())==str(self._original_view)\n+                view=self._world.get_spectator().get_transform()\n+                report['view_position_error_m']=view.location.distance(self._original_view.location)\n+                report['view_angle_error_deg']=max(abs((getattr(view.rotation,k)-getattr(self._original_view.rotation,k)+180)%360-180) for k in ('pitch','yaw','roll'))\n+                report['view_restored']=report['view_position_error_m']<.001 and report['view_angle_error_deg']<.001\n                 report['map_unchanged']=self._world.get_map().name.rsplit('/',1)[-1]==self._original_map\n",
+            "truncated": false
+          }
+        },
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\src\\autonomy\\controller.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -23,2 +23,3 @@\n         self.integral=0.\n+        self.previous_target=None\n \n@@ -43,2 +44,5 @@\n         error=target.speed_mps-ego.speed_mps\n+        if self.previous_target is not None and target.speed_mps<self.previous_target-.05:\n+            self.integral=min(0.,self.integral)\n+        self.previous_target=target.speed_mps\n         candidate=max(-2.,min(2.,self.integral+error*dt))\n@@ -47,5 +51,2 @@\n             self.integral=candidate\n-        if error < -.1:\n-            self.integral=min(0.,self.integral)\n-            effort=.55*error\n         return ControlCommand(steer,max(0.,min(1.,effort)),max(0.,min(1.,-effort)),stamp)\n",
+            "truncated": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-223720bd-8dba-4ff5-b057-f4a68c6d438c",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'wsl -d Ubuntu-22.04 --exec /home/taeho/.venvs/carla-project/bin/python scripts/run_m1.py --host 172.29.80.1 --output results/m1/dev-20kph-02'",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 29852,
+      "output": {
+        "text": "READY: vehicle=140, camera follows vehicle; start in 3 seconds\nstep=0 s=0.0 v=0.01 cross=-0.000\nstep=100 s=21.3 v=5.84 cross=0.002\nstep=200 s=48.5 v=5.46 cross=-0.000\nstep=300 s=75.8 v=5.46 cross=-0.000\nstep=400 s=89.7 v=0.31 cross=0.001\n{\"status\": \"PASS\", \"started_at\": \"2026-09-13T20:57:45.018218+09:00\", \"scope\": \"M1 near-straight closed-loop; curved routes NOT_RUN\", \"offset_m\": 0, \"capture\": false, \"capture_spec\": \"640x360 RGB 10Hz, PNG; observation only; 200MiB limit\", \"planned_interrupt_step\": null, \"cruise_speed_mps\": 5.555555555555555, \"initial_state\": {\"position\": {\"x_m\": 136.50137329101562, \"y_m\": -105.44943237304688, \"z_m\": 0.21223635971546173}, \"speed_mps\": 0.017407475039768916, \"yaw_rad\": 3.140912482247387, \"stamp\": {\"source\": \"ground_truth\", \"timestamp_s\": 601.3500616699457, \"frame\": 194830, \"valid\": true}}, \"terminal_behavior\": \"FINISHED\", \"collisions\": [], \"evaluation\": {\"pass\": true, \"checks\": {\"endpoint_stop\": true, \"cross_track_rmse\": true, \"cross_track_max\": true, \"lane_footprint\": true, \"speed_mae\": true, \"cruise_samples\": true, \"speed_peak\": true, \"frames\": true, \"recovery\": true}, \"sample_count\": 421, \"cruise_sample_count\": 216, \"cruise_speed_mae_mps\": 0.1471748314946927, \"cross_track_rmse_m\": 0.001134912274272236, \"cross_track_max_m\": 0.004168464645087899, \"min_lane_margin_m\": 1.0749463324017352, \"peak_speed_mps\": 6.1010198791155394, \"final_speed_mps\": 0.0, \"remaining_m\": 0.24964074469180275, \"endpoint_distance_m\": 0.24964153783752285, \"simulation_seconds\": 21.050000313669443}, \"cleanup\": {\"destroy_141\": true, \"destroy_140\": true, \"actors_absent\": true, \"settings_restored\": true, \"weather_restored\": true, \"view_position_error_m\": 0.0, \"view_angle_error_deg\": 0.0, \"view_restored\": true, \"map_unchanged\": true, \"ok\": true}, \"sample_count\": 421, \"finished_at\": \"2026-09-13T20:58:09.840522+09:00\", \"wall_seconds\": 24.817716117000003}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "fileChange",
+      "id": "exec-1abe2e75-958a-4eb7-868c-a32ff27eb417",
+      "status": "completed",
+      "changes": [
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\run_m1.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -3,2 +3,3 @@\n import json\n+import math\n from pathlib import Path\n@@ -21,4 +22,6 @@\n     args=p.parse_args()\n-    if not 0<args.speed_kmh<=20 or abs(args.offset)>.5:p.error('Outside approved M1 envelope')\n+    if not math.isfinite(args.speed_kmh) or not math.isfinite(args.offset) or not 0<args.speed_kmh<=20 or abs(args.offset)>.5:p.error('Outside approved M1 envelope')\n+    if args.interrupt_at is not None and not 1<=args.interrupt_at<2400:p.error('Invalid interruption step')\n     config=json.loads((ROOT/'config/m1_route.json').read_text(encoding='utf-8'))\n+    if config['map_route_verified'] is not True or config['dt']!=.05 or config['initial_speed_mps']!=0:p.error('Unverified M1 configuration')\n     result=run(config,args.output,args.host,args.speed_kmh/3.6,args.offset,args.interrupt_at,args.capture)\n",
+            "truncated": false
+          }
+        },
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\src\\autonomy\\runner.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -7,2 +7,3 @@\n from pathlib import Path\n+import subprocess\n import time\n@@ -26,2 +27,11 @@\n           'planned_interrupt_step':interrupt_at,'images':[]}\n+    for key,args in (('commit',['rev-parse','HEAD']),('git_status',['status','--short'])):\n+        try:\n+            proc=subprocess.run(['git',*args],cwd=root,capture_output=True,text=True,timeout=5)\n+            meta[key]=proc.stdout.strip() if proc.returncode==0 else 'unavailable'\n+        except (OSError,subprocess.TimeoutExpired):meta[key]='unavailable'\n+    diagnostic=root/'results/m1/collision-diagnostic.json'\n+    if diagnostic.exists():\n+        proof=json.loads(diagnostic.read_text(encoding='utf-8'))\n+        meta['collision_sensor_proof']={'status':proof['status'],'sha256':hashlib.sha256(diagnostic.read_bytes()).hexdigest()}\n     (output/'manifest.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')\n@@ -108,5 +118,9 @@\n         try:adapter.emergency_brake()\n-        except Exception as exc:meta['brake_error']=str(exc)\n+        except Exception as exc:\n+            meta['brake_error']=str(exc)\n+            meta['status']='FAIL'\n         try:meta['collisions']=adapter.events()\n-        except Exception as exc:meta['collision_error']=str(exc)\n+        except Exception as exc:\n+            meta['collision_error']=str(exc)\n+            meta['status']='FAIL'\n         meta['cleanup']=adapter.close()\n",
+            "truncated": false
+          }
+        },
+        {
+          "path": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\tests\\test_m1.py",
+          "kind": {
+            "type": "update",
+            "move_path": null
+          },
+          "diff": {
+            "text": "@@ -61 +61,21 @@\n         self.assertIs(listening(PropertySensor()),True)\n+\n+    def test_pi_does_not_discard_integral_on_small_overspeed(self):\n+        controller=Controller()\n+        controller.integral=1\n+        target=MotionTarget(Point(5,0),5,False,Behavior.CRUISE,(),self.stamp)\n+        controller.step(EgoState(Point(0,0),5.11,0,self.stamp),target)\n+        self.assertGreater(controller.integral,.9)\n+        slowed=MotionTarget(Point(5,0),2,False,Behavior.CRUISE,(),self.stamp)\n+        command=controller.step(EgoState(Point(0,0),5.11,0,self.stamp),slowed)\n+        self.assertGreater(command.brake,0)\n+\n+    def test_evaluation_requires_full_stop_and_cruise_data(self):\n+        samples=[dict(elapsed_s=i*.05,target_speed_mps=5,speed_mps=5,\n+                      remaining_m=10,endpoint_distance_m=10,cross_track_m=0,\n+                      lane_margin_m=1,frame=i+1,input_frame=i) for i in range(220)]\n+        self.assertFalse(evaluate(samples,5)['pass'])\n+        for s in samples[-20:]:s.update(target_speed_mps=0,speed_mps=0,remaining_m=.2,endpoint_distance_m=.2)\n+        self.assertTrue(evaluate(samples,5)['pass'])\n+        samples[10]['frame']=999\n+        self.assertFalse(evaluate(samples,5)['pass'])\n",
+            "truncated": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-6eeb6ead-b2ed-4cd7-97e1-9aabc07dac98",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'wsl -d Ubuntu-22.04 --exec /home/taeho/.venvs/carla-project/bin/python scripts/check_m1_collision.py'",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 9166,
+      "output": {
+        "text": "{\"status\": \"PASS\", \"scope\": \"Deliberate low-speed collision sensor diagnostic, excluded from route outcomes\", \"environment\": {\"client_version\": \"0.9.16\", \"server_version\": \"0.9.16\", \"host\": \"172.29.80.1\", \"port\": 2000, \"map\": \"Town02\", \"original_settings\": {\"synchronous_mode\": false, \"no_rendering_mode\": false, \"fixed_delta_seconds\": null, \"substepping\": true, \"max_substep_delta_time\": 0.01, \"max_substeps\": 10, \"max_culling_distance\": 0.0, \"deterministic_ragdolls\": true, \"tile_stream_distance\": 3000.0, \"actor_active_distance\": 2000.0, \"spectator_as_ego\": true}, \"original_weather\": \"WeatherParameters(cloudiness=20.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=300.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)\", \"original_view\": \"Transform(Location(x=108.279999, y=307.859955, z=4.310000), Rotation(pitch=0.000000, yaw=-5.801944, roll=0.000000))\", \"vehicle_id\": 142, \"spawn\": \"Transform(Location(x=136.501373, y=105.449432, z=0.500000), Rotation(pitch=0.000000, yaw=-179.961029, roll=0.000000))\", \"offset_m\": 0, \"wheelbase_m\": 2.86046875, \"max_steer_rad\": 1.2217303432379762, \"settings\": {\"synchronous_mode\": true, \"no_rendering_mode\": false, \"fixed_delta_seconds\": 0.05, \"substepping\": true, \"max_substep_delta_time\": 0.01, \"max_substeps\": 10, \"max_culling_distance\": 0.0, \"deterministic_ragdolls\": true, \"tile_stream_distance\": 3000.0, \"actor_active_distance\": 2000.0, \"spectator_as_ego\": true}, \"weather\": \"WeatherParameters(cloudiness=5.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=-1.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)\", \"sensor_ids\": [143], \"collision_listening\": true}, \"probe\": {\"status\": \"PASS\", \"events\": [{\"frame\": 214145, \"timestamp_s\": 680.5234516784549, \"other_actor_id\": 144, \"impulse\": 1209.2662786504168}], \"obstacle_id\": 144, \"obstacle_absent\": true}, \"cleanup\": {\"destroy_143\": true, \"destroy_142\": true, \"actors_absent\": true, \"settings_restored\": true, \"weather_restored\": true, \"view_position_error_m\": 0.0, \"view_angle_error_deg\": 0.0, \"view_restored\": true, \"map_unchanged\": true, \"ok\": true}}\n",
+        "truncated": false
+      }
+    },
+    {
+      "type": "commandExecution",
+      "id": "exec-f35faea3-af25-4d32-9c72-2e904bf3899b",
+      "command": "\"C:\\\\Users\\\\thk0631\\\\.cache\\\\codex-runtimes\\\\codex-primary-runtime\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$server = Start-Process -FilePath '\"'D:/CARLA/0.9.16/CarlaUE4/Binaries/Win64/CarlaUE4-Win64-Shipping.exe' -ArgumentList '-windowed -ResX=1280 -ResY=720 -quality-level=Low -nosound -carla-rpc-port=2000 -NoSplash' -PassThru\n\\\"CARLA_PID=\"'$($server.Id)\"\n$server.WaitForExit()\n\"CARLA_EXIT=$($server.ExitCode)\"'",
+      "cwd": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex",
+      "status": "completed",
+      "exitCode": 0,
+      "durationMs": 745017,
+      "output": {
+        "text": "CARLA_PID=27428\r\nCARLA_EXIT=0\r\n",
+        "truncated": false
+      }
+    }
+  ],
+  "protected_file_sha256_before": {
+    "src\\autonomy\\behavior.py": "e91b9bb3f9745f64d601ba3ea8126820822fa4bd06daf1e19c1cd20c089f537e",
+    "src\\autonomy\\config.py": "7781f3b03a2f63233f369a7c1979bf850ee509e831cab96325bb32b76fdfa148",
+    "src\\autonomy\\controller.py": "148088d98dee71aad031e774f219e488bb5f9b23481bd05ac1253c08f375c5d1",
+    "src\\autonomy\\evaluation.py": "33c5445a849c82213922795619687ec5dce64b8e3778ace4a67b9dcc2c7f9485",
+    "src\\autonomy\\metrics.py": "01d58b204624228793f0e34a0c43106a6ab9cf972cf27d9cc2973eaba697f004",
+    "src\\autonomy\\route.py": "8ecae4ea92bd71caad56b76cfd4ef72a9670209e083f0c694dbfab5dcf0fd597",
+    "src\\autonomy\\runner.py": "697b55a9a9b1acd8f3137f472716b276c475f905a4640c0edc9a9c507b952cfa",
+    "src\\autonomy\\types.py": "c4081cb9c6f5d23c4ae58ff5bfdcefaba3ff0b49413cc5b848fc7121b5cd17be",
+    "src\\autonomy\\__init__.py": "415a6e4efcfb32656eed0e3687eda93c5d5778f7a65ae12882a89267e76217ea",
+    "src\\autonomy\\adapters\\base.py": "465592e9cdaa0077a3e7c39950140004bb41007070760ba564537f488d107c6e",
+    "src\\autonomy\\adapters\\carla_adapter.py": "789811f7be1ff36f4676bec5af1c1477672d8201865945b6c70602177507aa1c",
+    "src\\autonomy\\adapters\\m1_adapter.py": "78f84708fe9bfc95440cd2ecb541bd79fa09fe232330fbd686c6b05dcdab6d6a",
+    "src\\autonomy\\adapters\\__init__.py": "a1d065f3bda01369f4f066be590aee3484416c99ad9b340fadb471b9bd8af417",
+    "scripts\\carla_connection_probe.py": "d2dee6bb63874d81a66bfa926e33c8642234c683d019fe94088b327de426bbd8",
+    "scripts\\carla_wsl_probe.py": "f06fadacc5c7665d0b16eade2161eb76f4f2b44bc6db7555e6d196fde73a072a",
+    "scripts\\check_config.py": "f5dcb5c7baa9d3a939047465e57a1dc767c857f639c5e5834c896c979a2e35e8",
+    "scripts\\check_m1_collision.py": "2e8064d9ffe9475ea005a972445596e0af181d116e2994db43fe93c89c1a6588",
+    "scripts\\doctor.py": "b8fc67beae46c87e7739ad6a1e90d706f90be2ca840d7ec2863b809576092715",
+    "scripts\\inspect_m1_route.py": "e113cabf43dcb58802ea4e30bfb8c10ca400468797c17c4685d687daa2135dcd",
+    "scripts\\install_1b_windows.ps1": "f6f2adcda10a9d602d86d59bf9b5ca45edee4d1974cbd7976f0d778def0403e1",
+    "scripts\\run_m1.py": "eca0449d5f151f86cbd3ef93b5189a11872b5deb70301999458c237215287624",
+    "scripts\\run_tests.py": "8ea112421d4a853c6b988225b90c1d973a09164a2359898b65840b35897f99ef",
+    "tests\\test_behavior.py": "fe70865c8e9e1402ae7fd39d59d689c6b620f48fa1512a6abd1b65856f78142e",
+    "tests\\test_config_adapter.py": "7e4b40f11a7552da509cc8b1b9d41e569f06ee9564d479a20953cdbcee2ea7f6",
+    "tests\\test_m1.py": "1f75972797080f5e0e55a0cb756a2b991cd874b664cb950d43e1d45fba8b2fbf",
+    "tests\\test_metrics.py": "8b16c54c280cc3499e115b0476ca69e92f5c5ac957ab8ec0318210ffa61c82b8",
+    "config\\m1_route.json": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171",
+    "config\\project.json": "001d535b3ce0c22be656527c124bcb8c3b626dbaa635adffa8af23fb8594883f",
+    "config\\scenarios\\lead_vehicle.json": "34ba4dcb1e6997ade44326ee25872d4612cfb729c594acde958cf8192169285e",
+    "config\\scenarios\\normal.json": "cb2a94d3653b8092c1c93b367614f3ff2c89e2a90685c95aeb2e79bf056614ff",
+    "config\\scenarios\\red_light.json": "fcdb6165cb2a187fc8311181615d2e44cbdac5b8166ee7edb2fe799c155a107e",
+    "results\\m1\\collision-diagnostic.json": "60209e1e3b4e09f633f45fde6dbc43e784a7ac4c3c37950c361d53befbeffece",
+    "results\\m1\\dev-10kph-01\\manifest.json": "fa8b9b24cedcbc0dd519f36d17771b7db4b5df0aa50e58d2cddc25ade75d99c0",
+    "results\\m1\\dev-10kph-01\\samples.jsonl": "aca49cc28b0e61cb2538673bf2ee4f6bdeb72815c3719c9337df26c8ce7a7683",
+    "results\\m1\\dev-20kph-01\\manifest.json": "717552f27ff5223ef6f39ec6448ba2b5c6b09fd986ef632e286f6c19c4e5574e",
+    "results\\m1\\dev-20kph-01\\result.json": "40d0c770a8ded1db4325d7c398bea9aa76467647fa43c8908cc5de27432e6d41",
+    "results\\m1\\dev-20kph-01\\samples.jsonl": "fda54374a470ed339e605f6cd7f214ef111bb4bd159dc4b4f5e72b1551e70f66",
+    "results\\m1\\dev-20kph-02\\manifest.json": "12fcdb0ba13d568789fdd790e651359710359a7dc7cdb214f91a24dbb3d3bcbb",
+    "results\\m1\\dev-20kph-02\\result.json": "f7eb621ee9706d142187396759a34fdf7478cee5e08fec1211bbcb11839846a7",
+    "results\\m1\\dev-20kph-02\\samples.jsonl": "35f03c6c4b94f529599aee5734576cf96c0cd334d0500642c1c538e8628ffb04",
+    "results\\m1\\dev-20kph-01\\frames\\00165346.png": "801a0490cf4d2adb9743840a57d6b4b82887130967e8944917d6bb7f850ac098",
+    "results\\m1\\dev-20kph-01\\frames\\00165349.png": "67283c2154e5af22d2ef2854745ee50c2375a9b211bf087acb82c0ff2828fa20",
+    "results\\m1\\dev-20kph-01\\frames\\00165351.png": "c84bedaa166f97f48936ac032a2a279957d90721abf72b937a02b7b7f74cf5a8",
+    "results\\m1\\dev-20kph-01\\frames\\00165353.png": "1407e2d1ab6350dca8865b2b31002341a4217ce9fa5066cc5f105f6489b64441",
+    "results\\m1\\dev-20kph-01\\frames\\00165355.png": "4fcc3e510fd167f5e4af366ceff00997651eb59040e1cb92d7880c0a915eab26",
+    "results\\m1\\dev-20kph-01\\frames\\00165357.png": "3efdf1d579869cd75cde8132352d4da114bad94e078ad63b76fb41e673006b99",
+    "results\\m1\\dev-20kph-01\\frames\\00165359.png": "7e338973e0b7515f150c696d6befa8b1f37514d056eb95828b466d6cc0a0afe3",
+    "results\\m1\\dev-20kph-01\\frames\\00165361.png": "a62e37157aea4c40e0f0953c3fc4e7d8b3e2a708b04a6772dbe39b58930622ee",
+    "results\\m1\\dev-20kph-01\\frames\\00165363.png": "6eb0b0e2984b72e5f1ba77feb6d85b0eae0a8193781b076d53324028b92f102e",
+    "results\\m1\\dev-20kph-01\\frames\\00165365.png": "59570db2a80fed95da83a162ae892997b4b08320fbdb086ef6438a65b23af7f6",
+    "results\\m1\\dev-20kph-01\\frames\\00165367.png": "3fb8e3f43071f94867e54b2e59e366023cc4f15b1e33365e302183f8d1bf4303",
+    "results\\m1\\dev-20kph-01\\frames\\00165369.png": "fc08869546ab8dc42b0bbed7c0fa8d2607592aa6e8afa36f563b62df74e2c2a8",
+    "results\\m1\\dev-20kph-01\\frames\\00165371.png": "37ed6a7a03b2a16f0dbd8e615254b584fd89396ab1d051456c2128df6569f29e",
+    "results\\m1\\dev-20kph-01\\frames\\00165373.png": "a5c0b1805e8c4a7d156f2e8a6332d649df8645403f18722668157ad86b0bdf5b",
+    "results\\m1\\dev-20kph-01\\frames\\00165375.png": "c08482e77c6752bcf05062b66ca2d50b37e61f0b5f991eb9b830c12c316b9cad",
+    "results\\m1\\dev-20kph-01\\frames\\00165377.png": "53e8d026f74c693e7c335003e2c755f5c40c774b857dac9e708d8f59bb8b1ce8",
+    "results\\m1\\dev-20kph-01\\frames\\00165379.png": "ba2f6b6a5cf2cc42560300e9df4f54d026fb7828a4e8d1c4b2ebd795ab67ea16",
+    "results\\m1\\dev-20kph-01\\frames\\00165381.png": "84c6e015fa3d064b4a3015f28ba700a65132b6279f86275f8b52b26dc267a93a",
+    "results\\m1\\dev-20kph-01\\frames\\00165383.png": "640a2c8a27dd1f7f37d1fed6195adac718fd31b79c5acad3d80b5baee8e89c4f",
+    "results\\m1\\dev-20kph-01\\frames\\00165385.png": "89183f1fcf4994b5e4ae6df030c4d2e00c3dbe5a270304bd934456158776835d",
+    "results\\m1\\dev-20kph-01\\frames\\00165387.png": "dc35319572112893fd959e5972cb0644c1f35f4241d5642d826244c2a5572374",
+    "results\\m1\\dev-20kph-01\\frames\\00165389.png": "b2d2a5f3781f1b2c9176bfcd0db6d18c26d7bb5132c56eeafd9b0b10395fb3a9",
+    "results\\m1\\dev-20kph-01\\frames\\00165391.png": "c6b189302677be010af0ae8b0b8586d47097c27ad95be1c7f0e3c329d05ff3bc",
+    "results\\m1\\dev-20kph-01\\frames\\00165393.png": "a392863ab6a0dceb0384d8b224dde0a10aeeaee2b69fb62499a3da45843094eb",
+    "results\\m1\\dev-20kph-01\\frames\\00165395.png": "a50c6f1fcc69c0670ce8985ee224b4b10b31e74dd2e5ab2cec131c42e67719d0",
+    "results\\m1\\dev-20kph-01\\frames\\00165397.png": "5a94bf480df3643c27a00e6518aa38ad8af4b4c273969ff2ca5705d4791d8579",
+    "results\\m1\\dev-20kph-01\\frames\\00165399.png": "e273375dee87ff5b5a8e1a001ac74763a861953b12e10bbb8a73642a17068bec",
+    "results\\m1\\dev-20kph-01\\frames\\00165401.png": "97928f678943f0730840cdef571121ec9c0400e4fc7c0e4f09f235a6f6c0cf7a",
+    "results\\m1\\dev-20kph-01\\frames\\00165403.png": "5221fc75146b14149b21c8bbc389ce92fac614027e9a86b9be78eb0b363d0dcd",
+    "results\\m1\\dev-20kph-01\\frames\\00165405.png": "61275ad223c7bc533c324e5a84b046f00cd98fa51711964ebefbea0c89b50d89",
+    "results\\m1\\dev-20kph-01\\frames\\00165407.png": "86d6653f28dfd29c771769c2df5f377fda79929734f017e48371cd3f2bd2f744",
+    "results\\m1\\dev-20kph-01\\frames\\00165409.png": "d2f3a83416887c51fee66a09a44473a9cfbddf453322e5c43baffa376975620b",
+    "results\\m1\\dev-20kph-01\\frames\\00165411.png": "d486290f7c88eaa0c1e472180652bc035f0f55d7e11d1406db87f210ffa927b5",
+    "results\\m1\\dev-20kph-01\\frames\\00165413.png": "c1fabe02ec4f84ba89d0c46d58a36ba6a7dd7adc511e137c1231ed83d9f11d70",
+    "results\\m1\\dev-20kph-01\\frames\\00165415.png": "077b1989bfb6b0110356a5e6a1d0fd7afe997214a666a4a1f6d307eb020f6b8c",
+    "results\\m1\\dev-20kph-01\\frames\\00165417.png": "d403c506fa2386639d0b4c682c2617974dac7a9bd7cd71f1b47062a995c3a57a",
+    "results\\m1\\dev-20kph-01\\frames\\00165419.png": "0e91628dfffed7d86bc2bbf4373242ea57214ad339b603c0c7d1432cc3b2c8d0",
+    "results\\m1\\dev-20kph-01\\frames\\00165421.png": "51bdc9e3b45180750803c583c50a91ade6b26dd1ee505c8dce3c47b043f13303",
+    "results\\m1\\dev-20kph-01\\frames\\00165423.png": "7d06f50e3488ef9988cb34af01faa020bf13b832eee3c11028989eba9d47617f",
+    "results\\m1\\dev-20kph-01\\frames\\00165425.png": "c779f1157cdbb117a7a4e4311954d6a3413ef61476aac220ca2c4b27b1633302",
+    "results\\m1\\dev-20kph-01\\frames\\00165427.png": "5ac8ad1aeaecb595d4b03408ddee102d6292bd4ed1462eb6884716d290c48dde",
+    "results\\m1\\dev-20kph-01\\frames\\00165429.png": "f55a3df6f1e8382009402a35cbb0f6e657f3d5d589a0c553255a29d994f65806",
+    "results\\m1\\dev-20kph-01\\frames\\00165431.png": "b7b4689830989cf289fa0b4cba257189cd5ef5bfc5e541b47e5f14b1cad31cd2",
+    "results\\m1\\dev-20kph-01\\frames\\00165433.png": "8bd29ab0d752cb68daf0abb52c8b6ea782241f095f8c2a69d027745a4aeba87f",
+    "results\\m1\\dev-20kph-01\\frames\\00165435.png": "150046505f09907360f365ccec3acf7ee537867feb133d1d4fce58bd4d163c72",
+    "results\\m1\\dev-20kph-01\\frames\\00165437.png": "edbfd6e238cb0f01caa6f9be49407b512ae0384d7d65ca3f8049ed3509febb16",
+    "results\\m1\\dev-20kph-01\\frames\\00165439.png": "e1b685ebb5ea92cfd8a9f9a191839315faef9bec7a9a211a70f42d4a5d276377",
+    "results\\m1\\dev-20kph-01\\frames\\00165441.png": "628ae92cbb97a3b207eb100dd60ea20cafed737247cd5ae1116c7a7a5655c5c7",
+    "results\\m1\\dev-20kph-01\\frames\\00165443.png": "96baddb94b3d12a0e699ff345f07984744ba6b70b93b193016b6948ba0c1bf4c",
+    "results\\m1\\dev-20kph-01\\frames\\00165445.png": "9125fd553c928d2dfd47786d01395f91d98abd5d74b4845d2d6b1cb0ed44151f",
+    "results\\m1\\dev-20kph-01\\frames\\00165447.png": "b0f70ee4c3e7f42e384058b9ed8160b808e3c45c5449a7d8eaaaa103ae1ddf5c",
+    "results\\m1\\dev-20kph-01\\frames\\00165449.png": "150f3bd1b23af11f192679faaca122d88690bdfdf2554e8dff623d5dc6f888bb",
+    "results\\m1\\dev-20kph-01\\frames\\00165451.png": "1bd8432af6ee625290fe88ef2d7a2616dc9b55ea1d42ff6d0336a393623e3d39",
+    "results\\m1\\dev-20kph-01\\frames\\00165453.png": "03a70466a24abab227b6fe7edc356eb488cad3d88f901ceb17cc2e7a6ad9cae6",
+    "results\\m1\\dev-20kph-01\\frames\\00165455.png": "3bf6da54cd551214f89c97c4e362d17b6a52f7e9e1eb2e2ce79d63c21d555322",
+    "results\\m1\\dev-20kph-01\\frames\\00165457.png": "56b166bfbacb0f46dc58f04f76e9f2e14b204f33a68cdd1c046a555fcccabb21",
+    "results\\m1\\dev-20kph-01\\frames\\00165459.png": "262a3edcc7d0b9657f6b13886d2888ebbc6c1bda00b964eb4c0e1ee36681a9e3",
+    "results\\m1\\dev-20kph-01\\frames\\00165461.png": "a338ed07db9afc62109e8b8f8a0d3fde0d4002846bed99739c27919d0af1b294",
+    "results\\m1\\dev-20kph-01\\frames\\00165463.png": "5255f20e0b0b06839dd11ddf05b78a5c5fcab994bb573ecbf82acb1333426950",
+    "results\\m1\\dev-20kph-01\\frames\\00165465.png": "9278d450a0d3fb181a80261e3db74ac60b905fe422cfedab30d497fcf6c28d33",
+    "results\\m1\\dev-20kph-01\\frames\\00165467.png": "13a6829a2aa67e9b6a1199e2c4b82c8df4e660c6b6d5cd5b2197cb58466ea456",
+    "results\\m1\\dev-20kph-01\\frames\\00165469.png": "6ec2207c782a0336acc6094f91e299cf2b5bc1527189c583c4ba36e3ffe75211",
+    "results\\m1\\dev-20kph-01\\frames\\00165471.png": "89ccfe1f0090bc7b14b00795f7da0641d261a567e46e91f593ac59e1a72ccfc0",
+    "results\\m1\\dev-20kph-01\\frames\\00165473.png": "350a39bd907dc0ec4608be0446d4a7e838c74f871079d5240a74f75a053cd34b",
+    "results\\m1\\dev-20kph-01\\frames\\00165475.png": "e5cb9d0d42004397642fe53a3e355eeba38c4b9341c1e94a5432dc4f9efec412",
+    "results\\m1\\dev-20kph-01\\frames\\00165477.png": "611b62cb91627e7d0f1dbe39b655611614d1b2fa4134f538f2ad9bc6e3bcb0fa",
+    "results\\m1\\dev-20kph-01\\frames\\00165479.png": "50729456214549d943992787b8192c46c5269a249a39636d4905a7aaf46229f9",
+    "results\\m1\\dev-20kph-01\\frames\\00165481.png": "78cccb9ecc3dcf80d781259a60e3446c46587c24678504d06d145ffb8aa67875",
+    "results\\m1\\dev-20kph-01\\frames\\00165483.png": "8161d7443a2e45232c04f5bdbb2d27f90ffaba4a132c6d95745049da79da2f55",
+    "results\\m1\\dev-20kph-01\\frames\\00165485.png": "d1794727075f1630c3f76b20ca378300655686d8c195f540367de790cc09ae7c",
+    "results\\m1\\dev-20kph-01\\frames\\00165487.png": "cf449b6bf940edf85e231840da24be15404cff2918a607784f2137d715e79e63",
+    "results\\m1\\dev-20kph-01\\frames\\00165489.png": "299a99a7050def69ed01ad0f8fed350e34d67c91085789671ac6a236723c14a0",
+    "results\\m1\\dev-20kph-01\\frames\\00165491.png": "8537f5cbdbc620b3558e00089cf29d054548b558379ab96222c7ea257920a417",
+    "results\\m1\\dev-20kph-01\\frames\\00165493.png": "26c9f5245164d5d42ccf981429fbaad0620045b9c048c205d2e525e7a6ad77c6",
+    "results\\m1\\dev-20kph-01\\frames\\00165495.png": "7d445bf1c46e3737fdeaa800856d170af2284e785ed2fdd57c94857f3e9e321a",
+    "results\\m1\\dev-20kph-01\\frames\\00165497.png": "cc8ca839eca8ef24b90bd8de564c8d67570899c8de25b36804684393cac2ce38",
+    "results\\m1\\dev-20kph-01\\frames\\00165499.png": "9fd2e7f8f3a70274c23fde1480f279d16179b52b52ddd60cc707fec73b1fd41c",
+    "results\\m1\\dev-20kph-01\\frames\\00165501.png": "32f18f2b33663be2da2b6c8cec6a763916522ebe99cdc3a072a182c9d73d1a07",
+    "results\\m1\\dev-20kph-01\\frames\\00165503.png": "29fe745be91ff16be02bad08aa44bd88246679d269e6195e4553678885e220b4",
+    "results\\m1\\dev-20kph-01\\frames\\00165505.png": "78b2a131b6438ad0620d820a9d43941c6342608be1f247d535c348f9db5101c5",
+    "results\\m1\\dev-20kph-01\\frames\\00165507.png": "9ed404dbce85c64f0181161b92247bc24d8f64ead54fec8cffbc074c167210c1",
+    "results\\m1\\dev-20kph-01\\frames\\00165509.png": "78ab1e057b658f06c99a85d8cf841bbb935d1bb448ba9b213b5578744d83d409",
+    "results\\m1\\dev-20kph-01\\frames\\00165511.png": "5ca39dd9ea2e8b5073251dc93af44cb9295b0c7de9e88dc43ab20cd073f19bb0",
+    "results\\m1\\dev-20kph-01\\frames\\00165513.png": "f5d9ee09692c0590fe3c645a65162c6b7529617dd1896c3e7ae711599dbd9f15",
+    "results\\m1\\dev-20kph-01\\frames\\00165515.png": "d28cc75e7388b40bc0fe10a0878c613662d0b55926eee74183dcc965721fbb0a",
+    "results\\m1\\dev-20kph-01\\frames\\00165517.png": "25872e5ebc777d03c825a9fe7438d0cb100ffc448c7db8c23969643252b08736",
+    "results\\m1\\dev-20kph-01\\frames\\00165519.png": "19d30772580432479ab67968b1b84f031121b4fdd8941a70dc7fc79261779333",
+    "results\\m1\\dev-20kph-01\\frames\\00165521.png": "03c4f3ce93b843d809a8688999fb2cae95a62d0616629dbdcddebc23bce06f1d",
+    "results\\m1\\dev-20kph-01\\frames\\00165523.png": "729b70b720b84c0e0072eeb6ac4d93a3a05b4c1fe85711a485f776dd272f9300",
+    "results\\m1\\dev-20kph-01\\frames\\00165525.png": "6e4c2bdb6113eb0d537f3f01e8afe16f04364d1f424af91333e3bcc31f42dc15",
+    "results\\m1\\dev-20kph-01\\frames\\00165527.png": "4b8823c0e70492d5b9fc11fdc21cd5285e810908fa698d2f3280d9e5c6fb2e43",
+    "results\\m1\\dev-20kph-01\\frames\\00165529.png": "58cccc170962572878f9516ae8193205fe31400891395ee175f8acad71c90718",
+    "results\\m1\\dev-20kph-01\\frames\\00165531.png": "42ee33d960d26495ecc769bc3d679579383ad37d237cdaee1d0bcf258a3ac421",
+    "results\\m1\\dev-20kph-01\\frames\\00165533.png": "139fec7f5e8d2a31a6bb1040020bb6ece0500b0811c0544da3ae1b21a0dd82fb",
+    "results\\m1\\dev-20kph-01\\frames\\00165535.png": "1649ceb3372ee822ce290954812adf8b8d50f25703a5b00728a1f9979b8b00d7",
+    "results\\m1\\dev-20kph-01\\frames\\00165537.png": "6140ad885f076c40174fc23845d35e680c9483b1260169f07d1bddc56b0eb1d0",
+    "results\\m1\\dev-20kph-01\\frames\\00165539.png": "e9bc6021a4826ededf4534ba9927ea23982ea73bf1126d8fb625520f124364c3",
+    "results\\m1\\dev-20kph-01\\frames\\00165541.png": "a6a498445d380b2df4746e7fe562afc3cdf351863f25ea1e891e197538edde8e",
+    "results\\m1\\dev-20kph-01\\frames\\00165543.png": "2d266e9d2c4b5eda37dcc23bb2dbf5e5a662e344bfb3be730bda34c41c1d4089",
+    "results\\m1\\dev-20kph-01\\frames\\00165545.png": "44301f1c53ceda80a9445c3c1d2350188a1776190c8c50ee5637d9e46fd79d61",
+    "results\\m1\\dev-20kph-01\\frames\\00165547.png": "918abea50b5384cb1ac71a24c0fe135ee35e6787dba40bcfba2734eaab720e1f",
+    "results\\m1\\dev-20kph-01\\frames\\00165549.png": "d7b6204db24d4e474c7bc13b2f3571aaab7a94824c35f3490d8e2c9d61054e1b",
+    "results\\m1\\dev-20kph-01\\frames\\00165551.png": "8b16f8662429f43ebc341cb40ae2d76ea56398d3e10222c6f283628e7bf8336d",
+    "results\\m1\\dev-20kph-01\\frames\\00165553.png": "471209a9b7fc1b5d4a170fb4afee0187d36adaf0d27cb310497b7fe94e481373",
+    "results\\m1\\dev-20kph-01\\frames\\00165555.png": "780b464075ba3aa39efab93dcd927a64059ec379cbf2731ec572ab8cacbaf3cf",
+    "results\\m1\\dev-20kph-01\\frames\\00165557.png": "5a2454b754766002d079a329cf049ec6ad7ba33ee605ee736269fb884f3c82c5",
+    "results\\m1\\dev-20kph-01\\frames\\00165559.png": "9cea7d24edff9ddf4e2dff9f030f30ed23d2fc5342edf02402c0410e5c76cf01",
+    "results\\m1\\dev-20kph-01\\frames\\00165561.png": "0d1dca45f0d04f9438a6917ac447ca20f53ebdef285ab77f03dfc02dd3b060e8",
+    "results\\m1\\dev-20kph-01\\frames\\00165563.png": "53ee939dd2ef2d8d05583b0e44a304e19ce90fd0189e1837d1067998da1bb117",
+    "results\\m1\\dev-20kph-01\\frames\\00165565.png": "824ce8f2f7ac471a2f2cf625370d957178f917e8117107c4911608adae8299ea",
+    "results\\m1\\dev-20kph-01\\frames\\00165567.png": "e24dd3c298947dd688686b9dabb9313bed052325f1b6afa45f092e2bbf6ccba6",
+    "results\\m1\\dev-20kph-01\\frames\\00165569.png": "325e5d6b5eb569bf30b885e613d1145cbad2b11963f8f5b74fe1983c9f25913e",
+    "results\\m1\\dev-20kph-01\\frames\\00165571.png": "d5fdf17b6d589f5c17a4966b2b85cd2f265d118f5f88ba7c6c19c04e48cb3add",
+    "results\\m1\\dev-20kph-01\\frames\\00165573.png": "af6f51721b70f63cde4427ebef609514e104c5672b34447e4de774408de0e197",
+    "results\\m1\\dev-20kph-01\\frames\\00165575.png": "fafbb9e2232c569d92232618344599d42e3e1f8e13b39fe253686eaaaf32dac8",
+    "results\\m1\\dev-20kph-01\\frames\\00165577.png": "30b01e3f2d5d0a2f723b20fcdf085485c669ce0c195a91ed4ad9224652577d3d",
+    "results\\m1\\dev-20kph-01\\frames\\00165579.png": "24e8c570456bf456657f8c47e95b08eb0210b5b0d035ff949ca0ea3cb2f51435",
+    "results\\m1\\dev-20kph-01\\frames\\00165581.png": "af2ffe77fa06681d6ec37dda245bc9fac01a040265107b9c816cc77d881fbd34",
+    "results\\m1\\dev-20kph-01\\frames\\00165583.png": "fd44d02872ddad9829e43299364430d607d9d6b57c4005038b992abd3212f6a6",
+    "results\\m1\\dev-20kph-01\\frames\\00165585.png": "5d284aa883049fbf00782a954d765222acc154315fcbcf54d64581538b0304dc",
+    "results\\m1\\dev-20kph-01\\frames\\00165587.png": "47fd5fccfcb19bf9489a82bfbb1543a8b565f43e00892bfdaf1fc34c024ca1de",
+    "results\\m1\\dev-20kph-01\\frames\\00165589.png": "7df5a328dda77bc19c734e4884a40a812f80cc0037ae3483794594b868b67194",
+    "results\\m1\\dev-20kph-01\\frames\\00165591.png": "d09c9ab694cff7b8c0ea21d1982fd1763d7b89cc1f9ef28559f2a6f21e84706a",
+    "results\\m1\\dev-20kph-01\\frames\\00165593.png": "bb8bd147c6e29b98d80dc670a77c2a124bd7ab25510c4d701cd11bd414f679e8",
+    "results\\m1\\dev-20kph-01\\frames\\00165595.png": "6697e7e19e2cf08beda7d8c47d48935fd11d471b8f0341f5981e9fe4157962b9",
+    "results\\m1\\dev-20kph-01\\frames\\00165597.png": "03981909286c11cf7aa01d43f954f4acc21799d8e6d07e9296077ef23b9d4ab1",
+    "results\\m1\\dev-20kph-01\\frames\\00165599.png": "80dfaf757fb2d0441e4b13fb47eff6c60baa4d213cafdb8c1ccbb9fed8ec3d62",
+    "results\\m1\\dev-20kph-01\\frames\\00165601.png": "9c15e37d4e1efeca0c4fe34048ba27cfb87faa44043cf9baf9853f7f7828962d",
+    "results\\m1\\dev-20kph-01\\frames\\00165603.png": "c7919febd9a4cb95ddc405bd355f3578c64a261deeaf2eed2292c03afa2f6698",
+    "results\\m1\\dev-20kph-01\\frames\\00165605.png": "f12e443b0e7633234f2e8997db52bd0b3db545969a2a330e44ac0ccfcfa7f76b",
+    "results\\m1\\dev-20kph-01\\frames\\00165607.png": "bdeb68ee05d7091db43f80ba33b0abbbcb5f4e85d21ec6b135d62e3996e5be73",
+    "results\\m1\\dev-20kph-01\\frames\\00165609.png": "820e857c6dce7529c3a5905a72c575c110505ca9988f0e5a94db20e6be2ae190",
+    "results\\m1\\dev-20kph-01\\frames\\00165611.png": "1e42974799ca044901a0ac25dc989dfdaf0fc7d9f16643c18632e55f8f810b58",
+    "results\\m1\\dev-20kph-01\\frames\\00165613.png": "660a6aa2bc335d43f7d797a85e1b4d414662a8ad0ee45442430a1908d8e29c67",
+    "results\\m1\\dev-20kph-01\\frames\\00165615.png": "812f6ff5c07282c9936b6998bffaac1e2a163c31a0d7f8080d989500c69f4311",
+    "results\\m1\\dev-20kph-01\\frames\\00165617.png": "67ed2a03930b58772a007516c4b6ff606244b12c76f60b5119a9c4821cf51009",
+    "results\\m1\\dev-20kph-01\\frames\\00165619.png": "0ebdfaeba3960da6a4aed4a16c98b6897c4a14ea330b8b20575fffed4d6d2a29",
+    "results\\m1\\dev-20kph-01\\frames\\00165621.png": "57b18e3a47c63808a5560942820c7b7568af9722a7904f78e80f53cb5942623f",
+    "results\\m1\\dev-20kph-01\\frames\\00165623.png": "19d795c245f286a0bf49b0d8327385d48ef1c14a74a371f61f32d93861c89237",
+    "results\\m1\\dev-20kph-01\\frames\\00165625.png": "b03dbad93a3f48eb2a84a5d5e28bf1441e46ef0169f7b267d78a45b222b1d826",
+    "results\\m1\\dev-20kph-01\\frames\\00165627.png": "984455c7d2254cbca4bfef73e43f414d921807c2debc5eaaa3501412eaffbd9b",
+    "results\\m1\\dev-20kph-01\\frames\\00165629.png": "b7859802ebae61f31cbfa90ce6dcaf3bf2a7251b3006ea27d35bec20f5b5642c",
+    "results\\m1\\dev-20kph-01\\frames\\00165631.png": "3940a805273450654c25801e9d2a60239a04fd442597de6bad37025cc6b1d7e5",
+    "results\\m1\\dev-20kph-01\\frames\\00165633.png": "f9018119bed024d4e3282391c2720d3fbcf2bbe1430401ef8ecb2731d77d55c2",
+    "results\\m1\\dev-20kph-01\\frames\\00165635.png": "100a981f3f61c4ec6d053486f623d25c18e385216fc2b8cee829d97d9c327c65",
+    "results\\m1\\dev-20kph-01\\frames\\00165637.png": "3af69fe641070027a819edcfd2b378a29ae53fe66b16558a33c218edf17a1cf8",
+    "results\\m1\\dev-20kph-01\\frames\\00165639.png": "90af7b9c6364ec339d5e269820f1a8d74d1aeabad8d6bfc07cabe922670d4204",
+    "results\\m1\\dev-20kph-01\\frames\\00165641.png": "f0a1d1f19fa3825dec84bcf814a7092a28a9f63ff311f9c8120ded59e374f39b",
+    "results\\m1\\dev-20kph-01\\frames\\00165643.png": "800b80e4458d262dee40059ee3e60c0709152160bebafdced967109347b300ce",
+    "results\\m1\\dev-20kph-01\\frames\\00165645.png": "68a7498d6140f8b6815e5982072a2c3c308bfd9b2f382a60ff251583715f2bcd",
+    "results\\m1\\dev-20kph-01\\frames\\00165647.png": "98800bd176373849c24aa05085459ba5667eee853e18997d18b52e9c3e0dde80",
+    "results\\m1\\dev-20kph-01\\frames\\00165649.png": "114f29d1208c506a5443aff28c75b71be18fb766f1ebe7869e7de87e1278eb5b",
+    "results\\m1\\dev-20kph-01\\frames\\00165651.png": "5721e913f5f9fb15739bacafc3f1b1faca90952cba01d66dbab9b11d3aff24d1",
+    "results\\m1\\dev-20kph-01\\frames\\00165653.png": "77e41a9abe151c1619ad3b2e1ac223aef65e5be043a36b0fadcb03faee01189b",
+    "results\\m1\\dev-20kph-01\\frames\\00165655.png": "e21aa1597b562ea88c173f3dbedeaf3dffdca4dfc24f6ea0c4632b3d0c4f3414",
+    "results\\m1\\dev-20kph-01\\frames\\00165657.png": "bf536b455bb7f3a51a6ca43f0609d211fbcac834396caa6ba94383f461cebeb3",
+    "results\\m1\\dev-20kph-01\\frames\\00165659.png": "586783413bce96c038b18ca44fb8d422ef6a3cc8ba7b4932a2362cd6159177bc",
+    "results\\m1\\dev-20kph-01\\frames\\00165661.png": "62f4e47af701f611fa142c2ed868f465a4e02c9d7961c352f05484b64632d593",
+    "results\\m1\\dev-20kph-01\\frames\\00165663.png": "85bb1a660209f1619381b91535c7d0526ac184c77a4d779c91430e8f90fd3a28",
+    "results\\m1\\dev-20kph-01\\frames\\00165665.png": "bbaccbe9eff6403fdc67af13bf70d58d391e7e50a67a975bb92b8602a7bafd35",
+    "results\\m1\\dev-20kph-01\\frames\\00165667.png": "9ac90e25e1a94c3f7d3a5c40dec9b0e5fd41671f1a28dee8684994a4d0e39659",
+    "results\\m1\\dev-20kph-01\\frames\\00165669.png": "4f4cacfe5a42e1eac7099268ca8f807a95562f0c6f48cc0e16bb7c0a921fb82b",
+    "results\\m1\\dev-20kph-01\\frames\\00165671.png": "fdccd46845bdd9bcbd0fd6dc195612a234a1c67102bf8fb63dff1e4ba6130f52",
+    "results\\m1\\dev-20kph-01\\frames\\00165673.png": "f0e037c72f5688c5177e427780b5c52287c287ecc84c7b4eecab77391ad71357",
+    "results\\m1\\dev-20kph-01\\frames\\00165675.png": "52d62ea9dd7b8e85f5598bd05aeb2adb992bb154360727372bc211f1f5e5441b",
+    "results\\m1\\dev-20kph-01\\frames\\00165677.png": "082c266fcc4b7c69e0c7aee4d431eddac9884e6900b570e0a2ab2c14e0269883",
+    "results\\m1\\dev-20kph-01\\frames\\00165679.png": "d17841f0bce82de8da8a964b95851204052c15e3b903be944d9ef6f2e6e37677",
+    "results\\m1\\dev-20kph-01\\frames\\00165681.png": "ee667d3b06fcdc40ea820f7ae327edd16111aa6bfdb4e9c1b27d9bbf758f56d2",
+    "results\\m1\\dev-20kph-01\\frames\\00165683.png": "fbfe08f0fc717c0a479cac59aeeaaaf56f120065608ed677c9ab4c38950b5506",
+    "results\\m1\\dev-20kph-01\\frames\\00165685.png": "03c59fa4ea7e65585a1b2480b14202c0a981c41c6ed515666a943e86bddc540b",
+    "results\\m1\\dev-20kph-01\\frames\\00165687.png": "47006d40d17a8bfd40a4236defd6751418ec8cdaf791e8588ea1090f5fe77c05",
+    "results\\m1\\dev-20kph-01\\frames\\00165689.png": "ff54cf7afb1897160142ca90d428c255d2af672b2292661e332debd745402aa1",
+    "results\\m1\\dev-20kph-01\\frames\\00165691.png": "1d589c7da4b6989f8040ff1cec982aec4051934faca980ef00e4c72d01fa9990",
+    "results\\m1\\dev-20kph-01\\frames\\00165693.png": "718db2530ef9a2b308464e07ee19e866eac20aec387c013da55ab0ecec3c3a13",
+    "results\\m1\\dev-20kph-01\\frames\\00165695.png": "0d3de30751c1bff5ca9f9f35c78c8e22fb7ced58419d15f3b53fb943cbe0d434",
+    "results\\m1\\dev-20kph-01\\frames\\00165697.png": "d8521e1b6c96ca09fe734586d738121923dd769331fbcccec87fd6c30d3ea359",
+    "results\\m1\\dev-20kph-01\\frames\\00165699.png": "e916336e966f28875af6bc9efcd8275163dd0e5674af0754fd368ff9045b9d3a",
+    "results\\m1\\dev-20kph-01\\frames\\00165701.png": "dfe673939c5727901edf9fe69c5a268885c3fb12a082def58a6a030892d210fa",
+    "results\\m1\\dev-20kph-01\\frames\\00165703.png": "b85258306ec50dddc0333d808d32b2a28c6fe848f2465f185b0a90fee6a1f694",
+    "results\\m1\\dev-20kph-01\\frames\\00165705.png": "faea2eb403bcaeaf8a59b87b2d0297999519a3ebd53a7832975e4569f2a076f4",
+    "results\\m1\\dev-20kph-01\\frames\\00165707.png": "dab9518c4147bcf152e61f9066e855600da7b4b2c1dae2a7f0864e27750abccb",
+    "results\\m1\\dev-20kph-01\\frames\\00165709.png": "cd2dfecb05b2927aeb4ba30ac85f9b5ad04193bb25963c30a592d87c3dbdf6f3",
+    "results\\m1\\dev-20kph-01\\frames\\00165711.png": "8c9d86d789a3d52919db1a8935701af299b808b3b7a995896514733f0029795a",
+    "results\\m1\\dev-20kph-01\\frames\\00165713.png": "4c6062ae14fa017fbdeb5f0842b66e58b777a702edbce1250b241ae8ed9cb1e5",
+    "results\\m1\\dev-20kph-01\\frames\\00165715.png": "c72ccaeca9a215b0418d04aa01a8925078dbb4a90f7329bc7054f3cd2b781baf",
+    "results\\m1\\dev-20kph-01\\frames\\00165717.png": "2b11efdb9066e6331bebce220aae78796c16869447dc9b61b913f93f8d863d15",
+    "results\\m1\\dev-20kph-01\\frames\\00165719.png": "677e3f53eb5240b3e7def4b5178bfaba0b4895ee737afdcc5c1b9d5ea25aad33",
+    "results\\m1\\dev-20kph-01\\frames\\00165721.png": "525452b6b739fdc4787baaeae26866779fcdd5aacc8b4e569c8d595f1339ce73",
+    "results\\m1\\dev-20kph-01\\frames\\00165723.png": "b01600f8f563762f1ea43042b4b621689e9dc1bd8239bf0c87bf2dbb409d17e5",
+    "results\\m1\\dev-20kph-01\\frames\\00165725.png": "c6309465de443369fc1d4376a192565ab8085bef488e1117debd8ec3c2c691d1",
+    "results\\m1\\dev-20kph-01\\frames\\00165727.png": "c3aea421f11cfa6b0460817054bb51cad59406ee25534c9910cf9135e375b697",
+    "results\\m1\\dev-20kph-01\\frames\\00165729.png": "4259897f15cadbd08b7ef77d48ff1b450ceab1c22c0a9d289ceb8a942b6765ae",
+    "results\\m1\\dev-20kph-01\\frames\\00165731.png": "d4b718ed050d03785bae6d4679dcada6cf39f2b4070356b8ba316826d18fa959",
+    "results\\m1\\dev-20kph-01\\frames\\00165733.png": "3c1cf826ac0ad58cab89cd9d9b6ad501cc20574e24a8809044bf47af837dd2c6",
+    "results\\m1\\dev-20kph-01\\frames\\00165735.png": "88613447258439a9e3b7952549ed2a5274c6fe02804d9f662eb0488bc394f750",
+    "results\\m1\\dev-20kph-01\\frames\\00165737.png": "a76f70864ccba64c77f2fcdb92672c6c0e5ca28b51e2324506b3ff9a47ad80da",
+    "results\\m1\\dev-20kph-01\\frames\\00165739.png": "63137b9db1d2d72c6094dc1e9c4fda056f744e51d6a476db254665e91bd815d6",
+    "results\\m1\\dev-20kph-01\\frames\\00165741.png": "bdd89254c98eee8d9fd2949149573bb3d167f8b87d98b4890fc645b0390ed61f",
+    "results\\m1\\dev-20kph-01\\frames\\00165743.png": "b61878269ff573698d9a4c94399153d51de1a17fcfa657ad2f8ed1466a4316c6",
+    "results\\m1\\dev-20kph-01\\frames\\00165745.png": "241cb0b8178a48b2aa6f699a00f41acbd88f2c05f1ea280dc81e3e00679a8910",
+    "results\\m1\\dev-20kph-01\\frames\\00165747.png": "dbabdc039d1581664fc08db146a8ff1f58b6cdb4b86da1a3cc8ee095c7d6400a",
+    "results\\m1\\dev-20kph-01\\frames\\00165749.png": "4a45c6e7b75070a4633df9242572d9db1f866fa97b117ba73de47987f0e1c690",
+    "results\\m1\\dev-20kph-01\\frames\\00165751.png": "de5b9eb6fdd5e19a429c575154093ec20582aba5f4c03cffabf1d8eb1c1b4f59",
+    "results\\m1\\dev-20kph-01\\frames\\00165753.png": "bb6057d6de2a6ca4322d2df5bc1fe283f4649426040e888c630a7cbbd6217516",
+    "results\\m1\\dev-20kph-01\\frames\\00165755.png": "9abeafee6584e20a43d14bfb723082229d1d0782cfee09dafc54fa40d9d9db1b",
+    "results\\m1\\dev-20kph-01\\frames\\00165757.png": "1465b0c16614e7b36d8b6cede139b3e8e44a099240cbcf84490cdb9f4f418c3f",
+    "results\\m1\\dev-20kph-01\\frames\\00165759.png": "24659922a12e9618af60cb9c94f0392b4f34fdccfe754f173a554f52e7038f27",
+    "results\\m1\\dev-20kph-01\\frames\\00165761.png": "91a0cb935767df526594a822de13eb8c4bfb3cd0d11f76f37156a1a718a1efa7",
+    "results\\m1\\dev-20kph-01\\frames\\00165763.png": "23f56ff2575c5d35fa9d420447b5bfae6fbb829c2092df12b68555670e87aa48",
+    "results\\m1\\dev-20kph-01\\frames\\00165765.png": "d76f062c121c69598017fa8d7ddc6961d61c7e5584441547c22d24698baa3037",
+    "results\\m1\\dev-20kph-01\\frames\\00165767.png": "78bcf9fa8132f3d01698d12f2bb4a7b3722a49eeb0dba756399979756ecb383d",
+    "results\\m1\\dev-20kph-01\\frames\\00165769.png": "17c88ee52e8cb0c338942d07b99772766bce3815da1ca5a697ef9b13cc0fc124",
+    "results\\m1\\dev-20kph-01\\frames\\00165771.png": "d75b6eed81e59d938637733f4449cd03bd3c0465160ebc4a453c253b156826f5",
+    "results\\m1\\dev-20kph-01\\frames\\00165773.png": "2b08e36052d707b4eb943153b82fac1fb30fb0856a919e2a6f33f2ea8a26ef3e",
+    "results\\m1\\dev-20kph-01\\frames\\00165775.png": "08d0a400e17027ce595bf5f99e55233d63659143a2966b06c600c91424d0b8eb",
+    "results\\m1\\dev-20kph-01\\frames\\00165777.png": "714dd20afc60fce950b700df92ffcb00abf24dd6e0522e5afdf25633ff795df0",
+    "results\\m1\\dev-20kph-01\\frames\\00165779.png": "d6c4b9347b006e7295f7a8074f744bc743de4d89b5f8ade9f0b8610f15570bfb",
+    "results\\m1\\dev-20kph-01\\frames\\00165781.png": "a8c6a6c7400b421811bb81e3be09cc598379e85bbad7c830ef490bccd6802a8f",
+    "results\\m1\\dev-20kph-01\\frames\\00165783.png": "182257310abf4a7a69c3e65f91f116e397c1dcbc52cfe55a26ed779f0568b9cb",
+    "results\\m1\\dev-20kph-01\\frames\\00165785.png": "bb630319c39b474a61f188e711f56562992e9e8cfc0fb90a9c65add3b88c1f53",
+    "results\\m1\\dev-20kph-01\\frames\\00165787.png": "42e8e7fd35d595bf961ad50dfa0f8c6f5fbc5bf694c12caf3ef83621514eadb0",
+    "results\\m1\\dev-20kph-01\\frames\\00165789.png": "46053748e162b3d8b57bbfc6cb021e15e28781d5215106af50492c3ea08e0324",
+    "results\\m1\\dev-20kph-01\\frames\\00165791.png": "729ead4bffd8d7060601458078b4f7dfbc2c74fbf18d53bb51916b66924771d8",
+    "results\\m1\\dev-20kph-01\\frames\\00165793.png": "c667c8bf5f05702366f8a7fe42fafd19679af4affa2053778072ad83cab7c80e",
+    "results\\m1\\dev-20kph-01\\frames\\00165795.png": "ad5af8f60e3513b3fca23e0911807786ebbdd951a324bf01e8b81901570d3eb7",
+    "results\\m1\\dev-20kph-01\\frames\\00165797.png": "93e1102becef76f4bc7ebb0754af2ffcb568a38ae1f155fef019434445d5d956",
+    "results\\m1\\dev-20kph-01\\frames\\00165799.png": "07d7f65326d015ae3eb35f7b30be6ad616d843106fc95aed884d4a434f7cf2bd",
+    "results\\m1\\dev-20kph-01\\frames\\00165801.png": "cc9f31326d107d259af2cc3887781550249b16bed455399492f6c0b7326ce613",
+    "results\\m1\\dev-20kph-01\\frames\\00165803.png": "61b51bd50712bf5a42ba91eb6b5a1126d14ce74cbe606c4e583e6d248223ff6f"
+  }
+}

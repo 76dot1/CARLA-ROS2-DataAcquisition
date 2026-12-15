@@ -1,0 +1,836 @@
+{
+  "fault_injection": {
+    "status": "PASS",
+    "cases": {
+      "missing_gnss": {
+        "expected": "MISSING_MEASUREMENT",
+        "statuses": [
+          "MISSING_MEASUREMENT"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "missing_imu": {
+        "expected": "MISSING_MEASUREMENT",
+        "statuses": [
+          "MISSING_MEASUREMENT"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "missing_3_frames": {
+        "expected": "MISSING_MEASUREMENT",
+        "statuses": [
+          "MISSING_MEASUREMENT",
+          "MISSING_MEASUREMENT",
+          "MISSING_MEASUREMENT"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888977,
+        "pass_": true
+      },
+      "duplicate": {
+        "expected": "DUPLICATE_FRAME",
+        "statuses": [
+          "DUPLICATE_FRAME"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "out_of_order": {
+        "expected": "OUT_OF_ORDER",
+        "statuses": [
+          "OUT_OF_ORDER"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "delayed_timestamp": {
+        "expected": "STALE_MEASUREMENT",
+        "statuses": [
+          "STALE_MEASUREMENT"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "future_frame": {
+        "expected": "FUTURE_MEASUREMENT",
+        "statuses": [
+          "FUTURE_MEASUREMENT"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "wrong_source": {
+        "expected": "INVALID_SOURCE",
+        "statuses": [
+          "INVALID_SOURCE"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "nan": {
+        "expected": "INVALID_GNSS",
+        "statuses": [
+          "INVALID_GNSS"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      },
+      "inf": {
+        "expected": "INVALID_IMU",
+        "statuses": [
+          "INVALID_IMU"
+        ],
+        "no_state": true,
+        "restart_status": "INITIALIZING",
+        "recovery_status": "READY",
+        "recovery_speed": 1.000000032888976,
+        "pass_": true
+      }
+    },
+    "scope": "Offline state/baseline validation only; actual vehicle emergency brake NOT_RUN"
+  },
+  "controller_sensitivity": {
+    "scope": "One-step response at logged GT states with nominal integral history; not a stability or closed-loop proof",
+    "perturbation": {
+      "position_m": 0.05,
+      "speed_mps": 0.15,
+      "yaw_rad": 0.01
+    },
+    "cases": {
+      "lateral_plus": {
+        "steer": {
+          "count": 430,
+          "mean": 0.07196217287155983,
+          "min": 0.0,
+          "max": 0.9950269806521854,
+          "p95": 0.7680078603541195,
+          "rmse": 0.22917804836781275
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 2.0087576232055757e-05,
+          "min": 0.0,
+          "max": 0.0008926790606430188,
+          "p95": 0.00010764666378106967,
+          "rmse": 9.143079605562346e-05
+        },
+        "brake": {
+          "count": 430,
+          "mean": 3.0018217047862356e-06,
+          "min": 0.0,
+          "max": 0.0008498919984845522,
+          "p95": 0.0,
+          "rmse": 4.425160749225023e-05
+        }
+      },
+      "lateral_minus": {
+        "steer": {
+          "count": 430,
+          "mean": 0.07232303266890074,
+          "min": 0.0,
+          "max": 1.00884710083554,
+          "p95": 0.7675361021134182,
+          "rmse": 0.23078379470362656
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 2.1814674500816438e-05,
+          "min": 0.0,
+          "max": 0.0016328323646932247,
+          "p95": 0.00010762148977225638,
+          "rmse": 0.00011288492648923251
+        },
+        "brake": {
+          "count": 430,
+          "mean": 1.0237788125952974e-06,
+          "min": 0.0,
+          "max": 0.0003273458373687019,
+          "p95": 0.0,
+          "rmse": 1.665564667734376e-05
+        }
+      },
+      "longitudinal_plus": {
+        "steer": {
+          "count": 430,
+          "mean": 0.0001959444230660805,
+          "min": 0.0,
+          "max": 0.008847100835539998,
+          "p95": 0.00014154933786837708,
+          "rmse": 0.0010555113001667936
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.00678120509480117,
+          "min": 0.0,
+          "max": 0.162444055523847,
+          "p95": 0.035922225360041034,
+          "rmse": 0.021611482575615792
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.026107791738622693,
+          "min": 0.0,
+          "max": 1.0,
+          "p95": 0.004763516900135946,
+          "rmse": 0.15947902037299372
+        }
+      },
+      "longitudinal_minus": {
+        "steer": {
+          "count": 430,
+          "mean": 0.00024730390798852957,
+          "min": 6.148869442956686e-09,
+          "max": 0.0036432393233663267,
+          "p95": 0.0023587993111847897,
+          "rmse": 0.000867766863873797
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.01838938828289874,
+          "min": 0.0,
+          "max": 0.21071126180797095,
+          "p95": 0.1670956468609219,
+          "rmse": 0.05253820521963603
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.04906333589099223,
+          "min": 0.0,
+          "max": 1.0,
+          "p95": 0.02604669864223775,
+          "rmse": 0.2210021435807562
+        }
+      },
+      "speed_plus": {
+        "steer": {
+          "count": 430,
+          "mean": 1.1730100139383332e-06,
+          "min": 0.0,
+          "max": 2.5098427734445447e-05,
+          "p95": 7.368676371435654e-06,
+          "rmse": 3.3565836490972e-06
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.07233075883051276,
+          "min": 0.0,
+          "max": 0.08385000000000026,
+          "p95": 0.08385000000000022,
+          "rmse": 0.07743388506807466
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.0029250151252171153,
+          "min": 0.0,
+          "max": 0.08385000000000022,
+          "p95": 0.006321818515212482,
+          "rmse": 0.014371620810574984
+        }
+      },
+      "speed_minus": {
+        "steer": {
+          "count": 430,
+          "mean": 1.2068052865485834e-06,
+          "min": 0.0,
+          "max": 2.42493329990243e-05,
+          "p95": 7.645700400530424e-06,
+          "rmse": 3.452780038347095e-06
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.07264059066561616,
+          "min": 0.0,
+          "max": 0.08385000000000031,
+          "p95": 0.08385000000000026,
+          "rmse": 0.07736942592003128
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.0009413699020318084,
+          "min": 0.0,
+          "max": 0.0838500000000002,
+          "p95": 0.0,
+          "rmse": 0.007754931992578178
+        }
+      },
+      "yaw_plus": {
+        "steer": {
+          "count": 430,
+          "mean": 0.01792662015132827,
+          "min": 0.0,
+          "max": 0.1829488285109413,
+          "p95": 0.10232113793937384,
+          "rmse": 0.037094843568308104
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "yaw_minus": {
+        "steer": {
+          "count": 430,
+          "mean": 0.017941973352735667,
+          "min": 0.0,
+          "max": 0.18343926551988068,
+          "p95": 0.10231002519540829,
+          "rmse": 0.03716561479274004
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "combined": {
+        "steer": {
+          "count": 430,
+          "mean": 0.08209976992438556,
+          "min": 0.0,
+          "max": 0.9950269806521854,
+          "p95": 0.8015399359774109,
+          "rmse": 0.23507700076203408
+        },
+        "throttle": {
+          "count": 430,
+          "mean": 0.07234074942648897,
+          "min": 0.0,
+          "max": 0.08433799517652861,
+          "p95": 0.08390586985071054,
+          "rmse": 0.07744471960171809
+        },
+        "brake": {
+          "count": 430,
+          "mean": 0.0029372858048200274,
+          "min": 0.0,
+          "max": 0.08469989199848454,
+          "p95": 0.006355044918686397,
+          "rmse": 0.014418456612097433
+        }
+      }
+    },
+    "moving_gt_over_1mps": {
+      "lateral_plus": {
+        "steer": {
+          "count": 369,
+          "mean": 0.017563346236495848,
+          "min": 0.006951348706377987,
+          "max": 0.4304066433028984,
+          "p95": 0.05479810484414392,
+          "rmse": 0.049219621586599246
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 3.241321392700354e-06,
+          "min": 0.0,
+          "max": 7.810698004441508e-05,
+          "p95": 1.369289709889362e-05,
+          "rmse": 1.2773754191340528e-05
+        },
+        "brake": {
+          "count": 369,
+          "mean": 7.433255700419214e-09,
+          "min": 0.0,
+          "max": 5.562897346100826e-07,
+          "p95": 0.0,
+          "rmse": 5.862094688445641e-08
+        }
+      },
+      "lateral_minus": {
+        "steer": {
+          "count": 369,
+          "mean": 0.017562515124202715,
+          "min": 0.006951346055208559,
+          "max": 0.43030699951329743,
+          "p95": 0.05479056848772732,
+          "rmse": 0.04921704704835189
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 3.241136189473319e-06,
+          "min": 0.0,
+          "max": 7.809759165465502e-05,
+          "p95": 1.3692994971586902e-05,
+          "rmse": 1.2772843114793217e-05
+        },
+        "brake": {
+          "count": 369,
+          "mean": 7.433256865636264e-09,
+          "min": 0.0,
+          "max": 5.56289841843749e-07,
+          "p95": 0.0,
+          "rmse": 5.8620956208343356e-08
+        }
+      },
+      "longitudinal_plus": {
+        "steer": {
+          "count": 369,
+          "mean": 4.649885063640058e-06,
+          "min": 6.1488694443559845e-09,
+          "max": 3.48776808276203e-05,
+          "p95": 2.927064451126906e-05,
+          "rmse": 1.0499871730598357e-05
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.0026766326200654404,
+          "min": 0.0,
+          "max": 0.03713105323605759,
+          "p95": 0.018091551103795865,
+          "rmse": 0.007226403376436967
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.00013378466799016383,
+          "min": 0.0,
+          "max": 0.008345653823744206,
+          "p95": 0.0,
+          "rmse": 0.0010275558983817107
+        }
+      },
+      "longitudinal_minus": {
+        "steer": {
+          "count": 369,
+          "mean": 4.43864839046325e-06,
+          "min": 6.148869442956686e-09,
+          "max": 3.452823671109585e-05,
+          "p95": 2.7033384597265714e-05,
+          "rmse": 9.994884421153805e-06
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.00318995348478012,
+          "min": 0.0,
+          "max": 0.03643966400050731,
+          "p95": 0.021024643328582292,
+          "rmse": 0.008281246010798727
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.0001304210483848469,
+          "min": 0.0,
+          "max": 0.008320961247866673,
+          "p95": 0.0,
+          "rmse": 0.0010231059039280425
+        }
+      },
+      "speed_plus": {
+        "steer": {
+          "count": 369,
+          "mean": 1.3642033937239228e-06,
+          "min": 0.0,
+          "max": 2.5098427734445447e-05,
+          "p95": 7.974404960705016e-06,
+          "rmse": 3.6233690113016147e-06
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.07963679298016133,
+          "min": 0.0,
+          "max": 0.08385000000000026,
+          "p95": 0.08385000000000023,
+          "rmse": 0.08144087614132209
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.0016970357487379906,
+          "min": 0.0,
+          "max": 0.08385000000000022,
+          "p95": 0.0,
+          "rmse": 0.011513905670492446
+        }
+      },
+      "speed_minus": {
+        "steer": {
+          "count": 369,
+          "mean": 1.4051649329461163e-06,
+          "min": 0.0,
+          "max": 2.42493329990243e-05,
+          "p95": 8.196817651442148e-06,
+          "rmse": 3.7272263456500603e-06
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.07998150085450476,
+          "min": 0.0,
+          "max": 0.08385000000000031,
+          "p95": 0.08385000000000026,
+          "rmse": 0.08148049224923998
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.000963902416262945,
+          "min": 0.0,
+          "max": 0.0838500000000002,
+          "p95": 0.0,
+          "rmse": 0.008099749973657451
+        }
+      },
+      "yaw_plus": {
+        "steer": {
+          "count": 369,
+          "mean": 0.010436662216226515,
+          "min": 0.008068549480366295,
+          "max": 0.06671556734237323,
+          "p95": 0.022665012556467024,
+          "rmse": 0.01296499117826769
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "yaw_minus": {
+        "steer": {
+          "count": 369,
+          "mean": 0.010436586506349248,
+          "min": 0.00806854882514218,
+          "max": 0.06671303935006574,
+          "p95": 0.022664024090003555,
+          "rmse": 0.012964838180341814
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "p95": 0.0,
+          "rmse": 0.0
+        }
+      },
+      "combined": {
+        "steer": {
+          "count": 369,
+          "mean": 0.027617978310503423,
+          "min": 0.01484919567893141,
+          "max": 0.4784156691610089,
+          "p95": 0.07730619510202928,
+          "rmse": 0.059070023640097065
+        },
+        "throttle": {
+          "count": 369,
+          "mean": 0.07963867353970668,
+          "min": 0.0,
+          "max": 0.0839199970445545,
+          "p95": 0.08385151249163683,
+          "rmse": 0.08144281311670519
+        },
+        "brake": {
+          "count": 369,
+          "mean": 0.0016974389232073657,
+          "min": 0.0,
+          "max": 0.08384958863578548,
+          "p95": 0.0,
+          "rmse": 0.011514075813704025
+        }
+      }
+    },
+    "worst_cases": {
+      "lateral_plus": {
+        "steer": {
+          "steer": 0.9950269806521854,
+          "throttle": 0.0008626695390124888,
+          "brake": 0.0008498919984845522,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        },
+        "throttle": {
+          "steer": 0.9947943804563019,
+          "throttle": 0.0008926790606430188,
+          "brake": 0.0,
+          "frame": 333772,
+          "gt_speed_mps": 0.07154644045121324,
+          "remaining_m": 0.25464538332620634
+        },
+        "brake": {
+          "steer": 0.9950269806521854,
+          "throttle": 0.0008626695390124888,
+          "brake": 0.0008498919984845522,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        }
+      },
+      "lateral_minus": {
+        "steer": {
+          "steer": 1.00884710083554,
+          "throttle": 0.0003440899425451449,
+          "brake": 0.0,
+          "frame": 333765,
+          "gt_speed_mps": 0.003388211029482787,
+          "remaining_m": 0.27903248690820703
+        },
+        "throttle": {
+          "steer": 1.0049730193478146,
+          "throttle": 0.0016328323646932247,
+          "brake": 0.0,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        },
+        "brake": {
+          "steer": 1.0078754198458413,
+          "throttle": 0.0,
+          "brake": 0.0003273458373687019,
+          "frame": 333764,
+          "gt_speed_mps": 0.37087488177686934,
+          "remaining_m": 0.280051138310057
+        }
+      },
+      "longitudinal_plus": {
+        "steer": {
+          "steer": 0.008847100835539998,
+          "throttle": 0.162444055523847,
+          "brake": 1.0,
+          "frame": 333765,
+          "gt_speed_mps": 0.003388211029482787,
+          "remaining_m": 0.27903248690820703
+        },
+        "throttle": {
+          "steer": 0.008847100835539998,
+          "throttle": 0.162444055523847,
+          "brake": 1.0,
+          "frame": 333765,
+          "gt_speed_mps": 0.003388211029482787,
+          "remaining_m": 0.27903248690820703
+        },
+        "brake": {
+          "steer": 0.007480307194559624,
+          "throttle": 0.028154649442177878,
+          "brake": 1.0,
+          "frame": 333763,
+          "gt_speed_mps": 0.3280770057076231,
+          "remaining_m": 0.29773972787924663
+        }
+      },
+      "longitudinal_minus": {
+        "steer": {
+          "steer": 0.0036432393233663267,
+          "throttle": 0.21071126180797095,
+          "brake": 1.0,
+          "frame": 333776,
+          "gt_speed_mps": 1.8848327361286404e-05,
+          "remaining_m": 0.2473669587984091
+        },
+        "throttle": {
+          "steer": 0.0036432393233663267,
+          "throttle": 0.21071126180797095,
+          "brake": 1.0,
+          "frame": 333776,
+          "gt_speed_mps": 1.8848327361286404e-05,
+          "remaining_m": 0.2473669587984091
+        },
+        "brake": {
+          "steer": 0.0032491839270870617,
+          "throttle": 0.1726208843567418,
+          "brake": 1.0,
+          "frame": 333774,
+          "gt_speed_mps": 0.07039370781978449,
+          "remaining_m": 0.24792392788353368
+        }
+      },
+      "speed_plus": {
+        "steer": {
+          "steer": 2.5098427734445447e-05,
+          "throttle": 0.08384999999999998,
+          "brake": 0.0,
+          "frame": 333693,
+          "gt_speed_mps": 3.9216222707591064,
+          "remaining_m": 7.13696893687505
+        },
+        "throttle": {
+          "steer": 4.073391824234733e-06,
+          "throttle": 0.08385000000000026,
+          "brake": 0.0,
+          "frame": 333392,
+          "gt_speed_mps": 5.068939364989648,
+          "remaining_m": 87.50685702379974
+        },
+        "brake": {
+          "steer": 8.09379298359771e-06,
+          "throttle": 0.0,
+          "brake": 0.08385000000000022,
+          "frame": 333683,
+          "gt_speed_mps": 5.313184328961196,
+          "remaining_m": 9.21317917958062
+        }
+      },
+      "speed_minus": {
+        "steer": {
+          "steer": 2.42493329990243e-05,
+          "throttle": 0.08384999999999998,
+          "brake": 0.0,
+          "frame": 333693,
+          "gt_speed_mps": 3.9216222707591064,
+          "remaining_m": 7.13696893687505
+        },
+        "throttle": {
+          "steer": 5.4636449796435175e-06,
+          "throttle": 0.08385000000000031,
+          "brake": 0.0,
+          "frame": 333388,
+          "gt_speed_mps": 4.38671488098342,
+          "remaining_m": 88.4738828529933
+        },
+        "brake": {
+          "steer": 7.621792495870279e-06,
+          "throttle": 0.0,
+          "brake": 0.0838500000000002,
+          "frame": 333684,
+          "gt_speed_mps": 5.270589353669451,
+          "remaining_m": 8.948881656728787
+        }
+      },
+      "yaw_plus": {
+        "steer": {
+          "steer": 0.1829488285109413,
+          "throttle": 0.0,
+          "brake": 0.0,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        },
+        "throttle": {
+          "steer": 0.011693892565374018,
+          "throttle": 0.0,
+          "brake": 0.0,
+          "frame": 333365,
+          "gt_speed_mps": 0.013391704298926943,
+          "remaining_m": 90.00858146212951
+        },
+        "brake": {
+          "steer": 0.011693892565374018,
+          "throttle": 0.0,
+          "brake": 0.0,
+          "frame": 333365,
+          "gt_speed_mps": 0.013391704298926943,
+          "remaining_m": 90.00858146212951
+        }
+      },
+      "yaw_minus": {
+        "steer": {
+          "steer": 0.18343926551988068,
+          "throttle": 0.0,
+          "brake": 0.0,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        },
+        "throttle": {
+          "steer": 0.011693891881027672,
+          "throttle": 0.0,
+          "brake": 0.0,
+          "frame": 333365,
+          "gt_speed_mps": 0.013391704298926943,
+          "remaining_m": 90.00858146212951
+        },
+        "brake": {
+          "steer": 0.011693891881027672,
+          "throttle": 0.0,
+          "brake": 0.0,
+          "frame": 333365,
+          "gt_speed_mps": 0.013391704298926943,
+          "remaining_m": 90.00858146212951
+        }
+      },
+      "combined": {
+        "steer": {
+          "steer": 0.9950269806521854,
+          "throttle": 0.0008626695390124888,
+          "brake": 0.08469989199848454,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        },
+        "throttle": {
+          "steer": 0.9945421246777731,
+          "throttle": 0.08433799517652861,
+          "brake": 0.0,
+          "frame": 333769,
+          "gt_speed_mps": 0.06333006003209787,
+          "remaining_m": 0.2650747285098731
+        },
+        "brake": {
+          "steer": 0.9950269806521854,
+          "throttle": 0.0008626695390124888,
+          "brake": 0.08469989199848454,
+          "frame": 333773,
+          "gt_speed_mps": 0.06127012922133838,
+          "remaining_m": 0.25131517299621464
+        }
+      }
+    }
+  }
+}

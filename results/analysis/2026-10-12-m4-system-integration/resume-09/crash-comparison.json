@@ -1,0 +1,441 @@
+{
+  "06": {
+    "crash_guid": "UE4CC-Windows-8102DD4F46C03CE35B9E64981CEA4468_0000",
+    "pid": 15136,
+    "engine": "4.26.2-0+++UE4+Release-4.26",
+    "dump_header_utc": "2026-10-12T14:28:39+00:00",
+    "exception": "0xc0000005",
+    "accessed_address": "0x1000002e0",
+    "tid": 16828,
+    "pdb_guid": "4d1d5fa3-51de-469f-99b3-cddee0ccb5dd",
+    "pdb_age": 1,
+    "fault_offset": "0x2331d26",
+    "pcall_offsets": [
+      "0x2331d26",
+      "0x233c69c",
+      "0x1071353",
+      "0x1072028",
+      "0x107501c",
+      "0x120e07b",
+      "0x120bce1"
+    ],
+    "context_threads": {
+      "GameThread": {
+        "tid": "23044",
+        "offsets": [
+          "0x120f7ad",
+          "0x22bbf92",
+          "0x7c2c5d",
+          "0x7cc330",
+          "0x7cc39a",
+          "0x7d7230",
+          "0x398d55e"
+        ],
+        "symbols_from_previous_exact_pdb": [
+          "FEventWin::Wait",
+          "GameThreadWaitForTask",
+          "FEngineLoop::Tick",
+          "GuardedMain",
+          "GuardedMainWrapper",
+          "WinMain",
+          "__scrt_common_main_seh"
+        ]
+      },
+      "TaskGraphThreadNP 4": {
+        "tid": "16828",
+        "offsets": [
+          "0x12053a0",
+          "0x39a4cae",
+          "0x2331d26",
+          "0x233c69c",
+          "0x1071353",
+          "0x1072028",
+          "0x107501c",
+          "0x120e07b",
+          "0x120bce1"
+        ],
+        "symbols_from_previous_exact_pdb": [
+          "NOT_PREVIOUSLY_RESOLVED",
+          "NOT_PREVIOUSLY_RESOLVED",
+          "FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask",
+          "TGraphTask<FLandscapeRenderSystem::FGetSectionLODBiasesTask>::ExecuteTask",
+          "FTaskThreadAnyThread::ProcessTasks",
+          "FTaskThreadAnyThread::ProcessTasksUntilQuit",
+          "FTaskThreadBase::Run",
+          "FRunnableThreadWin::Run",
+          "FRunnableThreadWin::GuardedRun"
+        ]
+      },
+      "RenderThread 1": {
+        "tid": "7468",
+        "offsets": [
+          "0x120f7ad",
+          "0x1071aff",
+          "0x1071f9e",
+          "0x10778f2",
+          "0x7d700d",
+          "0x23321e0",
+          "0x232412f",
+          "0x1b9f5d1",
+          "0x1837eeb",
+          "0x183b471",
+          "0x1bde1e1",
+          "0x1bb6b3e",
+          "0x1bc6d16",
+          "0x1071cfa",
+          "0x1071f9e",
+          "0x22c58d2",
+          "0x22c6493",
+          "0x120e07b",
+          "0x120bce1"
+        ],
+        "symbols_from_previous_exact_pdb": [
+          "FEventWin::Wait",
+          "FNamedTaskThread::ProcessTasksNamedThread",
+          "FNamedTaskThread::ProcessTasksUntilQuit",
+          "FTaskGraphImplementation::WaitUntilTasksComplete",
+          "FTaskGraphInterface::WaitUntilTaskCompletes",
+          "FLandscapeRenderSystem::BeginRenderView",
+          "FLandscapePersistentViewUniformBufferExtension::BeginRenderView",
+          "FPersistentUniformBuffers::UpdateViewUniformBuffer",
+          "FDeferredShadingSceneRenderer::RenderPrePass",
+          "FDeferredShadingSceneRenderer::Render_CARLA",
+          "RenderViewFamily_RenderThread",
+          "<lambda_ef3881250cd992758879fe7fd0bcaf7b>::operator()",
+          "TGraphTask<TEnqueueUniqueRenderCommandType<`FRendererModule::BeginRenderingViewFamily'::`22'::FDrawSceneCommandName,<lambda_ef3881250cd992758879fe7fd0bcaf7b> > >::ExecuteTask",
+          "FNamedTaskThread::ProcessTasksNamedThread",
+          "FNamedTaskThread::ProcessTasksUntilQuit",
+          "RenderingThreadMain",
+          "FRenderingThread::Run",
+          "FRunnableThreadWin::Run",
+          "FRunnableThreadWin::GuardedRun"
+        ]
+      }
+    },
+    "initial_map": "Town10HD_Opt",
+    "scenario_map": "Town02",
+    "executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+    "arguments": [
+      "/Game/Carla/Maps/Town02",
+      "-windowed",
+      "-ResX=1280",
+      "-ResY=720",
+      "-quality-level=Low",
+      "-nosound",
+      "-carla-rpc-port=2000",
+      "-NoSplash",
+      "-log",
+      "-stdout",
+      "-FullStdOutLogOutput",
+      "-FORCELOGFLUSH",
+      "-abslog=\"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m4\\m4sr-20261012-stopped-lead-06-server\\Unreal.log\""
+    ],
+    "server_exit": 3,
+    "final_actor_frame": "NOT_RECORDED",
+    "cleanup_world_id": "NOT_RECORDED",
+    "actor_handle_is_alive": "NOT_RECORDED",
+    "individual_destroy_request_utc": "NOT_RECORDED",
+    "evidence_hashes": {
+      "CrashContext.runtime-xml": "75bae9ba2afee6b89541b194e6d63f0d8484f390540877f7a2875d65399ef2c6",
+      "CrashReportClient.ini": "ffd2f515d5b546c4d9f3a65c58af871cfe2c11812ae3cbd7a5b3a15718906b65",
+      "inventory.json": "e55a1277a0bdc566687efb95069b58917dd277fa3fb99d9ce1d03dc52e92de19",
+      "UE4Minidump.dmp": "c223fa46d998e8fe1c98591e0cd2546be2acf678aaa1c7c599ea309b21b04697"
+    },
+    "cleanup_and_restore": "NO_DURABLE_STAGE_JOURNAL; exact failing API NOT_VERIFIED"
+  },
+  "08": {
+    "crash_guid": "UE4CC-Windows-27A4880443DC2E1100E73EB5D366F448_0000",
+    "pid": 22756,
+    "engine": "4.26.2-0+++UE4+Release-4.26",
+    "dump_header_utc": "2026-10-13T10:39:17+00:00",
+    "exception": "0xc0000005",
+    "accessed_address": "0xffffffffffffffff",
+    "tid": 24304,
+    "pdb_guid": "4d1d5fa3-51de-469f-99b3-cddee0ccb5dd",
+    "pdb_age": 1,
+    "fault_offset": "0x2331d26",
+    "pcall_offsets": [
+      "0x2331d26",
+      "0x233c69c",
+      "0x1071353",
+      "0x1072028",
+      "0x107501c",
+      "0x120e07b",
+      "0x120bce1"
+    ],
+    "context_threads": {
+      "GameThread": {
+        "tid": "20432",
+        "offsets": [
+          "0x120f7ad",
+          "0x22bbf92",
+          "0x7c2c5d",
+          "0x7cc330",
+          "0x7cc39a",
+          "0x7d7230",
+          "0x398d55e"
+        ],
+        "symbols_from_previous_exact_pdb": [
+          "FEventWin::Wait",
+          "GameThreadWaitForTask",
+          "FEngineLoop::Tick",
+          "GuardedMain",
+          "GuardedMainWrapper",
+          "WinMain",
+          "__scrt_common_main_seh"
+        ]
+      },
+      "TaskGraphThreadNP 4": {
+        "tid": "24304",
+        "offsets": [
+          "0x12053a0",
+          "0x39a4cae",
+          "0x2331d26",
+          "0x233c69c",
+          "0x1071353",
+          "0x1072028",
+          "0x107501c",
+          "0x120e07b",
+          "0x120bce1"
+        ],
+        "symbols_from_previous_exact_pdb": [
+          "NOT_PREVIOUSLY_RESOLVED",
+          "NOT_PREVIOUSLY_RESOLVED",
+          "FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask",
+          "TGraphTask<FLandscapeRenderSystem::FGetSectionLODBiasesTask>::ExecuteTask",
+          "FTaskThreadAnyThread::ProcessTasks",
+          "FTaskThreadAnyThread::ProcessTasksUntilQuit",
+          "FTaskThreadBase::Run",
+          "FRunnableThreadWin::Run",
+          "FRunnableThreadWin::GuardedRun"
+        ]
+      },
+      "RenderThread 1": {
+        "tid": "2744",
+        "offsets": [
+          "0x120f7ad",
+          "0x1071aff",
+          "0x1071f9e",
+          "0x10778f2",
+          "0x7d700d",
+          "0x23321e0",
+          "0x232412f",
+          "0x1b9f5d1",
+          "0x1837eeb",
+          "0x183b471",
+          "0x1bde1e1",
+          "0x1bb6b3e",
+          "0x1bc6d16",
+          "0x1071cfa",
+          "0x1071f9e",
+          "0x22c58d2",
+          "0x22c6493",
+          "0x120e07b",
+          "0x120bce1"
+        ],
+        "symbols_from_previous_exact_pdb": [
+          "FEventWin::Wait",
+          "FNamedTaskThread::ProcessTasksNamedThread",
+          "FNamedTaskThread::ProcessTasksUntilQuit",
+          "FTaskGraphImplementation::WaitUntilTasksComplete",
+          "FTaskGraphInterface::WaitUntilTaskCompletes",
+          "FLandscapeRenderSystem::BeginRenderView",
+          "FLandscapePersistentViewUniformBufferExtension::BeginRenderView",
+          "FPersistentUniformBuffers::UpdateViewUniformBuffer",
+          "FDeferredShadingSceneRenderer::RenderPrePass",
+          "FDeferredShadingSceneRenderer::Render_CARLA",
+          "RenderViewFamily_RenderThread",
+          "<lambda_ef3881250cd992758879fe7fd0bcaf7b>::operator()",
+          "TGraphTask<TEnqueueUniqueRenderCommandType<`FRendererModule::BeginRenderingViewFamily'::`22'::FDrawSceneCommandName,<lambda_ef3881250cd992758879fe7fd0bcaf7b> > >::ExecuteTask",
+          "FNamedTaskThread::ProcessTasksNamedThread",
+          "FNamedTaskThread::ProcessTasksUntilQuit",
+          "RenderingThreadMain",
+          "FRenderingThread::Run",
+          "FRunnableThreadWin::Run",
+          "FRunnableThreadWin::GuardedRun"
+        ]
+      }
+    },
+    "initial_map": "Town10HD_Opt",
+    "scenario_map": "Town02",
+    "executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+    "arguments": [
+      "/Game/Carla/Maps/Town02",
+      "-windowed",
+      "-ResX=1280",
+      "-ResY=720",
+      "-quality-level=Low",
+      "-nosound",
+      "-carla-rpc-port=2000",
+      "-NoSplash",
+      "-log",
+      "-stdout",
+      "-FullStdOutLogOutput",
+      "-FORCELOGFLUSH",
+      "-abslog=\"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m4\\m4sr-20261013-brake-only-08-server\\Unreal.log\""
+    ],
+    "server_exit": 3,
+    "final_actor_frame": "NOT_RECORDED",
+    "cleanup_world_id": "NOT_RECORDED",
+    "actor_handle_is_alive": "NOT_RECORDED",
+    "individual_destroy_request_utc": "NOT_RECORDED",
+    "evidence_hashes": {
+      "context-summary.json": "6d0b8cae65de8aae5847383e2b9443ba50cdc6cf6b2d66e6acf6e5666a43f809",
+      "CrashContext.runtime-xml": "ad90438c16cac32429e36f33b23aaf116e99cf302f04e431d737677c526c19d8",
+      "CrashReportClient.ini": "ffd2f515d5b546c4d9f3a65c58af871cfe2c11812ae3cbd7a5b3a15718906b65",
+      "exception-summary.json": "695f8b3854b1bc97c877c0c1b6813c870f72623dc83f215d2268f1eb606a1029",
+      "inventory.json": "c98a3c3e377dc20c58d1054bc3bb84ada868be81af8be01bce20491e96759110",
+      "UE4Minidump.dmp": "9a5467c65f776a1cb2e4af69bbf8b6b09cbf0543dd87c9063dddc9d35733a1a0"
+    },
+    "cleanup_and_restore": [
+      {
+        "utc": "2026-10-13T10:39:08.743974+00:00",
+        "monotonic_ns": 36566878337,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_MANAGER_PROVIDER_CLEANUP",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.491702+00:00",
+        "monotonic_ns": 38314606393,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_MANAGER_PROVIDER_CLEANUP",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.506005+00:00",
+        "monotonic_ns": 38328905129,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_CLEANUP_GET_WORLD",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.508923+00:00",
+        "monotonic_ns": 38331823539,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_CLEANUP_GET_WORLD",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.511840+00:00",
+        "monotonic_ns": 38334740246,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_CLEANUP_ACTOR_READBACK",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.514981+00:00",
+        "monotonic_ns": 38337881759,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_CLEANUP_ACTOR_READBACK",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.518657+00:00",
+        "monotonic_ns": 38341559411,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_PROVIDER_EGO_REMOVAL_READBACK",
+        "state": "OBSERVED",
+        "remaining_ego_ids": [
+          135
+        ]
+      },
+      {
+        "utc": "2026-10-13T10:39:10.521626+00:00",
+        "monotonic_ns": 38344526581,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_RUNNER_CLEANUP",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.543440+00:00",
+        "monotonic_ns": 38366357269,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "SR_RUNNER_CLEANUP",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.555036+00:00",
+        "monotonic_ns": 38377952779,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_GET_CURRENT_WORLD",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.558696+00:00",
+        "monotonic_ns": 38381607257,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_GET_CURRENT_WORLD",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.566496+00:00",
+        "monotonic_ns": 38389415708,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_GET_REMAINING_ACTORS",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.570832+00:00",
+        "monotonic_ns": 38393747781,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_GET_REMAINING_ACTORS",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.578649+00:00",
+        "monotonic_ns": 38401569387,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_GET_CURRENT_MAP",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.583222+00:00",
+        "monotonic_ns": 38406137751,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_GET_CURRENT_MAP",
+        "state": "RETURNED"
+      },
+      {
+        "utc": "2026-10-13T10:39:10.590787+00:00",
+        "monotonic_ns": 38413702177,
+        "pid": 389,
+        "thread_id": 389,
+        "stage": "RESTORE_LOAD_INITIAL_MAP",
+        "state": "STARTED"
+      }
+    ],
+    "restore_receipt": {
+      "owner": "project_runtime_final_world_restore",
+      "ok": false,
+      "status": "RESTORE_NOT_VERIFIED",
+      "last_stage": "RESTORE_LOAD_INITIAL_MAP",
+      "remaining_actors": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      }
+    }
+  },
+  "conclusion": {
+    "same_fault_and_portable_stack": true,
+    "same_root_trigger": "NOT_PROVEN",
+    "resume08_load_world": "STARTED without RETURNED/FAILED; no claim of Python causing invalid native reference",
+    "actor_delay": "possible episode-state propagation; not proven without frame/handle readbacks"
+  }
+}

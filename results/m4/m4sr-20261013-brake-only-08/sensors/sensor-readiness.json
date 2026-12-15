@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "clock": {
+    "timestamp_s": 5.48252409696579,
+    "frame": 55118
+  },
+  "ego_estimate": {
+    "status": "READY",
+    "ego": {
+      "position": {
+        "x_m": 136.50137329008368,
+        "y_m": -105.44943237304688,
+        "z_m": 0.2151060849428177
+      },
+      "speed_mps": 0.0,
+      "yaw_rad": 3.140912671877315,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 5.48252409696579,
+        "frame": 55118,
+        "valid": true
+      }
+    },
+    "origins": [
+      {
+        "sensor_id": "140",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 5.432524096220732,
+          "frame": 55117,
+          "valid": true
+        }
+      },
+      {
+        "sensor_id": "141",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 5.432524096220732,
+          "frame": 55117,
+          "valid": true
+        }
+      },
+      {
+        "sensor_id": "140",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 5.48252409696579,
+          "frame": 55118,
+          "valid": true
+        }
+      },
+      {
+        "sensor_id": "141",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 5.48252409696579,
+          "frame": 55118,
+          "valid": true
+        }
+      }
+    ]
+  },
+  "sensors": {
+    "localization": {
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 140,
+        "sensor_frame": 55118,
+        "sensor_timestamp_s": 5.48252409696579,
+        "latitude": 0.0009476474267779612,
+        "longitude": 0.0012267033807325679,
+        "altitude": 0.2151060849428177,
+        "arrival_sequence": 3,
+        "arrival_monotonic_s": 36.417167677,
+        "collection_frame": 55118,
+        "collection_simulation_time_s": 5.48252409696579,
+        "arrival_since_tick_request_s": -0.0038507410000008235
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 141,
+        "sensor_frame": 55118,
+        "sensor_timestamp_s": 5.48252409696579,
+        "compass": 4.713068962097168,
+        "accelerometer": [
+          54629.23046875,
+          42142.63671875,
+          -76.17662811279297
+        ],
+        "gyroscope": [
+          6.940800290067273e-08,
+          8.358147596254639e-08,
+          2.7498151325411335e-12
+        ],
+        "arrival_sequence": 4,
+        "arrival_monotonic_s": 36.417238018,
+        "collection_frame": 55118,
+        "collection_simulation_time_s": 5.48252409696579,
+        "arrival_since_tick_request_s": -0.003780400000003681
+      },
+      "collector_violation": false,
+      "collector_counts": {
+        "duplicate": 0,
+        "out_of_order": 0,
+        "missing": 0,
+        "callback_error": 0
+      }
+    },
+    "front_status": "PRODUCED",
+    "callbacks": {
+      "gnss": {
+        "count": 2,
+        "last": {
+          "sensor_id": "140",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36417155552
+        }
+      },
+      "imu": {
+        "count": 2,
+        "last": {
+          "sensor_id": "141",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36417223318
+        }
+      },
+      "rgb": {
+        "count": 2,
+        "last": {
+          "sensor_id": "142",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36427729248
+        }
+      },
+      "radar": {
+        "count": 2,
+        "last": {
+          "sensor_id": "143",
+          "frame": 55118,
+          "timestamp_s": 5.48252409696579,
+          "source": "SENSOR",
+          "monotonic_ns": 36417382634
+        }
+      }
+    },
+    "live_inference": {
+      "status": "SUCCESS",
+      "frame": 55118,
+      "timestamp_s": 5.48252409696579,
+      "input_kind": "CURRENT_CARLA_RGB",
+      "rgb_raw_file": "rgb/000055118.bgra.zlib"
+    }
+  },
+  "normal_follow": "NOT_RUN"
+}

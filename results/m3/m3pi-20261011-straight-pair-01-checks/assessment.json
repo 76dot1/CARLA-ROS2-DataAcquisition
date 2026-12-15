@@ -1,0 +1,154 @@
+{
+  "verdict": "BLOCKED_PRECHECK / NOT_RUN",
+  "trial_validity": "BLOCKED_PRECHECK",
+  "functional": "NOT_EXERCISED",
+  "candidate": "NOT_RUN",
+  "candidate_reason": "CANDIDATE_NOT_RUN_BASELINE_GATE_FAILED",
+  "cause": "CONFIRMED_EXECUTION_HELPER_PORT_STATE_SERIALIZATION_MISMATCH",
+  "cause_detail": "os_check emits integer State 2; start_session reads JSON and compares it with string Listen, producing zero listeners despite owned listening sockets.",
+  "first_owned_listener": {
+    "phase": "startup-1",
+    "utc": "2026-10-11T10:52:26.4150409+00:00",
+    "age_s": 20.96417,
+    "actual_owned_listen_count": 1,
+    "original_string_comparison_count": 0
+  },
+  "startup_replay": [
+    {
+      "phase": "startup-0",
+      "utc": "2026-10-11T10:52:06.0439788+00:00",
+      "age_s": 0.593108,
+      "actual_owned_listen_count": 0,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-1",
+      "utc": "2026-10-11T10:52:26.4150409+00:00",
+      "age_s": 20.96417,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-2",
+      "utc": "2026-10-11T10:52:46.7291962+00:00",
+      "age_s": 41.278326,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-3",
+      "utc": "2026-10-11T10:53:07.0602681+00:00",
+      "age_s": 61.609398,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-4",
+      "utc": "2026-10-11T10:53:27.3864830+00:00",
+      "age_s": 81.935613,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-5",
+      "utc": "2026-10-11T10:53:47.7009420+00:00",
+      "age_s": 102.250072,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-6",
+      "utc": "2026-10-11T10:54:08.0059252+00:00",
+      "age_s": 122.555055,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-7",
+      "utc": "2026-10-11T10:54:28.2857287+00:00",
+      "age_s": 142.834858,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-8",
+      "utc": "2026-10-11T10:54:48.5797299+00:00",
+      "age_s": 163.128859,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-9",
+      "utc": "2026-10-11T10:55:08.8543828+00:00",
+      "age_s": 183.403512,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-10",
+      "utc": "2026-10-11T10:55:29.1280519+00:00",
+      "age_s": 203.677181,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-11",
+      "utc": "2026-10-11T10:55:49.4040988+00:00",
+      "age_s": 223.953228,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-12",
+      "utc": "2026-10-11T10:56:09.6899224+00:00",
+      "age_s": 244.239052,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-13",
+      "utc": "2026-10-11T10:56:29.9588811+00:00",
+      "age_s": 264.508011,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    },
+    {
+      "phase": "startup-14",
+      "utc": "2026-10-11T10:56:50.2298629+00:00",
+      "age_s": 284.778992,
+      "actual_owned_listen_count": 1,
+      "original_string_comparison_count": 0
+    }
+  ],
+  "not_a_new_carla_rpc_timeout": true,
+  "rpc_readiness": "NOT_VERIFIED_NO_CLIENT_REQUEST",
+  "production_runner_wiring": "NOT_EXERCISED_THIS_ATTEMPT",
+  "counts": {
+    "server_start": 1,
+    "baseline_runner": 0,
+    "baseline_drive": 0,
+    "candidate_runner": 0,
+    "candidate_drive": 0,
+    "actual_client": 0,
+    "actual_rpc": 0,
+    "spawn": 0,
+    "tick": 0,
+    "automatic_retry": 0,
+    "wm_close": 1,
+    "forced_termination": 0
+  },
+  "startup_observer_exit_code": 1,
+  "server_exit_code": 0,
+  "supervisor_exit_code": 0,
+  "lifecycle": "SERVER_EXIT_PASS",
+  "ports_released": true,
+  "related_processes_remaining": 0,
+  "new_or_changed_crash_evidence": 0,
+  "performance_metrics": "NOT_MEASURED",
+  "comparison_graphs": "NOT_CREATED_NO_DRIVING_DATA",
+  "controller_default": "baseline",
+  "candidate_adopted": false,
+  "prior_urban_verdict": "UNCHANGED",
+  "prior_rpc_timeout_cause": "NOT_CONFIRMED",
+  "no_further_execution": true
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "offline only; no CARLA process or connection",
+  "python": {
+    "command": "python -B -X utf8 -S scripts/run_tests.py",
+    "total": 92,
+    "existing": 63,
+    "new": 29,
+    "seconds": 2.177,
+    "result": "OK",
+    "output_tail": "Ran 92 tests in 2.177s; OK"
+  },
+  "powershell": {
+    "command": "./tests/test_m1_launcher.ps1",
+    "assertions": 23,
+    "result": "PASS",
+    "output_tail": "PASS: 23 offline launcher assertions; no process started",
+    "fake_pid": 123,
+    "fake_exit_code": 3
+  },
+  "combined_command_exit_code": 0,
+  "baseline_files_unchanged": 33,
+  "files_sha256": {
+    "scripts/start_m1_town02.ps1": "5a62fe31cb4a0a4d30d4362821d8504808ac1949a2c137c280f879e49e62a032",
+    "scripts/run_m1_session.py": "264717a2eb58819162a5f69fcc54b7b4842c70e39b8a45f805bb742d8176d5f0",
+    "src/autonomy/adapters/m1_session_adapter.py": "0909b08418c3e19fe22bf47960e24f01befc3add71dd0066d7ae9d901492db81",
+    "tests/test_m1_session.py": "60f9d28da63b1f8b8307bf5e08dd17af8b4d1662ed6a210e0322354a621767e5",
+    "tests/test_m1_launcher.ps1": "cd0161584bf415e489eb8d5ff8d060647c740043a482345d37945c1b12dec001"
+  },
+  "live_validation": "NOT_RUN"
+}

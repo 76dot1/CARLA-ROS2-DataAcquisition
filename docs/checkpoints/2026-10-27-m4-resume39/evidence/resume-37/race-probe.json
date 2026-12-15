@@ -1,0 +1,39 @@
+{
+  "case": "GUARD_EXPIRES_DURING_DECODE_BEFORE_CONTROLLER",
+  "status": "CONFIRMED",
+  "model": "Explicit scheduler interleaving: request arrives 1ms before current stream deadline; decode paused until 1ms after; periodic guard checks then decode returns. No actual ROS/DDS.",
+  "deadline": 100.2,
+  "request_received_s": 100.199,
+  "error": "STREAM_TIMEOUT",
+  "controller_step_after_deadline": [
+    {
+      "at": 100.20100000000001,
+      "deadline": 100.2,
+      "guard_reason": "STREAM_TIMEOUT",
+      "guard_fault": true
+    }
+  ],
+  "new_endpoint_steps": 1,
+  "reply_queue": 0,
+  "prior_consumed": 1,
+  "source_modified": false,
+  "actual_processes": 0,
+  "cleanup": {
+    "reason": "SESSION_ENDED",
+    "guard": {
+      "status": "CLOSED",
+      "reason": "SESSION_CLOSED",
+      "fault_wall": 100.20100000000001
+    },
+    "io": {
+      "status": "PASS",
+      "errors": []
+    },
+    "worker": {
+      "status": "PASS",
+      "exit_code": 0,
+      "errors": []
+    },
+    "errors": []
+  }
+}

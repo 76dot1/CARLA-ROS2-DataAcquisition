@@ -1,0 +1,26 @@
+{
+  "attempt": 1,
+  "tests": 106,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit_code": 0,
+  "selected": [
+    "test_scenario_dds",
+    "test_scenario_backend",
+    "test_ros2_scenario_contract",
+    "test_ros2_thin",
+    "test_scenario_resume08.BrakeOnlyTests.test_actual_callback_path_double_stops_sr_without_starting_core",
+    "test_scenario_resume08.BrakeOnlyTests.test_no_live_inference_never_marks_sensor_ready",
+    "test_scenario_bridge.ScenarioBridgeTests.test_existing_core_commands_and_world_unchanged",
+    "test_scenario_bridge.ScenarioBridgeTests.test_invalid_and_gt_inputs_stop",
+    "test_scenario_bridge.ScenarioBridgeTests.test_duplicate_skipped_and_wrong_time_ticks",
+    "test_scenario_resume18.Resume18Tests.test_real_project_loop_timeout_then_verified_brake_single_stop",
+    "test_scenario_resume18.Resume18Tests.test_sensor_failure_latches_brake_and_completes_not_passed",
+    "test_scenario_resume18.Resume18Tests.test_readback_mismatch_reaches_project_stop_without_next_acceleration",
+    "test_scenario_resume22.WeatherTests.test_external_weather_change_blocks_next_command",
+    "test_scenario_resume22.WeatherTests.test_unverified_blocks_sensor_factory_and_follow_boundary",
+    "test_scenario_resume22.WeatherTests.test_real_proposal_loop_weather_loss_brakes_then_confirms_and_cleans"
+  ],
+  "scope": "Pure Python + explicit in-memory ROS doubles from existing tests; no DDS or CARLA"
+}

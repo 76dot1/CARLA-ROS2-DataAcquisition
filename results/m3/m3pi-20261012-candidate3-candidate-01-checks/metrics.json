@@ -1,0 +1,396 @@
+{
+  "schema_version": 1,
+  "scope": "ACTUAL_CARLA",
+  "conditions": "VALID",
+  "validity_reasons": [],
+  "driving": "PASS_PENDING_SERVER_EXIT",
+  "server_exit": "NOT_VERIFIED",
+  "performance": "FAIL",
+  "absolute_checks": {
+    "spatial_peak": false,
+    "spatial_gt_overspeed": false,
+    "spatial_reach": true,
+    "spatial_unnecessary_brake": true,
+    "spatial_switches": true,
+    "spatial_crossings": false,
+    "temporal_peak": false,
+    "temporal_gt_overspeed": false,
+    "temporal_reach": true,
+    "temporal_unnecessary_brake": true,
+    "temporal_switches": true,
+    "temporal_crossings": false
+  },
+  "windows": {
+    "spatial": {
+      "status": "COMPUTED",
+      "duration_s": 8.650000128895044,
+      "intervals": 173,
+      "interference": [],
+      "peak_kmh": {
+        "sensor": 21.911686503289356,
+        "gt": 21.954085712527714
+      },
+      "max_overshoot_kmh": {
+        "sensor": 1.9116865032893564,
+        "gt": 1.9540857125277142
+      },
+      "reach_s": {
+        "sensor": 4.550000067800283,
+        "gt": 4.500000067055225
+      },
+      "overspeed_intervals": {
+        "sensor": [
+          {
+            "start_s": 4.550000067800283,
+            "end_s": 5.050000075250864,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 6.500000096857548,
+            "end_s": 7.000000104308128,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 8.350000124424696,
+            "end_s": 8.650000128895044,
+            "duration_s": 0.30000000447034836
+          }
+        ],
+        "gt": [
+          {
+            "start_s": 4.500000067055225,
+            "end_s": 5.050000075250864,
+            "duration_s": 0.5500000081956387
+          },
+          {
+            "start_s": 6.45000009611249,
+            "end_s": 6.95000010356307,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 8.350000124424696,
+            "end_s": 8.650000128895044,
+            "duration_s": 0.30000000447034836
+          }
+        ]
+      },
+      "overspeed_zoh_s": {
+        "sensor": 1.3000000193715096,
+        "gt": 1.3500000201165676
+      },
+      "error_including_acceleration": {
+        "sensor": {
+          "duration_s": 8.650000128895044,
+          "mae_kmh": 3.7347891358498577,
+          "rmse_kmh": 6.4475334426327
+        },
+        "gt": {
+          "duration_s": 8.650000128895044,
+          "mae_kmh": 3.695590017833086,
+          "rmse_kmh": 6.381293079568966
+        }
+      },
+      "acceleration_error": {
+        "sensor": {
+          "duration_s": 4.500000067055225,
+          "mae_kmh": 5.6598726967206,
+          "rmse_kmh": 8.776999276693347
+        },
+        "gt": {
+          "duration_s": 4.500000067055225,
+          "mae_kmh": 5.578967414713994,
+          "rmse_kmh": 8.680920388911646
+        }
+      },
+      "tracking_after_gt_reach": {
+        "sensor": {
+          "duration_s": 4.150000061839819,
+          "mae_kmh": 1.647349130086401,
+          "rmse_kmh": 1.764832048264311
+        },
+        "gt": {
+          "duration_s": 4.150000061839819,
+          "mae_kmh": 1.6533735633839086,
+          "rmse_kmh": 1.778255015377629
+        }
+      },
+      "fixed_late_error": {
+        "sensor": {
+          "duration_s": 0.0,
+          "mae_kmh": null,
+          "rmse_kmh": null
+        },
+        "gt": {
+          "duration_s": 0.0,
+          "mae_kmh": null,
+          "rmse_kmh": null
+        }
+      },
+      "unnecessary_brake": [],
+      "overspeed_correction_brake": [
+        {
+          "start_s": 4.6500000692903996,
+          "end_s": 4.800000071525574,
+          "duration_s": 0.15000000223517418
+        },
+        {
+          "start_s": 6.600000098347664,
+          "end_s": 6.750000100582838,
+          "duration_s": 0.15000000223517418
+        },
+        {
+          "start_s": 8.50000012665987,
+          "end_s": 8.650000128895044,
+          "duration_s": 0.15000000223517418
+        }
+      ],
+      "other_brake": [],
+      "strict_switches": {
+        "count": 5,
+        "times_s": [
+          4.6500000692903996,
+          4.800000071525574,
+          6.600000098347664,
+          6.750000100582838,
+          8.50000012665987
+        ],
+        "max_in_half_open_1s": 2
+      },
+      "meaningful_switches": {
+        "count": 2,
+        "times_s": [
+          4.6500000692903996,
+          6.750000100582838
+        ],
+        "max_in_half_open_1s": 1
+      },
+      "sensor_target_crossing_boundaries": 5,
+      "settling": null,
+      "settling_status": "NOT_CONFIRMED",
+      "tail_rule": "No interval beyond last observed timestamp; fixed-time final cell clipped",
+      "complete": true,
+      "end_frame": 62876,
+      "sensor_distance_at_closure_m": 40.272355721069914,
+      "gt_distance_at_closure_m": 40.27235572226729
+    },
+    "temporal": {
+      "status": "COMPUTED",
+      "duration_s": 15.0,
+      "intervals": 300,
+      "interference": [],
+      "peak_kmh": {
+        "sensor": 21.933109543254186,
+        "gt": 21.954085712527714
+      },
+      "max_overshoot_kmh": {
+        "sensor": 1.9331095432541865,
+        "gt": 1.9540857125277142
+      },
+      "reach_s": {
+        "sensor": 4.550000067800283,
+        "gt": 4.500000067055225
+      },
+      "overspeed_intervals": {
+        "sensor": [
+          {
+            "start_s": 4.550000067800283,
+            "end_s": 5.050000075250864,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 6.500000096857548,
+            "end_s": 7.000000104308128,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 8.350000124424696,
+            "end_s": 8.900000132620335,
+            "duration_s": 0.5500000081956387
+          },
+          {
+            "start_s": 10.350000154227018,
+            "end_s": 10.900000162422657,
+            "duration_s": 0.5500000081956387
+          },
+          {
+            "start_s": 12.35000018402934,
+            "end_s": 12.90000019222498,
+            "duration_s": 0.5500000081956387
+          },
+          {
+            "start_s": 14.300000213086605,
+            "end_s": 14.850000221282244,
+            "duration_s": 0.5500000081956387
+          }
+        ],
+        "gt": [
+          {
+            "start_s": 4.500000067055225,
+            "end_s": 5.050000075250864,
+            "duration_s": 0.5500000081956387
+          },
+          {
+            "start_s": 6.45000009611249,
+            "end_s": 6.95000010356307,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 8.350000124424696,
+            "end_s": 8.850000131875277,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 10.350000154227018,
+            "end_s": 10.850000161677599,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 12.35000018402934,
+            "end_s": 12.850000191479921,
+            "duration_s": 0.5000000074505806
+          },
+          {
+            "start_s": 14.300000213086605,
+            "end_s": 14.800000220537186,
+            "duration_s": 0.5000000074505806
+          }
+        ]
+      },
+      "overspeed_zoh_s": {
+        "sensor": 3.200000047683716,
+        "gt": 3.0500000454485416
+      },
+      "error_including_acceleration": {
+        "sensor": {
+          "duration_s": 15.0,
+          "mae_kmh": 2.8305411179488242,
+          "rmse_kmh": 5.0227028045616455
+        },
+        "gt": {
+          "duration_s": 15.0,
+          "mae_kmh": 2.816237752085918,
+          "rmse_kmh": 4.975969588660439
+        }
+      },
+      "acceleration_error": {
+        "sensor": {
+          "duration_s": 4.500000067055225,
+          "mae_kmh": 5.6598726967206,
+          "rmse_kmh": 8.776999276693347
+        },
+        "gt": {
+          "duration_s": 4.500000067055225,
+          "mae_kmh": 5.578967414713994,
+          "rmse_kmh": 8.680920388911646
+        }
+      },
+      "tracking_after_gt_reach": {
+        "sensor": {
+          "duration_s": 10.499999932944775,
+          "mae_kmh": 1.6179704155199035,
+          "rmse_kmh": 1.738976809658397
+        },
+        "gt": {
+          "duration_s": 10.499999932944775,
+          "mae_kmh": 1.632210728611918,
+          "rmse_kmh": 1.7536734443352793
+        }
+      },
+      "fixed_late_error": {
+        "sensor": {
+          "duration_s": 5.0,
+          "mae_kmh": 1.575944733035343,
+          "rmse_kmh": 1.692502528761094
+        },
+        "gt": {
+          "duration_s": 5.0,
+          "mae_kmh": 1.59584987536417,
+          "rmse_kmh": 1.707419977434585
+        }
+      },
+      "unnecessary_brake": [],
+      "overspeed_correction_brake": [
+        {
+          "start_s": 4.6500000692903996,
+          "end_s": 4.800000071525574,
+          "duration_s": 0.15000000223517418
+        },
+        {
+          "start_s": 6.600000098347664,
+          "end_s": 6.750000100582838,
+          "duration_s": 0.15000000223517418
+        },
+        {
+          "start_s": 8.50000012665987,
+          "end_s": 8.650000128895044,
+          "duration_s": 0.15000000223517418
+        },
+        {
+          "start_s": 10.500000156462193,
+          "end_s": 10.650000158697367,
+          "duration_s": 0.15000000223517418
+        },
+        {
+          "start_s": 12.450000185519457,
+          "end_s": 12.650000188499689,
+          "duration_s": 0.20000000298023224
+        },
+        {
+          "start_s": 14.45000021532178,
+          "end_s": 14.600000217556953,
+          "duration_s": 0.15000000223517418
+        }
+      ],
+      "other_brake": [],
+      "strict_switches": {
+        "count": 12,
+        "times_s": [
+          4.6500000692903996,
+          4.800000071525574,
+          6.600000098347664,
+          6.750000100582838,
+          8.50000012665987,
+          8.650000128895044,
+          10.500000156462193,
+          10.650000158697367,
+          12.450000185519457,
+          12.650000188499689,
+          14.45000021532178,
+          14.600000217556953
+        ],
+        "max_in_half_open_1s": 2
+      },
+      "meaningful_switches": {
+        "count": 8,
+        "times_s": [
+          4.6500000692903996,
+          6.750000100582838,
+          8.650000128895044,
+          10.500000156462193,
+          10.650000158697367,
+          12.450000185519457,
+          12.650000188499689,
+          14.45000021532178
+        ],
+        "max_in_half_open_1s": 2
+      },
+      "sensor_target_crossing_boundaries": 12,
+      "settling": null,
+      "settling_status": "NOT_CONFIRMED",
+      "tail_rule": "No interval beyond last observed timestamp; fixed-time final cell clipped",
+      "complete": true,
+      "end_frame": 63003,
+      "sensor_distance_at_closure_m": 73.82945421084747,
+      "gt_distance_at_closure_m": 73.82945421092835
+    }
+  },
+  "observed_performance_failures": [],
+  "origin": {
+    "frame": 62703,
+    "time": 30.7570697106421,
+    "progress_m": 1.4762231422306704e-10
+  },
+  "min_whole_body_margin_m": 1.0767939621163505,
+  "candidate_default_adopted": false,
+  "prior_urban_verdict": "UNCHANGED"
+}

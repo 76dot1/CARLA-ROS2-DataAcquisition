@@ -1,0 +1,14 @@
+{
+  "status": "FAIL",
+  "run_id": "m3urban-20261001-split-static-01",
+  "started": "2026-10-01T13:40:08.594432+09:00",
+  "setups": [],
+  "errors": [
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_urban_static.py\", line 17, in execute\n    before=SessionObserver().snapshot('localhost');validate_snapshot(before);write_json(out/'pre.json',before)\n                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_session_adapter.py\", line 21, in validate_snapshot\n    raise ValueError('Session version/map mismatch')\nValueError: Session version/map mismatch\n",
+    "Traceback (most recent call last):\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\run_m3_urban_static.py\", line 42, in execute\n    post=SessionObserver().snapshot('localhost');write_json(out/'post.json',post);r['restoration']=compare_snapshots(before,post)\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_session_adapter.py\", line 34, in compare_snapshots\n    validate_snapshot(before, expected_map=expected_map)\n  File \"C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\src\\autonomy\\adapters\\m1_session_adapter.py\", line 21, in validate_snapshot\n    raise ValueError('Session version/map mismatch')\nValueError: Session version/map mismatch\n"
+  ],
+  "actual_driving": "NOT_RUN",
+  "signal_mutations": 0,
+  "bytes_before_result": 7612,
+  "finished": "2026-10-01T13:40:12.873641+09:00"
+}

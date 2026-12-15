@@ -1,0 +1,116 @@
+{
+  "status": "BLOCKED_PRECHECK",
+  "final_verdict": "E",
+  "reason": "RUNNER_CONNECTION_CONTRACT_MISMATCH_REQUIRES_UNAUTHORIZED_CHANGE",
+  "approved_connection": {
+    "host": "127.0.0.1",
+    "port": 2000,
+    "timeout_s": 30
+  },
+  "runner_connection_calls": [
+    {
+      "line": 50,
+      "expression": "observer_factory().snapshot('localhost')"
+    },
+    {
+      "line": 53,
+      "expression": "a.connect()"
+    },
+    {
+      "line": 126,
+      "expression": "observer_factory().snapshot('localhost')"
+    }
+  ],
+  "adapter_inheritance": [
+    {
+      "name": "StraightPIAdapter",
+      "file": "src/autonomy/adapters/pi_straight_adapter.py",
+      "line": 24,
+      "bases": [
+        "EmptyRoadRgbAdapter"
+      ],
+      "defines_connect": false
+    },
+    {
+      "name": "EmptyRoadRgbAdapter",
+      "file": "src/autonomy/adapters/m3_rgb_positive.py",
+      "line": 11,
+      "bases": [
+        "M3FrontAdapter"
+      ],
+      "defines_connect": false
+    },
+    {
+      "name": "M3FrontAdapter",
+      "file": "src/autonomy/adapters/m3_front_adapter.py",
+      "line": 36,
+      "bases": [
+        "M2ControlAdapter"
+      ],
+      "defines_connect": false
+    },
+    {
+      "name": "M2ControlAdapter",
+      "file": "src/autonomy/adapters/m2_control_adapter.py",
+      "line": 48,
+      "bases": [
+        "CarlaAdapter"
+      ],
+      "defines_connect": false
+    },
+    {
+      "name": "CarlaAdapter",
+      "file": "src/autonomy/adapters/m1_adapter.py",
+      "line": 28,
+      "bases": [],
+      "defines_connect": true
+    }
+  ],
+  "effective_connect_defaults": {
+    "file": "src/autonomy/adapters/m1_adapter.py",
+    "line": 39,
+    "host": "localhost",
+    "port": 2000,
+    "timeout_s": 10
+  },
+  "cli_arguments": [
+    "--config",
+    "--output",
+    "--actual-authorized"
+  ],
+  "config_connection_keys": [],
+  "plan_rejects_unknown_keys": true,
+  "pair_differences": {
+    "controller_integral_policy": {
+      "baseline": "baseline",
+      "candidate": "release_positive_on_target"
+    }
+  },
+  "source_files": 303,
+  "last_test_manifest_files": 303,
+  "source_differences": [],
+  "historical_final_test": {
+    "total": 35,
+    "passed": 35,
+    "exit_code": 0,
+    "rerun_this_task": false
+  },
+  "criteria_file_sha256": "bbad24ab2ce7c10f1e18209a46d4fa58489802ed824f411292f96cf84752535c",
+  "evaluator_file_sha256": "51b740f2034dc2e4d6132da5f5f99484e3760e7d16d4e10fe8d142bee9f90d92",
+  "functional_status": "NOT_EXERCISED",
+  "candidate_performance": "NOT_RUN",
+  "candidate_gate": "CANDIDATE_NOT_RUN_BASELINE_GATE_FAILED",
+  "candidate_gate_reason": "BASELINE_BLOCKED_BEFORE_RUNNER",
+  "server_starts": 0,
+  "client_constructions": 0,
+  "rpc_calls": 0,
+  "runner_invocations": 0,
+  "baseline_actual_attempts": 0,
+  "candidate_actual_attempts": 0,
+  "spawn_calls": 0,
+  "tick_calls": 0,
+  "user_observation_gate": "NOT_REQUESTED_STATIC_BLOCKER",
+  "live_os_precheck": "NOT_RUN_AFTER_STATIC_BLOCKER",
+  "code_or_config_changes": 0,
+  "past_rpc_timeout_cause": "NOT_CONFIRMED"
+}

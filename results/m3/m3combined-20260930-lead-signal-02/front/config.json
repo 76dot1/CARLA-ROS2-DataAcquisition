@@ -1,0 +1,217 @@
+{
+  "ego_blueprint": "vehicle.lincoln.mkz_2020",
+  "ego_id": 135,
+  "bounding_box_corners": [
+    [
+      -2.452479839324951,
+      -0.9183481335639954,
+      0.0037063956260681152
+    ],
+    [
+      -2.452479839324951,
+      -0.9183481335639954,
+      1.4939839839935303
+    ],
+    [
+      -2.452479839324951,
+      0.9183651804924011,
+      0.0037063956260681152
+    ],
+    [
+      -2.452479839324951,
+      0.9183651804924011,
+      1.4939839839935303
+    ],
+    [
+      2.439901828765869,
+      -0.9183481335639954,
+      0.0037063956260681152
+    ],
+    [
+      2.439901828765869,
+      -0.9183481335639954,
+      1.4939839839935303
+    ],
+    [
+      2.439901828765869,
+      0.9183651804924011,
+      0.0037063956260681152
+    ],
+    [
+      2.439901828765869,
+      0.9183651804924011,
+      1.4939839839935303
+    ]
+  ],
+  "armed_after_frame": 12226,
+  "selected_windows": [
+    [
+      12236,
+      12237
+    ],
+    [
+      12286,
+      12305
+    ]
+  ],
+  "sensors": [
+    {
+      "kind": "rgb",
+      "actor_id": 141,
+      "type_id": "sensor.camera.rgb",
+      "requested_attributes": {
+        "image_size_x": "1280",
+        "image_size_y": "720",
+        "fov": "90",
+        "sensor_tick": "0",
+        "lens_k": "0",
+        "lens_kcube": "0"
+      },
+      "actual_attributes": {
+        "tint": "0.0",
+        "blur_amount": "1.0",
+        "min_fstop": "1.2",
+        "chromatic_aberration_offset": "0.0",
+        "slope": "0.88",
+        "focal_distance": "1000.0",
+        "exposure_speed_down": "1.0",
+        "exposure_speed_up": "3.0",
+        "motion_blur_min_object_screen_size": "0.1",
+        "lens_flare_intensity": "0.1",
+        "motion_blur_intensity": "0.45",
+        "exposure_min_bright": "10.0",
+        "gamma": "2.2",
+        "blade_count": "5",
+        "enable_postprocess_effects": "true",
+        "calibration_constant": "16.0",
+        "exposure_compensation": "0.0",
+        "exposure_mode": "histogram",
+        "exposure_max_bright": "12.0",
+        "lens_x_size": "0.08",
+        "chromatic_aberration_intensity": "0.0",
+        "lens_kcube": "0",
+        "fstop": "1.4",
+        "lens_k": "0",
+        "toe": "0.55",
+        "motion_blur_max_distortion": "0.35",
+        "lens_circle_multiplier": "0.0",
+        "bloom_intensity": "0.675",
+        "shutter_speed": "200.0",
+        "lens_circle_falloff": "5.0",
+        "temp": "6500.0",
+        "fov": "90",
+        "image_size_y": "720",
+        "white_clip": "0.04",
+        "shoulder": "0.26",
+        "image_size_x": "1280",
+        "lens_y_size": "0.08",
+        "sensor_tick": "0",
+        "ros_publish_tf": "true",
+        "blur_radius": "0.0",
+        "ros_frame_id": "",
+        "iso": "100.0",
+        "ros_name": "",
+        "black_clip": "0.0",
+        "role_name": "front"
+      },
+      "mounting": {
+        "translation_m": [
+          1.5,
+          0.0,
+          2.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "config": {
+        "reference": "m3combined-20260930-lead-signal-02-rgb-141",
+        "sensor_id": "141",
+        "sensor_type": "sensor.camera.rgb",
+        "parent_ego_reference": "135",
+        "mounting": {
+          "translation_m": [
+            1.5,
+            0.0,
+            2.0
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "requested_sensor_tick_s": 0.0,
+        "spec": {
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0
+        }
+      }
+    },
+    {
+      "kind": "radar",
+      "actor_id": 142,
+      "type_id": "sensor.other.radar",
+      "requested_attributes": {
+        "horizontal_fov": "30",
+        "vertical_fov": "10",
+        "range": "60",
+        "points_per_second": "1500",
+        "sensor_tick": "0"
+      },
+      "actual_attributes": {
+        "points_per_second": "1500",
+        "range": "60",
+        "vertical_fov": "10",
+        "sensor_tick": "0",
+        "ros_publish_tf": "true",
+        "ros_frame_id": "",
+        "noise_seed": "0",
+        "horizontal_fov": "30",
+        "ros_name": "",
+        "role_name": "default"
+      },
+      "mounting": {
+        "translation_m": [
+          2.5399018287658692,
+          0.0,
+          0.8
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "config": {
+        "reference": "m3combined-20260930-lead-signal-02-radar-142",
+        "sensor_id": "142",
+        "sensor_type": "sensor.other.radar",
+        "parent_ego_reference": "135",
+        "mounting": {
+          "translation_m": [
+            2.5399018287658692,
+            0.0,
+            0.8
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "requested_sensor_tick_s": 0.0,
+        "spec": {
+          "horizontal_fov_deg": 30.0,
+          "vertical_fov_deg": 10.0,
+          "range_m": 60.0,
+          "points_per_second": 1500
+        }
+      }
+    }
+  ],
+  "control_path": "unchanged M2 GNSS/IMU only; Front raw Shadow has no control output"
+}

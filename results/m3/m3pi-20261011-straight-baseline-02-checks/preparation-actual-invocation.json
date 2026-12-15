@@ -1,0 +1,10 @@
+{
+  "recorded_after_execution": true,
+  "command": "$ErrorActionPreference='Stop'\n$taskRoot=(Get-Location).Path\n$checks=Join-Path $taskRoot 'results/m3/m3pi-20261011-straight-baseline-02-checks'\n$server=Join-Path $taskRoot 'results/m3/m3pi-20261011-straight-baseline-02-server'\n& ./scripts/observe_m3_pi_preparation.ps1 -Mode Live -ActualAuthorized -ReceiptPath (Join-Path $server 'server-started.json') -SupervisorReceiptPath (Join-Path $checks 'supervisor-start.json') -BeforePath (Join-Path $checks 'os-before-launch.json') -OutputDirectory (Join-Path $checks 'preparation') 1> (Join-Path $checks 'preparation.stdout.log') 2> (Join-Path $checks 'preparation.stderr.log')\n$observerExit=$LASTEXITCODE\n@{ExitCode=$observerExit;UTC=[DateTimeOffset]::UtcNow.ToString('o');Entry='scripts/observe_m3_pi_preparation.ps1';Mode='Live'}|ConvertTo-Json|Set-Content -LiteralPath (Join-Path $checks 'preparation-exit.json') -Encoding utf8\nexit $observerExit",
+  "scope": "WINDOWS_HOST_REQUIRE_ESCALATED",
+  "exit_code": 1,
+  "tool_chunk": "cb89f9",
+  "planned_method": "pwsh -NoProfile -File",
+  "actual_method": "PowerShell call operator inside command script",
+  "method_difference": true
+}

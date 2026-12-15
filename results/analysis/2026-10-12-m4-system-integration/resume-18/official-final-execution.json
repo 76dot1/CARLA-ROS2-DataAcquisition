@@ -1,0 +1,16 @@
+{
+  "parser": {
+    "chunk_id": "ff69a3",
+    "wall_time_seconds": 5.7825512,
+    "exit_code": 0,
+    "original_token_count": 223,
+    "output": "{\n  \"official_schema\": \"PASS\",\n  \"official_three_condition_parser\": \"PASS\",\n  \"official_Act_Event_Story_tree_through_20s\": \"PASS\",\n  \"snapshots\": [\n    {\n      \"simulation_s\": 18.05,\n      \"official_story_status\": \"Status.RUNNING\",\n      \"original_18s_condition\": \"Status.SUCCESS\"\n    },\n    {\n      \"simulation_s\": 19.400000000000002,\n      \"official_story_status\": \"Status.RUNNING\",\n      \"original_18s_condition\": \"Status.SUCCESS\"\n    },\n    {\n      \"simulation_s\": 20.0,\n      \"official_story_status\": \"Status.RUNNING\",\n      \"original_18s_condition\": \"Status.SUCCESS\"\n    }\n  ],\n  \"ordinary_Storyboard_Stop_not_criteria\": true,\n  \"physical_init_and_full_OpenScenarioConfiguration\": \"NOT_RUN\",\n  \"case\": \"parser\",\n  \"Client_calls\": 0,\n  \"actual_inference\": \"NOT_RUN\",\n  \"actual_driving\": \"NOT_RUN\",\n  \"scope\": \"OFFLINE official classes with synthetic snapshots and explicit IO doubles\"\n}\n"
+  },
+  "manager": {
+    "chunk_id": "a554f5",
+    "wall_time_seconds": 2.8608717,
+    "exit_code": 0,
+    "original_token_count": 276,
+    "output": "ScenarioManager: Running scenario Official story plus real project loop\n{\n  \"official_manager_run_stop_cleanup_on_doubles\": \"PASS\",\n  \"termination\": {\n    \"reason\": \"TIME_WINDOW_EXPIRED\",\n    \"clock\": {\n      \"timestamp_s\": 19.400000000000002,\n      \"frame\": 388\n    },\n    \"follow_active_start\": {\n      \"timestamp_s\": 1.4,\n      \"frame\": 28\n    },\n    \"elapsed_follow_s\": 18.000000000000004,\n    \"brake_confirmed\": true,\n    \"error\": null,\n    \"status\": \"NOT_PASSED\",\n    \"follow\": \"EXERCISED\"\n  },\n  \"final_events\": [\n    [\n      \"SR_WORLD_TICK_DOUBLE\",\n      388\n    ],\n    [\n      \"PROJECT_STOP\",\n      389\n    ],\n    [\n      \"WATCHDOG_STOP\",\n      389\n    ],\n    [\n      \"SCENARIO_TERMINATE\",\n      389\n    ],\n    [\n      \"PROVIDER_CLEANUP\",\n      389\n    ]\n  ],\n  \"sole_SR_tick_calls\": 360,\n  \"project_extra_ticks\": 0,\n  \"schema\": \"PASS\",\n  \"full_runtime_configuration_and_actual_CARLA\": \"NOT_RUN\",\n  \"case\": \"manager\",\n  \"Client_calls\": 0,\n  \"actual_inference\": \"NOT_RUN\",\n  \"actual_driving\": \"NOT_RUN\",\n  \"scope\": \"OFFLINE official classes with synthetic snapshots and explicit IO doubles\"\n}\n"
+  }
+}

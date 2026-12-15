@@ -1,0 +1,974 @@
+{
+  "run_id": "m4sr-20261013-town02-brake-only-14",
+  "status": "NOT_PASSED",
+  "diagnosis": {
+    "first_live_timeout": "NOT_REPRODUCED; previous timeout cause remains UNKNOWN",
+    "last_confirmed_stage": "RESULT_VALIDATED_AND_SENSOR_READINESS_PASS",
+    "new_residual_cause": "CONFIRMED_THIS_RUN_ONLY: ChangeRoadFriction.update direct spawn missing provider registration/teardown",
+    "historical_resume12_actor116_identity": "UNKNOWN; identical number across runs is not identity evidence"
+  },
+  "inference": {
+    "request_id": 1,
+    "frame": 119734,
+    "parent_pid": 388,
+    "worker_pid": 420,
+    "parent_elapsed_s": 1.3859714949999997,
+    "deadline_timeout_s": 2.0,
+    "remaining_at_validated_log_s": 0.6113513380000022,
+    "same_process_durations_s": {
+      "MODEL_IMPORTS": 7.435671146,
+      "MODEL_LOAD": 3.325191151,
+      "RGB_ARRAY": 0.002674877,
+      "MODEL_PREDICT": 1.32522835,
+      "CUDA_SYNCHRONIZE": 0.002800163,
+      "INFERENCE": 1.341660489
+    },
+    "ready_to_request_parent_s": 2.189703251,
+    "write_completed_from_deadline_start_s": 0.015395248999997335,
+    "timing_caveat": "Durations use only same-process monotonic. UTC orders separate processes. Includes logging overhead, not pure GPU kernel time.",
+    "warmup": {
+      "saved_rgb_inference": "NOT_RUN",
+      "reason": "SAME_WORLD_DIAGNOSTIC_REUSE_PRIOR_EVIDENCE"
+    },
+    "worker_cleanup": {
+      "session_id": "m4sr-20261013-town02-brake-only-14",
+      "pid": 420,
+      "exit_code": 0,
+      "forced_kill": false,
+      "failure": null,
+      "errors": [],
+      "cooperative_eof_requested": true,
+      "kill_reason": null,
+      "alive": false
+    },
+    "parent_timeline": [
+      {
+        "utc": "2026-10-13T13:02:44.718634+00:00",
+        "monotonic_ns": 12113798065,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_SPAWN",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14"
+      },
+      {
+        "utc": "2026-10-13T13:02:44.726702+00:00",
+        "monotonic_ns": 12121866934,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_SPAWN",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "worker_pid": 420
+      },
+      {
+        "utc": "2026-10-13T13:02:56.691863+00:00",
+        "monotonic_ns": 24087030162,
+        "pid": 388,
+        "thread_id": 421,
+        "stage": "RESPONSE_PIPE",
+        "state": "RECEIVED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "bytes": 599,
+        "kind": "READY",
+        "request_id": null
+      },
+      {
+        "utc": "2026-10-13T13:02:56.694891+00:00",
+        "monotonic_ns": 24090051657,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "MODEL_READY",
+        "state": "RECEIVED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "worker_pid": 420,
+        "meaning": "MODEL_LOADED_NOT_FIRST_INFERENCE",
+        "live_sensor_readiness": "NOT_VERIFIED"
+      },
+      {
+        "utc": "2026-10-13T13:02:58.884591+00:00",
+        "monotonic_ns": 26279754908,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "REQUEST_PREPARE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "origin": {
+          "sensor_id": "119",
+          "config_reference": "m4sr-20261013-town02-brake-only-14-rgb-119",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 270.4760186262429,
+            "frame": 119734,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        }
+      },
+      {
+        "utc": "2026-10-13T13:02:58.888507+00:00",
+        "monotonic_ns": 26283662487,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "REQUEST_DEADLINE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "timeout_s": 2.0,
+        "start_monotonic_s": 26.282020758,
+        "deadline_monotonic_s": 28.282020758,
+        "payload_sha256": "6b34875a661aae80caa9654449c4732ccbe7fb2e74ffbb4dcb27743c8aa23c3a"
+      },
+      {
+        "utc": "2026-10-13T13:02:58.892963+00:00",
+        "monotonic_ns": 26288121808,
+        "pid": 388,
+        "thread_id": 458,
+        "stage": "REQUEST_SERIALIZE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "bytes": 2765360
+      },
+      {
+        "utc": "2026-10-13T13:02:58.902254+00:00",
+        "monotonic_ns": 26297416007,
+        "pid": 388,
+        "thread_id": 458,
+        "stage": "REQUEST_WRITE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1
+      },
+      {
+        "utc": "2026-10-13T13:03:00.269547+00:00",
+        "monotonic_ns": 27664708124,
+        "pid": 388,
+        "thread_id": 421,
+        "stage": "RESPONSE_PIPE",
+        "state": "RECEIVED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "bytes": 16073,
+        "kind": "RESULT",
+        "request_id": 1
+      },
+      {
+        "utc": "2026-10-13T13:03:00.271865+00:00",
+        "monotonic_ns": 27667020134,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "RESPONSE_QUEUE",
+        "state": "RECEIVED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1
+      },
+      {
+        "utc": "2026-10-13T13:03:00.275514+00:00",
+        "monotonic_ns": 27670669420,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "RESULT",
+        "state": "VALIDATED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "parent_elapsed_s": 1.3859714949999997,
+        "live_sensor_readiness": "SEPARATE_SENSOR_GATE_REQUIRED"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.417122+00:00",
+        "monotonic_ns": 27812275925,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_CLOSE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "failure": null,
+        "response_queue_size": 0
+      },
+      {
+        "utc": "2026-10-13T13:03:00.419562+00:00",
+        "monotonic_ns": 27814715366,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_STDIN_EOF",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "cooperative_requested": true
+      },
+      {
+        "utc": "2026-10-13T13:03:00.421820+00:00",
+        "monotonic_ns": 27816974161,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_WAIT",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "timeout_s": 3.0
+      },
+      {
+        "utc": "2026-10-13T13:03:01.791792+00:00",
+        "monotonic_ns": 29186955084,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_WAIT",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "exit_code": 0
+      },
+      {
+        "utc": "2026-10-13T13:03:01.794508+00:00",
+        "monotonic_ns": 29189665806,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORKER_CLOSE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "cleanup": {
+          "session_id": "m4sr-20261013-town02-brake-only-14",
+          "pid": 420,
+          "exit_code": 0,
+          "forced_kill": false,
+          "failure": null,
+          "errors": [],
+          "cooperative_eof_requested": true,
+          "kill_reason": null,
+          "alive": false
+        }
+      }
+    ],
+    "worker_timeline": [
+      {
+        "utc": "2026-10-13T13:02:44.985863+00:00",
+        "monotonic_ns": 12381032520,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "WORKER_MAIN",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null
+      },
+      {
+        "utc": "2026-10-13T13:02:44.988513+00:00",
+        "monotonic_ns": 12383672936,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "MODEL_IMPORTS",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null
+      },
+      {
+        "utc": "2026-10-13T13:02:52.424179+00:00",
+        "monotonic_ns": 19819344082,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "MODEL_IMPORTS",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null
+      },
+      {
+        "utc": "2026-10-13T13:02:53.352828+00:00",
+        "monotonic_ns": 20747992640,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "MODEL_LOAD",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null
+      },
+      {
+        "utc": "2026-10-13T13:02:56.678017+00:00",
+        "monotonic_ns": 24073183791,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "MODEL_LOAD",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "completed_inferences": 0
+      },
+      {
+        "utc": "2026-10-13T13:02:56.683491+00:00",
+        "monotonic_ns": 24078658737,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_SERIALIZE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "kind": "READY"
+      },
+      {
+        "utc": "2026-10-13T13:02:56.686111+00:00",
+        "monotonic_ns": 24081275125,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_SERIALIZE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "kind": "READY"
+      },
+      {
+        "utc": "2026-10-13T13:02:56.688486+00:00",
+        "monotonic_ns": 24083672564,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_WRITE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "kind": "READY"
+      },
+      {
+        "utc": "2026-10-13T13:02:56.691465+00:00",
+        "monotonic_ns": 24086629577,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_WRITE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "kind": "READY"
+      },
+      {
+        "utc": "2026-10-13T13:02:56.694179+00:00",
+        "monotonic_ns": 24089338809,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "REQUEST_READ",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null
+      },
+      {
+        "utc": "2026-10-13T13:02:58.895587+00:00",
+        "monotonic_ns": 26290747543,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "REQUEST_HEADER",
+        "state": "RECEIVED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "origin": {
+          "sensor_id": "119",
+          "config_reference": "m4sr-20261013-town02-brake-only-14-rgb-119",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 270.4760186262429,
+            "frame": 119734,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        }
+      },
+      {
+        "utc": "2026-10-13T13:02:58.903753+00:00",
+        "monotonic_ns": 26298912389,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "REQUEST_PAYLOAD",
+        "state": "VALIDATED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "payload_bytes": 2764800,
+        "payload_sha256": "6b34875a661aae80caa9654449c4732ccbe7fb2e74ffbb4dcb27743c8aa23c3a"
+      },
+      {
+        "utc": "2026-10-13T13:02:58.906217+00:00",
+        "monotonic_ns": 26301371620,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "REQUEST_READ",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "origin": {
+          "sensor_id": "119",
+          "config_reference": "m4sr-20261013-town02-brake-only-14-rgb-119",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 270.4760186262429,
+            "frame": 119734,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        }
+      },
+      {
+        "utc": "2026-10-13T13:02:58.908662+00:00",
+        "monotonic_ns": 26303815581,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "INFERENCE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "iteration": 1,
+        "frame": 119734
+      },
+      {
+        "utc": "2026-10-13T13:02:58.911113+00:00",
+        "monotonic_ns": 26306266766,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RGB_ARRAY",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "frame": 119734
+      },
+      {
+        "utc": "2026-10-13T13:02:58.913788+00:00",
+        "monotonic_ns": 26308941643,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RGB_ARRAY",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect"
+      },
+      {
+        "utc": "2026-10-13T13:02:58.916603+00:00",
+        "monotonic_ns": 26311759992,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "MODEL_PREDICT",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.241825+00:00",
+        "monotonic_ns": 27636988342,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "MODEL_PREDICT",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.244705+00:00",
+        "monotonic_ns": 27639862928,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "CUDA_SYNCHRONIZE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.247506+00:00",
+        "monotonic_ns": 27642663091,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "CUDA_SYNCHRONIZE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.250320+00:00",
+        "monotonic_ns": 27645476070,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "INFERENCE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "iteration": 1,
+        "status": "SUCCESS"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.253860+00:00",
+        "monotonic_ns": 27649015861,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_SERIALIZE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "kind": "RESULT"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.256629+00:00",
+        "monotonic_ns": 27651782964,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_SERIALIZE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "kind": "RESULT"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.259400+00:00",
+        "monotonic_ns": 27654553905,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_WRITE",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "kind": "RESULT"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.262133+00:00",
+        "monotonic_ns": 27657287473,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "RESPONSE_WRITE",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": 1,
+        "operation": "detect",
+        "kind": "RESULT"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.264846+00:00",
+        "monotonic_ns": 27660000981,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "REQUEST_READ",
+        "state": "STARTED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "operation": "detect"
+      },
+      {
+        "utc": "2026-10-13T13:03:00.420469+00:00",
+        "monotonic_ns": 27815630663,
+        "pid": 420,
+        "thread_id": 420,
+        "stage": "WORKER_EOF",
+        "state": "RETURNED",
+        "session_id": "m4sr-20261013-town02-brake-only-14",
+        "request_id": null,
+        "operation": "detect",
+        "reason": "PARENT_STDIN_CLOSED"
+      }
+    ]
+  },
+  "actors": {
+    "friction_spawn": {
+      "utc": "2026-10-13T13:02:57.374088+00:00",
+      "monotonic_ns": 24769247930,
+      "pid": 388,
+      "thread_id": 388,
+      "stage": "WORLD_SPAWN_ACTOR",
+      "state": "RETURNED",
+      "callsite": {
+        "file": "/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/프로그래밍프로젝트-Codex/Codex/results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py",
+        "function": "update",
+        "line": 309,
+        "class": "ChangeRoadFriction"
+      },
+      "world_id": 343718626765867280,
+      "actor_id": 116,
+      "type_id": "static.trigger.friction",
+      "cleanup_owner": "NOT_ASSUMED",
+      "frame": 119706,
+      "simulation_time_s": 269.07601860538125,
+      "timing_scope": "OBSERVATION_AFTER_SPAWN_RETURN_NOT_ENGINE_CREATION_TIME",
+      "provider_pool_ids_at_return": [
+        112,
+        113
+      ]
+    },
+    "provider_before_cleanup": {
+      "utc": "2026-10-13T13:03:00.298512+00:00",
+      "monotonic_ns": 27693665988,
+      "pid": 388,
+      "thread_id": 388,
+      "stage": "SR_PROVIDER_POOL_BEFORE_CLEANUP",
+      "state": "OBSERVED",
+      "actors": [
+        {
+          "id": 112,
+          "type_id": "vehicle.lincoln.mkz_2020"
+        },
+        {
+          "id": 113,
+          "type_id": "vehicle.lincoln.mkz_2020"
+        }
+      ]
+    },
+    "manager_cleanup": [
+      {
+        "utc": "2026-10-13T13:03:00.301791+00:00",
+        "monotonic_ns": 27696944696,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "SR_MANAGER_PROVIDER_CLEANUP",
+        "state": "STARTED"
+      },
+      {
+        "utc": "2026-10-13T13:03:01.830075+00:00",
+        "monotonic_ns": 29225230939,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "SR_MANAGER_PROVIDER_CLEANUP",
+        "state": "RETURNED"
+      }
+    ],
+    "action_terminate": "No direct per-action terminate sidecar. Manager cleanup return plus pinned official terminate path; do not invent an action timestamp.",
+    "initial_count": 111,
+    "final_count": 112,
+    "remaining_new": {
+      "status": "FAIL",
+      "remaining_new_actors": [
+        {
+          "id": 116,
+          "type_id": "static.trigger.friction"
+        }
+      ],
+      "world_id": 343718626765867280,
+      "automatic_destroy": false
+    },
+    "vehicle_walker_sensor_final": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "intermediate_status": "PENDING_FINAL_READBACK",
+    "automatic_destroy": false
+  },
+  "preparation": {
+    "ready": true,
+    "elapsed_sim_s": 1.3000000193715096,
+    "continuous_stable_sim_s": 1.0000000149011612,
+    "start_frame": 119706,
+    "ready_frame": 119732,
+    "stable_since_frame": 119712
+  },
+  "sensors": {
+    "readiness": "PASS",
+    "callbacks": {
+      "gnss": {
+        "count": 2,
+        "last": {
+          "sensor_id": "117",
+          "frame": 119734,
+          "timestamp_s": 270.4760186262429,
+          "source": "SENSOR",
+          "monotonic_ns": 26221439936
+        }
+      },
+      "imu": {
+        "count": 2,
+        "last": {
+          "sensor_id": "118",
+          "frame": 119734,
+          "timestamp_s": 270.4760186262429,
+          "source": "SENSOR",
+          "monotonic_ns": 26221472310
+        }
+      },
+      "rgb": {
+        "count": 2,
+        "last": {
+          "sensor_id": "119",
+          "frame": 119734,
+          "timestamp_s": 270.4760186262429,
+          "source": "SENSOR",
+          "monotonic_ns": 26233078620
+        }
+      },
+      "radar": {
+        "count": 2,
+        "last": {
+          "sensor_id": "120",
+          "frame": 119734,
+          "timestamp_s": 270.4760186262429,
+          "source": "SENSOR",
+          "monotonic_ns": 26221718806
+        }
+      }
+    },
+    "radar_points": [
+      60,
+      67
+    ],
+    "limit": "Existing callback/origin/front-producer contract only; no normal FOLLOW or validation of every raw IMU/Radar physical value."
+  },
+  "actuation": {
+    "api_returned_fullbrake_count": 31,
+    "actual_control_readbacks": 29,
+    "positive_throttle_count": 0,
+    "normal_follow": "NOT_RUN"
+  },
+  "world": {
+    "boundaries": [
+      {
+        "utc": "2026-10-13T13:02:44.602141+00:00",
+        "monotonic_ns": 11997306637,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORLD_A_INITIAL_RPC",
+        "state": "OBSERVED",
+        "world_id": 343718626765867280,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 114856,
+        "simulation_time_s": 256.2062727995217
+      },
+      {
+        "utc": "2026-10-13T13:02:57.101182+00:00",
+        "monotonic_ns": 24496335742,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORLD_B_SR_INITIALIZED",
+        "state": "OBSERVED",
+        "world_id": 343718626765867280,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 119701,
+        "simulation_time_s": 268.82601860165596
+      },
+      {
+        "utc": "2026-10-13T13:02:57.259392+00:00",
+        "monotonic_ns": 24654544252,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORLD_C_EGO_LEAD_CREATED",
+        "state": "OBSERVED",
+        "world_id": 343718626765867280,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 119705,
+        "simulation_time_s": 269.0260186046362
+      },
+      {
+        "utc": "2026-10-13T13:03:01.945715+00:00",
+        "monotonic_ns": 29340880413,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORLD_D_AFTER_CLEANUP",
+        "state": "OBSERVED",
+        "world_id": 343718626765867280,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 119753,
+        "simulation_time_s": 270.62212962657213
+      },
+      {
+        "utc": "2026-10-13T13:03:02.092072+00:00",
+        "monotonic_ns": 29487234600,
+        "pid": 388,
+        "thread_id": 388,
+        "stage": "WORLD_E_AFTER_RESTORE",
+        "state": "OBSERVED",
+        "world_id": 343718626765867280,
+        "map_raw": "Carla/Maps/Town02",
+        "frame": 119810,
+        "simulation_time_s": 270.7701413296163
+      }
+    ],
+    "map_api_calls": {
+      "scope": "SUPPLIED_SR_AND_PROJECT_CLIENT",
+      "attempts": [],
+      "forwarded_map_calls": 0
+    },
+    "restore_map_load_calls": 0,
+    "settings": true,
+    "weather": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "all_actor_restoration": "FAIL"
+  },
+  "server": {
+    "server_exit_code": 0,
+    "utc": "2026-10-13T13:03:05.8525316+00:00",
+    "forced_termination": false,
+    "supervisor_exit_code": 0,
+    "runner_exit_code": 1,
+    "errors": [
+      "RUNTIME_EXIT_1"
+    ],
+    "server_identity_matched": true,
+    "after": {
+      "ports": [],
+      "processes": []
+    },
+    "normal_run_entered": false,
+    "runtime_status": "FAILED_OR_INCOMPLETE",
+    "owned_wsl_exited": true,
+    "run_id": "m4sr-20261013-town02-brake-only-14"
+  },
+  "windows": {
+    "execution": {
+      "SessionExit": 1,
+      "RestoreExit": 0,
+      "Failure": "SESSION_EXIT_1",
+      "AdditionalExecution": "FORBIDDEN",
+      "ApplyExit": 0,
+      "UTC": "2026-10-13T13:03:26.5739190+00:00",
+      "RunId": "m4sr-20261013-town02-brake-only-14"
+    },
+    "restoration": {
+      "Rules": [
+        {
+          "Store": "PersistentStore",
+          "Rule": {
+            "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "TCP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Matches": true
+        },
+        {
+          "Store": "ActiveStore",
+          "Rule": {
+            "Name": "TCP Query User{168C81A7-7FE9-41E5-8C01-78F831656C62}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "TCP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Matches": true
+        },
+        {
+          "Store": "PersistentStore",
+          "Rule": {
+            "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "UDP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Matches": true
+        },
+        {
+          "Store": "ActiveStore",
+          "Rule": {
+            "Name": "UDP Query User{E6216C22-3922-4B70-80C0-2B8255CE17A0}D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "Enabled": "True",
+            "Direction": "Inbound",
+            "Action": "Allow",
+            "Profile": "Public",
+            "Program": "D:\\carla\\0.9.16\\carlaue4\\binaries\\win64\\carlaue4-win64-shipping.exe",
+            "EdgeTraversalPolicy": "DeferToUser",
+            "Protocol": "UDP",
+            "LocalAddress": [
+              "Any"
+            ],
+            "RemoteAddress": [
+              "Any"
+            ],
+            "LocalPort": [
+              "Any"
+            ],
+            "RemotePort": [
+              "Any"
+            ]
+          },
+          "Matches": true
+        }
+      ],
+      "Status": "RESTORED_READBACK_PASS",
+      "UTC": "2026-10-13T13:03:26.5517264+00:00",
+      "WERPresent": false
+    },
+    "events": {
+      "Status": "READ_CONFIRMED",
+      "StartUTC": "2026-10-13T12:58:24.2326133+00:00",
+      "EndUTC": "2026-10-13T13:03:05.6411723+00:00",
+      "Filter": {
+        "LogName": "Application",
+        "Ids": [
+          1000,
+          1001,
+          1026
+        ],
+        "Providers": "Application Error / WER / .NET Runtime when present",
+        "MessageRegex": "CarlaUE4"
+      },
+      "Events": [],
+      "Error": null
+    },
+    "dumps": {
+      "Status": "INVENTORY_READ_CONFIRMED",
+      "Folder": "D:\\CARLA\\diagnostics\\dumps\\m4sr-20261013-town02-brake-only-14",
+      "ObservedUTC": "2026-10-13T13:03:05.8304457+00:00",
+      "Pattern": "*.dmp",
+      "Recursive": false,
+      "Files": [],
+      "Error": null,
+      "Acquisition": "WER_CONFIGURED_BUT_DUMP_NOT_GUARANTEED"
+    }
+  },
+  "next_one_change": "Under new instruction: scenario_runtime.PacedWorld.spawn_actor and cleanup_manager_once ownership registration/one-time teardown for the verified ChangeRoadFriction handle, without official SR edits or broad type/ID deletion."
+}

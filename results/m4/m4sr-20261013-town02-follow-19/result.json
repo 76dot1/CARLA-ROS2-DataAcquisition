@@ -1,0 +1,102 @@
+{
+  "run_id": "m4sr-20261013-town02-follow-19",
+  "status": "FAILED_OR_INCOMPLETE",
+  "runtime_parser": "PASS",
+  "actual_driving": "EXERCISED",
+  "ros2_in_control_path": false,
+  "errors": [
+    "FOLLOW_TERMINATION_NOT_NORMAL"
+  ],
+  "pacing_scope": "SR manager ticks after world preparation; official initialization/batch ticks are not claimed paced",
+  "server_exit": "EXTERNAL_CONFIRMATION_REQUIRED",
+  "ports": "EXTERNAL_CONFIRMATION_REQUIRED",
+  "official_runner_return": true,
+  "remaining_actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "all_new_actor_cleanup": {
+    "status": "PASS",
+    "remaining_new_actors": [],
+    "world_id": 7627392895731390231,
+    "automatic_destroy": false
+  },
+  "normal_frames": 93,
+  "follow_termination": {
+    "reason": "SAFETY_ABORT:RuntimeError:READINESS_LOST_AFTER_START",
+    "clock": {
+      "timestamp_s": 273.3686921708286,
+      "frame": 114220
+    },
+    "follow_active_start": {
+      "timestamp_s": 270.16869212314487,
+      "frame": 114156
+    },
+    "elapsed_follow_s": 3.200000047683716,
+    "brake_confirmed": true,
+    "error": null,
+    "status": "NOT_PASSED",
+    "follow": "EXERCISED"
+  },
+  "pending_evaluation": {
+    "status": "NOT_PASSED",
+    "checks": {
+      "criteria_approved": true,
+      "approached": true,
+      "moving": true,
+      "stop_hold": false,
+      "no_errors": false,
+      "has_samples": true,
+      "owned_sensors_clean": true,
+      "scenario_actors_clean": true,
+      "world_restored": true,
+      "runner_exit_ok": false,
+      "server_exit_ok": false,
+      "ports_released": false,
+      "no_gt_safety_intervention": true,
+      "normal_commands_confirmed": true,
+      "no_readback_errors": true,
+      "final_brake_confirmed": true,
+      "no_abort": false,
+      "no_application_errors": true,
+      "initial_gap_confirmed": true,
+      "collision_sensors_clean": true,
+      "final_gap_within_confirmed_range": false
+    },
+    "errors": [
+      "ABORT_OR_SUPERVISOR_INTERVENTION"
+    ],
+    "hold": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 0,
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "duration_s": 0.0,
+      "sample_count_20_pass": false,
+      "elapsed_time_pass": false,
+      "status": "FAIL",
+      "consecutive_stop_samples": 0,
+      "stop_start_timestamp_s": null,
+      "stop_end_timestamp_s": null,
+      "stop_hold_duration_s": 0.0,
+      "time_tolerance_s": 0.0
+    },
+    "scope": "EVALUATION_ONLY; supplied evidence must be actual to claim actual PASS",
+    "supervisor_interventions": [],
+    "application_errors": []
+  },
+  "worker_cleanup": {
+    "session_id": "m4sr-20261013-town02-follow-19",
+    "pid": 426,
+    "exit_code": 0,
+    "forced_kill": false,
+    "failure": null,
+    "errors": [],
+    "cooperative_eof_requested": true,
+    "kill_reason": null,
+    "alive": false
+  },
+  "world_restored": true
+}

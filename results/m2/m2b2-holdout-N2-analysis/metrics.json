@@ -1,0 +1,289 @@
+{
+  "horizontal_position": {
+    "count": 429,
+    "mean": 0.027728316501757694,
+    "min": 0.000532003492578882,
+    "max": 0.07351754121282059,
+    "p95": 0.05232741128246167,
+    "rmse": 0.0311384705611033
+  },
+  "heading_abs_rad": {
+    "count": 429,
+    "mean": 1.9007030149942162e-07,
+    "min": 2.2456561055150814e-09,
+    "max": 6.608094018645261e-07,
+    "p95": 4.4532849914347133e-07,
+    "rmse": 2.2996802643954475e-07
+  },
+  "state_age_s": {
+    "count": 429,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "state_frame_difference_max": 0,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 429
+  },
+  "initialization_s": 0.05000000074505806,
+  "ready_ratio": 0.9976744186046511,
+  "longest_invalid_s": 0.05,
+  "steady_longest_invalid_s": 0.0,
+  "raw_counts": {
+    "duplicate": 0,
+    "out_of_order": 0,
+    "missing": 0,
+    "callback_error": 0
+  },
+  "unconsumed": 0,
+  "row_count": 430,
+  "callback_count": 860,
+  "speed": {
+    "2D": {
+      "all": {
+        "mae": 0.5937701290146605,
+        "bias": 0.13845112278031346,
+        "max_abs": 2.0878025057603713,
+        "count": 429,
+        "p95": 1.3558780218615138
+      },
+      "phases": {
+        "cruise": {
+          "errors": {
+            "mae": 0.5423228211390944,
+            "bias": 0.023809167487778702,
+            "max_abs": 1.7332342448773197,
+            "count": 216,
+            "p95": 1.2239241266481986
+          },
+          "estimate": {
+            "count": 216,
+            "mean": 5.49728805441656,
+            "min": 3.7588328458401588,
+            "max": 7.199739254874354,
+            "p95": 6.6368700036208095,
+            "rmse": 5.537893291723693
+          }
+        },
+        "deceleration": {
+          "errors": {
+            "mae": 0.5469536530257175,
+            "bias": 0.12911352642039875,
+            "max_abs": 2.0878025057603713,
+            "count": 81,
+            "p95": 1.2477290051605199
+          },
+          "estimate": {
+            "count": 81,
+            "mean": 2.57382988231637,
+            "min": 0.2773398672945622,
+            "max": 5.666047545311968,
+            "p95": 5.184293877565096,
+            "rmse": 2.9689725661605477
+          }
+        },
+        "departure": {
+          "errors": {
+            "mae": 0.6276991086601352,
+            "bias": 0.12272100426401414,
+            "max_abs": 1.9401803505089785,
+            "count": 98,
+            "p95": 1.3015729861443674
+          },
+          "estimate": {
+            "count": 98,
+            "mean": 4.3463497147777606,
+            "min": 0.0524424641549223,
+            "max": 6.56441128153433,
+            "p95": 6.13087566044036,
+            "rmse": 4.640989484834892
+          }
+        },
+        "endpoint_stop": {
+          "errors": {
+            "mae": 0.9343499246314293,
+            "bias": 0.9343499246314293,
+            "max_abs": 2.070902639346822,
+            "count": 34,
+            "p95": 1.8423600752649854
+          },
+          "estimate": {
+            "count": 34,
+            "mean": 0.969535191963522,
+            "min": 0.127097852364207,
+            "max": 2.071450805243339,
+            "p95": 1.8424162868770442,
+            "rmse": 1.0877338101182652
+          }
+        }
+      }
+    },
+    "3D": {
+      "all": {
+        "mae": 2.630596835698646,
+        "bias": 2.5258897381092194,
+        "max_abs": 19.668822335333275,
+        "count": 429,
+        "p95": 8.050603167074158
+      },
+      "phases": {
+        "cruise": {
+          "errors": {
+            "mae": 2.30185980022123,
+            "bias": 2.1712983342986982,
+            "max_abs": 19.668822335333275,
+            "count": 216,
+            "p95": 7.1745132523850685
+          },
+          "estimate": {
+            "count": 216,
+            "mean": 7.64477722122748,
+            "min": 3.9390561167308937,
+            "max": 25.135353617812996,
+            "p95": 12.640541222490171,
+            "rmse": 8.168760784758238
+          }
+        },
+        "deceleration": {
+          "errors": {
+            "mae": 3.104433953711712,
+            "bias": 3.036845707435777,
+            "max_abs": 9.697164635208127,
+            "count": 81,
+            "p95": 8.064444926203743
+          },
+          "estimate": {
+            "count": 81,
+            "mean": 5.481562063331749,
+            "min": 0.7910965472108832,
+            "max": 12.655638624959025,
+            "p95": 9.977303353686949,
+            "rmse": 6.046086087926738
+          }
+        },
+        "departure": {
+          "errors": {
+            "mae": 2.377442104995868,
+            "bias": 2.262713326646416,
+            "max_abs": 12.46946153113429,
+            "count": 98,
+            "p95": 6.902995443896934
+          },
+          "estimate": {
+            "count": 98,
+            "mean": 6.4863420371601626,
+            "min": 1.5250357912757415,
+            "max": 17.453887803844058,
+            "p95": 11.720750904002,
+            "rmse": 7.063039774294647
+          }
+        },
+        "endpoint_stop": {
+          "errors": {
+            "mae": 4.319877915490871,
+            "bias": 4.319877915490871,
+            "max_abs": 12.010594643630586,
+            "count": 34,
+            "p95": 10.135134895576073
+          },
+          "estimate": {
+            "count": 34,
+            "mean": 4.355063182822964,
+            "min": 0.5546921908124562,
+            "max": 12.010594643630586,
+            "p95": 10.20133007671663,
+            "rmse": 5.320160499107287
+          }
+        }
+      }
+    }
+  },
+  "speed_sample_count": 429,
+  "capture_status": "COMPLETED",
+  "collector_contract": "PASS",
+  "cleanup_ok": true,
+  "restoration_ok": true,
+  "noise": {
+    "profile": "N2",
+    "seed": 1042,
+    "label": "stress synthetic noise",
+    "angular_std_deg": 2e-07,
+    "altitude_std_m": 0.2,
+    "accel_std_mps2": 0.1,
+    "gyro_std_radps": 0.01,
+    "local_axis_std_approx_m": 0.022254992599391253,
+    "local_conversion_scope": "near Town02 lat0=0, lon0=0; per-axis first-order conversion",
+    "units": {
+      "noise_lat_stddev": "degree",
+      "noise_lon_stddev": "degree",
+      "noise_alt_stddev": "m",
+      "noise_lat_bias": "degree",
+      "noise_lon_bias": "degree",
+      "noise_alt_bias": "m",
+      "noise_accel_stddev_xyz": "m/s^2",
+      "noise_gyro_stddev_xyz": "rad/s",
+      "noise_gyro_bias_xyz": "rad/s",
+      "sensor_tick": "simulation seconds"
+    },
+    "raw": {
+      "gnss": {
+        "sensor_tick": "0.0",
+        "noise_seed": "1042",
+        "noise_lat_bias": "0.0",
+        "noise_lat_stddev": "2e-07",
+        "noise_lon_bias": "0.0",
+        "noise_lon_stddev": "2e-07",
+        "noise_alt_bias": "0.0",
+        "noise_alt_stddev": "0.2"
+      },
+      "imu": {
+        "sensor_tick": "0.0",
+        "noise_seed": "1042",
+        "noise_accel_stddev_x": "0.1",
+        "noise_gyro_stddev_x": "0.01",
+        "noise_gyro_bias_x": "0.0",
+        "noise_accel_stddev_y": "0.1",
+        "noise_gyro_stddev_y": "0.01",
+        "noise_gyro_bias_y": "0.0",
+        "noise_accel_stddev_z": "0.1",
+        "noise_gyro_stddev_z": "0.01",
+        "noise_gyro_bias_z": "0.0"
+      }
+    },
+    "compass_noise": "NOT AFFECTED by accel/gyro noise in CARLA0.9.16 ComputeCompass; heading-noise robustness NOT_TESTED"
+  },
+  "speed_reference": "M1 3D GT velocity magnitude; 2D differs on vertical motion",
+  "phase_definition": "M1 elapsed<5 departure; target=20/3.6 cruise; GT<=.2 endpoint_stop; remaining deceleration; stationary file all stationary",
+  "first_ready_position": {
+    "sensor": {
+      "x_m": 136.4966303329516,
+      "y_m": -105.46518610860875,
+      "z_m": 0.5764863193035126
+    },
+    "gt": {
+      "x_m": 136.50137329101562,
+      "y_m": -105.44943237304688,
+      "z_m": 0.2135542631149292
+    },
+    "frame": 1350849
+  },
+  "analyzed_at": "2026-09-16T15:10:01.824261+00:00",
+  "input_sha256": "57349cbf5a1d75b885b932198d844a910c7cf32c608f4f7c9a6ba2d28faac24a",
+  "gate_sha256": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044",
+  "entry_evaluation": {
+    "checks": {
+      "position": false,
+      "speed": false,
+      "heading": true,
+      "timing": true,
+      "availability": true,
+      "contract": true,
+      "cleanup": true
+    },
+    "overall": false,
+    "estimator": "2D"
+  }
+}

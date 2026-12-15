@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED",
+  "N1": "NOT_RUN",
+  "exit_code": 1,
+  "output": "Get-Process: C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\run_m1_windows_session.ps1:56\r\nLine |\r\n  56 |      $process = Get-Process -Id $ServerPid -ErrorAction Stop\r\n     |                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | Cannot find a process with the process identifier 2008.\r\n",
+  "expected_pid": 2008,
+  "receipt": "results/m1/n1-reopen-20260914-01/server/server-started.json",
+  "checks_completed": [
+    "output path unused",
+    "40 code hashes matched"
+  ],
+  "blocked_at": "Get-Process -Id 2008: process not found",
+  "wsl_invocations": 0,
+  "carla_connections": 0,
+  "drive_attempts": 0,
+  "retries": 0,
+  "server_manipulations": 0,
+  "limitations": "No additional process/port search; cause/time of server disappearance not diagnosed. Absence of all CARLA servers is not established."
+}

@@ -1,0 +1,71 @@
+{
+  "status": "BLOCKED_UNVERIFIED_LIFECYCLE_WIRING",
+  "scope": "Static inspection only; none of these helpers executed",
+  "findings": [
+    {
+      "file": "results/m3/m3pi-20261011-straight-pair-02-checks/supervisor.ps1",
+      "lines": [
+        1,
+        4,
+        5,
+        7,
+        9
+      ],
+      "problem": "Only Policy input; both checks/server paths fixed to -02; cannot provide -03 receipts without changing code."
+    },
+    {
+      "file": "results/m3/m3pi-20261011-straight-pair-02-checks/owned_window.ps1",
+      "lines": [
+        1,
+        4,
+        5,
+        6,
+        9,
+        45
+      ],
+      "problem": "Only Policy/Action inputs; server identity receipt and WM_CLOSE output fixed to -02. No approved -03 receipt/output parameter."
+    },
+    {
+      "file": "results/m3/m3pi-20261011-straight-pair-02-checks/server_precheck.py",
+      "lines": [
+        10,
+        11,
+        13
+      ],
+      "problem": "Paths fixed to -02; reads old preparation/passive-ready.json instead of new preparation-invocation/gate.json and nested preparation/passive-ready.json; source reference points to older pair-02 manifest."
+    },
+    {
+      "file": "results/m3/m3pi-20261011-straight-pair-02-checks/runner_console.ps1",
+      "lines": [
+        1,
+        4,
+        7,
+        11,
+        12
+      ],
+      "problem": "Only Policy input; ready/start gate/log/exit paths fixed to -02."
+    },
+    {
+      "file": "results/m3/m3pi-20261011-straight-pair-02-checks/invoke_once.py",
+      "lines": [
+        7,
+        8,
+        12,
+        14,
+        15,
+        16
+      ],
+      "problem": "Raw/checks output and final/user/baseline gates fixed to -02; source manifest comes from old helper directory."
+    }
+  ],
+  "canonical_launcher": "Accepts a new output directory; no defect inferred in Launcher itself. It does not replace missing full supervisor/WM_CLOSE/console wiring.",
+  "runner": "Accepts new output and explicit connection arguments; no new Runner or PI failure observed.",
+  "other_closers_reviewed": "Historical diagnostics, older straight trial and Urban window/close scripts likewise fixed to historical receipts; run_m1_windows_session.ps1 has no server shutdown implementation.",
+  "required_change": "Parameterize lifecycle input/output receipts and connect new preparation gate offline, preserve old originals; do not implement during this actual-only authorization.",
+  "user_stop_clauses": [
+    2,
+    13,
+    15
+  ],
+  "code_modified": false
+}

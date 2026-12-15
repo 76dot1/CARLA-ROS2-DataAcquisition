@@ -1,0 +1,73 @@
+{
+  "mode": "OFFLINE_ONLY",
+  "map": "Town06",
+  "road_id": 40,
+  "from_lane": -3,
+  "to_lane": -4,
+  "controller": "baseline",
+  "speed_mps": 2.7777777777777777,
+  "stations": {
+    "start_s": 40.0,
+    "change_start_s": 70.0,
+    "change_end_s": 120.0,
+    "settle_end_s": 145.0,
+    "end_s": 170.0
+  },
+  "map_evidence": {
+    "local_source": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\OpenDrive\\Town06.xodr",
+    "source_sha256": "a90b613175fa837fdc128ddfaf5ddad25797b128fdbd8cd945974bc21a60496e",
+    "excerpt": "tests/fixtures/town06_road40.xodr",
+    "excerpt_sha256": "f2e8a771807589f92b5c83f3facf812c0df856ed84c99e8d28c9f3285ba64cb8"
+  },
+  "body_corners_project": [
+    [
+      -2.452479839324951,
+      0.918353796005249,
+      0.0037063956260681152
+    ],
+    [
+      -2.452479839324951,
+      0.918353796005249,
+      1.4939839839935303
+    ],
+    [
+      -2.452479839324951,
+      -0.9183595180511475,
+      0.0037063956260681152
+    ],
+    [
+      -2.452479839324951,
+      -0.9183595180511475,
+      1.4939839839935303
+    ],
+    [
+      2.439901828765869,
+      0.918353796005249,
+      0.0037063956260681152
+    ],
+    [
+      2.439901828765869,
+      0.918353796005249,
+      1.4939839839935303
+    ],
+    [
+      2.439901828765869,
+      -0.9183595180511475,
+      0.0037063956260681152
+    ],
+    [
+      2.439901828765869,
+      -0.9183595180511475,
+      1.4939839839935303
+    ]
+  ],
+  "body_source": "config/m3_pi_straight_route.json; LIVE_BODY_RECHECK_REQUIRED",
+  "perception_status": "NOT_READY: no verified target-front/side/rear free-space producer",
+  "phases": {
+    "prepare": "40..70",
+    "lateral_move": "70..120",
+    "target_lane_entry": "120",
+    "settle": "120..145",
+    "endpoint_reserve": "145..170"
+  }
+}

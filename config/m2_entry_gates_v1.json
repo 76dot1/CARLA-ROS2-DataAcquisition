@@ -1,0 +1,186 @@
+{
+  "status": "FROZEN",
+  "version": 1,
+  "frozen_at": "2026-09-16T15:03:02.986212+00:00",
+  "scope": "Limited Town02 empty nearly straight 90m / 20kmh; N0,N1 only; N2 stress remains excluded",
+  "speed_estimator": "2D",
+  "implementation_status": "Recommended and evaluated offline; current SensorEgoProvider remains 3D. M2-C needs explicit 2D implementation and regression before GO.",
+  "calibration_seeds": [
+    42
+  ],
+  "holdout_seeds": [
+    1042
+  ],
+  "calibration": [
+    {
+      "profile": "N0",
+      "phase": "stationary",
+      "metrics": "results\\m2\\m2b2-cal-N0-stationary-analysis\\metrics.json",
+      "metrics_sha256": "8495568472fa11d1ec7b971917bd5c1b145f47de0675242b559eab1546dd682a",
+      "raw_sha256": "6e373e820e61879a2c57afae1652b3558ac3c29d817f36d43547a9023981e05b"
+    },
+    {
+      "profile": "N0",
+      "phase": "shadow",
+      "metrics": "results\\m2\\m2b2-cal-N0-shadow-analysis\\metrics.json",
+      "metrics_sha256": "67c60051809705b3513c344b87dfb23d581854228f5ec4f0d184cbde75f261cd",
+      "raw_sha256": "02f87e72d537fc0a7b09a8bfab9236321936be84b00279f721c81b6fb73da878"
+    },
+    {
+      "profile": "N1",
+      "phase": "stationary",
+      "metrics": "results\\m2\\m2b2-cal-N1-stationary-analysis\\metrics.json",
+      "metrics_sha256": "0748ef5cda26821b9b76d8eb879aa4ff399c703d8751553d2eeed2ca3c12f4b1",
+      "raw_sha256": "69c815d59a51ff0320e28a729e15b89158c2d3a3beb9a48d5dd7f7abc6a4724f"
+    },
+    {
+      "profile": "N1",
+      "phase": "shadow",
+      "metrics": "results\\m2\\m2b2-cal-N1-shadow-analysis\\metrics.json",
+      "metrics_sha256": "ac2abd6f7ac25f9e5571f6dfabc5558e3e909b37a6b67333adf2bc60162ccf4e",
+      "raw_sha256": "f51c8589b0b0842c959d6aaa3209b3158e60780fa0595c5fa08ca3e2a345ab14"
+    },
+    {
+      "profile": "N2",
+      "phase": "stationary",
+      "metrics": "results\\m2\\m2b2-cal-N2-stationary-analysis\\metrics.json",
+      "metrics_sha256": "f612a2dad13113399d29a8f296e2b0890c894b638a6dd3feb5abebb7e3ced488",
+      "raw_sha256": "4b4436b7bda5eb21f45b93e03a6f5b983112092e2f45c836c375813bb6f51aef"
+    },
+    {
+      "profile": "N2",
+      "phase": "shadow",
+      "metrics": "results\\m2\\m2b2-cal-N2-shadow-analysis\\metrics.json",
+      "metrics_sha256": "2f8ee17adbe4b950a1dbb1428c3ab07d8149abfb82271bd37c996b77e1b275a5",
+      "raw_sha256": "7cf4eba384e676eea30453cfe2849cd2c25d59f60d23eba690ee2d760992a3b4"
+    }
+  ],
+  "holdout_plan": [
+    {
+      "profile": "N0",
+      "seed": 1042,
+      "offset_m": 0.5
+    },
+    {
+      "profile": "N1",
+      "seed": 1042,
+      "offset_m": -0.5
+    },
+    {
+      "profile": "N2",
+      "seed": 1042,
+      "offset_m": 0
+    }
+  ],
+  "entry": {
+    "position": {
+      "rmse": 0.01,
+      "p95": 0.02,
+      "max": 0.05
+    },
+    "speed": {
+      "mae": 0.15,
+      "abs_bias": 0.1,
+      "p95": 0.3,
+      "max_abs": 0.8,
+      "stop_p95": 0.25
+    },
+    "heading": {
+      "mean": 0.005,
+      "p95": 0.01,
+      "max": 0.02
+    },
+    "timing": {
+      "age_max_s": 0.05
+    },
+    "availability": {
+      "initialization_max_s": 0.2,
+      "ready_ratio_min": 0.99,
+      "initial_invalid_max_s": 0.1
+    }
+  },
+  "contract": {
+    "violations_allowed": 0,
+    "raw_source": "SENSOR",
+    "ego_source": "DERIVED",
+    "frame_difference": 0,
+    "pair_frame_difference": 0,
+    "pair_timestamp_difference_s": 0,
+    "source_timestamps_preserved": true,
+    "gt_input_forbidden": true,
+    "finite_only": true,
+    "coordinate": "x,-CARLA_y,z; m/m_s/s/rad; yaw=wrap(pi/2-compass)",
+    "initialization_pairs": 2,
+    "invalid_returns_no_ego": true,
+    "baseline_reset_on_invalid": true
+  },
+  "operation": {
+    "synchronous": true,
+    "fixed_delta_s": 0.05,
+    "sensor_tick_s": 0,
+    "rendered": true,
+    "tick_owners": 1,
+    "pair_timestamp_tolerance_s": 0,
+    "provider_max_age_s": 0.1,
+    "entry_age_limit_s": 0.05,
+    "provider_max_pair_interval_s": 0.1,
+    "current_frame_required": true,
+    "first_invalid_action": "Do not apply normal target; request brake and ABORT trial immediately; no GT fallback, no auto-resume. Not implemented/physically tested yet.",
+    "missing_consecutive_action": "Already ABORTED on first missing pair; reset speed baseline; only explicit new trial after >=2 consecutive valid pairs"
+  },
+  "completion": {
+    "status": "FROZEN_PLAN_NOT_RUN",
+    "requires": "Actual sensor-only EgoState controls Route/Controller; GT evaluation and independent abort supervisor only; any supervisor action excludes autonomous PASS",
+    "estimation": "All numeric Entry limits also hold per completed run; do not relax after seeing closed-loop data",
+    "normal_runs": [
+      {
+        "profile": "N0",
+        "seed": 2042
+      },
+      {
+        "profile": "N1",
+        "seed": 2042
+      },
+      {
+        "profile": "N1",
+        "seed": 3042
+      }
+    ],
+    "offset_runs": [
+      {
+        "profile": "N1",
+        "seed": 4042,
+        "offset_m": 0.5
+      },
+      {
+        "profile": "N1",
+        "seed": 5042,
+        "offset_m": -0.5
+      }
+    ],
+    "cruise_speed_mae_max_mps": 0.5,
+    "lateral_rmse_max_m": 0.5,
+    "endpoint_error_max_m": 1,
+    "final_speed_max_mps": 0.2,
+    "stop_hold_min_s": 1,
+    "collision_events": 0,
+    "offset_abs_error_max_m": 0.25,
+    "offset_enter_max_s": 5,
+    "offset_hold_min_s": 1,
+    "storage_cleanup_restoration_required": true,
+    "robustness_cases": [
+      "actual GNSS missing input -> ABORT and cleanup",
+      "actual IMU missing input -> ABORT and cleanup",
+      "manual Ctrl+C -> INTERRUPTED and cleanup"
+    ],
+    "all_attempts_preserved": true,
+    "claim": "Limited integration evidence, not statistical reliability, realistic heading noise or general roads"
+  },
+  "rationale": {
+    "position": "N1 cal RMSE 0.00319/P95 0.00563/max 0.00734m. Round cm budgets with >3x RMSE margin; far below M1 lateral RMSE 0.5m. Endpoint sensitivity remains a risk, no stability guarantee.",
+    "speed": "N1 cal stationary MAE .07987 and driving .05923; MAE .15 and bias .1 are fixed budgets below M1 cruise .5. N0 departure max .50747 supports .8 transient cap. Stop estimate P95 .25 is a separate estimation budget, NOT a relaxation of actual stop <=.2.",
+    "heading": "Small fixed angular budgets, not machine epsilon; CARLA compass is not noise-perturbed, so this tests conversion/integration only.",
+    "timing": "20Hz current frame/no missing with <=one tick measurement age; callback wall-clock wait is separate.",
+    "availability": "Two-pair init observed .05s; .2s startup allowance and >=99% overall READY, zero invalid intervals after first READY."
+  }
+}

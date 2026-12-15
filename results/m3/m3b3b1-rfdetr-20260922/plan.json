@@ -1,0 +1,31 @@
+{
+  "selected": "rfdetr==1.10.1",
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "venv": "/home/taeho/.venvs/m3-perception-rfdetr",
+  "model": "RFDETRNano",
+  "weight_url": "https://storage.googleapis.com/rfdetr/nano_coco/checkpoint_best_regular.pth",
+  "weight_filename": "rf-detr-nano.pth",
+  "weight_expected_md5": "fb6504cce7fbdc783f7a46991f07639f",
+  "weight_max_bytes": 200000000,
+  "precision": "float32",
+  "input_size": [
+    384,
+    384
+  ],
+  "collection_threshold": 0.05,
+  "production_threshold": null,
+  "classes": [
+    "car",
+    "truck",
+    "bus",
+    "motorcycle"
+  ],
+  "saved_inputs": "all 22 BGRA in original inventory order; no selection after inference",
+  "first_inference_count": 1,
+  "warmup_count": 10,
+  "steady_same_image_count": 50,
+  "steady_all_images_passes": 2,
+  "actual_carla": false,
+  "scheduling_implementation": false
+}

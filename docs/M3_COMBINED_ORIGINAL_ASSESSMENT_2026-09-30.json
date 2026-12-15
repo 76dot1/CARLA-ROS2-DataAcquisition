@@ -1,0 +1,232 @@
+{
+  "run_id": "m3combined-20260929-lead-signal-01",
+  "verdict": "FAIL",
+  "failure_layer": "integration runner actuator API binding",
+  "direct_cause": "CombinedAdapter has apply_control(command), not apply(command); run_m3_combined.py:64 called missing apply",
+  "actual_sessions": 1,
+  "actual_retries": 0,
+  "control_log_rows": 0,
+  "normal_control_commands_applied": 0,
+  "last_runtime_tick": {
+    "phase": "STARTUP",
+    "status": "RETURN",
+    "frame": 11435,
+    "request_monotonic_ns": 158555287089,
+    "return_monotonic_ns": 158556697955,
+    "previous_request_interval_ns": 12643233077,
+    "pacer_wait_ns": 1203,
+    "period_ns": 50000000,
+    "policy": "NO_CATCH_UP"
+  },
+  "tick_count": 51,
+  "tick_frames": [
+    11385,
+    11435
+  ],
+  "tick_interval_s": {
+    "min": 0.050107246,
+    "mean": 0.30228903949999997,
+    "max": 12.643233077,
+    "below_50ms": 0
+  },
+  "callbacks": {
+    "rgb": 31,
+    "radar": 31
+  },
+  "rgb_signal_rows": 31,
+  "colors": {
+    "unknown": 1,
+    "red": 30
+  },
+  "signal_source_frames": [
+    11405,
+    11435
+  ],
+  "first_image": {
+    "frame": 11405,
+    "timestamp_s": 20.40739606320858,
+    "file": "00011405.bgra",
+    "width": 1280,
+    "height": 720,
+    "encoding": "BGRA8",
+    "bytes": 3686400,
+    "sha256": "9e56e2cf3fe3170e703d4848425beb2af8343ccbbbc24d8d2c415bd165d5f579"
+  },
+  "first_integrity": {
+    "checks": {
+      "inventory_matches_ledger": true,
+      "files_match": true,
+      "byte_totals": true,
+      "hashes_match": true,
+      "count_match": true,
+      "final_frame_boundary": true,
+      "budget": true
+    },
+    "passed": true,
+    "live_final_bytes": 3686400,
+    "live_final_count": 1,
+    "inventory_bytes": 3686400,
+    "actual_bytes": 3686400
+  },
+  "initial_gt_gap_m": 8.0000001867338,
+  "initial_ego_line_margin_m": 19.563261664421926,
+  "initial_lead_line_margin_m": 6.670862336848551,
+  "observed_min_gt_gap_m": 8.0000001867338,
+  "minimum_scope": "single attempted startup cycle, not driving performance",
+  "detector_warmup": 10,
+  "detector_counts": {
+    "camera_frames": 1,
+    "eligible": 0,
+    "scheduled": 0,
+    "processed": 0,
+    "success_empty": 0,
+    "success_detected": 0,
+    "failure": 0,
+    "superseded": 0,
+    "cancelled_pending": 0,
+    "not_scheduled": 1,
+    "rejected_input": 0,
+    "skipped_busy": 0,
+    "events": 1,
+    "results_evicted": 0,
+    "candidate_count": 0,
+    "abandoned_active": 0
+  },
+  "lead_observation_rows": 0,
+  "GREEN_stopped_lead": "NOT_EXERCISED",
+  "lead_move_restart": "NOT_EXERCISED",
+  "RED_moving_lead": "OFFLINE_ONLY",
+  "actual_observation_age": "NOT_RECORDED in control log; command exception precedes row write",
+  "collision": 0,
+  "gt_decision_input": 0,
+  "signal_mutations": 0,
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_142": true,
+    "destroy_141": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true,
+    "scenario_cleanup": {
+      "owned_actor_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "requested_destroy_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "destroy_call_results": [
+        {
+          "actor_id": 140,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 139,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 135,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 136,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 137,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 138,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 141,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 142,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        }
+      ],
+      "action_verdict": "PASS",
+      "post_world_actor_ids": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      },
+      "enumeration_scope": [
+        "vehicle.*",
+        "walker.*",
+        "sensor.*"
+      ],
+      "owned_actor_ids_remaining": [],
+      "unexpected_actor_ids_remaining": [],
+      "all_dynamic_actors_absent": true,
+      "verification_error": null,
+      "absence_verdict": "PASS",
+      "handle_level_diagnostics": {},
+      "cleanup_verdict": "PASS"
+    },
+    "detector_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post_actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "server_exit": 0,
+  "ports": [],
+  "source_files_verified": 202,
+  "source_changed_after_manifest": [],
+  "historical_signal_evidence_verified": 331,
+  "historical_changed": [],
+  "runtime_evidence_bytes": 13067841,
+  "source_fix_after_failure": false,
+  "next_action": "Replace incorrect runner call with existing apply_control and test actual runner first-cycle interface offline; no automatic actual retry."
+}

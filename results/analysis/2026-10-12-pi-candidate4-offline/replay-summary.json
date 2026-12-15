@@ -1,0 +1,673 @@
+{
+  "B1": {
+    "run": "m3pi-20261011-straight-baseline-05",
+    "commands_and_legacy_states_exact": 549,
+    "saved_metrics_exact": true
+  },
+  "C1": {
+    "run": "m3pi-20261011-straight-candidate-05",
+    "commands_and_legacy_states_exact": 570,
+    "saved_metrics_exact": true
+  },
+  "B2": {
+    "run": "m3pi-20261011-candidate2-baseline-01",
+    "commands_and_legacy_states_exact": 549,
+    "saved_metrics_exact": true
+  },
+  "C2": {
+    "run": "m3pi-20261011-candidate2-candidate-01",
+    "commands_and_legacy_states_exact": 563,
+    "saved_metrics_exact": true
+  },
+  "B3": {
+    "run": "m3pi-20261012-candidate3-baseline-01",
+    "commands_and_legacy_states_exact": 549,
+    "saved_metrics_exact": true
+  },
+  "C3": {
+    "run": "m3pi-20261012-candidate3-candidate-01",
+    "commands_and_legacy_states_exact": 559,
+    "saved_metrics_exact": true
+  },
+  "fixed_input_c4": {
+    "samples": 559,
+    "events": {
+      "4.45": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62792,
+        "relative_s": 4.450000066310167,
+        "gt_kmh_evaluation_only": 18.35677944027428,
+        "c3_recorded_command": {
+          "steer": -0.00039654624035477233,
+          "throttle": 0.5695833010292806,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.20706977695227,
+            "frame": 62792,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": -0.00039654624035477233,
+          "throttle": 0.5808399618993767,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.20706977695227,
+            "frame": 62792,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": -0.00039654624035477233,
+          "throttle": 0.5804828065725968,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.20706977695227,
+            "frame": 62792,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 5.092163159472676,
+          "error_mps": 0.4633923960828792,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": -0.006102526358479385,
+          "filtered_rise_mps2": 0.1748514207213561,
+          "near_weight": 0.015296464613694678,
+          "rise_weight": 0.08039694990444968,
+          "attenuation_weight": 0.0006148945496311991,
+          "pi_effort": 0.5808399618993767,
+          "p_term": 0.2548658178455836,
+          "i_term": 0.32597414405379305,
+          "throttle_before": 0.5808399618993767,
+          "throttle_applied": 0.5804828065725968,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.787797847161373,
+          "integral_used": 1.810967466965517,
+          "integral_stored": 1.810967466965517,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": true
+        }
+      },
+      "4.5": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62793,
+        "relative_s": 4.500000067055225,
+        "gt_kmh_evaluation_only": 20.015472870181757,
+        "c3_recorded_command": {
+          "steer": -0.0003955514725205625,
+          "throttle": 0.4423251496539961,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.257069777697325,
+            "frame": 62793,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": -0.0003955514725205625,
+          "throttle": 0.46218340823737164,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.257069777697325,
+            "frame": 62793,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": -0.0003955514725205625,
+          "throttle": 0.4047927504137023,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.257069777697325,
+            "frame": 62793,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 5.311889608894413,
+          "error_mps": 0.24366594666114239,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 4.394528922951152,
+          "filtered_rise_mps2": 1.8351651628179027,
+          "near_weight": 0.518998094037572,
+          "rise_weight": 0.4785100732062105,
+          "attenuation_weight": 0.12417290798590115,
+          "pi_effort": 0.46218340823737164,
+          "p_term": 0.1340162706636283,
+          "i_term": 0.32816713757374333,
+          "throttle_before": 0.46218340823737164,
+          "throttle_applied": 0.4047927504137023,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.810967466965517,
+          "integral_used": 1.823150764298574,
+          "integral_stored": 1.823150764298574,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": true
+        }
+      },
+      "4.55": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62794,
+        "relative_s": 4.550000067800283,
+        "gt_kmh_evaluation_only": 21.08411294894086,
+        "c3_recorded_command": {
+          "steer": -0.00038549265030298955,
+          "throttle": 0.14245427015617193,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.30706977844238,
+            "frame": 62794,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": -0.00038549265030298955,
+          "throttle": 0.18204457197299598,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.30706977844238,
+            "frame": 62794,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": -0.00038549265030298955,
+          "throttle": 0.11670706990882122,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.30706977844238,
+            "frame": 62794,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 5.816955494018431,
+          "error_mps": -0.26139993846287535,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 10.101317551958994,
+          "filtered_rise_mps2": 5.087642727442875,
+          "near_weight": 1.0,
+          "rise_weight": 0.7178187336875581,
+          "attenuation_weight": 0.35890936684377905,
+          "pi_effort": 0.18204457197299598,
+          "p_term": -0.14376996615458146,
+          "i_term": 0.32581453812757744,
+          "throttle_before": 0.18204457197299598,
+          "throttle_applied": 0.11670706990882122,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.823150764298574,
+          "integral_used": 1.8100807673754302,
+          "integral_stored": 1.8100807673754302,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "4.65": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62796,
+        "relative_s": 4.6500000692903996,
+        "gt_kmh_evaluation_only": 21.834970107371596,
+        "c3_recorded_command": {
+          "steer": -0.00036939133107947097,
+          "throttle": 0.0,
+          "brake": 0.027592037026504646,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.4070697799325,
+            "frame": 62796,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": -0.00036939133107947097,
+          "throttle": 0.04697287011937884,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.4070697799325,
+            "frame": 62796,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": -0.00036939133107947097,
+          "throttle": 0.032508859133175486,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 35.4070697799325,
+            "frame": 62796,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 6.04766836126682,
+          "error_mps": -0.4921128057112645,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 1.5075680570902117,
+          "filtered_rise_mps2": 3.2062361219992574,
+          "near_weight": 1.0,
+          "rise_weight": 0.6158453145163966,
+          "attenuation_weight": 0.3079226572581983,
+          "pi_effort": 0.04697287011937884,
+          "p_term": -0.27066204314119546,
+          "i_term": 0.3176349132605743,
+          "throttle_before": 0.04697287011937884,
+          "throttle_applied": 0.032508859133175486,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.7892440472887539,
+          "integral_used": 1.7646384070031906,
+          "integral_stored": 1.7646384070031906,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "8.3": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62869,
+        "relative_s": 8.300000123679638,
+        "gt_kmh_evaluation_only": 18.40073387731285,
+        "c3_recorded_command": {
+          "steer": 1.9728793936774452e-05,
+          "throttle": 0.5932954718304941,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.05706983432174,
+            "frame": 62869,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": 1.9728793936774452e-05,
+          "throttle": 0.6185580252165311,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.05706983432174,
+            "frame": 62869,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": 1.9728793936774452e-05,
+          "throttle": 0.6183234860838285,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.05706983432174,
+            "frame": 62869,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 5.085450055161862,
+          "error_mps": 0.4701055003936929,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 0.12816718332057017,
+          "filtered_rise_mps2": 0.15900857455567932,
+          "near_weight": 0.010296714888653916,
+          "rise_weight": 0.07364888515479982,
+          "attenuation_weight": 0.00037917078615309484,
+          "pi_effort": 0.6185580252165311,
+          "p_term": 0.25855802521653115,
+          "i_term": 0.36,
+          "throttle_before": 0.6185580252165311,
+          "throttle_applied": 0.6183234860838285,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 2.0,
+          "integral_used": 2.0,
+          "integral_stored": 2.0,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "8.35": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62870,
+        "relative_s": 8.350000124424696,
+        "gt_kmh_evaluation_only": 20.761275756109033,
+        "c3_recorded_command": {
+          "steer": 2.0303699377981342e-05,
+          "throttle": 0.30529987587814844,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.107069835066795,
+            "frame": 62870,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": 2.0303699377981342e-05,
+          "throttle": 0.35214249790180885,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.107069835066795,
+            "frame": 62870,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": 2.0303699377981342e-05,
+          "throttle": 0.23569073082014255,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.107069835066795,
+            "frame": 62870,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 5.569611909935146,
+          "error_mps": -0.01405635437959063,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 9.683236951174196,
+          "filtered_rise_mps2": 3.906500473690024,
+          "near_weight": 1.0,
+          "rise_weight": 0.6613900212301989,
+          "attenuation_weight": 0.3306950106150994,
+          "pi_effort": 0.35214249790180885,
+          "p_term": -0.007730994908774847,
+          "i_term": 0.3598734928105837,
+          "throttle_before": 0.35214249790180885,
+          "throttle_applied": 0.23569073082014255,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 2.0,
+          "integral_used": 1.9992971822810204,
+          "integral_stored": 1.9992971822810204,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "8.45": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62872,
+        "relative_s": 8.450000125914812,
+        "gt_kmh_evaluation_only": 21.806740138748346,
+        "c3_recorded_command": {
+          "steer": 1.7101714759864222e-05,
+          "throttle": 0.0025133504059370315,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.20706983655691,
+            "frame": 62872,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": 1.7101714759864222e-05,
+          "throttle": 0.08774390818868166,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.20706983655691,
+            "frame": 62872,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": 1.7101714759864222e-05,
+          "throttle": 0.058418603442824256,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.20706983655691,
+            "frame": 62872,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 6.036530705522955,
+          "error_mps": -0.4809751499673993,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 2.3651123193810974,
+          "filtered_rise_mps2": 4.031898211516968,
+          "near_weight": 1.0,
+          "rise_weight": 0.6684294180924154,
+          "attenuation_weight": 0.3342147090462077,
+          "pi_effort": 0.08774390818868166,
+          "p_term": -0.26453633248206965,
+          "i_term": 0.3522802406707513,
+          "throttle_before": 0.08774390818868166,
+          "throttle_applied": 0.058418603442824256,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.9811612056692105,
+          "integral_used": 1.9571124481708406,
+          "integral_stored": 1.9571124481708406,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "8.5": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62873,
+        "relative_s": 8.50000012665987,
+        "gt_kmh_evaluation_only": 21.954085712527714,
+        "c3_recorded_command": {
+          "steer": 1.5408603540508805e-05,
+          "throttle": 0.0,
+          "brake": 0.04670736259101632,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.25706983730197,
+            "frame": 62873,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": 1.5408603540508805e-05,
+          "throttle": 0.055437808632209595,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.25706983730197,
+            "frame": 62873,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": 1.5408603540508805e-05,
+          "throttle": 0.03917459737747168,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.25706983730197,
+            "frame": 62873,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 6.086579584247043,
+          "error_mps": -0.5310240286914878,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": 1.0009775595660415,
+          "filtered_rise_mps2": 2.839323848433735,
+          "near_weight": 1.0,
+          "rise_weight": 0.5867191238612173,
+          "attenuation_weight": 0.29335956193060864,
+          "pi_effort": 0.055437808632209595,
+          "p_term": -0.2920632157803183,
+          "i_term": 0.3475010244125279,
+          "throttle_before": 0.055437808632209595,
+          "throttle_applied": 0.03917459737747168,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.9571124481708406,
+          "integral_used": 1.9305612467362663,
+          "integral_stored": 1.9305612467362663,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "8.55": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62874,
+        "relative_s": 8.550000127404928,
+        "gt_kmh_evaluation_only": 21.781075043917237,
+        "c3_recorded_command": {
+          "steer": 1.1475673751610944e-05,
+          "throttle": 0.0,
+          "brake": 0.050865915945307094,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.30706983804703,
+            "frame": 62874,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": 1.1475673751610944e-05,
+          "throttle": 0.06106482321574919,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.30706983804703,
+            "frame": 62874,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": 1.1475673751610944e-05,
+          "throttle": 0.04761041395947087,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.30706983804703,
+            "frame": 62874,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 6.067963786676805,
+          "error_mps": -0.5124082311212499,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": -0.3723159458568181,
+          "filtered_rise_mps2": 1.5756420428201594,
+          "near_weight": 1.0,
+          "rise_weight": 0.44065989378999143,
+          "attenuation_weight": 0.22032994689499572,
+          "pi_effort": 0.06106482321574919,
+          "p_term": -0.2818245271166875,
+          "i_term": 0.34288935033243667,
+          "throttle_before": 0.06106482321574919,
+          "throttle_applied": 0.04761041395947087,
+          "brake": 0.0,
+          "active": true,
+          "integral_before": 1.9305612467362663,
+          "integral_used": 1.9049408351802037,
+          "integral_stored": 1.9049408351802037,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      },
+      "8.65": {
+        "scope": "RECALCULATED_ON_FIXED_C3_SENSOR_INPUT_NOT_ACTUAL_C4",
+        "frame": 62876,
+        "relative_s": 8.650000128895044,
+        "gt_kmh_evaluation_only": 21.200227754668308,
+        "c3_recorded_command": {
+          "steer": 6.179522262411127e-06,
+          "throttle": 0.017316978039633085,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.407069839537144,
+            "frame": 62876,
+            "valid": true
+          }
+        },
+        "baseline_recalculated_command": {
+          "steer": 6.179522262411127e-06,
+          "throttle": 0.13233860282429818,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.407069839537144,
+            "frame": 62876,
+            "valid": true
+          }
+        },
+        "c4_recalculated_command": {
+          "steer": 6.179522262411127e-06,
+          "throttle": 0.13233860282429818,
+          "brake": 0.0,
+          "stamp": {
+            "source": "derived",
+            "timestamp_s": 39.407069839537144,
+            "frame": 62876,
+            "valid": true
+          }
+        },
+        "c4_recalculated_trace": {
+          "provenance": "CONTROLLER_CURRENT_SENSOR_COMPUTATION",
+          "target_speed_mps": 5.555555555555555,
+          "sensor_speed_mps": 5.924836351125228,
+          "error_mps": -0.3692807955696731,
+          "sensor_dt_s": 0.05000000074505806,
+          "raw_rise_mps2": -1.7761235836762799,
+          "filtered_rise_mps2": -0.37848054856614344,
+          "near_weight": 1.0,
+          "rise_weight": 0.0,
+          "attenuation_weight": 0.0,
+          "pi_effort": 0.13233860282429818,
+          "p_term": -0.20310443756332022,
+          "i_term": 0.3354430403876184,
+          "throttle_before": 0.13233860282429818,
+          "throttle_applied": 0.13233860282429818,
+          "brake": 0.0,
+          "active": false,
+          "integral_before": 1.8820364863763637,
+          "integral_used": 1.86357244659788,
+          "integral_stored": 1.86357244659788,
+          "pi_storage_allowed": true,
+          "integral_growing_while_attenuated": false
+        }
+      }
+    },
+    "active_samples": 107,
+    "growing_while_attenuated_samples": 19,
+    "max_integral": 2.0,
+    "max_weight": 0.35941585560918593,
+    "max_throttle_reduction": 0.1164517670816663,
+    "interpretation": "Commands only. GT trajectory unchanged. No speed/reach/MAE/performance prediction."
+  }
+}

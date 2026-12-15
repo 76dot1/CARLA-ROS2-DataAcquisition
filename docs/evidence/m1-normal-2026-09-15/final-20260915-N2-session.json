@@ -1,0 +1,147 @@
+{
+  "scope": "M1_FINAL_DIRECT_TRIAL",
+  "kind": "normal",
+  "run_id": "final-20260915-N2",
+  "status": "FAIL",
+  "host": "172.29.80.1",
+  "speed_kmh": 20,
+  "offset_m": 0.0,
+  "capture": true,
+  "started_at": "2026-09-15T15:27:54.901505+09:00",
+  "drive_attempts": 0,
+  "last_successful_stage": "config",
+  "errors": [
+    {
+      "stage": "town02_preparation",
+      "type": "ValueError",
+      "message": "Session must be asynchronous and rendered",
+      "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/scripts/run_m1_direct_recovery.py\", line 84, in execute\n    validate_snapshot(record['before'])\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/adapters/m1_session_adapter.py\", line 25, in validate_snapshot\n    raise ValueError('Session must be asynchronous and rendered')\nValueError: Session must be asynchronous and rendered\n"
+    }
+  ],
+  "before": {
+    "observed_at": "2026-09-15T15:27:54.993996+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": true,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": 0.05,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": 0.0,
+        "roll": 0.0
+      }
+    }
+  },
+  "observation_events": [
+    {
+      "stage": "client",
+      "started_at": "2026-09-15T15:27:54.964256+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.965573+09:00",
+      "elapsed_s": 0.001330707000000153
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-15T15:27:54.965587+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.965595+09:00",
+      "elapsed_s": 1.1654000000138609e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-15T15:27:54.965599+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.966054+09:00",
+      "elapsed_s": 0.000467522000000109
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-15T15:27:54.966069+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.968138+09:00",
+      "elapsed_s": 0.0020818079999997963
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-15T15:27:54.968152+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.992255+09:00",
+      "elapsed_s": 0.024139796000000047,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-15T15:27:54.992302+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.992434+09:00",
+      "elapsed_s": 0.00014089900000024969
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-15T15:27:54.992611+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.993241+09:00",
+      "elapsed_s": 0.000641810000000298
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-15T15:27:54.993254+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.993578+09:00",
+      "elapsed_s": 0.00033732200000002877
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-15T15:27:54.993607+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.993941+09:00",
+      "elapsed_s": 0.0003458640000002511
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-15T15:27:54.993955+09:00",
+      "ok": true,
+      "finished_at": "2026-09-15T15:27:54.993967+09:00",
+      "elapsed_s": 2.0887999999885665e-05
+    }
+  ],
+  "finished_at": "2026-09-15T15:27:55.005077+09:00"
+}

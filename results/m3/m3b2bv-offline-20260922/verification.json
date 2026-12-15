@@ -1,0 +1,641 @@
+{
+  "at": "2026-09-22T14:29:12.400935+09:00",
+  "status": "M3-B2B Radar depth validation contract corrected and offline verified",
+  "actual_collection": "NOT_VERIFIED",
+  "actual_carla_runs": 0,
+  "actual_api_calls": 0,
+  "windows_python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "logs": [
+    {
+      "path": "new-tests-01.log",
+      "count": 23,
+      "seconds": 0.001,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "48b3ddfb17b7588f67e4b0bc1f9e751b37e09d1bdaa964f758a381664a93ff65"
+    },
+    {
+      "path": "test_final_capture.log",
+      "count": 15,
+      "seconds": 0.302,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "f78a7074c2f213ef19a50564a83b39e212dbc148f3b44882d824248c5636da02"
+    },
+    {
+      "path": "test_m2_coordinates.log",
+      "count": 12,
+      "seconds": 0.001,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "a7d8956c7de752d44c58e2402c59bba93469708becd1a0a98d1d0033a1fb8022"
+    },
+    {
+      "path": "test_m2_localization.log",
+      "count": 27,
+      "seconds": 0.005,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "de29f3e2987e6c430016264f822446c18f72b914b6953024774809eeeaf0b830"
+    },
+    {
+      "path": "test_m2_shadow.log",
+      "count": 20,
+      "seconds": 0.183,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "7f86d388037de19615f28b333272910841db9a24a4fbf8fb1331feadd92b02fa"
+    },
+    {
+      "path": "test_m3_b2b_recovery.log",
+      "count": 33,
+      "seconds": 0.096,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "f1d6abcab9ba6a6aeedc0b0fea2123626a3346e7117049aa16e3d8fc23e41623"
+    },
+    {
+      "path": "test_m3_front_bringup.log",
+      "count": 23,
+      "seconds": 0.05,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "c552ff84706d59204465a47f59bb30a1a18078a591f2c6f952cbd0536a2dcc10"
+    },
+    {
+      "path": "test_m3_shadow_collector.log",
+      "count": 61,
+      "seconds": 0.028,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "8057029ae1a1561658c59e6c2213f73f049088342e600751deadf2f1a6124ff3"
+    },
+    {
+      "path": "test_m3_shadow_ingress.log",
+      "count": 66,
+      "seconds": 0.047,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "9195c56799ba453ab224067c959950f080c674931c23d44a26dbec5c961827a8"
+    },
+    {
+      "path": "test_m3_world.log",
+      "count": 50,
+      "seconds": 0.012,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "2330768d4356a95fcfa9c0dd963c9954cae14d235b4c789d1bfc8e916a020d53"
+    },
+    {
+      "path": "windows-tests.log",
+      "count": 654,
+      "seconds": 5.763,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "5122af01893f12b26c7f6b0bcb714edf22292040ec659188cab5117fef0041b9"
+    },
+    {
+      "path": "wsl-tests.log",
+      "count": 654,
+      "seconds": 39.347,
+      "result": "PASS",
+      "exit_code": 0,
+      "sha256": "c3db44fb3e73a8e883b3aa0875dfe54628789781e1c011ca9f98c71206fb2dba"
+    }
+  ],
+  "related_tests": 307,
+  "new_tests": 23,
+  "files": [
+    {
+      "path": "config/m1_route.json",
+      "sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+    },
+    {
+      "path": "config/m2_c0_scope.json",
+      "sha256": "f61883ac3598dc567286c308c9ec3b22fce708cc88072914c6313725d036b47e"
+    },
+    {
+      "path": "config/m2_entry_gates_v1.json",
+      "sha256": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044"
+    },
+    {
+      "path": "config/project.json",
+      "sha256": "001d535b3ce0c22be656527c124bcb8c3b626dbaa635adffa8af23fb8594883f"
+    },
+    {
+      "path": "config/scenarios/lead_vehicle.json",
+      "sha256": "34ba4dcb1e6997ade44326ee25872d4612cfb729c594acde958cf8192169285e"
+    },
+    {
+      "path": "config/scenarios/normal.json",
+      "sha256": "cb2a94d3653b8092c1c93b367614f3ff2c89e2a90685c95aeb2e79bf056614ff"
+    },
+    {
+      "path": "config/scenarios/red_light.json",
+      "sha256": "fcdb6165cb2a187fc8311181615d2e44cbdac5b8166ee7edb2fe799c155a107e"
+    },
+    {
+      "path": "scripts/analyze_m2_c1_semantics.py",
+      "sha256": "7a4814c8f1344d45d21fa9272102f78cd76532d6fabfc8f1f8fe1dda872f65a9"
+    },
+    {
+      "path": "scripts/analyze_m2_robustness.py",
+      "sha256": "41162e93b7a8e25a1cd4fb5c993024d1b7796641e2b133243a565757c68b7e84"
+    },
+    {
+      "path": "scripts/analyze_m2_shadow.py",
+      "sha256": "080761999487cd9064dcb6b759c26d502b4334decdb64851c7fdcc9a82dd7c0a"
+    },
+    {
+      "path": "scripts/assess_m2_n1.py",
+      "sha256": "65de9fc29fedb3dd82c2537de89821adb0bfaea4949e601eac66f49f687075cd"
+    },
+    {
+      "path": "scripts/carla_connection_probe.py",
+      "sha256": "d2dee6bb63874d81a66bfa926e33c8642234c683d019fe94088b327de426bbd8"
+    },
+    {
+      "path": "scripts/carla_wsl_probe.py",
+      "sha256": "f06fadacc5c7665d0b16eade2161eb76f4f2b44bc6db7555e6d196fde73a072a"
+    },
+    {
+      "path": "scripts/check_config.py",
+      "sha256": "f5dcb5c7baa9d3a939047465e57a1dc767c857f639c5e5834c896c979a2e35e8"
+    },
+    {
+      "path": "scripts/check_m1_collision.py",
+      "sha256": "2e8064d9ffe9475ea005a972445596e0af181d116e2994db43fe93c89c1a6588"
+    },
+    {
+      "path": "scripts/check_m2_entry.py",
+      "sha256": "b2e8058a72a5e9acae647c38f4f1bd37f1032138897b9aad5cd795488b738a7f"
+    },
+    {
+      "path": "scripts/check_m2_georeference.py",
+      "sha256": "7fec1ce96d3c04823d66f81f4c41673c4df07e94dde71b50a8196b8433eb46ac"
+    },
+    {
+      "path": "scripts/doctor.py",
+      "sha256": "b8fc67beae46c87e7739ad6a1e90d706f90be2ca840d7ec2863b809576092715"
+    },
+    {
+      "path": "scripts/evidence_scope.py",
+      "sha256": "849b3efda5619e7b6802a625fbf5fe7b82c519ba497cc782fec162a1f66a46d6"
+    },
+    {
+      "path": "scripts/inspect_m1_route.py",
+      "sha256": "e113cabf43dcb58802ea4e30bfb8c10ca400468797c17c4685d687daa2135dcd"
+    },
+    {
+      "path": "scripts/install_1b_windows.ps1",
+      "sha256": "f6f2adcda10a9d602d86d59bf9b5ca45edee4d1974cbd7976f0d778def0403e1"
+    },
+    {
+      "path": "scripts/m2_b2_offline_checks.py",
+      "sha256": "252d073d78da351dbbcaaccc548461f9ad77e02cbf10c5474a343a31888faca1"
+    },
+    {
+      "path": "scripts/reaudit_m2_final_capture.py",
+      "sha256": "6f2ba47dd747a3958e9314188f544c45108d451d0b8bda3865ac048dbcdd5029"
+    },
+    {
+      "path": "scripts/replay_m2_c1.py",
+      "sha256": "fa3ef98aaf5443aeff1445a38ef4ad7a05ea4f93961fbd8bd925cd343f3f4bca"
+    },
+    {
+      "path": "scripts/run_curve_smoke.py",
+      "sha256": "33e562e5ba5dbef28b975e747b76623cd205b3fb49826237fe2a7548fcafec33"
+    },
+    {
+      "path": "scripts/run_m1.py",
+      "sha256": "3cd4dbf3543c4c64c7bdf5b7685df7a1e8fd7c85db6de0bcee4551c7917c267c"
+    },
+    {
+      "path": "scripts/run_m1_direct_recovery.py",
+      "sha256": "a5fbeb75c34b6e5b770ceb79050e18350306d5af716bb7235181633a9b57f48e"
+    },
+    {
+      "path": "scripts/run_m1_session.py",
+      "sha256": "38e06690daf1ca36d062f76a0f5f31c252672e025683baaa50f26059dc9de0b2"
+    },
+    {
+      "path": "scripts/run_m2_closed_loop.py",
+      "sha256": "679401fc7ec37c1d71ffa50025deadf843918627777f9d7b06df6bcd6f14f41b"
+    },
+    {
+      "path": "scripts/run_m2_sensor_loss.py",
+      "sha256": "b2467b84ce638b023d753ea5187df5a4ecc04be7a0a8f3e0113b42bd91ea575d"
+    },
+    {
+      "path": "scripts/run_m2_shadow.py",
+      "sha256": "8ebc821b8a84cb6be8154540359e22b1968ceaa8d901fbe041bcfa1bc40b29eb"
+    },
+    {
+      "path": "scripts/run_m3_front_shadow.py",
+      "sha256": "40720be2570e8caf905f5e3a5b88197e87c8c799cc46f3e52f7a9efb53b00587"
+    },
+    {
+      "path": "scripts/run_tests.py",
+      "sha256": "8ea112421d4a853c6b988225b90c1d973a09164a2359898b65840b35897f99ef"
+    },
+    {
+      "path": "scripts/start_m1_town02.ps1",
+      "sha256": "5a62fe31cb4a0a4d30d4362821d8504808ac1949a2c137c280f879e49e62a032"
+    },
+    {
+      "path": "src/autonomy/__init__.py",
+      "sha256": "415a6e4efcfb32656eed0e3687eda93c5d5778f7a65ae12882a89267e76217ea"
+    },
+    {
+      "path": "src/autonomy/adapters/__init__.py",
+      "sha256": "a1d065f3bda01369f4f066be590aee3484416c99ad9b340fadb471b9bd8af417"
+    },
+    {
+      "path": "src/autonomy/adapters/base.py",
+      "sha256": "465592e9cdaa0077a3e7c39950140004bb41007070760ba564537f488d107c6e"
+    },
+    {
+      "path": "src/autonomy/adapters/carla_adapter.py",
+      "sha256": "789811f7be1ff36f4676bec5af1c1477672d8201865945b6c70602177507aa1c"
+    },
+    {
+      "path": "src/autonomy/adapters/curve_survey.py",
+      "sha256": "4fafffda71e6dcf1d74b9510d6002447360e21577facba68151a32d0725ef3ab"
+    },
+    {
+      "path": "src/autonomy/adapters/m1_adapter.py",
+      "sha256": "eb299238704ece8aef300b0c919018714db4797253d8806e9199d901f0013d17"
+    },
+    {
+      "path": "src/autonomy/adapters/m1_session_adapter.py",
+      "sha256": "20940b7692a468461ee90e8048d829fbb384ea1e39dd0a490d38fc332f8de13c"
+    },
+    {
+      "path": "src/autonomy/adapters/m2_control_adapter.py",
+      "sha256": "a13a9a8cf58d28e66e820a9fe48cfdc53f4043909974f5e963fff4d5e1244c28"
+    },
+    {
+      "path": "src/autonomy/adapters/m2_fault_adapter.py",
+      "sha256": "be75f7cc12393d2de9c2ee1eccb0dcad06d92c13f5790169fcc4a10e2bf70a2b"
+    },
+    {
+      "path": "src/autonomy/adapters/m2_map_adapter.py",
+      "sha256": "ad4371133e05e629484cc82352fb9a109bf514af44411387b64a5bc8e3a91d1b"
+    },
+    {
+      "path": "src/autonomy/adapters/m2_shadow_adapter.py",
+      "sha256": "30b4150218bbeab06bdb4a656f0c2e58110d19d267da02855ac1b19943671d9e"
+    },
+    {
+      "path": "src/autonomy/adapters/m3_front_adapter.py",
+      "sha256": "14e593e04b41c9b2f987a679ed52755956ebe80fdfacfe9cd4bbd273f337b03c"
+    },
+    {
+      "path": "src/autonomy/adapters/route_map_validation.py",
+      "sha256": "fa470acfd4770472db1226d749a1f5e4102d48bfcbfe37d7ea9c279c42aaa73e"
+    },
+    {
+      "path": "src/autonomy/behavior.py",
+      "sha256": "e91b9bb3f9745f64d601ba3ea8126820822fa4bd06daf1e19c1cd20c089f537e"
+    },
+    {
+      "path": "src/autonomy/capture_evidence.py",
+      "sha256": "10378e8fc895292d0bac128a4a87471008ca6e71901d6e9970a0a8154d244267"
+    },
+    {
+      "path": "src/autonomy/config.py",
+      "sha256": "7781f3b03a2f63233f369a7c1979bf850ee509e831cab96325bb32b76fdfa148"
+    },
+    {
+      "path": "src/autonomy/controller.py",
+      "sha256": "148088d98dee71aad031e774f219e488bb5f9b23481bd05ac1253c08f375c5d1"
+    },
+    {
+      "path": "src/autonomy/curve_smoke.py",
+      "sha256": "ab45063252ffc92a8e2c6ff06e49327c4962d6366a52c660e5162b44ca3e4b46"
+    },
+    {
+      "path": "src/autonomy/evaluation.py",
+      "sha256": "33c5445a849c82213922795619687ec5dce64b8e3778ace4a67b9dcc2c7f9485"
+    },
+    {
+      "path": "src/autonomy/final_capture.py",
+      "sha256": "67d9ffa53bbbd182082ab5140f42abec7d678ceae477692427fc3018c8af27de"
+    },
+    {
+      "path": "src/autonomy/ground_truth.py",
+      "sha256": "c4e2eceaa0de2573905045d283f4a53529828766dcd3aa01649427a09b3f4c66"
+    },
+    {
+      "path": "src/autonomy/localization.py",
+      "sha256": "7f02c13aeac6efa62e32683d6ba02f6f7983d3a5af3c65a05adbf5d1c6f83bd9"
+    },
+    {
+      "path": "src/autonomy/m2_closed_loop.py",
+      "sha256": "b014b74773dcf893e4aa9ac5048633800a7ef5367c8e1809a966ca91191232f4"
+    },
+    {
+      "path": "src/autonomy/m2_entry.py",
+      "sha256": "317e57e2a510914a12cd013c7b4d88cc58d84af3c8ee8a161c04ae6aec4f2631"
+    },
+    {
+      "path": "src/autonomy/m2_readiness.py",
+      "sha256": "a6843c79632fe17b264a6b17e9213f5e2cb7ea2d8f27af832192c81454d317d7"
+    },
+    {
+      "path": "src/autonomy/m3_evidence_handoff.py",
+      "sha256": "5857dbf72b7dcf84c0da4bed73693954a23173e50d09705968f6de4891f61022"
+    },
+    {
+      "path": "src/autonomy/m3_raw.py",
+      "sha256": "5f27f2e0786ba18c11ada9c2d2ff5b4482bc19014f87992bbac092cd68dc8dec"
+    },
+    {
+      "path": "src/autonomy/m3_raw_writer.py",
+      "sha256": "1d4443897ad9da7dafb1cfe7caba4cb1f2ed03cb7f659a6ea6682827b14f2487"
+    },
+    {
+      "path": "src/autonomy/m3_sensor_bridge.py",
+      "sha256": "dbfd317ad8315d27b451da7e8017d1d0d96965c724faeb79cb13f611269ead63"
+    },
+    {
+      "path": "src/autonomy/m3_shadow_collector.py",
+      "sha256": "6bacd61c2b0c6431d5411689badfbec2580fd4dc1f9cf6e6e7d134e19d8ccaab"
+    },
+    {
+      "path": "src/autonomy/m3_shadow_ingress.py",
+      "sha256": "c37dcf3daa846901b22d6159cb38f026fba8891e7e0449b7b80e232edfa9dc9d"
+    },
+    {
+      "path": "src/autonomy/m3_world.py",
+      "sha256": "ffc7a6567454b94a2499357b52fd52e30d1f650b5d1910744ef321c6fdef4c02"
+    },
+    {
+      "path": "src/autonomy/metrics.py",
+      "sha256": "01d58b204624228793f0e34a0c43106a6ab9cf972cf27d9cc2973eaba697f004"
+    },
+    {
+      "path": "src/autonomy/route.py",
+      "sha256": "8ecae4ea92bd71caad56b76cfd4ef72a9670209e083f0c694dbfab5dcf0fd597"
+    },
+    {
+      "path": "src/autonomy/runner.py",
+      "sha256": "205920c68106b7eefe906f59f50e76bfca29e7b18ec155f95c12f8209373996b"
+    },
+    {
+      "path": "src/autonomy/sensor_contract.py",
+      "sha256": "95a981127ebf651342de776551c57f1a051acecf85d0d5beb309d1b53cfdddd7"
+    },
+    {
+      "path": "src/autonomy/sensor_coordinates.py",
+      "sha256": "0cf81ec96a37866eac5fa56e2e83c0bfd5843403ddb0538af2a6acae5296048a"
+    },
+    {
+      "path": "src/autonomy/shadow_metrics.py",
+      "sha256": "2c42196b9cc80310b8928e380df01d479c85113f0274703114d699521d2eef3d"
+    },
+    {
+      "path": "src/autonomy/shadow_profiles.py",
+      "sha256": "d8882f72e29b47341afd3112b13a5109191ddaa7311fb1a42b49bcb81ac33c4f"
+    },
+    {
+      "path": "src/autonomy/shadow_robustness.py",
+      "sha256": "5b83e411a4f2b41709c770ffb8cc4e9321dedf44dca776c0a35b8f6c344abe23"
+    },
+    {
+      "path": "src/autonomy/types.py",
+      "sha256": "c4081cb9c6f5d23c4ae58ff5bfdcefaba3ff0b49413cc5b848fc7121b5cd17be"
+    },
+    {
+      "path": "src/autonomy/validation_semantics.py",
+      "sha256": "d34ec47388ca4be23fdc0796bc3ced3e8802860322f040087419487a1534913b"
+    },
+    {
+      "path": "tests/fixtures/m2_c0_sensor_pairs.json",
+      "sha256": "5feb079682c8b00306fb815a9a0bbf4ff409058f75d812f01cc062477963fbc7"
+    },
+    {
+      "path": "tests/test_behavior.py",
+      "sha256": "fe70865c8e9e1402ae7fd39d59d689c6b620f48fa1512a6abd1b65856f78142e"
+    },
+    {
+      "path": "tests/test_config_adapter.py",
+      "sha256": "7e4b40f11a7552da509cc8b1b9d41e569f06ee9564d479a20953cdbcee2ea7f6"
+    },
+    {
+      "path": "tests/test_curve_smoke.py",
+      "sha256": "838ef5884e42a837990f728afb3375d975b9535210e3341f3cf34d70ae07b5c5"
+    },
+    {
+      "path": "tests/test_evidence_scope.py",
+      "sha256": "b7bea3114001c631a62794a1ec08d38e7652c247f9c0d6ca1066e202734451c9"
+    },
+    {
+      "path": "tests/test_final_capture.py",
+      "sha256": "5f12d5c682ac1105e1bcbc75023a8764498131441c2bcaf7125120844b74ead0"
+    },
+    {
+      "path": "tests/test_m1.py",
+      "sha256": "1f75972797080f5e0e55a0cb756a2b991cd874b664cb950d43e1d45fba8b2fbf"
+    },
+    {
+      "path": "tests/test_m1_capture_interrupt.py",
+      "sha256": "266e6be33ec50bb4f9498d12e05e8c21f6be38db1f2d58450b51f76b5cf6cdfe"
+    },
+    {
+      "path": "tests/test_m1_cli.py",
+      "sha256": "4445b7ed6079bc117400a15d3bc4e6e3f13d469e008cc7956448e3ab8695fc2f"
+    },
+    {
+      "path": "tests/test_m1_direct_recovery.py",
+      "sha256": "33a0257152415c0c5ecd929077fd22cfb6b8fae4b29c01a586914c8e3925bda5"
+    },
+    {
+      "path": "tests/test_m1_launcher.ps1",
+      "sha256": "cd0161584bf415e489eb8d5ff8d060647c740043a482345d37945c1b12dec001"
+    },
+    {
+      "path": "tests/test_m1_runner.py",
+      "sha256": "ca85770fe838ab78520608a6382660ac4a9d10f26ce1f9bd9710505eadb38369"
+    },
+    {
+      "path": "tests/test_m1_session.py",
+      "sha256": "b3a1fff939b8e648fe594c3d8853cce201fcc4a2a123ae463892d17b2a678d60"
+    },
+    {
+      "path": "tests/test_m2_closed_loop.py",
+      "sha256": "abfa2a963737d9f293885c76afd5b1f618c46ee4d4b368677b563865f7ecc82c"
+    },
+    {
+      "path": "tests/test_m2_coordinates.py",
+      "sha256": "32849efcaa7bb61d3f4369551904523293b6f564f5ca83ff0f5fde66d71e80d1"
+    },
+    {
+      "path": "tests/test_m2_localization.py",
+      "sha256": "ec7e7cb111549f7dd943351e360100345df161561c64098a277881df1b30d94c"
+    },
+    {
+      "path": "tests/test_m2_n1_profile.py",
+      "sha256": "889b4d1e7cca851be4ee91352831f48bca2aa6f759615ff57d0b2e5d4279b0c8"
+    },
+    {
+      "path": "tests/test_m2_offset_entry.py",
+      "sha256": "688b7561d58f17404e469a50a14e1ba10f19f98283d66e812d1ea3328e61b5c8"
+    },
+    {
+      "path": "tests/test_m2_readiness.py",
+      "sha256": "23202ab4eb8874b0056d4f800dcb8264cef4da67c2524f861d1e21513a2f1c8b"
+    },
+    {
+      "path": "tests/test_m2_recovery.py",
+      "sha256": "84fb72f79578472dbaff91c62b3cb0a3a18fd27c6de626d22e87860317829cc3"
+    },
+    {
+      "path": "tests/test_m2_robustness.py",
+      "sha256": "432f8f4d9d398b13b3582c277d6bfa130c0d8bbd66d3dc1d79186a038eab317e"
+    },
+    {
+      "path": "tests/test_m2_sensor_loss.py",
+      "sha256": "b966d251907572153f2675633a139af16b4ea0a592fd79626989d09ff1d0669c"
+    },
+    {
+      "path": "tests/test_m2_shadow.py",
+      "sha256": "241aefdeaeee389c7c756d1ef67f6f3e93a40f546a4b91764a3aa0784c6995a3"
+    },
+    {
+      "path": "tests/test_m2_stop_duration.py",
+      "sha256": "dba70b6aca2d36e8483456592ab95d5bfc72ba0cf9ba826942964b8fd9ac0415"
+    },
+    {
+      "path": "tests/test_m3_b2b_recovery.py",
+      "sha256": "0e8c640855ffacb5ca494489c6cb30a74ffd34c71aa5d3e9555158b90f8fb679"
+    },
+    {
+      "path": "tests/test_m3_front_bringup.py",
+      "sha256": "f20ea302d865ba902ecfa45b6e3a6ba91e12da4d66238f6f51b437d5c2e3820b"
+    },
+    {
+      "path": "tests/test_m3_radar_geometry.py",
+      "sha256": "0c0c762a9346c030526245f60479de6593979112ca972ffbaaf978e6329d711d"
+    },
+    {
+      "path": "tests/test_m3_shadow_collector.py",
+      "sha256": "77135fc6405a64e380298f16f24acc4d80041ca256e59fffaaa893a49e2eb7c2"
+    },
+    {
+      "path": "tests/test_m3_shadow_ingress.py",
+      "sha256": "b2b148d226a3772c18c8671bbfc738f0b784a3de89e103996aa3680a2551ff70"
+    },
+    {
+      "path": "tests/test_m3_world.py",
+      "sha256": "c2c4c90f25bc565f9735ea9c9799b3f6932913f24a7adcd8b129d5fa0aca4eff"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "sha256": "8b16c54c280cc3499e115b0476ca69e92f5c5ac957ab8ec0318210ffa61c82b8"
+    },
+    {
+      "path": "tests/test_route_map_validation.py",
+      "sha256": "4d8ec8be1e6d0305fa20d758d9eb5d38aa1221ebe390a18bfd22fee76ef5327f"
+    },
+    {
+      "path": "tests/test_validation_semantics.py",
+      "sha256": "96930ff94736e56a1757af0de59863c53eb965e70d6d9e09431b2e738d3f2e30"
+    }
+  ],
+  "expected_changed": [
+    "docs/DECISIONS.md",
+    "docs/DEVELOPMENT_LOG.md",
+    "NEXT_ACTIONS.md",
+    "src/autonomy/m3_raw.py",
+    "STATUS.md",
+    "tests/test_m3_b2b_recovery.py"
+  ],
+  "unexpected_changed": [],
+  "historical_evidence": [
+    {
+      "run_id": "m3b2b-20260922-front-empty-01",
+      "count": 16,
+      "mismatch": []
+    },
+    {
+      "run_id": "m3b2b-20260922-front-empty-diagnostic-02",
+      "count": 16,
+      "mismatch": []
+    }
+  ],
+  "protected_count": 149,
+  "protected_mismatch": [],
+  "git": {
+    "branch": "main",
+    "head": "390a974ce89aa0cd01530582b91a6e49bc2ee39a",
+    "origin_main": "390a974ce89aa0cd01530582b91a6e49bc2ee39a",
+    "staged": [],
+    "modified": [
+      "NEXT_ACTIONS.md",
+      "STATUS.md",
+      "docs/DAILY_PROGRESS_2026-09-15.md",
+      "docs/DECISIONS.md",
+      "docs/DEVELOPMENT_LOG.md",
+      "src/autonomy/m3_raw.py",
+      "tests/test_m3_b2b_recovery.py"
+    ],
+    "untracked": [
+      "docs/DAILY_PROGRESS_2026-09-14.md",
+      "docs/DAILY_PROGRESS_2026-09-16.md",
+      "docs/DAILY_PROGRESS_2026-09-17.md",
+      "docs/DAILY_PROGRESS_2026-09-21.md",
+      "docs/M1_C_2026-09-14_RESULT.md",
+      "docs/M1_C_2026-09-14_SUMMARY.json",
+      "docs/M1_DEVELOPMENT_RECONSTRUCTION_2026-09-14.md",
+      "docs/M1_HISTORY_EVIDENCE_2026-09-14.json",
+      "docs/M1_MAP_RESTORE_ANALYSIS.md",
+      "docs/M1_N1_APPROVAL_SCOPE.md",
+      "docs/M1_N1_EXEC_FORMAT_BLOCKED_2026-09-14.md",
+      "docs/M1_N1_EXISTING_SERVER_RESUME_SCOPE.md",
+      "docs/M1_N1_INTEROP_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_INTEROP_BLOCKED_2026-09-14.md",
+      "docs/M1_N1_MODE_PREFLIGHT_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.md",
+      "docs/M1_N1_REOPEN_RESULT_2026-09-14.md",
+      "docs/M1_N1_SERVER_ABSENT_2026-09-14.json",
+      "docs/M1_N1_SITE_PREFLIGHT_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_TIMESTAMP_BLOCKED_2026-09-14.md",
+      "docs/M1_PRE_C_FIX_PLAN.md",
+      "docs/M1_PRE_C_FIX_RESULT.md",
+      "docs/M1_PRE_C_TEST_EVIDENCE.json",
+      "docs/M1_RESUME_A_RESULT.md",
+      "docs/M1_RESUME_SCOPE.md",
+      "docs/M1_TIMESTAMP_FIX_EVIDENCE.json",
+      "docs/M1_TIMESTAMP_FIX_PLAN.md",
+      "docs/M1_TIMESTAMP_FIX_RESULT.md",
+      "docs/M1_TOWN02_API_PREP_EVIDENCE.json",
+      "docs/M1_TOWN02_API_PREP_RESULT.md",
+      "docs/M1_TOWN02_OPERATION_PLAN.md",
+      "docs/M1_TOWN02_PREFLIGHT_PLAN.md",
+      "docs/M1_TOWN02_PREFLIGHT_RESULT.md",
+      "docs/M1_TOWN02_PREFLIGHT_TEST_EVIDENCE.json",
+      "docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.json",
+      "docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.md",
+      "docs/M1_WINDOWS_SERVER_IDENTITY_2026-09-14.json",
+      "docs/M2_C1_EVIDENCE_2026-09-17.json",
+      "docs/M2_C1_FIRST_RUN_2026-09-17.md",
+      "docs/M2_C1_RECOVERY_EVIDENCE_2026-09-17.json",
+      "docs/M2_C1_RETRY01_2026-09-17.md",
+      "docs/M2_C1_RETRY02_2026-09-17.md",
+      "docs/M3_B2B_DIAGNOSTIC_RERUN_2026-09-22.md",
+      "docs/M3_B2B_RADAR_DEPTH_CONTRACT_2026-09-22.md",
+      "docs/NOTION_DAILY_UPDATE_PENDING_2026-09-17.md",
+      "docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.json",
+      "docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.md",
+      "docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.json",
+      "docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.md",
+      "docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.json",
+      "docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.md",
+      "scripts/run_m1_windows_session.ps1",
+      "tests/test_m1_windows_session.ps1",
+      "tests/test_m3_radar_geometry.py"
+    ]
+  }
+}

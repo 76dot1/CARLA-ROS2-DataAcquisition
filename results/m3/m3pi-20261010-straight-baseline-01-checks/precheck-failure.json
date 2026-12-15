@@ -1,0 +1,35 @@
+{
+  "status": "BLOCKED_PRECHECK",
+  "stage": "SessionObserver.snapshot -> server_version -> client.get_server_version",
+  "command": "D:/CARLA/client-check/Scripts/python.exe -B -X utf8 results/m3/m3pi-20261010-straight-pilot-checks/server_precheck.py baseline",
+  "command_exit_code": 1,
+  "message": "RuntimeError: time-out of 30000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+  "traceback_locations": [
+    "server_precheck.py:10",
+    "m1_session_adapter.py:87",
+    "m1_session_adapter.py:69"
+  ],
+  "evidence_origin": "Tool command output f50d81 / eadd51; transcribed after command completion, not an original redirected stderr file",
+  "execution_context": "use_default sandbox; localhost RPC response not obtained",
+  "server_context": "require_escalated; owned server 8984 remained present at Show and Close identity checks",
+  "local_carla_package_version": "0.9.16",
+  "server_version": "NOT_VERIFIED",
+  "actual_map": "NOT_VERIFIED",
+  "client_construction_attempts": 1,
+  "successful_server_version_queries": 0,
+  "map_load_calls": 0,
+  "spawn_calls": 0,
+  "tick_calls": 0,
+  "baseline_runner_invocations": 0,
+  "candidate_runner_invocations": 0,
+  "positive_throttle_commands": 0,
+  "root_cause": "NOT_CONFIRMED",
+  "hypotheses": [
+    "restricted execution context / loopback access",
+    "server readiness or RPC responsiveness"
+  ],
+  "hypothesis_limits": "Port ownership and visible window do not prove RPC readiness. No repeated connection probe or changed-timeout attempt was made.",
+  "user_observation_ready": true,
+  "user_ready_scope": "Both current straight pilot runs; reply received before failed precheck completion",
+  "recorded_utc": "2026-10-10T13:13:05.968449+00:00"
+}

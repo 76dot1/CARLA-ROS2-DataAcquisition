@@ -1,0 +1,30 @@
+test_manager_provider_and_runner_cleanup_are_once_and_skip_absent_ego (test_scenario_resume07.LifecycleTests.test_manager_provider_and_runner_cleanup_are_once_and_skip_absent_ego) ... ok
+test_native_abort_leaves_started_stage_without_fabricated_return (test_scenario_resume07.LifecycleTests.test_native_abort_leaves_started_stage_without_fabricated_return) ... ok
+test_remaining_actor_prevents_map_change (test_scenario_resume07.LifecycleTests.test_remaining_actor_prevents_map_change) ... ok
+test_response_loss_and_previous_timeout_never_retry_or_verify (test_scenario_resume07.LifecycleTests.test_response_loss_and_previous_timeout_never_retry_or_verify) ... ok
+test_restore_reacquires_world_and_requires_readback (test_scenario_resume07.LifecycleTests.test_restore_reacquires_world_and_requires_readback) ... ok
+test_continuous_one_second_both_actors_and_normal_guard_returns (test_scenario_resume07.PreparationTests.test_continuous_one_second_both_actors_and_normal_guard_returns) ... ok
+test_ready_proposal_cannot_bypass_settling (test_scenario_resume07.PreparationTests.test_ready_proposal_cannot_bypass_settling) ... ok
+test_recorded_fall_brakes_without_normal_stationary_lead_abort (test_scenario_resume07.PreparationTests.test_recorded_fall_brakes_without_normal_stationary_lead_abort) ... ok
+test_session_defers_sensors_and_returns_each_tick_then_uses_existing_gate (test_scenario_resume07.PreparationTests.test_session_defers_sensors_and_returns_each_tick_then_uses_existing_gate) ... ok
+test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed (test_scenario_resume07.PreparationTests.test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed) ... ERROR
+test_worker_cleanup_precedes_official_actor_cleanup (test_scenario_runtime.RuntimeTests.test_worker_cleanup_precedes_official_actor_cleanup) ... ok
+test_same_process_registration_first_tick_core_delivery_and_cleanup (test_scenario_runtime.RuntimeTests.test_same_process_registration_first_tick_core_delivery_and_cleanup) ... ok
+test_localization_callback_after_close_is_discarded (test_scenario_runtime.RuntimeTests.test_localization_callback_after_close_is_discarded) ... ok
+test_finalization_external_cleanup_and_runtime_failure_cannot_pass (test_scenario_runtime.RuntimeTests.test_finalization_external_cleanup_and_runtime_failure_cannot_pass) ... ok
+test_preparation_never_uses_throttle_or_counts_initial_stop (test_scenario_actuation.ScenarioActuationTests.test_preparation_never_uses_throttle_or_counts_initial_stop) ... ok
+test_stop_cleanup_failure_still_destroys_both_owned_sensors (test_scenario_actuation.ScenarioActuationTests.test_stop_cleanup_failure_still_destroys_both_owned_sensors) ... ok
+
+======================================================================
+ERROR: test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed (test_scenario_resume07.PreparationTests.test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume07.py", line 78, in test_timeout_horizontal_drift_invalid_height_and_nonfinite_fail_closed
+    if k in ('x','z'):gap['lead_transform']['location_m'][0 if k=='x' else 2]=v
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: 'tuple' object does not support item assignment
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.171s
+
+FAILED (errors=1)

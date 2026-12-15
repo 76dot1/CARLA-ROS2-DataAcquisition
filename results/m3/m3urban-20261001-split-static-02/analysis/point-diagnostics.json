@@ -1,0 +1,686 @@
+[
+  {
+    "setup": "straight",
+    "direction": "front",
+    "frame": 6017,
+    "support": 53,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": true,
+      "surface_clearance_m": 7.3160536616008685,
+      "conditional_rear_interval_m": [
+        5.887403980980096,
+        7.3042583892267885
+      ],
+      "gap_m": null,
+      "reason": "SURFACE_NOT_REAR",
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "straight",
+    "direction": "front",
+    "frame": 6037,
+    "support": 45,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": true,
+      "surface_clearance_m": 7.313974149714494,
+      "conditional_rear_interval_m": [
+        4.069339925210443,
+        7.306709726038495
+      ],
+      "gap_m": null,
+      "reason": "SURFACE_NOT_REAR",
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "straight",
+    "direction": "left",
+    "frame": 6017,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "straight",
+    "direction": "left",
+    "frame": 6037,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "entry",
+    "direction": "front",
+    "frame": 6927,
+    "support": 4,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 1
+    },
+    "off_corridor": [
+      {
+        "radar_index": 11,
+        "raw": {
+          "depth_m": 13.994180679321289,
+          "azimuth_rad": -0.18785396218299866,
+          "altitude_rad": -0.056822482496500015,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            -0.8737608908552419,
+            2.480088615999391,
+            -0.743601654771338
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 1.5724299431901683,
+            "front": 3.319951724900652,
+            "side": 1.5617319589711927,
+            "top_bottom": 0.0015371692147154725
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "entry",
+    "direction": "front",
+    "frame": 6947,
+    "support": 4,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 1
+    },
+    "off_corridor": [
+      {
+        "radar_index": 24,
+        "raw": {
+          "depth_m": 44.65007400512695,
+          "azimuth_rad": -0.18182897567749023,
+          "altitude_rad": -0.015489756129682064,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            18.063086252471287,
+            26.61013085850646,
+            -0.640436514195907
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 20.509277086516697,
+            "front": 15.616895418425877,
+            "side": 25.69177420147826,
+            "top_bottom": 0.1047023097901465
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "entry",
+    "direction": "left",
+    "frame": 6927,
+    "support": 26,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 2
+    },
+    "off_corridor": [
+      {
+        "radar_index": 8,
+        "raw": {
+          "depth_m": 21.837854385375977,
+          "azimuth_rad": 0.3067050278186798,
+          "altitude_rad": 0.015145665034651756,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            8.354311790905529,
+            3.998446058657561,
+            0.3818907692708351
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 10.800502624950939,
+            "front": 5.9081209568601185,
+            "side": 3.0800894016293627,
+            "top_bottom": 0.36324805471521837
+          }
+        }
+      },
+      {
+        "radar_index": 116,
+        "raw": {
+          "depth_m": 16.227130889892578,
+          "azimuth_rad": 0.4211110770702362,
+          "altitude_rad": -0.04899660870432854,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            2.5874294949527954,
+            2.2545852240018407,
+            -0.7436017158889616
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 5.0336203289982056,
+            "front": 0.14123866090738524,
+            "side": 1.3362285669736425,
+            "top_bottom": 0.0015371080970918438
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "entry",
+    "direction": "left",
+    "frame": 6947,
+    "support": 20,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 1
+    },
+    "off_corridor": [
+      {
+        "radar_index": 81,
+        "raw": {
+          "depth_m": 21.946346282958984,
+          "azimuth_rad": 0.2966862916946411,
+          "altitude_rad": 0.008464059792459011,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            8.569198331759683,
+            3.8798360161634458,
+            0.23690755591922752
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 11.015389165805093,
+            "front": 6.123007497714273,
+            "side": 2.9614793591352475,
+            "top_bottom": 0.508231268066826
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "middle",
+    "direction": "front",
+    "frame": 7855,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "middle",
+    "direction": "front",
+    "frame": 7875,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "middle",
+    "direction": "left",
+    "frame": 7855,
+    "support": 66,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 5
+    },
+    "off_corridor": [
+      {
+        "radar_index": 0,
+        "raw": {
+          "depth_m": 18.200096130371094,
+          "azimuth_rad": 0.13876815140247345,
+          "altitude_rad": 0.01654517650604248,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            6.597092227304632,
+            6.069983474973784,
+            0.35226491957020123
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 9.043283061350042,
+            "front": 4.150901393259222,
+            "side": 5.151626817945586,
+            "top_bottom": 0.39287390441585224
+          }
+        }
+      },
+      {
+        "radar_index": 55,
+        "raw": {
+          "depth_m": 18.141326904296875,
+          "azimuth_rad": 0.14113828539848328,
+          "altitude_rad": -0.03705335035920143,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            6.516005008040693,
+            6.071383817598408,
+            -0.6208882818789655
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 8.962195842086103,
+            "front": 4.069814173995283,
+            "side": 5.153027160570209,
+            "top_bottom": 0.12425054210708797
+          }
+        }
+      },
+      {
+        "radar_index": 62,
+        "raw": {
+          "depth_m": 17.074419021606445,
+          "azimuth_rad": 0.1789395660161972,
+          "altitude_rad": -0.016902610659599304,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            5.267316350460498,
+            6.070755297566025,
+            -0.23743366007053623
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 7.713507184505908,
+            "front": 2.821125516415088,
+            "side": 5.152398640537827,
+            "top_bottom": 0.5077051639155172
+          }
+        }
+      },
+      {
+        "radar_index": 129,
+        "raw": {
+          "depth_m": 17.758403778076172,
+          "azimuth_rad": 0.16077011823654175,
+          "altitude_rad": 0.011941177770495415,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            6.014642103046746,
+            6.175735777733616,
+            0.2632060717859044
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 8.460832937092157,
+            "front": 3.5684512690013355,
+            "side": 5.2573791207054175,
+            "top_bottom": 0.4819327522001491
+          }
+        }
+      },
+      {
+        "radar_index": 131,
+        "raw": {
+          "depth_m": 17.55792999267578,
+          "azimuth_rad": 0.1612883359193802,
+          "altitude_rad": -0.03518644720315933,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            5.832147162752074,
+            6.071279712508429,
+            -0.5665188478436626
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 8.278337996797484,
+            "front": 3.385956328706664,
+            "side": 5.1529230554802306,
+            "top_bottom": 0.1786199761423909
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "middle",
+    "direction": "left",
+    "frame": 7875,
+    "support": 70,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 2
+    },
+    "off_corridor": [
+      {
+        "radar_index": 51,
+        "raw": {
+          "depth_m": 17.411157608032227,
+          "azimuth_rad": 0.1753508448600769,
+          "altitude_rad": 0.009780106134712696,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            5.584304560419098,
+            6.204260848708259,
+            0.22143510963358715
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 8.03049539446451,
+            "front": 3.138113726373688,
+            "side": 5.285904191680061,
+            "top_bottom": 0.5237037143524663
+          }
+        }
+      },
+      {
+        "radar_index": 52,
+        "raw": {
+          "depth_m": 18.2349853515625,
+          "azimuth_rad": 0.13759849965572357,
+          "altitude_rad": -0.008161473087966442,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            6.639586708336393,
+            6.070637731801971,
+            -0.09766783512867461
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 9.085777542381802,
+            "front": 4.1933958742909825,
+            "side": 5.152281074773772,
+            "top_bottom": 0.6474709888573789
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "difficult",
+    "direction": "front",
+    "frame": 8790,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "difficult",
+    "direction": "front",
+    "frame": 8810,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "difficult",
+    "direction": "left",
+    "frame": 8790,
+    "support": 41,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 2
+    },
+    "off_corridor": [
+      {
+        "radar_index": 0,
+        "raw": {
+          "depth_m": 24.331899642944336,
+          "azimuth_rad": 0.13876685500144958,
+          "altitude_rad": 0.01654517836868763,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            1.6786451948522918,
+            6.113884685317927,
+            0.4537120332426965
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 4.124836028897702,
+            "front": 0.7675456391931184,
+            "side": 5.195528028289729,
+            "top_bottom": 0.291426790743357
+          }
+        }
+      },
+      {
+        "radar_index": 33,
+        "raw": {
+          "depth_m": 29.296308517456055,
+          "azimuth_rad": -0.06219835206866264,
+          "altitude_rad": 0.012368031777441502,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            8.982195755949634,
+            6.087210656142071,
+            0.41348321747323635
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 11.428386589995045,
+            "front": 6.536004921904224,
+            "side": 5.168853999113873,
+            "top_bottom": 0.3316556065128171
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "difficult",
+    "direction": "left",
+    "frame": 8810,
+    "support": 48,
+    "projection_errors": {
+      "OUTSIDE_ROUTE_CORRIDOR": 1
+    },
+    "off_corridor": [
+      {
+        "radar_index": 52,
+        "raw": {
+          "depth_m": 24.302988052368164,
+          "azimuth_rad": 0.13759806752204895,
+          "altitude_rad": -0.008161474019289017,
+          "velocity_mps": 0.0
+        },
+        "evaluation": {
+          "local_gt_xyz": [
+            1.685425273678073,
+            6.0756987078092255,
+            -0.14719122321558742
+          ],
+          "near_expanded_box": false,
+          "nearest_plane": "top_bottom",
+          "plane_distances_m": {
+            "rear": 4.131616107723483,
+            "front": 0.7607655603673371,
+            "side": 5.157342050781027,
+            "top_bottom": 0.597947600770466
+          }
+        }
+      }
+    ],
+    "measurement": {
+      "valid": false,
+      "reason": "OUTSIDE_ROUTE_CORRIDOR",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "exit",
+    "direction": "front",
+    "frame": 9704,
+    "support": 53,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": true,
+      "surface_clearance_m": 7.316071060275763,
+      "conditional_rear_interval_m": [
+        5.8874256034078485,
+        7.304262232796432
+      ],
+      "gap_m": null,
+      "reason": "SURFACE_NOT_REAR",
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "exit",
+    "direction": "front",
+    "frame": 9724,
+    "support": 45,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": true,
+      "surface_clearance_m": 7.313970915591938,
+      "conditional_rear_interval_m": [
+        4.069313681508362,
+        7.306718559156266
+      ],
+      "gap_m": null,
+      "reason": "SURFACE_NOT_REAR",
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "exit",
+    "direction": "left",
+    "frame": 9704,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  },
+  {
+    "setup": "exit",
+    "direction": "left",
+    "frame": 9724,
+    "support": 0,
+    "projection_errors": {},
+    "off_corridor": [],
+    "measurement": {
+      "valid": false,
+      "reason": "SUPPORT_BELOW_6",
+      "gap_m": null,
+      "velocity": "NOT_EVALUATED"
+    }
+  }
+]

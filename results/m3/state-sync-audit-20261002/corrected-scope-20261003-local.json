@@ -1,0 +1,651 @@
+{
+  "documents": [
+    {
+      "path": "README.md",
+      "remote_blob": "0a7e5f01daa6bd68b46bb25e59a96913be02f289",
+      "bytes": 11843,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# 2026-10-02 최신 상태 — 기능 개발 일시 중지 / 결과 정리 단계"
+        ],
+        [
+          3,
+          "**URBAN EGO-ONLY LIMITED ACTUAL PASS** — `m3urban-20261002-ego-only-02`."
+        ],
+        [
+          7,
+          "- 직선 앞차 기능 LIMITED FIRST INTEGRATION COMPLETE, RGB 신호 RED 정지/GREEN 재출발 LIMITED ACTUAL PASS. GREEN+정지 앞차 보호·재출발(384)과 RED+움직이는 앞차(명시적512)의 제한된 통합 PASS를 구분한다. 공용 detector 기본384이며 도시 ego-only는 detector/lead 입력을 사용하지 않는다."
+        ],
+        [
+          11,
+          "- **한계:** 요청20km/h 대비 GT max22.040094km/h overshoot OPEN ISSUE/not tuned; B UNKNOWN8cycle/SAFETY_STOP; endpoint NOT_EXERCISED; 화면 FPS NOT_MEASURED. Curve lead perception RESEARCH/PAUSED. M3 전체·production/general urban driving·30km/h·multi-seed/weather/traffic robustness 완료가 아니다. 과거 RenderThread exact root cause도 NOT_CONFIRMED다."
+        ],
+        [
+          14,
+          "[최종 actual 보고서](docs/M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md). GitHub는 코드·config·tests·경량 보고서, 로컬 `results/`는 원본 evidence, 미commit `CHATGPT_HANDOFF.md`는 상세 재개 문서, Notion은 사람이 읽는 진행 요약이다. OneDrive 경로에 있다는 사실만으로 cloud backup 완료를 뜻하지 않는다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    },
+    {
+      "path": "PROJECT.md",
+      "remote_blob": "20ab8161d3842d74640315d38dd7af6524ad89e6",
+      "bytes": 18854,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# 2026-10-02 최신 상태 — 기능 개발 일시 중지 / 결과 정리 단계"
+        ],
+        [
+          3,
+          "**URBAN EGO-ONLY LIMITED ACTUAL PASS** — `m3urban-20261002-ego-only-02`."
+        ],
+        [
+          7,
+          "- 직선 앞차 기능 LIMITED FIRST INTEGRATION COMPLETE, RGB 신호 RED 정지/GREEN 재출발 LIMITED ACTUAL PASS. GREEN+정지 앞차 보호·재출발(384)과 RED+움직이는 앞차(명시적512)의 제한된 통합 PASS를 구분한다. 공용 detector 기본384이며 도시 ego-only는 detector/lead 입력을 사용하지 않는다."
+        ],
+        [
+          11,
+          "- **한계:** 요청20km/h 대비 GT max22.040094km/h overshoot OPEN ISSUE/not tuned; B UNKNOWN8cycle/SAFETY_STOP; endpoint NOT_EXERCISED; 화면 FPS NOT_MEASURED. Curve lead perception RESEARCH/PAUSED. M3 전체·production/general urban driving·30km/h·multi-seed/weather/traffic robustness 완료가 아니다. 과거 RenderThread exact root cause도 NOT_CONFIRMED다."
+        ],
+        [
+          14,
+          "[최종 actual 보고서](docs/M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md). GitHub는 코드·config·tests·경량 보고서, 로컬 `results/`는 원본 evidence, 미commit `CHATGPT_HANDOFF.md`는 상세 재개 문서, Notion은 사람이 읽는 진행 요약이다. OneDrive 경로에 있다는 사실만으로 cloud backup 완료를 뜻하지 않는다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    },
+    {
+      "path": "docs/00_START_HERE.md",
+      "remote_blob": "ee9cd6c4abe4110517661c3df9261488f2001033",
+      "bytes": 14354,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# 2026-10-02 최신 상태 — 기능 개발 일시 중지 / 결과 정리 단계"
+        ],
+        [
+          3,
+          "**URBAN EGO-ONLY LIMITED ACTUAL PASS** — `m3urban-20261002-ego-only-02`."
+        ],
+        [
+          7,
+          "- 직선 앞차 기능 LIMITED FIRST INTEGRATION COMPLETE, RGB 신호 RED 정지/GREEN 재출발 LIMITED ACTUAL PASS. GREEN+정지 앞차 보호·재출발(384)과 RED+움직이는 앞차(명시적512)의 제한된 통합 PASS를 구분한다. 공용 detector 기본384이며 도시 ego-only는 detector/lead 입력을 사용하지 않는다."
+        ],
+        [
+          11,
+          "- **한계:** 요청20km/h 대비 GT max22.040094km/h overshoot OPEN ISSUE/not tuned; B UNKNOWN8cycle/SAFETY_STOP; endpoint NOT_EXERCISED; 화면 FPS NOT_MEASURED. Curve lead perception RESEARCH/PAUSED. M3 전체·production/general urban driving·30km/h·multi-seed/weather/traffic robustness 완료가 아니다. 과거 RenderThread exact root cause도 NOT_CONFIRMED다."
+        ],
+        [
+          14,
+          "[최종 actual 보고서](M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md). GitHub는 코드·config·tests·경량 보고서, 로컬 `results/`는 원본 evidence, 미commit `CHATGPT_HANDOFF.md`는 상세 재개 문서, Notion은 사람이 읽는 진행 요약이다. OneDrive 경로에 있다는 사실만으로 cloud backup 완료를 뜻하지 않는다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    },
+    {
+      "path": "docs/01_PROJECT_OVERVIEW.md",
+      "remote_blob": "5c6a836b762e2a9dd0b037e38af0aaa90d247400",
+      "bytes": 9990,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# 2026-10-02 최신 상태 — 기능 개발 일시 중지 / 결과 정리 단계"
+        ],
+        [
+          3,
+          "**URBAN EGO-ONLY LIMITED ACTUAL PASS** — `m3urban-20261002-ego-only-02`."
+        ],
+        [
+          7,
+          "- 직선 앞차 기능 LIMITED FIRST INTEGRATION COMPLETE, RGB 신호 RED 정지/GREEN 재출발 LIMITED ACTUAL PASS. GREEN+정지 앞차 보호·재출발(384)과 RED+움직이는 앞차(명시적512)의 제한된 통합 PASS를 구분한다. 공용 detector 기본384이며 도시 ego-only는 detector/lead 입력을 사용하지 않는다."
+        ],
+        [
+          11,
+          "- **한계:** 요청20km/h 대비 GT max22.040094km/h overshoot OPEN ISSUE/not tuned; B UNKNOWN8cycle/SAFETY_STOP; endpoint NOT_EXERCISED; 화면 FPS NOT_MEASURED. Curve lead perception RESEARCH/PAUSED. M3 전체·production/general urban driving·30km/h·multi-seed/weather/traffic robustness 완료가 아니다. 과거 RenderThread exact root cause도 NOT_CONFIRMED다."
+        ],
+        [
+          14,
+          "[최종 actual 보고서](M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md). GitHub는 코드·config·tests·경량 보고서, 로컬 `results/`는 원본 evidence, 미commit `CHATGPT_HANDOFF.md`는 상세 재개 문서, Notion은 사람이 읽는 진행 요약이다. OneDrive 경로에 있다는 사실만으로 cloud backup 완료를 뜻하지 않는다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    },
+    {
+      "path": "docs/02_PROGRESS_TIMELINE.md",
+      "remote_blob": "b15801e40ea276bcdb10540096402fc92caaf3ff",
+      "bytes": 17654,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# 2026-10-02 최신 상태 — 기능 개발 일시 중지 / 결과 정리 단계"
+        ],
+        [
+          3,
+          "**URBAN EGO-ONLY LIMITED ACTUAL PASS** — `m3urban-20261002-ego-only-02`."
+        ],
+        [
+          7,
+          "- 직선 앞차 기능 LIMITED FIRST INTEGRATION COMPLETE, RGB 신호 RED 정지/GREEN 재출발 LIMITED ACTUAL PASS. GREEN+정지 앞차 보호·재출발(384)과 RED+움직이는 앞차(명시적512)의 제한된 통합 PASS를 구분한다. 공용 detector 기본384이며 도시 ego-only는 detector/lead 입력을 사용하지 않는다."
+        ],
+        [
+          11,
+          "- **한계:** 요청20km/h 대비 GT max22.040094km/h overshoot OPEN ISSUE/not tuned; B UNKNOWN8cycle/SAFETY_STOP; endpoint NOT_EXERCISED; 화면 FPS NOT_MEASURED. Curve lead perception RESEARCH/PAUSED. M3 전체·production/general urban driving·30km/h·multi-seed/weather/traffic robustness 완료가 아니다. 과거 RenderThread exact root cause도 NOT_CONFIRMED다."
+        ],
+        [
+          14,
+          "[최종 actual 보고서](M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md). GitHub는 코드·config·tests·경량 보고서, 로컬 `results/`는 원본 evidence, 미commit `CHATGPT_HANDOFF.md`는 상세 재개 문서, Notion은 사람이 읽는 진행 요약이다. OneDrive 경로에 있다는 사실만으로 cloud backup 완료를 뜻하지 않는다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    },
+    {
+      "path": "docs/03_CURRENT_STATUS.md",
+      "remote_blob": "d7817ceb2f8e1bbefce1fc860122bfb1d8b6d683",
+      "bytes": 15695,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# 2026-10-02 최신 상태 — 기능 개발 일시 중지 / 결과 정리 단계"
+        ],
+        [
+          3,
+          "**URBAN EGO-ONLY LIMITED ACTUAL PASS** — `m3urban-20261002-ego-only-02`."
+        ],
+        [
+          7,
+          "- 직선 앞차 기능 LIMITED FIRST INTEGRATION COMPLETE, RGB 신호 RED 정지/GREEN 재출발 LIMITED ACTUAL PASS. GREEN+정지 앞차 보호·재출발(384)과 RED+움직이는 앞차(명시적512)의 제한된 통합 PASS를 구분한다. 공용 detector 기본384이며 도시 ego-only는 detector/lead 입력을 사용하지 않는다."
+        ],
+        [
+          11,
+          "- **한계:** 요청20km/h 대비 GT max22.040094km/h overshoot OPEN ISSUE/not tuned; B UNKNOWN8cycle/SAFETY_STOP; endpoint NOT_EXERCISED; 화면 FPS NOT_MEASURED. Curve lead perception RESEARCH/PAUSED. M3 전체·production/general urban driving·30km/h·multi-seed/weather/traffic robustness 완료가 아니다. 과거 RenderThread exact root cause도 NOT_CONFIRMED다."
+        ],
+        [
+          14,
+          "[최종 actual 보고서](M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md). GitHub는 코드·config·tests·경량 보고서, 로컬 `results/`는 원본 evidence, 미commit `CHATGPT_HANDOFF.md`는 상세 재개 문서, Notion은 사람이 읽는 진행 요약이다. OneDrive 경로에 있다는 사실만으로 cloud backup 완료를 뜻하지 않는다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    },
+    {
+      "path": "STATUS.md",
+      "remote_blob": "d3e75aa42d918345bd1badf9add43183b198ffb5",
+      "bytes": 137508,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "## 2026-10-02 — Urban ego-only 최종 validation: LIMITED ACTUAL PASS"
+        ],
+        [
+          3,
+          "m3urban-20261002-ego-only-02 = **URBAN EGO-ONLY LIMITED ACTUAL PASS**. Source4613276a88ec9794520aaa08860a603aaa9d2f43, actual 전후source/config/test282파일SHA256변경0. 직선→A RED12.10s정지/GREEN2재출발→90°좌회전·road8진출→B pre-observation/cache→activation에서source5191/age.050000000745s 정상소비→B RED1.000000015s정지. 여유1.997490m,최종sensor/GT0. collision/controlINVALID/ABORT0,command825/825/825,serverexit0/포트해제."
+        ],
+        [
+          5,
+          "B boundary는 OFFLINE FIX VERIFIED에서 이번limitedactual의실제동작확인으로진전. original ego-only-01 **FAIL preserved**. endpoint **NOT_EXERCISED**(B RED가정상종료조건). GT최고22.040094km/h overshoot **OPEN ISSUE/not tuned**,B UNKNOWN8cycle/SAFETY_STOP·FPS NOT_MEASURED 유지. curve lead **RESEARCH/PAUSED**,M3전체/production/30km/h/다중seed·날씨·교통검증아님. 상세 [최종 actual 보고서](docs/M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md)."
+        ],
+        [
+          11,
+          "Original ego-only-01 FAIL; B boundary OFFLINE FIX VERIFIED; corrected actual NOT_RUN. Actual13918 RGB absent/B pre-observation visibility unverified,90-degree completion/B handling/endpoint unverified. Straight overshoot22.040094km/h OPEN, curve lead RESEARCH/PAUSED, M3 not complete. Selected closure snapshot14core tests PASS/47imports/3config loads. No actual/inference/tuning. See docs/M3_URBAN_LIVE_CHECKPOINT.md. Separate approval required before corrected fresh actual1."
+        ],
+        [
+          13,
+          "## 2026-10-02 — B pre-observation boundary OFFLINE FIX VERIFIED / actual0"
+        ],
+        [
+          15,
+          "원본 ego-only-01 FAIL 보존. A retire후 다음B 관측/cache를 activation과 분리; control activation83.139991892/freshness.25/HSV/Controller/route/profile 불변. 도시전용 static+actor identity와 produced/insertion/consume monotonic 추가. 실제front_s/time 합성regression 수정전ABORT→수정후source13918 age.050000000745 소비, safety경계 유지. 활성화시 YELLOW제약은 계산하지만 cap이request보다커 mode즉시STOP_SIGNAL은 아님; 가까운위치STOP_SIGNAL 별도확인. 28PASS/1지도SKIP/exit0. 실제saved timeline1회구조replay:13918원RGB없어 픽셀재분류NOT_RUN,13919YELLOW를과거입력으로삽입하지않음. actual/추론/튜닝/commit/push/Notion0,staged0. 상세 docs/M3_URBAN_B_BOUNDARY_2026-10-02.md. 다음은사용자검토/별도actual승인대기. overshoot22.040km/h OPEN/90도완주미검증/curvelead연구PAUSED 유지."
+        ],
+        [
+          17,
+          "## 2026-10-02 — ego-only 도시주행 오프라인 READY / 연구 PAUSED"
+        ],
+        [
+          21,
+          "새 ego-only config/adapter/control/runner 및 session-local2신호 binding, junction188 전체차체 corridor, 기존profile·panel 연결. lead_enabled=False/lead=None, detector/좌측센서0, B2B 쌍 수집 계약상 전방Radar만 유지(제어입력아님). road5→road224 좌회전→road8/213점109.14m,20km/h/회전약10.25km/h. A stop52.318m/B104.267m, B activate83.140m; 실제 RGB/동적회전검증은 NOT_RUN. Windows 신규14+관련10=24PASS(exit0), local carla.Map만 사용/서버RPC0. URBAN_EGO_ONLY_LIVE_READY는 별도 승인된 첫 actual 준비 의미. 코드 미commit/미push, gain/모델/센서연구확장0. 문서 docs/M3_URBAN_EGO_ONLY_2026-10-02.md에 재개 명령/창·종료절차/미검증범위. 사용자 화면준비+freshactual1회 별도승인 전 대기."
+        ],
+        [
+          23,
+          "## 2026-10-02 — 도시 곡선 앞차 연구 checkpoint / PAUSED"
+        ],
+        [
+          31,
+          "승인된 GREEN384 및 RED512 LIMITED ACTUAL PASS를 분리 보존. 공용384 유지, 명시적512는 이번 RED 구성에만 검증됨. M2 COMPLETE/앞차·신호 기존 제한적 완료 유지, M3 전체·production 미검증. 별도 Git snapshot 핵심52/52 PASS, 추가 actual/추론/튜닝0. [checkpoint·재개법](docs/M3_RED512_CHECKPOINT_2026-10-01.md)."
+        ],
+        [
+          36,
+          "# RED + 움직이는 앞차 / detector512 LIMITED ACTUAL PASS — 2026-09-30"
+        ],
+        [
+          45,
+          "`m3combined-20260930-red-moving-lead-01`, actual1회. GREEN2 후6.000s에 frame10419 fresh lead selection이valid absence, control10420에서require_observed_lead 안전중단. STARTUP636/NORMAL0, RED접근·독립감속·정상정지 NOT_EXERCISED. Freshness/renderer실패아님, 후보탈락세부원인은저장자료부족으로NOT_CONFIRMED. Windows/WSL핵심각고유75PASS. Collision0, cleanup/복원/postactor0/서버exit0/ports0. M2·앞차limited·신호단독·기존GREEN통합PASS유지. Runtime소스재수정/재실행/commit/push없음. [상세](docs/M3_COMBINED_RED_ACTUAL_2026-09-30.md)."
+        ]
+      ],
+      "local_contains_remote_latest_lines": false,
+      "current_section_exact_match": true,
+      "historical_line_difference": "Older research heading differs in existing uncommitted history; preserved, not current-state conflict."
+    },
+    {
+      "path": "NEXT_ACTIONS.md",
+      "remote_blob": "3665eb4700beb03f2c417fcdb5263eefa62b03e4",
+      "bytes": 95311,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "## 2026-10-02 — Urban ego-only 최종 validation: LIMITED ACTUAL PASS"
+        ],
+        [
+          3,
+          "m3urban-20261002-ego-only-02 = **URBAN EGO-ONLY LIMITED ACTUAL PASS**. Source4613276a88ec9794520aaa08860a603aaa9d2f43, actual 전후source/config/test282파일SHA256변경0. 직선→A RED12.10s정지/GREEN2재출발→90°좌회전·road8진출→B pre-observation/cache→activation에서source5191/age.050000000745s 정상소비→B RED1.000000015s정지. 여유1.997490m,최종sensor/GT0. collision/controlINVALID/ABORT0,command825/825/825,serverexit0/포트해제."
+        ],
+        [
+          5,
+          "B boundary는 OFFLINE FIX VERIFIED에서 이번limitedactual의실제동작확인으로진전. original ego-only-01 **FAIL preserved**. endpoint **NOT_EXERCISED**(B RED가정상종료조건). GT최고22.040094km/h overshoot **OPEN ISSUE/not tuned**,B UNKNOWN8cycle/SAFETY_STOP·FPS NOT_MEASURED 유지. curve lead **RESEARCH/PAUSED**,M3전체/production/30km/h/다중seed·날씨·교통검증아님. 상세 [최종 actual 보고서](docs/M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md)."
+        ],
+        [
+          11,
+          "Original ego-only-01 FAIL; B boundary OFFLINE FIX VERIFIED; corrected actual NOT_RUN. Actual13918 RGB absent/B pre-observation visibility unverified,90-degree completion/B handling/endpoint unverified. Straight overshoot22.040094km/h OPEN, curve lead RESEARCH/PAUSED, M3 not complete. Selected closure snapshot14core tests PASS/47imports/3config loads. No actual/inference/tuning. See docs/M3_URBAN_LIVE_CHECKPOINT.md. Separate approval required before corrected fresh actual1."
+        ],
+        [
+          13,
+          "## 2026-10-02 — B pre-observation boundary OFFLINE FIX VERIFIED / actual0"
+        ],
+        [
+          15,
+          "원본 ego-only-01 FAIL 보존. A retire후 다음B 관측/cache를 activation과 분리; control activation83.139991892/freshness.25/HSV/Controller/route/profile 불변. 도시전용 static+actor identity와 produced/insertion/consume monotonic 추가. 실제front_s/time 합성regression 수정전ABORT→수정후source13918 age.050000000745 소비, safety경계 유지. 활성화시 YELLOW제약은 계산하지만 cap이request보다커 mode즉시STOP_SIGNAL은 아님; 가까운위치STOP_SIGNAL 별도확인. 28PASS/1지도SKIP/exit0. 실제saved timeline1회구조replay:13918원RGB없어 픽셀재분류NOT_RUN,13919YELLOW를과거입력으로삽입하지않음. actual/추론/튜닝/commit/push/Notion0,staged0. 상세 docs/M3_URBAN_B_BOUNDARY_2026-10-02.md. 다음은사용자검토/별도actual승인대기. overshoot22.040km/h OPEN/90도완주미검증/curvelead연구PAUSED 유지."
+        ],
+        [
+          17,
+          "## 2026-10-02 — ego-only 도시주행 오프라인 READY / 연구 PAUSED"
+        ],
+        [
+          21,
+          "새 ego-only config/adapter/control/runner 및 session-local2신호 binding, junction188 전체차체 corridor, 기존profile·panel 연결. lead_enabled=False/lead=None, detector/좌측센서0, B2B 쌍 수집 계약상 전방Radar만 유지(제어입력아님). road5→road224 좌회전→road8/213점109.14m,20km/h/회전약10.25km/h. A stop52.318m/B104.267m, B activate83.140m; 실제 RGB/동적회전검증은 NOT_RUN. Windows 신규14+관련10=24PASS(exit0), local carla.Map만 사용/서버RPC0. URBAN_EGO_ONLY_LIVE_READY는 별도 승인된 첫 actual 준비 의미. 코드 미commit/미push, gain/모델/센서연구확장0. 문서 docs/M3_URBAN_EGO_ONLY_2026-10-02.md에 재개 명령/창·종료절차/미검증범위. 사용자 화면준비+freshactual1회 별도승인 전 대기."
+        ],
+        [
+          23,
+          "## 2026-10-02 — 도시 곡선 앞차 연구 checkpoint / PAUSED"
+        ],
+        [
+          31,
+          "다음 행동 하나: checkpoint 검토 후 후속 범위를 별도 승인한다. 승인된 GREEN384 및 RED512 LIMITED ACTUAL PASS를 분리 보존. 공용384 유지, 명시적512는 이번 RED 구성에만 검증됨. M2 COMPLETE/앞차·신호 기존 제한적 완료 유지, M3 전체·production 미검증. 별도 Git snapshot 핵심52/52 PASS, 추가 actual/추론/튜닝0. [checkpoint·재개법](docs/M3_RED512_CHECKPOINT_2026-10-01.md)."
+        ],
+        [
+          38,
+          "**이번512 RED+움직이는 앞차 LIMITED ACTUAL PASS 검토 및 선별checkpoint 승인 여부 결정.** 추가actual/튜닝/commit·push 자동진행없음. 기본384유지. [보고서](docs/M3_COMBINED_RED_512_2026-09-30.md)."
+        ]
+      ],
+      "local_contains_remote_latest_lines": false,
+      "current_section_exact_match": true,
+      "historical_line_difference": "Older research heading differs in existing uncommitted history; preserved, not current-state conflict."
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "remote_blob": "746e264db6bd1317cd210b03d0b32174d25afa3d",
+      "bytes": 84262,
+      "remote_latest_state_lines": [
+        [
+          507,
+          "단일접근로 LIMITED ACTUAL PASS만 보존. M2/앞차 기존완료 유지, M3전체완료 아님. 성공import의존성/config완결성 및 별도Git snapshot258tests/launcher23assertions PASS. 과거260/52/16은중복집합이며새actual0. 실패isolation/DX11/B3B5/autosave/raw/handoff제외. RED정지1.997588m와재출발후endpoint.745649m구분, RenderThread원인미확정/과거FAIL유지. [상세](M3_SIGNAL_CHECKPOINT_2026-09-29.md)."
+        ],
+        [
+          512,
+          "동일immutableRGB fanout, lead_enabledTrue, 기존support6/P10/median/.25s/GREEN2/Behavior·Controller 유지. WSL기존perception 환경(Windows신호단독과차이)에서 freshactual1회. 새runner `a.apply`/기존adapter `apply_control` 불일치로 첫startupcycle중단. 과거renderer·perception실패아님. Windows/WSL관련349/349각PASS는전체runner계약을커버하지못함. RGB31/Radar31/warmup10까지실제확보, detectprocessed0/normalcombinedcontrolNOT_EXERCISED. Cleanup/복원/postactor0/normalexit0/ports0. 실패후소스수정·재실행0. 다음은호출계약최소수정+실제첫cycleoffline경계검증하나. 과거PASS·FAIL그대로. [상세](M3_COMBINED_LEAD_SIGNAL_2026-09-29.md)."
+        ],
+        [
+          539,
+          "## 2026-09-30 — RED detector512 run-specific LIMITED ACTUAL PASS"
+        ],
+        [
+          546,
+          "RED 준비·진단·512 override의 의존성을 함께 보존. 공용384 및 기존 제어/추정기 유지. 214 실행 source hash 일치, runtime closure57 동일(줄바꿈 구분), snapshot52/52 PASS. 과거 두 RED FAIL과 비교 분석은 별도 보고서로 보존. GREEN384와 RED512 LIMITED ACTUAL PASS를 전이하지 않음. Actual/추론/튜닝0. [검증·환경·한계·재개법](M3_RED512_CHECKPOINT_2026-10-01.md)."
+        ],
+        [
+          549,
+          "## 2026-10-02 — ego-only 도시주행 오프라인 READY / 연구 PAUSED"
+        ],
+        [
+          553,
+          "새 ego-only config/adapter/control/runner 및 session-local2신호 binding, junction188 전체차체 corridor, 기존profile·panel 연결. lead_enabled=False/lead=None, detector/좌측센서0, B2B 쌍 수집 계약상 전방Radar만 유지(제어입력아님). road5→road224 좌회전→road8/213점109.14m,20km/h/회전약10.25km/h. A stop52.318m/B104.267m, B activate83.140m; 실제 RGB/동적회전검증은 NOT_RUN. Windows 신규14+관련10=24PASS(exit0), local carla.Map만 사용/서버RPC0. URBAN_EGO_ONLY_LIVE_READY는 별도 승인된 첫 actual 준비 의미. 코드 미commit/미push, gain/모델/센서연구확장0. 문서 docs/M3_URBAN_EGO_ONLY_2026-10-02.md에 재개 명령/창·종료절차/미검증범위. 사용자 화면준비+freshactual1회 별도승인 전 대기."
+        ],
+        [
+          555,
+          "## 2026-10-02 — B pre-observation boundary OFFLINE FIX VERIFIED / actual0"
+        ],
+        [
+          557,
+          "원본 ego-only-01 FAIL 보존. A retire후 다음B 관측/cache를 activation과 분리; control activation83.139991892/freshness.25/HSV/Controller/route/profile 불변. 도시전용 static+actor identity와 produced/insertion/consume monotonic 추가. 실제front_s/time 합성regression 수정전ABORT→수정후source13918 age.050000000745 소비, safety경계 유지. 활성화시 YELLOW제약은 계산하지만 cap이request보다커 mode즉시STOP_SIGNAL은 아님; 가까운위치STOP_SIGNAL 별도확인. 28PASS/1지도SKIP/exit0. 실제saved timeline1회구조replay:13918원RGB없어 픽셀재분류NOT_RUN,13919YELLOW를과거입력으로삽입하지않음. actual/추론/튜닝/commit/push/Notion0,staged0. 상세 docs/M3_URBAN_B_BOUNDARY_2026-10-02.md. 다음은사용자검토/별도actual승인대기. overshoot22.040km/h OPEN/90도완주미검증/curvelead연구PAUSED 유지."
+        ],
+        [
+          562,
+          "Original ego-only-01 FAIL; B boundary OFFLINE FIX VERIFIED; corrected actual NOT_RUN. Actual13918 RGB absent/B pre-observation visibility unverified,90-degree completion/B handling/endpoint unverified. Straight overshoot22.040094km/h OPEN, curve lead RESEARCH/PAUSED, M3 not complete. Selected closure snapshot14core tests PASS/47imports/3config loads. No actual/inference/tuning. See docs/M3_URBAN_LIVE_CHECKPOINT.md. Separate approval required before corrected fresh actual1."
+        ],
+        [
+          564,
+          "## 2026-10-02 — Urban ego-only 최종 validation: LIMITED ACTUAL PASS"
+        ],
+        [
+          566,
+          "m3urban-20261002-ego-only-02 = **URBAN EGO-ONLY LIMITED ACTUAL PASS**. Source4613276a88ec9794520aaa08860a603aaa9d2f43, actual 전후source/config/test282파일SHA256변경0. 직선→A RED12.10s정지/GREEN2재출발→90°좌회전·road8진출→B pre-observation/cache→activation에서source5191/age.050000000745s 정상소비→B RED1.000000015s정지. 여유1.997490m,최종sensor/GT0. collision/controlINVALID/ABORT0,command825/825/825,serverexit0/포트해제."
+        ],
+        [
+          568,
+          "B boundary는 OFFLINE FIX VERIFIED에서 이번limitedactual의실제동작확인으로진전. original ego-only-01 **FAIL preserved**. endpoint **NOT_EXERCISED**(B RED가정상종료조건). GT최고22.040094km/h overshoot **OPEN ISSUE/not tuned**,B UNKNOWN8cycle/SAFETY_STOP·FPS NOT_MEASURED 유지. curve lead **RESEARCH/PAUSED**,M3전체/production/30km/h/다중seed·날씨·교통검증아님. 상세 [최종 actual 보고서](M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md)."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_section_exact_match": true
+    },
+    {
+      "path": "docs/DEVELOPMENT_LOG.md",
+      "remote_blob": "17ad9c724d8f3d7fed1023d4f76b2bfef98dc295",
+      "bytes": 173203,
+      "remote_latest_state_lines": [
+        [
+          1052,
+          "단일접근로 LIMITED ACTUAL PASS만 보존. M2/앞차 기존완료 유지, M3전체완료 아님. 성공import의존성/config완결성 및 별도Git snapshot258tests/launcher23assertions PASS. 과거260/52/16은중복집합이며새actual0. 실패isolation/DX11/B3B5/autosave/raw/handoff제외. RED정지1.997588m와재출발후endpoint.745649m구분, RenderThread원인미확정/과거FAIL유지. [상세](M3_SIGNAL_CHECKPOINT_2026-09-29.md)."
+        ],
+        [
+          1057,
+          "동일immutableRGB fanout, lead_enabledTrue, 기존support6/P10/median/.25s/GREEN2/Behavior·Controller 유지. WSL기존perception 환경(Windows신호단독과차이)에서 freshactual1회. 새runner `a.apply`/기존adapter `apply_control` 불일치로 첫startupcycle중단. 과거renderer·perception실패아님. Windows/WSL관련349/349각PASS는전체runner계약을커버하지못함. RGB31/Radar31/warmup10까지실제확보, detectprocessed0/normalcombinedcontrolNOT_EXERCISED. Cleanup/복원/postactor0/normalexit0/ports0. 실패후소스수정·재실행0. 다음은호출계약최소수정+실제첫cycleoffline경계검증하나. 과거PASS·FAIL그대로. [상세](M3_COMBINED_LEAD_SIGNAL_2026-09-29.md)."
+        ],
+        [
+          1084,
+          "## 2026-09-30 — RED detector512 run-specific LIMITED ACTUAL PASS"
+        ],
+        [
+          1091,
+          "RED 준비·진단·512 override의 의존성을 함께 보존. 공용384 및 기존 제어/추정기 유지. 214 실행 source hash 일치, runtime closure57 동일(줄바꿈 구분), snapshot52/52 PASS. 과거 두 RED FAIL과 비교 분석은 별도 보고서로 보존. GREEN384와 RED512 LIMITED ACTUAL PASS를 전이하지 않음. Actual/추론/튜닝0. [검증·환경·한계·재개법](M3_RED512_CHECKPOINT_2026-10-01.md)."
+        ],
+        [
+          1094,
+          "## 2026-10-02 — ego-only 도시주행 오프라인 READY / 연구 PAUSED"
+        ],
+        [
+          1098,
+          "새 ego-only config/adapter/control/runner 및 session-local2신호 binding, junction188 전체차체 corridor, 기존profile·panel 연결. lead_enabled=False/lead=None, detector/좌측센서0, B2B 쌍 수집 계약상 전방Radar만 유지(제어입력아님). road5→road224 좌회전→road8/213점109.14m,20km/h/회전약10.25km/h. A stop52.318m/B104.267m, B activate83.140m; 실제 RGB/동적회전검증은 NOT_RUN. Windows 신규14+관련10=24PASS(exit0), local carla.Map만 사용/서버RPC0. URBAN_EGO_ONLY_LIVE_READY는 별도 승인된 첫 actual 준비 의미. 코드 미commit/미push, gain/모델/센서연구확장0. 문서 docs/M3_URBAN_EGO_ONLY_2026-10-02.md에 재개 명령/창·종료절차/미검증범위. 사용자 화면준비+freshactual1회 별도승인 전 대기."
+        ],
+        [
+          1100,
+          "## 2026-10-02 — B pre-observation boundary OFFLINE FIX VERIFIED / actual0"
+        ],
+        [
+          1102,
+          "원본 ego-only-01 FAIL 보존. A retire후 다음B 관측/cache를 activation과 분리; control activation83.139991892/freshness.25/HSV/Controller/route/profile 불변. 도시전용 static+actor identity와 produced/insertion/consume monotonic 추가. 실제front_s/time 합성regression 수정전ABORT→수정후source13918 age.050000000745 소비, safety경계 유지. 활성화시 YELLOW제약은 계산하지만 cap이request보다커 mode즉시STOP_SIGNAL은 아님; 가까운위치STOP_SIGNAL 별도확인. 28PASS/1지도SKIP/exit0. 실제saved timeline1회구조replay:13918원RGB없어 픽셀재분류NOT_RUN,13919YELLOW를과거입력으로삽입하지않음. actual/추론/튜닝/commit/push/Notion0,staged0. 상세 docs/M3_URBAN_B_BOUNDARY_2026-10-02.md. 다음은사용자검토/별도actual승인대기. overshoot22.040km/h OPEN/90도완주미검증/curvelead연구PAUSED 유지."
+        ],
+        [
+          1107,
+          "Original ego-only-01 FAIL; B boundary OFFLINE FIX VERIFIED; corrected actual NOT_RUN. Actual13918 RGB absent/B pre-observation visibility unverified,90-degree completion/B handling/endpoint unverified. Straight overshoot22.040094km/h OPEN, curve lead RESEARCH/PAUSED, M3 not complete. Selected closure snapshot14core tests PASS/47imports/3config loads. No actual/inference/tuning. See docs/M3_URBAN_LIVE_CHECKPOINT.md. Separate approval required before corrected fresh actual1."
+        ],
+        [
+          1109,
+          "## 2026-10-02 — Urban ego-only 최종 validation: LIMITED ACTUAL PASS"
+        ],
+        [
+          1111,
+          "m3urban-20261002-ego-only-02 = **URBAN EGO-ONLY LIMITED ACTUAL PASS**. Source4613276a88ec9794520aaa08860a603aaa9d2f43, actual 전후source/config/test282파일SHA256변경0. 직선→A RED12.10s정지/GREEN2재출발→90°좌회전·road8진출→B pre-observation/cache→activation에서source5191/age.050000000745s 정상소비→B RED1.000000015s정지. 여유1.997490m,최종sensor/GT0. collision/controlINVALID/ABORT0,command825/825/825,serverexit0/포트해제."
+        ],
+        [
+          1113,
+          "B boundary는 OFFLINE FIX VERIFIED에서 이번limitedactual의실제동작확인으로진전. original ego-only-01 **FAIL preserved**. endpoint **NOT_EXERCISED**(B RED가정상종료조건). GT최고22.040094km/h overshoot **OPEN ISSUE/not tuned**,B UNKNOWN8cycle/SAFETY_STOP·FPS NOT_MEASURED 유지. curve lead **RESEARCH/PAUSED**,M3전체/production/30km/h/다중seed·날씨·교통검증아님. 상세 [최종 actual 보고서](M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md)."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_section_exact_match": true
+    },
+    {
+      "path": "docs/M3_URBAN_EGO_ONLY_CORRECTED_ACTUAL_2026-10-02.md",
+      "remote_blob": "db56a4df98a8833f7944d6f8dd71fabc9a046f2a",
+      "bytes": 10294,
+      "remote_latest_state_lines": [
+        [
+          1,
+          "# Urban ego-only corrected actual — 2026-10-02"
+        ],
+        [
+          5,
+          "**m3urban-20261002-ego-only-02 — URBAN EGO-ONLY LIMITED ACTUAL PASS**"
+        ],
+        [
+          30,
+          "|최고속도|sensor **22.019349** / GT **22.040094km/h**|"
+        ],
+        [
+          40,
+          "|endpoint stop|**NOT_EXERCISED**; B RED 정상정지가 이번 정상 종료 조건|"
+        ],
+        [
+          62,
+          "**B boundary = OFFLINE FIX VERIFIED → 이번 corrected LIMITED ACTUAL PASS에서 실제 동작 확인.** 모든 경로·가시성에서의 성공으로 일반화하지 않는다."
+        ],
+        [
+          76,
+          "- Runner 시작/완료: 2026-10-02 14:06:22.663078 /14:07:31.445877 KST."
+        ],
+        [
+          78,
+          "- 생성시각 UTC: 2026-10-02T05:05:39.2599979Z."
+        ],
+        [
+          98,
+          "이번 결과는 단일 Town02 지정 경로의 **LIMITED ACTUAL PASS**다. M3 전체 완료, production/general urban driving,30km/h, multi-seed/weather/traffic robustness는 미검증이다. lead_enabled=False이며 curve lead perception은 **RESEARCH / PAUSED**다. endpoint stop은 **NOT_EXERCISED**다."
+        ],
+        [
+          100,
+          "GT max22.040094km/h overshoot는 **OPEN ISSUE / not tuned**. B UNKNOWN8cycle 및 SAFETY_STOP, 화면FPS NOT_MEASURED를 유지한다. 최종 속도0은 이번 run의 사실이며 일반적인 완전정지 품질 보장이 아니다."
+        ]
+      ],
+      "local_contains_remote_latest_lines": true,
+      "current_document_exact_match": true
+    }
+  ],
+  "raw_exists_only": [
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02/result.json",
+      "exists": true,
+      "bytes": 21078
+    },
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02-checks/assessment.json",
+      "exists": true,
+      "bytes": 10655
+    },
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02-checks/source-manifest.json",
+      "exists": true,
+      "bytes": 30030
+    },
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02-server/server-observation.json",
+      "exists": true,
+      "bytes": 1025
+    },
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02-checks/close.ps1",
+      "exists": true,
+      "bytes": 1996
+    },
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02-checks/server-close.json",
+      "exists": true,
+      "bytes": 406
+    }
+  ],
+  "dirty_before": {
+    "NEXT_ACTIONS.md": "a070e90abb47fe4b82f50f9c9839882e4deb473d00e202a2c786f007f1fcbdec",
+    "STATUS.md": "2e49ce5fbdee3f15e2a9952a9d588d1249a25a3348a2af30b3e87f39fb2f9c8f",
+    "docs/DAILY_PROGRESS_2026-09-15.md": "203f24fea71f21d93d815c490678e45e94097d21c4469ab79e6344210ed07d1f",
+    "docs/DECISIONS.md": "01c5c2fdf2bcb78beab7e2d6456a3cb35be114d12562f71ccb0828f934cd8e8a",
+    "docs/DEVELOPMENT_LOG.md": "acf0e7dbba8116a7c2a10ba7f1a503166a81593f25c31ea9110abe8dac6fb93d",
+    "scripts/start_m1_town02.ps1": "55de9018d053c281279c045fe8458c1bd45a2f33aebc01f25fcaf973cb9bfcdf",
+    "src/autonomy/adapters/m3_signal_adapter.py": "abb517c0491e12079e6e10ebc4b8fa2037118e3ff24ef06375600f3d7592b7f9",
+    "tests/test_m1_launcher.ps1": "4fae10024a524c90ae0a9401f12ff2d1b9c1bb900cba0ebc0c086708624c55ca",
+    "CHATGPT_HANDOFF.md": "fecf436b880b41924ec5c855eb528cd1acf6eb5ece30fdea7b5cdd486637a26a",
+    "docs/DAILY_PROGRESS_2026-09-14.md": "016d37059db453263e5185a6407fcb9a09f6defc05dd570148f5534757473edc",
+    "docs/DAILY_PROGRESS_2026-09-16.md": "212d4900612455e63bbf76d159ba16eeb967e4693ac1727351916e1014d26c93",
+    "docs/DAILY_PROGRESS_2026-09-17.md": "59fe215302f535f279a714010cae8dd8c37e7fc22e02dd148d55c6e774090fe2",
+    "docs/DAILY_PROGRESS_2026-09-21.md": "fd34ac26c818e004057e83d55b57f7f44051def3272bd8a602524f9c5efd62f9",
+    "docs/M1_C_2026-09-14_RESULT.md": "6413931d56fe8a47701344d818e04fc956302a16501270f5dbbca60dc5dec884",
+    "docs/M1_C_2026-09-14_SUMMARY.json": "a5281c52d92344b2b44658580dd6a0371919ab287a19a805deca3799c7fe0ec5",
+    "docs/M1_DEVELOPMENT_RECONSTRUCTION_2026-09-14.md": "d7da4b063ff7ef29df65ee9db016ea91ff65e2cad302d464f8db6fcb764b5c86",
+    "docs/M1_HISTORY_EVIDENCE_2026-09-14.json": "3a8b760411de0a5035c4bca9440216b46988717f4b0af5694e31384a199700d3",
+    "docs/M1_MAP_RESTORE_ANALYSIS.md": "2154c4626aaed1d0544cadbde8e1565d03d819a823c4dc74ec5fa1f6f2784ffc",
+    "docs/M1_N1_APPROVAL_SCOPE.md": "a7056372cc8e30ab9c44ea3f2c17e68be685bb5525315762a5e107d70b24aec7",
+    "docs/M1_N1_EXEC_FORMAT_BLOCKED_2026-09-14.md": "7e3356e4dde4865b500ed4c8a93aeecbd13b911adc5fa6989101df338af62eb8",
+    "docs/M1_N1_EXISTING_SERVER_RESUME_SCOPE.md": "5ff02170eb178ca718e662fe2b040f952f21f723820c3011eff192784d82778d",
+    "docs/M1_N1_INTEROP_BLOCKED_2026-09-14.json": "b05d18683d42de79628a428482f7157a98d195376190f7ac1af99af7fd382292",
+    "docs/M1_N1_INTEROP_BLOCKED_2026-09-14.md": "d1a4597aa0c448985b5f79dcd16db9b908929ba64a0f7423761e7e492b79b8be",
+    "docs/M1_N1_MODE_PREFLIGHT_BLOCKED_2026-09-14.json": "e7993d5f00f39610cfb543cca7ba17f5320df7f16fba91482a987de3d4f08e82",
+    "docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.json": "33d5601a4577553210037cc8fc9406ed0924b9dc7f700a3a4c60a67543e094fd",
+    "docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.md": "c6deeaa5e8ba5e69ae7681d406574b8d4f26ca5f8e9e0b294b81c8a0e4fcb218",
+    "docs/M1_N1_REOPEN_RESULT_2026-09-14.md": "a54f5b1dac9fa84c921cac4bef0a0e5d58a9a6bfae332c2a97364bb40318a9aa",
+    "docs/M1_N1_SERVER_ABSENT_2026-09-14.json": "bbd968962d712d892c0537dcf283ce7846858b44536e988473ad1b02842e4313",
+    "docs/M1_N1_SITE_PREFLIGHT_BLOCKED_2026-09-14.json": "32b7e76f453282bd82d1827cf7e39dbc1a6a1994973646013eec281db778781f",
+    "docs/M1_N1_TIMESTAMP_BLOCKED_2026-09-14.md": "e390bb505a512043a324178cdca2c9016feddb52afa33ab419c445fbca1ba3d3",
+    "docs/M1_PRE_C_FIX_PLAN.md": "48a0458aabbcb5c32ebec8c5a93dcb3714e12cdbb0d2c2c3ea8bf5df2a7fd468",
+    "docs/M1_PRE_C_FIX_RESULT.md": "7b16ab874d8b28194a526fa23baa2942fa67ca06558a060f1e6564f2f5d0eb5f",
+    "docs/M1_PRE_C_TEST_EVIDENCE.json": "523f6c0edc132dcd09b1532692ff00bd8ecdb5b8e56adb5263fb58c7b9b80b8a",
+    "docs/M1_RESUME_A_RESULT.md": "2f214273af73ae7ec1339a5737b606a493dc8accdd34cecab54eb96c5be8d3b6",
+    "docs/M1_RESUME_SCOPE.md": "530cfa35398513716162a61b766d0b70f4287829e6c20ddd4a8b8d87e6a47a85",
+    "docs/M1_TIMESTAMP_FIX_EVIDENCE.json": "dde367adaf5b56c8be1521b4bdced526881ecfccee72542759d0d4b82bdddf84",
+    "docs/M1_TIMESTAMP_FIX_PLAN.md": "b94bd47611021b4038ee8355ddc8d097383258e9bf98821235e7e42763f5762a",
+    "docs/M1_TIMESTAMP_FIX_RESULT.md": "97a44302ad0e1f7ea137adf9192121d740b241a32ebf564e882b7c4a29aea13a",
+    "docs/M1_TOWN02_API_PREP_EVIDENCE.json": "15747e1c979ec68b1816436d33b67e9ff508758c75937161636d2aeb09ca150b",
+    "docs/M1_TOWN02_API_PREP_RESULT.md": "0daf4d8ed2fccdbd6545f8ef6031f3c23dc8561ac8740c8ccda2bdf1d8d71382",
+    "docs/M1_TOWN02_OPERATION_PLAN.md": "d82f34bc90642dad00d83951ab956d082aa266a4ecc52b06de276eeadc4fe65f",
+    "docs/M1_TOWN02_PREFLIGHT_PLAN.md": "0e6c1c87bc50527ba75ea95175a9b26ce842d274854558e753a9f664fe4f8d04",
+    "docs/M1_TOWN02_PREFLIGHT_RESULT.md": "19bbcf89691ac730681f3c42bb8e3a3ae95e3ede9a136a1f1af7f4af17e2dadf",
+    "docs/M1_TOWN02_PREFLIGHT_TEST_EVIDENCE.json": "b2fef0bd61f991fa7d2c0c828f5654f931f8f7d84c09b89207b7c1b6e17e8d57",
+    "docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.json": "2abf509847dff9469f3765ea2cfa5f6910ad59131baa74e6f6bd2758882e4c85",
+    "docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.md": "fc25881c8758e7f60a8e6eca319051dcf87985a56760470de317f7d9178527d2",
+    "docs/M1_WINDOWS_SERVER_IDENTITY_2026-09-14.json": "87cee101376350c8b768aeb0819e256f0ccb40c6bc6e86dab0abf9affa7fea00",
+    "docs/M2_C1_EVIDENCE_2026-09-17.json": "75fb0b12d5053478fcf50734c998607184a37b484368be6a76c45dcdb7c687a2",
+    "docs/M2_C1_FIRST_RUN_2026-09-17.md": "aa8e5f1918f0c24b80270236e18af6ba569693ad06b1f00becdc50f0eeb60f0e",
+    "docs/M2_C1_RECOVERY_EVIDENCE_2026-09-17.json": "4476b021981deeb5303b13ff117c24562685ac483cfe78e44dd14efc104ec972",
+    "docs/M2_C1_RETRY01_2026-09-17.md": "69f3ee0116cbf66aedd7714c0c6f7d68b8662ebb7f6b528b603fa369cc5f9b9f",
+    "docs/M2_C1_RETRY02_2026-09-17.md": "15ac9bf03798e06d2615a34753b1b7338e63c2ece48e1d8523671f51fdd668c1",
+    "docs/M3_B3B5_DETECTOR_CONFIDENCE_CALIBRATION_2026-09-23.md": "22788dabb43a3cfdd36a9ee57a6bb2b9960d3389a64953b4321f69a648c66976",
+    "docs/M3_RED512_VIEW_2026-10-01.md": "98e8db1d205548d84c9c61d8587f9ec91c5bc2347962b0fe1205f3bbe82ed664",
+    "docs/M3_SIGNAL_RGB_ABSENCE_2026-09-28.md": "88299cc514bcb8ff7968ac2bd019d4c11dc9085009e49cb4fc254c5859ca7b6b",
+    "docs/M3_SIGNAL_RGB_NO_LISTEN02_2026-09-28.md": "f0f3e4e62aa7c6e28d7ab66070bbd68a9cbf7a0f56d086e4156826f01db58a76",
+    "docs/M3_SIGNAL_RGB_NO_LISTEN_2026-09-28.md": "ffbbc7f5b6d7deccd40f83fe08c7fd6cdc8bb7ce93646f983206e3996bf3cf96",
+    "docs/M3_SIGNAL_RGB_RECOVERY_2026-09-28.md": "5785473b9c9f8a25ee7c0bce5973e8a9e4156bc5f3dd8a57b61f802fc92fe2ed",
+    "docs/M3_SIGNAL_RGB_RECOVERY_RECORD_ONLY_2026-09-28.md": "9d0d43260223320cce0868ad94b293eda8aa6b44954ea35e9e2649fe0cf10d05",
+    "docs/M3_SIGNAL_RGB_TELEMETRY_FIX_2026-09-28.md": "d73aa4ec674c21bc38c51f3b91e10d1d7407d393997e4fb5fda947066c9504bb",
+    "docs/M3_SIGNAL_ROAD15_CANONICAL_RGB_2026-09-29.md": "34c511d62fc59f75b6456b86881cf43a779179b3300cb712d5265a3140acba05",
+    "docs/M3_SIGNAL_SHADOW03_2026-09-28.md": "05be42cf3efaa075eae8a5b667410fa6f9e2dd84c58ec6b1a8c58cdb6f214291",
+    "docs/NOTION_DAILY_UPDATE_PENDING_2026-09-17.md": "fa490e40edd855e6e32b0e7f042d5b0ab1ae7ad22201a343d292008226dfff95",
+    "docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.json": "c569fa16f56083e9e2b90be32b5c8dfa68dccdddff09ce6bb88100e38aff34bc",
+    "docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.md": "34c4e6f4b071ce3eadc3aaa21113b3fdf2338e72c6f8b9747711d3baac905446",
+    "docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.json": "2e0e7a8d1d66556aab790ed460657de8c016b9d281640b7a43a1a880a2e0c290",
+    "docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.md": "bdcd5bf6703ebf1653e9e9000d4ee3026a640ffb9846149a77d1da0119344072",
+    "docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.json": "0cfa21b2496e0aa24f0fe3fe7920bfca1af7551c38b3c1a1a68ddd8423d21e45",
+    "docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.md": "989026f7f74094fd2a50089e28e546eb0839bb2773f53697754b3c7de6e7411f",
+    "scripts/analyze_m3_confidence.py": "c215304b8f40c74a367cc214ec1ab6bbb6504f5bf29fc96109e8f461a10188f5",
+    "scripts/check_m3_signal_route.py": "2a0c8afb4732a2b92a27b9a92e3fa542314da65c4da92eda4ace5874f43aaba8",
+    "scripts/run_m1_windows_session.ps1": "22d739ef49b8da85c8203d01c40539ccc6651b5d135b69761ad0a7021219d176",
+    "scripts/run_m3_signal_recovery.py": "de454e4c9094e2080c8502241c6b6c0a7d88088a5d057f7928ecd68e7869b6ea",
+    "scripts/run_m3_signal_rgb_absence.py": "b3fde49637f530394878a5933fd00dcc9aa9648f763af99a916435f7a5a8df24",
+    "scripts/run_m3_signal_rgb_no_listen.py": "c46b3e68f5ca6c840c3436a6927041e99dc6b1bf94fd1142e5775327d119c063",
+    "src/autonomy/adapters/m3_signal_recovery.py": "cdb593f48930aa0ccf014c05b3188b2f972a0f9daac45206b9cc9d6c49d36ab3",
+    "src/autonomy/m3_signal_collection.py": "c43a9a52fe7481d92c49b422c06419ef52b5f4e9aa6c8b74ce67d2e08301083a",
+    "tests/test_m1_windows_session.ps1": "146899010a4c1eacc455193a4fe1821d81c6190c90f5ad9a852f408fa5227585",
+    "tests/test_m3_confidence_analysis.py": "5276c1cee4ddb712f308661587bca5d47afa5b69e760f1d8b3d7df8cd02dfca4",
+    "tests/test_m3_signal_recovery.py": "e7d0ad1758d66a81a5ced2b6710565791f691d9f0f92db2c04baafef5e5125a0",
+    "tests/test_m3_signal_rgb_absence.py": "7646f8fcb20a7ca93ce7a2429fe3bc4e4ef0981281372fb1200e07676fadad35",
+    "tests/test_m3_signal_telemetry.py": "d57118024d8e6b5818ff9a92e4699c77e7f2431bb1b2843af50ae6389ff6dada"
+  },
+  "status_before": [
+    " M NEXT_ACTIONS.md",
+    " M STATUS.md",
+    " M docs/DAILY_PROGRESS_2026-09-15.md",
+    " M docs/DECISIONS.md",
+    " M docs/DEVELOPMENT_LOG.md",
+    " M scripts/start_m1_town02.ps1",
+    " M src/autonomy/adapters/m3_signal_adapter.py",
+    " M tests/test_m1_launcher.ps1",
+    "?? CHATGPT_HANDOFF.md",
+    "?? docs/DAILY_PROGRESS_2026-09-14.md",
+    "?? docs/DAILY_PROGRESS_2026-09-16.md",
+    "?? docs/DAILY_PROGRESS_2026-09-17.md",
+    "?? docs/DAILY_PROGRESS_2026-09-21.md",
+    "?? docs/M1_C_2026-09-14_RESULT.md",
+    "?? docs/M1_C_2026-09-14_SUMMARY.json",
+    "?? docs/M1_DEVELOPMENT_RECONSTRUCTION_2026-09-14.md",
+    "?? docs/M1_HISTORY_EVIDENCE_2026-09-14.json",
+    "?? docs/M1_MAP_RESTORE_ANALYSIS.md",
+    "?? docs/M1_N1_APPROVAL_SCOPE.md",
+    "?? docs/M1_N1_EXEC_FORMAT_BLOCKED_2026-09-14.md",
+    "?? docs/M1_N1_EXISTING_SERVER_RESUME_SCOPE.md",
+    "?? docs/M1_N1_INTEROP_BLOCKED_2026-09-14.json",
+    "?? docs/M1_N1_INTEROP_BLOCKED_2026-09-14.md",
+    "?? docs/M1_N1_MODE_PREFLIGHT_BLOCKED_2026-09-14.json",
+    "?? docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.json",
+    "?? docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.md",
+    "?? docs/M1_N1_REOPEN_RESULT_2026-09-14.md",
+    "?? docs/M1_N1_SERVER_ABSENT_2026-09-14.json",
+    "?? docs/M1_N1_SITE_PREFLIGHT_BLOCKED_2026-09-14.json",
+    "?? docs/M1_N1_TIMESTAMP_BLOCKED_2026-09-14.md",
+    "?? docs/M1_PRE_C_FIX_PLAN.md",
+    "?? docs/M1_PRE_C_FIX_RESULT.md",
+    "?? docs/M1_PRE_C_TEST_EVIDENCE.json",
+    "?? docs/M1_RESUME_A_RESULT.md",
+    "?? docs/M1_RESUME_SCOPE.md",
+    "?? docs/M1_TIMESTAMP_FIX_EVIDENCE.json",
+    "?? docs/M1_TIMESTAMP_FIX_PLAN.md",
+    "?? docs/M1_TIMESTAMP_FIX_RESULT.md",
+    "?? docs/M1_TOWN02_API_PREP_EVIDENCE.json",
+    "?? docs/M1_TOWN02_API_PREP_RESULT.md",
+    "?? docs/M1_TOWN02_OPERATION_PLAN.md",
+    "?? docs/M1_TOWN02_PREFLIGHT_PLAN.md",
+    "?? docs/M1_TOWN02_PREFLIGHT_RESULT.md",
+    "?? docs/M1_TOWN02_PREFLIGHT_TEST_EVIDENCE.json",
+    "?? docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.json",
+    "?? docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.md",
+    "?? docs/M1_WINDOWS_SERVER_IDENTITY_2026-09-14.json",
+    "?? docs/M2_C1_EVIDENCE_2026-09-17.json",
+    "?? docs/M2_C1_FIRST_RUN_2026-09-17.md",
+    "?? docs/M2_C1_RECOVERY_EVIDENCE_2026-09-17.json",
+    "?? docs/M2_C1_RETRY01_2026-09-17.md",
+    "?? docs/M2_C1_RETRY02_2026-09-17.md",
+    "?? docs/M3_B3B5_DETECTOR_CONFIDENCE_CALIBRATION_2026-09-23.md",
+    "?? docs/M3_RED512_VIEW_2026-10-01.md",
+    "?? docs/M3_SIGNAL_RGB_ABSENCE_2026-09-28.md",
+    "?? docs/M3_SIGNAL_RGB_NO_LISTEN02_2026-09-28.md",
+    "?? docs/M3_SIGNAL_RGB_NO_LISTEN_2026-09-28.md",
+    "?? docs/M3_SIGNAL_RGB_RECOVERY_2026-09-28.md",
+    "?? docs/M3_SIGNAL_RGB_RECOVERY_RECORD_ONLY_2026-09-28.md",
+    "?? docs/M3_SIGNAL_RGB_TELEMETRY_FIX_2026-09-28.md",
+    "?? docs/M3_SIGNAL_ROAD15_CANONICAL_RGB_2026-09-29.md",
+    "?? docs/M3_SIGNAL_SHADOW03_2026-09-28.md",
+    "?? docs/NOTION_DAILY_UPDATE_PENDING_2026-09-17.md",
+    "?? docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.json",
+    "?? docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.md",
+    "?? docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.json",
+    "?? docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.md",
+    "?? docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.json",
+    "?? docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.md",
+    "?? scripts/analyze_m3_confidence.py",
+    "?? scripts/check_m3_signal_route.py",
+    "?? scripts/run_m1_windows_session.ps1",
+    "?? scripts/run_m3_signal_recovery.py",
+    "?? scripts/run_m3_signal_rgb_absence.py",
+    "?? scripts/run_m3_signal_rgb_no_listen.py",
+    "?? src/autonomy/adapters/m3_signal_recovery.py",
+    "?? src/autonomy/m3_signal_collection.py",
+    "?? tests/test_m1_windows_session.ps1",
+    "?? tests/test_m3_confidence_analysis.py",
+    "?? tests/test_m3_signal_recovery.py",
+    "?? tests/test_m3_signal_rgb_absence.py",
+    "?? tests/test_m3_signal_telemetry.py",
+    ""
+  ],
+  "sha": "8f9914a86d1f831563b457260b7f434609dbcb03"
+}

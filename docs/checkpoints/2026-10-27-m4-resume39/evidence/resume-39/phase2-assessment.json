@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "classification": "EXPECTED_FAIL_CLOSED",
+  "cleanup_status": "PASS",
+  "cleanup_errors": [],
+  "safety_errors": [],
+  "fidelity_errors": [],
+  "missing_evidence": [],
+  "infrastructure_errors": [],
+  "normal_samples": 4,
+  "blocked_suffix": 159,
+  "timeout_verified": true,
+  "timeouts": [
+    {
+      "role": "peer",
+      "anchor": 12.414817305,
+      "pending": 12.601221142,
+      "reason": "STREAM_TIMEOUT",
+      "deadline": 12.614817304999999,
+      "detected": 12.614851575,
+      "closed": false
+    }
+  ],
+  "pacing": [
+    {
+      "request_id": "request-1",
+      "target_s": 12.044135311,
+      "publish_s": 12.044135311,
+      "interval_s": null,
+      "interval_error_s": null,
+      "drift_s": 0.0
+    },
+    {
+      "request_id": "request-2",
+      "target_s": 12.12841822499997,
+      "publish_s": 12.132761972,
+      "interval_s": 0.08862666100000105,
+      "interval_error_s": 0.0043437470000302625,
+      "drift_s": 0.0043437470000302625
+    },
+    {
+      "request_id": "request-3",
+      "target_s": 12.312761503999988,
+      "publish_s": 12.320088698,
+      "interval_s": 0.18732672599999844,
+      "interval_error_s": 0.0029834469999805435,
+      "drift_s": 0.007327194000010806
+    },
+    {
+      "request_id": "request-4",
+      "target_s": 12.391865559999994,
+      "publish_s": 12.40432266,
+      "interval_s": 0.08423396200000077,
+      "interval_error_s": 0.005129905999995188,
+      "drift_s": 0.012457100000005994
+    },
+    {
+      "request_id": "request-5",
+      "target_s": 12.587921843000013,
+      "publish_s": 12.602965317,
+      "interval_s": 0.1986426570000006,
+      "interval_error_s": 0.0025863739999820723,
+      "drift_s": 0.015043473999988066
+    }
+  ],
+  "rtt_s": [
+    0.013689328999999972,
+    0.013978791000001323,
+    0.013998740999999981,
+    0.014585421999999681
+  ],
+  "timeout_fail_closed_test": "PASS",
+  "violations": {
+    "post_deadline_step": 0,
+    "post_abort_step": 0,
+    "expired_consume": 0,
+    "post_abort_request": 0,
+    "reply_publish_after_deadline_or_abort": 0
+  },
+  "decode_timing": "NOT_VERIFIED: endpoint/admission observed; decode internals unchanged",
+  "vehicle_apply": 0,
+  "carla": "NOT_RUN",
+  "supervisor_error": null,
+  "forced": [],
+  "exit_codes": {
+    "core": 0,
+    "peer": 0
+  },
+  "owned_residual_pids": [],
+  "elapsed_s": 3.723212362,
+  "sources_unchanged": true,
+  "normal_consumed": 4,
+  "normal_frames": [
+    112727,
+    112730
+  ],
+  "published_requests": 5,
+  "core_steps": 5,
+  "not_consumed": 159,
+  "never_published_suffix": 158,
+  "published_but_not_consumed": [
+    "request-5"
+  ],
+  "interpretation": "Expected stream timeout safety stop, not 163-request completion or vehicle braking",
+  "source_sha256": {
+    "results/analysis/2026-10-12-m4-system-integration/resume-39/phase2/actual-01/assessment.json": "31d2f06bc853be8b6aaa3ebf928be723258c9e6b55868caa85a036a45632e895",
+    "results/analysis/2026-10-12-m4-system-integration/resume-39/phase2/actual-01/peer-result.json": "2ba9e620009c3b6c4f316410267e98c97091b91ed067339907f613168a501b7a",
+    "results/analysis/2026-10-12-m4-system-integration/resume-39/phase2/actual-01/core-result.json": "6e06074902f3125493dba8700051f8c08b0bef5bfba6d03fed3cd76099dbdc8c",
+    "results/analysis/2026-10-12-m4-system-integration/resume-39/phase2/actual-01/manifest.json": "bcd30e5938bc591ceab203a1308c3b3b3b0edaff461473b497924f9c9818929b"
+  }
+}

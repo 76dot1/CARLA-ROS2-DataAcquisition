@@ -1,0 +1,10 @@
+{
+  "deceleration": ">=3 consecutive strict signal-dominant approach samples, >=0.10s; actual lead route speed >0.05 and forward displacement >0.005m; ego sensor/GT and target decrease. No 1s decel gate.",
+  "stop": "sensor/GT ego <=0.2 m/s continuously >=1s; normal only; lead termination hold after RED+16s planned brake only",
+  "phase_clock": "GREEN2 consume to RED consume [12.5,13.25]; source and monotonic distinct",
+  "evidence": "periodic full capacity13->10; event4->7; same total bytes; actual next consumed image explicitly distinct from trigger frame, same-frame association only",
+  "body": "exact local corners from original successful MKZ config; all actual corners road15/lane1/nonjunction and margins; mismatch abort",
+  "actual_budget": 1,
+  "renderer": "Default, RHI RECORD_ONLY",
+  "config_unchanged": true
+}

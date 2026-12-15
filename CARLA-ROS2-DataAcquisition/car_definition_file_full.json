@@ -1,0 +1,615 @@
+{
+    "objects": [
+        {
+            "type": "sensor.pseudo.traffic_lights",
+            "id": "traffic_lights"
+        },
+        {
+            "type": "sensor.pseudo.objects",
+            "id": "objects"
+        },
+        {
+            "type": "sensor.pseudo.actor_list",
+            "id": "actor_list"
+        },
+        {
+            "type": "sensor.pseudo.markers",
+            "id": "markers"
+        },
+        {
+            "type": "sensor.pseudo.opendrive_map",
+            "id": "map"
+        },
+        {
+            "type": "vehicle.dodge.charger_2020",
+            "id": "hero",
+            "sensors": [
+                {
+                    "type": "sensor.camera.rgb",
+                    "id": "rgb_front",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "image_size_x": 1280,
+                    "image_size_y": 768,
+                    "fov": 90.0
+                },
+                {
+                    "type": "sensor.camera.semantic_segmentation",
+                    "id": "semantic_segmentation_front_normal",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "fov": 90.0,
+                    "image_size_x": 1280,
+                    "image_size_y": 768
+                },
+                {
+                    "type": "sensor.camera.depth",
+                    "id": "depth_front_normal",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "fov": 90.0,
+                    "image_size_x": 1280,
+                    "image_size_y": 768
+                },
+                {
+                    "type": "sensor.camera.rgb",
+                    "id": "rgb_view",
+                    "spawn_point": {
+                        "x": -4.5,
+                        "y": 0.0,
+                        "z": 2.8,
+                        "roll": 0.0,
+                        "pitch": 20.0,
+                        "yaw": 0.0
+                    },
+                    "image_size_x": 1024,
+                    "image_size_y": 768,
+                    "fov": 90.0,
+                    "attached_objects": [
+                        {
+                            "type": "actor.pseudo.control",
+                            "id": "control"
+                        }
+                    ]
+                },
+                {
+                    "type": "sensor.lidar.ray_cast",
+                    "id": "lidar",
+                    "spawn_point": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 2.4,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "range": 50,
+                    "channels": 32,
+                    "points_per_second": 320000,
+                    "upper_fov": 2.0,
+                    "lower_fov": -26.8,
+                    "rotation_frequency": 20,
+                    "noise_stddev": 0.0
+                },
+                {
+                    "type": "sensor.lidar.ray_cast_semantic",
+                    "id": "semantic_lidar",
+                    "spawn_point": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 2.4,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "range": 50,
+                    "channels": 32,
+                    "points_per_second": 320000,
+                    "upper_fov": 2.0,
+                    "lower_fov": -26.8,
+                    "rotation_frequency": 20
+                },
+                {
+                    "type": "sensor.other.radar",
+                    "id": "radar_front",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "horizontal_fov": 30.0,
+                    "vertical_fov": 10.0,
+                    "points_per_second": 1500,
+                    "range": 100.0
+                },
+                {
+                    "type": "sensor.camera.semantic_segmentation",
+                    "id": "semantic_segmentation_front",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "fov": 90.0,
+                    "image_size_x": 400,
+                    "image_size_y": 70
+                },
+                {
+                    "type": "sensor.camera.depth",
+                    "id": "depth_front",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "fov": 90.0,
+                    "image_size_x": 400,
+                    "image_size_y": 70
+                },
+                {
+                    "type": "sensor.camera.dvs",
+                    "id": "dvs_front",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "fov": 90.0,
+                    "image_size_x": 400,
+                    "image_size_y": 70,
+                    "positive_threshold": 0.3,
+                    "negative_threshold": 0.3,
+                    "sigma_positive_threshold": 0.0,
+                    "sigma_negative_threshold": 0.0,
+                    "use_log": true,
+                    "log_eps": 0.001
+                },
+                {
+                    "type": "sensor.other.gnss",
+                    "id": "gnss",
+                    "spawn_point": {
+                        "x": 1.0,
+                        "y": 0.0,
+                        "z": 2.0
+                    },
+                    "noise_alt_stddev": 0.0,
+                    "noise_lat_stddev": 0.0,
+                    "noise_lon_stddev": 0.0,
+                    "noise_alt_bias": 0.0,
+                    "noise_lat_bias": 0.0,
+                    "noise_lon_bias": 0.0
+                },
+                {
+                    "type": "sensor.other.imu",
+                    "id": "imu",
+                    "spawn_point": {
+                        "x": 2.0,
+                        "y": 0.0,
+                        "z": 2.0,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "noise_accel_stddev_x": 0.0,
+                    "noise_accel_stddev_y": 0.0,
+                    "noise_accel_stddev_z": 0.0,
+                    "noise_gyro_stddev_x": 0.0,
+                    "noise_gyro_stddev_y": 0.0,
+                    "noise_gyro_stddev_z": 0.0,
+                    "noise_gyro_bias_x": 0.0,
+                    "noise_gyro_bias_y": 0.0,
+                    "noise_gyro_bias_z": 0.0
+                },
+                {
+                    "type": "sensor.other.collision",
+                    "id": "collision",
+                    "spawn_point": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    }
+                },
+                {
+                    "type": "sensor.other.lane_invasion",
+                    "id": "lane_invasion",
+                    "spawn_point": {
+                        "x": 0.0,
+                        "y": 0.0,
+                        "z": 0.0
+                    }
+                },
+                {
+                    "type": "sensor.pseudo.tf",
+                    "id": "tf"
+                },
+                {
+                    "type": "sensor.pseudo.objects",
+                    "id": "objects"
+                },
+                {
+                    "type": "sensor.pseudo.odom",
+                    "id": "odometry"
+                },
+                {
+                    "type": "sensor.pseudo.speedometer",
+                    "id": "speedometer"
+                },
+                {
+                    "type": "actor.pseudo.control",
+                    "id": "control"
+                },
+                {
+                    "type": "sensor.camera.rgb",
+                    "id": "kitti_rgb",
+                    "spawn_point": {
+                        "x": 0.33,
+                        "y": 0.0,
+                        "z": 1.65,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "image_size_x": 1280,
+                    "image_size_y": 720,
+                    "fov": 90.0
+                },
+                {
+                    "type": "sensor.camera.semantic_segmentation",
+                    "id": "kitti_seg",
+                    "spawn_point": {
+                        "x": 0.33,
+                        "y": 0.0,
+                        "z": 1.65,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "image_size_x": 1280,
+                    "image_size_y": 720,
+                    "fov": 90.0
+                },
+                {
+                    "type": "sensor.camera.depth",
+                    "id": "kitti_depth",
+                    "spawn_point": {
+                        "x": 0.33,
+                        "y": 0.0,
+                        "z": 1.65,
+                        "roll": 0.0,
+                        "pitch": 0.0,
+                        "yaw": 0.0
+                    },
+                    "image_size_x": 1280,
+                    "image_size_y": 720,
+                    "fov": 90.0
+                }
+            ],
+            "spawn_point": {
+                "x": 335.49,
+                "y": -273.74,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -90.0
+            }
+        },
+        {
+            "type": "vehicle.audi.a2",
+            "id": "npc_audi_a2",
+            "spawn_point": {
+                "x": 202.55,
+                "y": -55.84,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -180.0
+            }
+        },
+        {
+            "type": "vehicle.audi.etron",
+            "id": "npc_audi_etron",
+            "spawn_point": {
+                "x": 258.26,
+                "y": -199.06,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        },
+        {
+            "type": "vehicle.audi.tt",
+            "id": "npc_audi_tt",
+            "spawn_point": {
+                "x": 142.92,
+                "y": -326.97,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -180.0
+            }
+        },
+        {
+            "type": "vehicle.bmw.grandtourer",
+            "id": "npc_bmw_grandtourer",
+            "spawn_point": {
+                "x": 262.6,
+                "y": -330.54,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        },
+        {
+            "type": "vehicle.chevrolet.impala",
+            "id": "npc_chevrolet_impala",
+            "spawn_point": {
+                "x": 228.99,
+                "y": -129.75,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -180.0
+            }
+        },
+        {
+            "type": "vehicle.citroen.c3",
+            "id": "npc_citroen_c3",
+            "spawn_point": {
+                "x": 116.22,
+                "y": -59.33,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        },
+        {
+            "type": "vehicle.dodge.charger_police",
+            "id": "npc_dodge_charger_police",
+            "spawn_point": {
+                "x": -1.76,
+                "y": -9.56,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -90.0
+            }
+        },
+        {
+            "type": "vehicle.dodge.charger_police_2020",
+            "id": "npc_dodge_charger_police_2020",
+            "spawn_point": {
+                "x": 212.64,
+                "y": -194.77,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 180.0
+            }
+        },
+        {
+            "type": "vehicle.ford.crown",
+            "id": "npc_ford_crown",
+            "spawn_point": {
+                "x": 213.76,
+                "y": -330.85,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -0.0
+            }
+        },
+        {
+            "type": "vehicle.ford.mustang",
+            "id": "npc_ford_mustang",
+            "spawn_point": {
+                "x": 339.02,
+                "y": -116.55,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 90.0
+            }
+        },
+        {
+            "type": "vehicle.jeep.wrangler_rubicon",
+            "id": "npc_jeep_wrangler",
+            "spawn_point": {
+                "x": 153.66,
+                "y": -14.21,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -90.0
+            }
+        },
+        {
+            "type": "vehicle.lincoln.mkz_2017",
+            "id": "npc_lincoln_mkz_2017",
+            "spawn_point": {
+                "x": 383.18,
+                "y": 2.2,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 180.0
+            }
+        },
+        {
+            "type": "vehicle.lincoln.mkz_2020",
+            "id": "npc_lincoln_mkz_2020",
+            "spawn_point": {
+                "x": 392.47,
+                "y": -212.9,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -90.0
+            }
+        },
+        {
+            "type": "vehicle.mercedes.coupe",
+            "id": "npc_mercedes_coupe",
+            "spawn_point": {
+                "x": 288.24,
+                "y": -55.84,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -180.0
+            }
+        },
+        {
+            "type": "vehicle.mercedes.coupe_2020",
+            "id": "npc_mercedes_coupe_2020",
+            "spawn_point": {
+                "x": 187.52,
+                "y": -2.02,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        },
+        {
+            "type": "vehicle.micro.microlino",
+            "id": "npc_micro_microlino",
+            "spawn_point": {
+                "x": 245.85,
+                "y": -198.76,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        },
+        {
+            "type": "vehicle.mini.cooper_s",
+            "id": "npc_mini_cooper_s",
+            "spawn_point": {
+                "x": 88.62,
+                "y": -275.48,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -90.0
+            }
+        },
+        {
+            "type": "vehicle.mini.cooper_s_2021",
+            "id": "npc_mini_cooper_s_2021",
+            "spawn_point": {
+                "x": 395.96,
+                "y": -105.39,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 90.0
+            }
+        },
+        {
+            "type": "vehicle.nissan.micra",
+            "id": "npc_nissan_micra",
+            "spawn_point": {
+                "x": 306.29,
+                "y": -2.02,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        },
+        {
+            "type": "vehicle.nissan.patrol",
+            "id": "npc_nissan_patrol",
+            "spawn_point": {
+                "x": 338.98,
+                "y": -226.75,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 90.0
+            }
+        },
+        {
+            "type": "vehicle.nissan.patrol_2021",
+            "id": "npc_nissan_patrol_2021",
+            "spawn_point": {
+                "x": 29.91,
+                "y": 1.96,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": -180.0
+            }
+        },
+        {
+            "type": "vehicle.seat.leon",
+            "id": "npc_seat_leon",
+            "spawn_point": {
+                "x": 1.56,
+                "y": -149.83,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 90.0
+            }
+        },
+        {
+            "type": "vehicle.tesla.model3",
+            "id": "npc_tesla_model3",
+            "spawn_point": {
+                "x": 92.11,
+                "y": -105.66,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 90.0
+            }
+        },
+        {
+            "type": "vehicle.toyota.prius",
+            "id": "npc_toyota_prius",
+            "spawn_point": {
+                "x": 268.59,
+                "y": -2.02,
+                "z": 0.6,
+                "roll": 0.0,
+                "pitch": 0.0,
+                "yaw": 0.0
+            }
+        }
+    ]
+}

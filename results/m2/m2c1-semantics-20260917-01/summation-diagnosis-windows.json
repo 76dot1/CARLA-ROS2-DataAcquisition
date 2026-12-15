@@ -1,0 +1,47 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "raw_hashes": {
+    "sensors/shadow.jsonl": "b8560de728aed225e7d20fb2e0d66143de88c9ef98cf736e5740b26f2feff35e",
+    "run/samples.jsonl": "9a8b50e0d60799088165ff75b9c85d310cd56bbc3f35ed69f9609154e3882bf6"
+  },
+  "builtin_sum_differences": [
+    {
+      "path": "/localization/horizontal_position/mean",
+      "stored": 7.38064347112706e-10,
+      "recomputed": 7.380643471127064e-10,
+      "delta": 4.1359030627651384e-25
+    },
+    {
+      "path": "/localization/heading_abs_rad/rmse",
+      "stored": 2.0107854857396046e-07,
+      "recomputed": 2.010785485739604e-07,
+      "delta": -5.293955920339377e-23
+    },
+    {
+      "path": "/localization/speed/2D/all/bias",
+      "stored": -0.0007873893248602954,
+      "recomputed": -0.0007873893248602957,
+      "delta": -2.168404344971009e-19
+    },
+    {
+      "path": "/localization/speed/2D/phases/endpoint_stop/estimate/rmse",
+      "stored": 0.06534626388221844,
+      "recomputed": 0.06534626388221845,
+      "delta": 1.3877787807814457e-17
+    },
+    {
+      "path": "/driving/cruise_speed_mae_mps",
+      "stored": 0.3944927991925401,
+      "recomputed": 0.3944927991925398,
+      "delta": -2.7755575615628914e-16
+    },
+    {
+      "path": "/driving/cross_track_rmse_m",
+      "stored": 0.0012898603081454346,
+      "recomputed": 0.0012898603081454353,
+      "delta": 6.505213034913027e-19
+    }
+  ],
+  "sequential_sum_differences": []
+}

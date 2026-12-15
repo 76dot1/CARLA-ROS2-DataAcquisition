@@ -1,0 +1,73 @@
+{
+  "status": "M3 TRAFFIC-SIGNAL RGB SHADOW FAIL",
+  "source_checkpoint": "ef35b7533a1157d5beb89fada2f5000e8d6258eb",
+  "run_id": "m3signal-20260928-shadow-03-no-follow",
+  "actual_attempts": 1,
+  "base_settling": 20,
+  "settling_frames": [
+    12692,
+    12711
+  ],
+  "first_sensor_frame": 12712,
+  "follow_skipped": 21,
+  "runtime_dynamic_follow_rpc": 0,
+  "full_prepare_returned": true,
+  "settling_intervals_ms": {
+    "min": 62.0,
+    "mean": 62.526315789473685,
+    "max": 63.0
+  },
+  "last_interval_ms": 2093.0,
+  "camera_actor": 139,
+  "gnss_actor": 137,
+  "imu_actor": 138,
+  "raw_sensor_records": 2,
+  "rgb_received": 0,
+  "phase_a_counts": {
+    "RED": 0,
+    "YELLOW": 0,
+    "GREEN": 0
+  },
+  "calibration": 0,
+  "holdout": 0,
+  "phase_b": 0,
+  "HSV": "NOT_RUN",
+  "temporary_policy": "INSUFFICIENT_EVIDENCE",
+  "cleanup": {
+    "errors": [
+      "restore_view: time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+      "restore_settings: time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000"
+    ],
+    "collision_query_ok": true,
+    "destroy_139": false,
+    "destroy_138": false,
+    "destroy_137": false,
+    "destroy_136": false,
+    "destroy_135": false,
+    "cleanup_error": "time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+    "restore_error": "time-out of 2000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000",
+    "collisions": [],
+    "ok": false,
+    "signal_restore_errors": []
+  },
+  "post": "NOT_VERIFIED",
+  "server_exit": 3,
+  "historical_count": 43,
+  "historical_changed": [],
+  "runtime_source_changed": [],
+  "crash_comparison": {
+    "pcall_lengths": [
+      18,
+      18
+    ],
+    "same_index_matches": 8,
+    "common_module_offsets": 13,
+    "thread_lengths": [
+      8,
+      26
+    ],
+    "same_thread_prefix": 8,
+    "identical_signature": false,
+    "classification": "similar render-thread crash; different exception access type/address and PCallStack"
+  }
+}

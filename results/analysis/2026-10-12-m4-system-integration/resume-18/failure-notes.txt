@@ -1,0 +1,4 @@
+test-01.log: 42 tests; 1 assertion FAIL + 6 ERROR. New fixture waited INITIALIZING beyond original 0.2s preparation limit; moved sensor start to simulation1.3 and used frames26/27/28. Existing doubles required explicit stop callback. One old assertion needed arm frame19 response. Production readiness thresholds unchanged.
+test-final.log: 84 tests; 1 FAIL. Terminal collision was detected/logged but returned prior worker-abort reason. Kept first abort and separately returned terminal safety reason.
+WSL first sandbox call: Wsl/E_ACCESSDENIED; allowed elevated host execution used existing isolated environment, no install/UAC/system change.
+official-manager-01: process exit1, assertion at check_m4_follow_boundaries.py:113 (clock == {timestamp_s:19.4,frame:388}); binary float equality error fixed only in test. Subsequent exact frame388 + abs1e-12 timestamp assertion PASS.

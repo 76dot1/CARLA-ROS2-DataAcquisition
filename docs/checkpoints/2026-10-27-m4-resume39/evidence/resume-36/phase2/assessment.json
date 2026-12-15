@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "profile": "a163",
+  "requests": 163,
+  "frames": [
+    112727,
+    112889
+  ],
+  "behavior_counts": {
+    "CRUISE": 40,
+    "FOLLOW": 123
+  },
+  "stored_command_target_equal": 163,
+  "direct_controller_state_equal": 163,
+  "controller_steps": 163,
+  "consumes": 163,
+  "proposal_only": 163,
+  "source_validity_four_origins_lead_preserved": 163,
+  "multiple_outstanding": 0,
+  "missing_duplicate_reverse_mismatch": 0,
+  "state_reference": "Direct recomputation only; historical raw does not contain full Controller state",
+  "binding": {
+    "run_id": "m4dds-resume33-b9e4c5334a064fdfa68b7046fc20dbb6",
+    "session_id": "scenario-smoke-4deec59e61b7450a8a09deb281858d13",
+    "world_id": 17474855519469859596,
+    "ego_id": 112,
+    "core_config_sha256": "8e65e1ddcf595c757324d6c5cfbc2c7c62031e9d491969f3149cba0f5d54cfa3"
+  },
+  "timing": {
+    "request_to_consume_rtt": {
+      "count": 163,
+      "mean_s": 0.013804823760736152,
+      "p50_s": 0.01375134100000075,
+      "p95_s": 0.014775594200000164,
+      "p99_s": 0.015153448560000981,
+      "min_s": 0.008648237999999253,
+      "max_s": 0.021106045000001572,
+      "over_0_2_s": 0
+    },
+    "request_start_intervals": {
+      "count": 162,
+      "mean_s": 0.05009488755555556,
+      "p50_s": 0.05008815949999956,
+      "p95_s": 0.05012192410000003,
+      "p99_s": 0.05025215662999985,
+      "min_s": 0.050077141000000935,
+      "max_s": 0.05028806500000016,
+      "over_0_2_s": 0
+    },
+    "actual_publish_start_intervals": {
+      "count": 162,
+      "mean_s": 0.0500815394382716,
+      "p50_s": 0.049828007499999494,
+      "p95_s": 0.05315541829999972,
+      "p99_s": 0.053473889670000094,
+      "min_s": 0.042230467000001326,
+      "max_s": 0.06007305500000015,
+      "over_0_2_s": 0
+    },
+    "publish_start_to_reply_callback": {
+      "count": 163,
+      "mean_s": 0.005784733705521537,
+      "p50_s": 0.005774762999999794,
+      "p95_s": 0.005920590100001099,
+      "p99_s": 0.006127119159999558,
+      "min_s": 0.005611687000000032,
+      "max_s": 0.006494416999998975,
+      "over_0_2_s": 0
+    },
+    "core_compute": {
+      "count": 163,
+      "mean_s": 0.0026386867484662563,
+      "p50_s": 0.002566036999999355,
+      "p95_s": 0.003241122000000019,
+      "p99_s": 0.0036460016200003044,
+      "min_s": 0.002151007000000149,
+      "max_s": 0.0045341969999999066,
+      "over_0_2_s": 0
+    },
+    "core_queue": {
+      "count": 163,
+      "mean_s": 0.0006695974478526868,
+      "p50_s": 0.0005532190000003823,
+      "p95_s": 0.0011527290000001855,
+      "p99_s": 0.0011769274000011263,
+      "min_s": 0.00011360099999890849,
+      "max_s": 0.0012153269999988225,
+      "over_0_2_s": 0
+    },
+    "response_validation": {
+      "count": 163,
+      "mean_s": 0.0009678594785276218,
+      "p50_s": 0.0009492779999984435,
+      "p95_s": 0.0012136443999997582,
+      "p99_s": 0.001339771959999538,
+      "min_s": 0.0007657880000007111,
+      "max_s": 0.0014039910000001043,
+      "over_0_2_s": 0
+    },
+    "reply_callback_to_consume": {
+      "count": 163,
+      "mean_s": 0.004798833368098209,
+      "p50_s": 0.00562045300000058,
+      "p95_s": 0.006443808800000106,
+      "p99_s": 0.006579732200001516,
+      "min_s": 0.001072697999999761,
+      "max_s": 0.006660383999999908,
+      "over_0_2_s": 0
+    },
+    "request_to_enqueue": {
+      "count": 163,
+      "mean_s": 0.0019255579386502292,
+      "p50_s": 0.0018222799999989547,
+      "p95_s": 0.0023321024000006576,
+      "p99_s": 0.0025964141599999022,
+      "min_s": 0.0015181850000001162,
+      "max_s": 0.009437290000001042,
+      "over_0_2_s": 0
+    },
+    "hello_publish_to_ready_s": 0.006534903999999564,
+    "peer_graph_ready_to_ready_s": 0.011169970000000085,
+    "case_elapsed_s": 9.772604449000001,
+    "watchdog_s": 0.2,
+    "guard_period_s": 0.05,
+    "timeout_events": 0,
+    "timeout_detection_lateness_s": null,
+    "fault_injection": "NOT_RUN",
+    "method": "All durations use a single process monotonic clock. Percentiles linear at (n-1)*p. RTT=submit to valid consume; publish interval measured separately."
+  },
+  "categories": {
+    "WINDOWS_WSL_ENTRY": "PASS",
+    "PYTHON_BOOTSTRAP": "PASS",
+    "ROS2_ENVIRONMENT": "PASS",
+    "ACTUAL_DDS_READY": "PASS",
+    "ACTUAL_DDS_REQUEST_REPLY": "PASS",
+    "SINGLE_CORE_STEP": "PASS",
+    "COMMAND_TARGET_STATE_MATCH": "PASS",
+    "RTT_AND_STREAM_TIMING": "PASS",
+    "NO_TIMEOUT_IN_NORMAL_A": "PASS",
+    "WORKER_CLEANUP": "PASS",
+    "WSL_FINAL_STATE": "PASS",
+    "PRESERVATION": "PASS"
+  },
+  "timeout_fault_injection": "NOT_RUN",
+  "carla_ros2": "NOT_RUN",
+  "B": "NOT_RUN",
+  "C": "NOT_RUN",
+  "source_changes": 0,
+  "approval_consumed": true,
+  "scope_status": "SINGLE_ACTUAL_A163_PASS"
+}

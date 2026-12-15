@@ -1,0 +1,49 @@
+test_block_risk_unknown_ambiguous_stale_and_incomplete_coverage (test_lane_change.LaneChangeTest.test_block_risk_unknown_ambiguous_stale_and_incomplete_coverage) ... ok
+test_default_live_not_ready_even_with_clear_fixture (test_lane_change.LaneChangeTest.test_default_live_not_ready_even_with_clear_fixture) ... ok
+test_generator_config_and_source_checks (test_lane_change.LaneChangeTest.test_generator_config_and_source_checks) ... ok
+test_hazard_mid_change_brakes_retains_path_and_latches (test_lane_change.LaneChangeTest.test_hazard_mid_change_brakes_retains_path_and_latches) ... ok
+test_invalid_map_topology_direction_marking_and_grade (test_lane_change.LaneChangeTest.test_invalid_map_topology_direction_marking_and_grade) ... ok
+test_no_complete_without_target_body_alignment_and_hold (test_lane_change.LaneChangeTest.test_no_complete_without_target_body_alignment_and_hold) ... ok
+test_nominal_continuity_curvature_and_whole_body (test_lane_change.LaneChangeTest.test_nominal_continuity_curvature_and_whole_body) ... ok
+test_prescribed_pose_flow_through_real_behavior_controller_and_endpoint (test_lane_change.LaneChangeTest.test_prescribed_pose_flow_through_real_behavior_controller_and_endpoint) ... ok
+test_real_map_pair_direction_and_corridor (test_lane_change.LaneChangeTest.test_real_map_pair_direction_and_corridor) ... ok
+test_reject_abrupt_or_wide_body_and_config_hash (test_lane_change.LaneChangeTest.test_reject_abrupt_or_wide_body_and_config_hash) ... ok
+test_sensor_ego_provider_output_reused_without_gt (test_lane_change.LaneChangeTest.test_sensor_ego_provider_output_reused_without_gt) ... ok
+test_stale_mid_change_boundary_and_clock_faults (test_lane_change.LaneChangeTest.test_stale_mid_change_boundary_and_clock_faults) ... ok
+test_callback_adapter_judgment_controller_no_rpc (test_lane_change_sensors.LaneSensorTests.test_callback_adapter_judgment_controller_no_rpc) ... ok
+test_collector_duplicate_overflow_future_and_seal (test_lane_change_sensors.LaneSensorTests.test_collector_duplicate_overflow_future_and_seal) ... ok
+test_fast_rear_point_diagnostic_not_vehicle_speed_or_ttc (test_lane_change_sensors.LaneSensorTests.test_fast_rear_point_diagnostic_not_vehicle_speed_or_ttc) ... ok
+test_invalid_stale_frame_lag_and_mock_gt_rejection (test_lane_change_sensors.LaneSensorTests.test_invalid_stale_frame_lag_and_mock_gt_rejection) ... ok
+test_no_return_missing_other_lane_and_boundary_never_clear (test_lane_change_sensors.LaneSensorTests.test_no_return_missing_other_lane_and_boundary_never_clear) ... ok
+test_prepare_sensor_bindings_attribute_readback_and_owned_cleanup_stub (test_lane_change_sensors.LaneSensorTests.test_prepare_sensor_bindings_attribute_readback_and_owned_cleanup_stub) ... ok
+test_raw_source_identity_pose_and_risk_in_all_regions (test_lane_change_sensors.LaneSensorTests.test_raw_source_identity_pose_and_risk_in_all_regions) ... ok
+test_receding_multiple_returns_no_ttc_and_actual_clear_forbidden (test_lane_change_sensors.LaneSensorTests.test_receding_multiple_returns_no_ttc_and_actual_clear_forbidden) ... FAIL
+test_right_direction_and_static_sector_geometry (test_lane_change_sensors.LaneSensorTests.test_right_direction_and_static_sector_geometry) ... ok
+test_block_risk_unknown_ambiguous_stale_and_incomplete_coverage (test_lane_change.LaneChangeTest.test_block_risk_unknown_ambiguous_stale_and_incomplete_coverage) ... ok
+test_default_live_not_ready_even_with_clear_fixture (test_lane_change.LaneChangeTest.test_default_live_not_ready_even_with_clear_fixture) ... ok
+test_generator_config_and_source_checks (test_lane_change.LaneChangeTest.test_generator_config_and_source_checks) ... ok
+test_hazard_mid_change_brakes_retains_path_and_latches (test_lane_change.LaneChangeTest.test_hazard_mid_change_brakes_retains_path_and_latches) ... ok
+test_invalid_map_topology_direction_marking_and_grade (test_lane_change.LaneChangeTest.test_invalid_map_topology_direction_marking_and_grade) ... ok
+test_no_complete_without_target_body_alignment_and_hold (test_lane_change.LaneChangeTest.test_no_complete_without_target_body_alignment_and_hold) ... ok
+test_nominal_continuity_curvature_and_whole_body (test_lane_change.LaneChangeTest.test_nominal_continuity_curvature_and_whole_body) ... ok
+test_prescribed_pose_flow_through_real_behavior_controller_and_endpoint (test_lane_change.LaneChangeTest.test_prescribed_pose_flow_through_real_behavior_controller_and_endpoint) ... ok
+test_real_map_pair_direction_and_corridor (test_lane_change.LaneChangeTest.test_real_map_pair_direction_and_corridor) ... ok
+test_reject_abrupt_or_wide_body_and_config_hash (test_lane_change.LaneChangeTest.test_reject_abrupt_or_wide_body_and_config_hash) ... ok
+test_sensor_ego_provider_output_reused_without_gt (test_lane_change.LaneChangeTest.test_sensor_ego_provider_output_reused_without_gt) ... ok
+test_stale_mid_change_boundary_and_clock_faults (test_lane_change.LaneChangeTest.test_stale_mid_change_boundary_and_clock_faults) ... ok
+
+======================================================================
+FAIL: test_receding_multiple_returns_no_ttc_and_actual_clear_forbidden (test_lane_change_sensors.LaneSensorTests.test_receding_multiple_returns_no_ttc_and_actual_clear_forbidden)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_lane_change_sensors.py", line 150, in test_receding_multiple_returns_no_ttc_and_actual_clear_forbidden
+    self.assertEqual(assess_safety(forced,self.plan,.15,3),'NOT_READY')
+AssertionError: 'STALE' != 'NOT_READY'
+- STALE
++ NOT_READY
+
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.293s
+
+FAILED (failures=1)

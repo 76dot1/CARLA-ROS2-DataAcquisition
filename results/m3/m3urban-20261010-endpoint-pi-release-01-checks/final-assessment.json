@@ -1,0 +1,39 @@
+{
+  "overall": "D — BLOCKED / NOT_EXERCISED",
+  "qualification": "ACTUAL EXECUTED ONCE; NOT BLOCKED_PRECHECK. Required uninterrupted initial comparison segment was NOT_EXERCISED.",
+  "actual_runs": 1,
+  "functional": "PASS",
+  "control_comparison": "NOT_EVALUATED — frozen continuous-CRUISE window NOT_COMPARABLE",
+  "formal_control_checks": {
+    "gt_peak": "NOT_EVALUATED",
+    "sensor_peak": "NOT_EVALUATED",
+    "gt_exceed_zoh": "NOT_EVALUATED",
+    "reach": "NOT_EVALUATED",
+    "mae": "NOT_EVALUATED",
+    "rmse": "NOT_EVALUATED",
+    "unnecessary_brake": "NOT_EVALUATED",
+    "oscillation_window": "NOT_EVALUATED",
+    "oscillation_episode": "NOT_EVALUATED"
+  },
+  "frozen_criteria_sha256": "da9a0cb51ebe4667905acd4ce68f01fa8f52d9c5f284647d7836c193e24b93fb",
+  "reason": "First positive throttle at frame35236; first signal safety interruption at35245. Additional initial interruptions at35257..35262 and35275..35280. Start was not shifted after observing outcomes.",
+  "supporting_observations": {
+    "gt_whole_peak_kmh": 21.668653259643015,
+    "sensor_whole_peak_kmh": 21.66613848151614,
+    "whole_peak_exceeds_21": true,
+    "diagnostic_gt_reach_s": 5.950000088661909,
+    "diagnostic_mae_kmh": 1.9143005151427863,
+    "diagnostic_rmse_kmh": 2.1196101544087766
+  },
+  "adoption": "NOT_APPROVED; baseline remains default",
+  "existing_baseline_actual": "PRESERVED PASS",
+  "overshoot": "OPEN",
+  "curve_lead": "RESEARCH/PAUSED",
+  "first_release_after_initial_interruptions": true,
+  "root_cause_of_unknown_rgb": "NOT_CONFIRMED",
+  "next_one_action": "Offline diagnosis of early A-signal UNKNOWN/GREEN2 safety interruptions using these saved inputs; no tuning/retry without approval",
+  "new_actual_raw_status_preserved": "PASS_PENDING_SERVER_EXIT",
+  "server_exit": 0,
+  "runner_exit": 0,
+  "ports_free": true
+}

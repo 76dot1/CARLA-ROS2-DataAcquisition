@@ -1,0 +1,257 @@
+{
+  "run_id": "m3d2-20260923-stopped-lead-01",
+  "actual_initial_gap_m": 9.997270921730317,
+  "actual_attempts": 1,
+  "status": "FAIL",
+  "runtime_status": "ABORTED",
+  "abort_reason": "STALE_OR_FUTURE_LEAD_OBSERVATION",
+  "abort": {
+    "frame": 3231,
+    "timestamp_s": 17.14560877159238,
+    "elapsed_s": 10.650000158697367
+  },
+  "abort_age_s": 0.2500000037252903,
+  "abort_measurement_frame": 3226,
+  "abort_applied_command": {
+    "steer": 0.0,
+    "throttle": 0.0,
+    "brake": 1.0,
+    "stamp": {
+      "source": "derived",
+      "timestamp_s": 17.14560877159238,
+      "frame": 3231,
+      "valid": true
+    }
+  },
+  "abort_gt": {
+    "longitudinal_gt_gap_m": 6.537963846824601,
+    "ego_gt_speed_mps": 2.002418987788363,
+    "lead_gt_speed_mps": 0.5622437092437392,
+    "gt_longitudinal_relative_speed_mps": -1.4401733993732801
+  },
+  "cycles": {
+    "EMERGENCY_STOP": 4,
+    "FOLLOW": 128,
+    "CRUISE": 82
+  },
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 238
+  },
+  "blocks": [
+    {
+      "state": "FOLLOW",
+      "first": {
+        "frame": 3021,
+        "timestamp_s": 6.645608615130186,
+        "elapsed_s": 0.15000000223517418
+      },
+      "last": {
+        "frame": 3026,
+        "timestamp_s": 6.895608618855476,
+        "elapsed_s": 0.4000000059604645
+      },
+      "cycles": 6
+    },
+    {
+      "state": "CRUISE",
+      "first": {
+        "frame": 3027,
+        "timestamp_s": 6.945608619600534,
+        "elapsed_s": 0.45000000670552254
+      },
+      "last": {
+        "frame": 3108,
+        "timestamp_s": 10.995608679950237,
+        "elapsed_s": 4.500000067055225
+      },
+      "cycles": 82
+    },
+    {
+      "state": "FOLLOW",
+      "first": {
+        "frame": 3109,
+        "timestamp_s": 11.045608680695295,
+        "elapsed_s": 4.550000067800283
+      },
+      "last": {
+        "frame": 3230,
+        "timestamp_s": 17.09560877084732,
+        "elapsed_s": 10.600000157952309
+      },
+      "cycles": 122
+    }
+  ],
+  "lead_deceleration_valid_cycles": 73,
+  "processed_frames": 105,
+  "valid_processed_frames": 105,
+  "control_observation_status": {
+    "WAITING": 3,
+    "VALID_LEAD": 210,
+    "INVALID": 1
+  },
+  "valid_age_range_s": [
+    0.05000000074505806,
+    0.20000000298023224
+  ],
+  "estimated_gap_range_m": [
+    6.908468892455575,
+    14.050519394447786
+  ],
+  "gt_gap_range_m": [
+    6.28547993507928,
+    13.99972869184366
+  ],
+  "final_gap_m": 6.295465417142903,
+  "target_valid_range_mps": [
+    2.605645928303717,
+    5.555555555555555
+  ],
+  "target_decel_range_mps": [
+    2.605645928303717,
+    4.795048932151762
+  ],
+  "ego_preabort_range_mps": [
+    0.0,
+    5.7220816425276535
+  ],
+  "ego_decel_first_mps": 4.422536612515639,
+  "ego_decel_last_mps": 2.0306417912747703,
+  "lead_decel_first_mps": 4.1674847563749875,
+  "lead_decel_last_mps": 0.6231599680321704,
+  "lead_postabort_stopped_02": {
+    "frame": 3232,
+    "timestamp_s": 17.195608772337437,
+    "elapsed_s": 10.700000159442425
+  },
+  "lead_postabort_exact_zero": {
+    "frame": 3244,
+    "timestamp_s": 17.795608781278133,
+    "elapsed_s": 11.300000168383121
+  },
+  "ego_postabort_stopped_02": {
+    "frame": 3235,
+    "timestamp_s": 17.34560877457261,
+    "elapsed_s": 10.850000161677599
+  },
+  "ego_postabort_exact_zero": {
+    "frame": 3252,
+    "timestamp_s": 18.195608787238598,
+    "elapsed_s": 11.700000174343586
+  },
+  "final_ego_speed_mps": 0.0,
+  "preabort_response": {
+    "sensor_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 0,
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "duration_s": 0.0,
+      "sample_count_20_pass": false,
+      "elapsed_time_pass": false,
+      "status": "FAIL",
+      "consecutive_stop_samples": 0,
+      "stop_start_timestamp_s": null,
+      "stop_end_timestamp_s": null,
+      "stop_hold_duration_s": 0.0,
+      "time_tolerance_s": 0.0
+    },
+    "ego_gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 0,
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "duration_s": 0.0,
+      "sample_count_20_pass": false,
+      "elapsed_time_pass": false,
+      "status": "FAIL",
+      "consecutive_stop_samples": 0,
+      "stop_start_timestamp_s": null,
+      "stop_end_timestamp_s": null,
+      "stop_hold_duration_s": 0.0,
+      "time_tolerance_s": 0.0
+    },
+    "lead_gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 0,
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "duration_s": 0.0,
+      "sample_count_20_pass": false,
+      "elapsed_time_pass": false,
+      "status": "FAIL",
+      "consecutive_stop_samples": 0,
+      "stop_start_timestamp_s": null,
+      "stop_end_timestamp_s": null,
+      "stop_hold_duration_s": 0.0,
+      "time_tolerance_s": 0.0
+    },
+    "deceleration_precondition_passed": true,
+    "semantics": "Only before window-end forced braking; evaluation does not feed ego control"
+  },
+  "gt_abort_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 17.34560877457261,
+    "last_timestamp": 18.345608789473772,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 17.34560877457261,
+    "stop_end_timestamp_s": 18.345608789473772,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 7.549516567451064e-15
+  },
+  "sensor_abort_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 17.34560877457261,
+    "last_timestamp": 18.345608789473772,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 17.34560877457261,
+    "stop_end_timestamp_s": 18.345608789473772,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 7.549516567451064e-15
+  },
+  "runtime_checks": {
+    "environment": true,
+    "sensor_control": true,
+    "no_invalid": true,
+    "intentional_stop": false,
+    "observation_duration": false,
+    "collision": true,
+    "raw_front": true,
+    "warmup": true,
+    "detector": true,
+    "bounded_full_diagnostics": true,
+    "detector_drain": true,
+    "same_frame_gt": true,
+    "overlays": false,
+    "cleanup": true,
+    "restoration": true,
+    "association_same_frame": true,
+    "association_point_observed": true,
+    "gap_relative_speed_same_frame": true,
+    "sensor_lead_complete": true,
+    "sensor_follow_entered": true,
+    "perception_control_no_abort": false,
+    "lead_stop_before_finalization": false,
+    "ego_sensor_stop_by_follow": false,
+    "ego_gt_stop_by_follow": false,
+    "stable_before_lead_decel": true,
+    "positive_gap": true,
+    "lead_observation_remains_valid": false,
+    "budget": true
+  }
+}

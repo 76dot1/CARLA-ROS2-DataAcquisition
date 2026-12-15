@@ -1,0 +1,100 @@
+{
+  "kind": "M2-C6 SENSOR AVAILABILITY LOSS",
+  "test_verdict": "PASS",
+  "runtime_terminal_state": "ABORTED",
+  "checks": {
+    "expected_runtime_abort": true,
+    "entry_pass": true,
+    "no_errors": true,
+    "ready_before_fault": true,
+    "sensor_control": true,
+    "moving_before_fault": true,
+    "one_scheduled_fault": true,
+    "same_cycle_invalid_abort": true,
+    "no_stale_or_gt_fallback": true,
+    "safe_commands": true,
+    "applied_safe_commands": true,
+    "physical_stop": true,
+    "collision_zero": true,
+    "cleanup": true,
+    "restoration": true,
+    "evidence": true,
+    "live_final_capture": true,
+    "post_baseline": true
+  },
+  "failed_checks": [],
+  "fault": {
+    "kind": "DROP_GNSS_PROVIDER_PACKET_ONCE",
+    "cycle": 101,
+    "frame": 25046,
+    "timestamp_s": 10.485472418367863,
+    "dropped_measurement": {
+      "sensor_id": "138",
+      "latitude_deg": 0.0009475276465053531,
+      "longitude_deg": 0.001038661214678188,
+      "altitude_m": 0.21556147933006287,
+      "stamp": {
+        "source": "sensor",
+        "timestamp_s": 10.485472418367863,
+        "frame": 25046,
+        "valid": true
+      }
+    },
+    "delivered_gnss": null,
+    "imu_frame": 25046,
+    "boundary": "after raw collection, before provider.update"
+  },
+  "safety_stop": {
+    "status": "PASS",
+    "observations": 25,
+    "elapsed_since_abort_s": 1.2500000186264515,
+    "final_speed_mps": 0.0,
+    "gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 10.735472422093153,
+      "last_timestamp": 11.735472436994314,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 10.735472422093153,
+      "stop_end_timestamp_s": 11.735472436994314,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 3.9968028886505635e-15
+    },
+    "terminal_frame": 25071,
+    "note": "GT evaluates fixed braking only; never a cruise fallback"
+  },
+  "final_capture": {
+    "status": "PASS",
+    "final_capture_bytes": 33537084,
+    "final_capture_file_count": 73,
+    "subsystem_counter_bytes": 33537084,
+    "ledger_entry_bytes": 33537084,
+    "inventory_bytes": 33537084,
+    "actual_png_bytes": 33537084,
+    "budget_bytes": 209715200,
+    "budget_pass": true,
+    "post_termination_frame_count": 0,
+    "termination_frame_included": true
+  },
+  "gt_role": "evaluation of fixed safety braking only",
+  "actual_attempts": 1,
+  "result_json_roundtrip": true,
+  "independent_final_capture_reaudit": {
+    "status": "PASS",
+    "final_capture_bytes": 33537084,
+    "final_capture_file_count": 73,
+    "subsystem_counter_bytes": 33537084,
+    "ledger_entry_bytes": 33537084,
+    "inventory_bytes": 33537084,
+    "actual_png_bytes": 33537084,
+    "budget_bytes": 209715200,
+    "budget_pass": true,
+    "post_termination_frame_count": 0,
+    "termination_frame_included": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "m3signal-20260928-rgb-recovery-01",
+  "status": "BLOCKED_ACTUAL_RHI_UNVERIFIED",
+  "server_sessions_started": 1,
+  "server_pid": 19460,
+  "second_attempt": "NOT_RUN: RHI gate did not pass; conditional render-crash prerequisite absent",
+  "source_manifest": "results\\m3\\m3signal-20260928-rgb-recovery-01-checks\\source-before.json",
+  "config": "results\\m3\\m3signal-20260928-rgb-recovery-01-checks\\approved-config.json",
+  "rhi": {
+    "actual_rhi": "UNVERIFIED",
+    "verified": false,
+    "requested": "DX11",
+    "pid": 19460,
+    "reason": "stdout lacks selected RHI/device declaration; Unreal.log absent; d3d11.dll loaded but DLL presence does not establish active RHI",
+    "loaded_graphics_modules": [
+      "dxgi.dll",
+      "d3d9.dll",
+      "d3d11.dll",
+      "D3DCOMPILER_43.dll",
+      "OPENGL32.dll"
+    ],
+    "d3d12_module_present": false
+  },
+  "actual_map": "Town10HD_Opt",
+  "town02_loads": 0,
+  "static_target_preflight": "NOT_RUN",
+  "signal_mutations": 0,
+  "actor_spawns": 0,
+  "rgb_callbacks": 0,
+  "first_rgb": null,
+  "color_counts": {
+    "RED": 0,
+    "YELLOW": 0,
+    "GREEN": 0
+  },
+  "representative_images": [],
+  "controlled_ticks": 0,
+  "prepare": "NOT_RUN",
+  "collection": "NOT_RUN",
+  "crash": false,
+  "new_crash_artifacts": [],
+  "rpc_timeout": false,
+  "independent_preclose_actor_count": 0,
+  "signal_settings_weather_spectator_restoration": "NOT_APPLICABLE: no mutation or actor creation",
+  "normal_exit_code": 0,
+  "force_termination": false,
+  "ports_released": true,
+  "layers": {
+    "SERVER_RENDER_RECOVERY": "BLOCKED / actual RHI UNVERIFIED",
+    "RGB_ACQUISITION": "NOT_RUN",
+    "SIGNAL_ROI": "NOT_RUN",
+    "STATIONARY_COLOR_DATA": "NOT_RUN",
+    "TEMPORARY_HSV_POLICY": "NOT_RUN",
+    "CLEANUP_RESTORATION": "owned actors none, independent actor0; restoration N/A; normal exit0 and ports released"
+  },
+  "exact_root_cause": "NOT_CONFIRMED",
+  "usable_signal_rgb_configuration": "NOT_ESTABLISHED"
+}

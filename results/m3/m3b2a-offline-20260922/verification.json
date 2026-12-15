@@ -1,0 +1,123 @@
+{
+  "recorded_kst": "2026-09-22T01:25:13.0514431+09:00",
+  "head": "ace8edc8cc6b566780f8e0088e7c5006d0a8d36e",
+  "b2_document_checkpoint": "ace8edc8cc6b566780f8e0088e7c5006d0a8d36e",
+  "remote_verified_equal": true,
+  "status": "M3-B2A callback / ingress / shutdown-drain offline foundation PASS",
+  "actual_carla_collection": "NOT_RUN",
+  "actual_file_integrity": "NOT_VERIFIED",
+  "actual_timing_tolerance": "NOT_YET_DEFINED",
+  "new_tests": 66,
+  "related_tests": 255,
+  "windows_tests": 575,
+  "wsl_tests": 575,
+  "windows_python": "3.12.14",
+  "wsl_ubuntu": "22.04.5",
+  "wsl_python": "3.10.12",
+  "final_exit_codes": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "failures": 0,
+  "protected_files_checked": 149,
+  "protected_files_changed": 0,
+  "b1_source_changed": 0,
+  "b1_prior_logs_changed": 0,
+  "staged": 0,
+  "unrelated_modified": 1,
+  "unrelated_untracked": 52,
+  "b2a_committed": false,
+  "files": [
+    {
+      "path": "src/autonomy/m3_sensor_bridge.py",
+      "sha256": "9D35AE4DFF61ABAEBCA940B1077FFB73D871E7ACE7FFC6FE5AF17C38728AC135",
+      "bytes": 3268
+    },
+    {
+      "path": "src/autonomy/m3_shadow_ingress.py",
+      "sha256": "21B2AC3215CDE65226DF940D6C90F1E45736986DE009719771473C0E7D26EF3A",
+      "bytes": 17751
+    },
+    {
+      "path": "src/autonomy/m3_evidence_handoff.py",
+      "sha256": "5857DBF72B7DCF84C0DA4BED73693954A23173E50D09705968F6DE4891F61022",
+      "bytes": 5461
+    },
+    {
+      "path": "tests/test_m3_shadow_ingress.py",
+      "sha256": "B2B148D226A3772C18C8671BBFC738F0B784A3DE89E103996AA3680A2551FF70",
+      "bytes": 27466
+    },
+    {
+      "path": "docs/M3_B2A_SENSOR_INGRESS_DRAIN_OFFLINE_2026-09-22.md",
+      "sha256": "AC2CA5982BAAB5A4F3E24C9293B838170C48FA317BC0D9A4EDF543DD9B50534F",
+      "bytes": 12755
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "E8E599EAB96EE1E7C9F1B18D878F3512DA9BAB566A5124C946A69282E527DE9E",
+      "bytes": 89394
+    },
+    {
+      "path": "NEXT_ACTIONS.md",
+      "sha256": "6D567FF43987F61DE0E643B47232280BA7CCAB2ACBEE97C1064395FE241943A4",
+      "bytes": 64995
+    },
+    {
+      "path": "docs/DECISIONS.md",
+      "sha256": "E94F456B37BE736F1CB63DD75B77FF8B359B6745CE2F2CC17C912B5D7B9FCBC2",
+      "bytes": 34044
+    },
+    {
+      "path": "docs/DEVELOPMENT_LOG.md",
+      "sha256": "58178AD95B238A6CECE97EF084B9B2AA99011827112E2DC7DC96281AFB4E10AD",
+      "bytes": 111179
+    }
+  ],
+  "logs": [
+    {
+      "path": "new-tests-01.log",
+      "sha256": "736D89902C758E6711A91B3FB3A4888180471417EB3DFBE16F968D6120AC29A8",
+      "summary": [
+        "Ran 60 tests in 0.026s",
+        "OK"
+      ]
+    },
+    {
+      "path": "new-tests-final.log",
+      "sha256": "F30DC05E39F65586F14AD62D1A631A6C33131C868BF570C6C88E9FC9413B5730",
+      "summary": [
+        "Ran 66 tests in 0.043s",
+        "OK"
+      ]
+    },
+    {
+      "path": "related-tests.log",
+      "sha256": "7B933C5BAC795B47A463C19024ACCBB68E5620AED1DBE03B91EB36ED4B4B07CC",
+      "summary": [
+        "Ran 255 tests in 1.047s",
+        "OK"
+      ]
+    },
+    {
+      "path": "windows-tests.log",
+      "sha256": "26E28ED73E302D98975D844C71790B536D7930D3C7FB7AEB6179AAAB97518B86",
+      "summary": [
+        "ok",
+        "Ran 575 tests in 6.071s",
+        "OK"
+      ]
+    },
+    {
+      "path": "wsl-tests.log",
+      "sha256": "C66E11F6BF6BEBA9CA32E1038FFDB52E449B461DA5CB1476DE4607BF7EF321F0",
+      "summary": [
+        "ok",
+        "Ran 575 tests in 37.363s",
+        "OK"
+      ]
+    }
+  ]
+}

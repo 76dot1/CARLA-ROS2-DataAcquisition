@@ -1,0 +1,32 @@
+{
+  "name": "M3_ACTUAL_RECORDED_CLEAR_NOON",
+  "weather": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": -1.0,
+    "sun_altitude_angle": 45.0,
+    "fog_density": 2.0,
+    "fog_distance": 0.75,
+    "fog_falloff": 0.1,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "evidence": [
+    {
+      "path": "results/m3/m3urban-20261002-ego-only-02/result.json",
+      "sha256": "fbbd32bb495014150e1ecfb2463f1551efd0a9df90c04c43713ce4c5a5f572c9",
+      "field": "environment.weather"
+    },
+    {
+      "path": "results/m3/m3d2-20260927-stopped-lead-04/run/result.json",
+      "sha256": "5cb054241a696185f40c79c102a4331670bfab2f2da975c15e076346a1e968a3",
+      "field": "environment.weather"
+    }
+  ],
+  "scope": "M4 stopped lead only; exact recorded values, not a mutable preset lookup"
+}

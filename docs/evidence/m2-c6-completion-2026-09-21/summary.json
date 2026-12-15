@@ -1,0 +1,280 @@
+{
+  "milestone": "M2 — Sensor-based Ego-State / Localization closed-loop validation COMPLETE",
+  "approved_on": "2026-09-21",
+  "run_id": "m2c6-20260921-sensor-dropout-abort-01",
+  "code_checkpoint": "a3886e6d486098a5e6228e2e9bd2fc66080f199d",
+  "assessment": {
+    "kind": "M2-C6 SENSOR AVAILABILITY LOSS",
+    "test_verdict": "PASS",
+    "runtime_terminal_state": "ABORTED",
+    "checks": {
+      "expected_runtime_abort": true,
+      "entry_pass": true,
+      "no_errors": true,
+      "ready_before_fault": true,
+      "sensor_control": true,
+      "moving_before_fault": true,
+      "one_scheduled_fault": true,
+      "same_cycle_invalid_abort": true,
+      "no_stale_or_gt_fallback": true,
+      "safe_commands": true,
+      "applied_safe_commands": true,
+      "physical_stop": true,
+      "collision_zero": true,
+      "cleanup": true,
+      "restoration": true,
+      "evidence": true,
+      "live_final_capture": true,
+      "post_baseline": true
+    },
+    "failed_checks": [],
+    "fault": {
+      "kind": "DROP_GNSS_PROVIDER_PACKET_ONCE",
+      "cycle": 101,
+      "frame": 25046,
+      "timestamp_s": 10.485472418367863,
+      "dropped_measurement": {
+        "sensor_id": "138",
+        "latitude_deg": 0.0009475276465053531,
+        "longitude_deg": 0.001038661214678188,
+        "altitude_m": 0.21556147933006287,
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 10.485472418367863,
+          "frame": 25046,
+          "valid": true
+        }
+      },
+      "delivered_gnss": null,
+      "imu_frame": 25046,
+      "boundary": "after raw collection, before provider.update"
+    },
+    "safety_stop": {
+      "status": "PASS",
+      "observations": 25,
+      "elapsed_since_abort_s": 1.2500000186264515,
+      "final_speed_mps": 0.0,
+      "gt_stop": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 21,
+        "first_timestamp": 10.735472422093153,
+        "last_timestamp": 11.735472436994314,
+        "duration_s": 1.0000000149011612,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 21,
+        "stop_start_timestamp_s": 10.735472422093153,
+        "stop_end_timestamp_s": 11.735472436994314,
+        "stop_hold_duration_s": 1.0000000149011612,
+        "time_tolerance_s": 3.9968028886505635e-15
+      },
+      "terminal_frame": 25071,
+      "note": "GT evaluates fixed braking only; never a cruise fallback"
+    },
+    "final_capture": {
+      "status": "PASS",
+      "final_capture_bytes": 33537084,
+      "final_capture_file_count": 73,
+      "subsystem_counter_bytes": 33537084,
+      "ledger_entry_bytes": 33537084,
+      "inventory_bytes": 33537084,
+      "actual_png_bytes": 33537084,
+      "budget_bytes": 209715200,
+      "budget_pass": true,
+      "post_termination_frame_count": 0,
+      "termination_frame_included": true
+    },
+    "gt_role": "evaluation of fixed safety braking only",
+    "actual_attempts": 1,
+    "result_json_roundtrip": true,
+    "independent_final_capture_reaudit": {
+      "status": "PASS",
+      "final_capture_bytes": 33537084,
+      "final_capture_file_count": 73,
+      "subsystem_counter_bytes": 33537084,
+      "ledger_entry_bytes": 33537084,
+      "inventory_bytes": 33537084,
+      "actual_png_bytes": 33537084,
+      "budget_bytes": 209715200,
+      "budget_pass": true,
+      "post_termination_frame_count": 0,
+      "termination_frame_included": true
+    }
+  },
+  "condition": {
+    "map": "Town02",
+    "speed_kmh": 20,
+    "offset_m": 0,
+    "capture": true,
+    "profile": "N0",
+    "seed": 2042,
+    "dt": 0.05,
+    "sensor_tick": 0,
+    "speed_estimator": "2D",
+    "route_sha256": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+  },
+  "noise_spec": {
+    "profile": "N0",
+    "seed": 2042,
+    "label": "deterministic / no-noise integration condition",
+    "angular_std_deg": 0.0,
+    "altitude_std_m": 0.0,
+    "accel_std_mps2": 0.0,
+    "gyro_std_radps": 0.0,
+    "local_axis_std_approx_m": 0.0,
+    "local_conversion_scope": "near Town02 lat0=0, lon0=0; per-axis first-order conversion",
+    "units": {
+      "noise_lat_stddev": "degree",
+      "noise_lon_stddev": "degree",
+      "noise_alt_stddev": "m",
+      "noise_lat_bias": "degree",
+      "noise_lon_bias": "degree",
+      "noise_alt_bias": "m",
+      "noise_accel_stddev_xyz": "m/s^2",
+      "noise_gyro_stddev_xyz": "rad/s",
+      "noise_gyro_bias_xyz": "rad/s",
+      "sensor_tick": "simulation seconds"
+    },
+    "raw": {
+      "gnss": {
+        "sensor_tick": "0.0",
+        "noise_seed": "2042",
+        "noise_lat_bias": "0.0",
+        "noise_lat_stddev": "0.0",
+        "noise_lon_bias": "0.0",
+        "noise_lon_stddev": "0.0",
+        "noise_alt_bias": "0.0",
+        "noise_alt_stddev": "0.0"
+      },
+      "imu": {
+        "sensor_tick": "0.0",
+        "noise_seed": "2042",
+        "noise_accel_stddev_x": "0.0",
+        "noise_gyro_stddev_x": "0.0",
+        "noise_gyro_bias_x": "0.0",
+        "noise_accel_stddev_y": "0.0",
+        "noise_gyro_stddev_y": "0.0",
+        "noise_gyro_bias_y": "0.0",
+        "noise_accel_stddev_z": "0.0",
+        "noise_gyro_stddev_z": "0.0",
+        "noise_gyro_bias_z": "0.0"
+      }
+    },
+    "compass_noise": "NOT AFFECTED by accel/gyro noise in CARLA0.9.16 ComputeCompass; heading-noise robustness NOT_TESTED"
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "evidence": {
+    "status": "PASS",
+    "sample_count": 99,
+    "image_count": 73,
+    "image_bytes": 33537084,
+    "matched_drive_frames": 50,
+    "capture": true
+  },
+  "runtime_errors": [],
+  "source_run_directory": "results/m2/m2c6-20260921-sensor-dropout-abort-01",
+  "independent_post": {
+    "observed_at": "2026-09-21T10:35:46.841887+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    },
+    "simulation_snapshot": {
+      "id": 6056023739184018708,
+      "frame": 26330,
+      "timestamp": {
+        "elapsed_seconds": 15.367911238223314,
+        "delta_seconds": 0.002618197351694107,
+        "platform_timestamp": 16786545.889669
+      }
+    }
+  },
+  "server_shutdown": {
+    "Pid": 25964,
+    "RequestedAt": "2026-09-21T10:36:22.0760693+09:00",
+    "Method": "CloseMainWindow",
+    "Requested": true,
+    "Exited": true,
+    "ObservedAt": "2026-09-21T10:36:23.2163212+09:00",
+    "ProcessAbsent": true,
+    "Listeners": []
+  },
+  "server_exit_code": 0,
+  "new_live_final_capture_actual_carla": "PASS",
+  "m3_implementation": "NOT_STARTED",
+  "normal_route_evaluation_pass": false,
+  "normal_localization_gate_overall": false,
+  "normal_gate_note": "Intentional ABORT is not normal route completion; original normal FAIL fields preserved. Separate frozen safety assessment PASS."
+}

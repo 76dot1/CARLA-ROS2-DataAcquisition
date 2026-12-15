@@ -1,0 +1,264 @@
+{
+  "scope": "Offline evaluation, no threshold/estimator changes",
+  "input_sha256": {
+    "results\\m2\\m2b-20260916-shadow-01\\sensors\\shadow.jsonl": "02f87e72d537fc0a7b09a8bfab9236321936be84b00279f721c81b6fb73da878",
+    "results\\m2\\m2b-20260916-shadow-01\\gt_trial\\run\\samples.jsonl": "7d092c46ffd75e785612e5f44902bed526477513e306c138d1fb1b01be65bed2",
+    "results\\m2\\m2b-20260916-shadow-01\\speed-2d-3d.csv": "93cff351d8e77699992c1abbb64294b5770a4b3bdfb7f18e6944ed80447ac432"
+  },
+  "gt_speed_definition": "Existing M1 snapshot velocity magnitude in 3D; 2D comparison has this same reference",
+  "lag_definition": "Sensor estimate at t versus GT at t-lag; search -3..3 frames, 50ms resolution, same central index set. Not proof of zero sub-frame delay.",
+  "phases": {
+    "departure_first_5s": {
+      "2d": {
+        "errors": {
+          "mae": 0.03757397948812155,
+          "bias": -0.023801093313449918,
+          "max_abs": 0.17568640547963676,
+          "count": 98
+        },
+        "lag_candidates": [
+          {
+            "lag_frames": -3,
+            "mae": 0.26520579538385447,
+            "bias": -0.19417737335580953,
+            "max_abs": 1.265849944648489,
+            "count": 95
+          },
+          {
+            "lag_frames": -2,
+            "mae": 0.19439014130520496,
+            "bias": -0.1381817091585657,
+            "max_abs": 0.9088979276063127,
+            "count": 95
+          },
+          {
+            "lag_frames": -1,
+            "mae": 0.12360782673272146,
+            "bias": -0.08177176368890231,
+            "max_abs": 0.6011015739647354,
+            "count": 95
+          },
+          {
+            "lag_frames": 0,
+            "mae": 0.03857001500996773,
+            "bias": -0.024362195587674884,
+            "max_abs": 0.17568640547963676,
+            "count": 95
+          },
+          {
+            "lag_frames": 1,
+            "mae": 0.06317523243464414,
+            "bias": 0.03362471404663724,
+            "max_abs": 0.3122817392578323,
+            "count": 95
+          },
+          {
+            "lag_frames": 2,
+            "mae": 0.14169942224239382,
+            "bias": 0.09278191315887262,
+            "max_abs": 0.7148825118574403,
+            "count": 95
+          },
+          {
+            "lag_frames": 3,
+            "mae": 0.20705289507516153,
+            "bias": 0.15259910424097137,
+            "max_abs": 0.9964423071451565,
+            "count": 95
+          }
+        ],
+        "best_lag_frames": 0
+      },
+      "3d": {
+        "errors": {
+          "mae": 0.03736256488413788,
+          "bias": -0.0235067126220859,
+          "max_abs": 0.1756484287669795,
+          "count": 98
+        },
+        "lag_candidates": [
+          {
+            "lag_frames": -3,
+            "mae": 0.2651710180464563,
+            "bias": -0.1940873665320762,
+            "max_abs": 1.2658486932983442,
+            "count": 95
+          },
+          {
+            "lag_frames": -2,
+            "mae": 0.19437428109318328,
+            "bias": -0.1380917023348324,
+            "max_abs": 0.9088966762561679,
+            "count": 95
+          },
+          {
+            "lag_frames": -1,
+            "mae": 0.1236068429817846,
+            "bias": -0.081681756865169,
+            "max_abs": 0.6010748476137644,
+            "count": 95
+          },
+          {
+            "lag_frames": 0,
+            "mae": 0.03851927645300506,
+            "bias": -0.024272188763941577,
+            "max_abs": 0.1756484287669795,
+            "count": 95
+          },
+          {
+            "lag_frames": 1,
+            "mae": 0.06309908962505043,
+            "bias": 0.03371472087037055,
+            "max_abs": 0.312287554757682,
+            "count": 95
+          },
+          {
+            "lag_frames": 2,
+            "mae": 0.1416309332099321,
+            "bias": 0.09287191998260594,
+            "max_abs": 0.7149204885700976,
+            "count": 95
+          },
+          {
+            "lag_frames": 3,
+            "mae": 0.20698172086180885,
+            "bias": 0.15268911106470467,
+            "max_abs": 0.9964434155196611,
+            "count": 95
+          }
+        ],
+        "best_lag_frames": 0
+      }
+    },
+    "endpoint_deceleration": {
+      "2d": {
+        "errors": {
+          "mae": 0.024388581260823283,
+          "bias": 0.019269557476372087,
+          "max_abs": 0.5074718884650196,
+          "count": 105
+        },
+        "lag_candidates": [
+          {
+            "lag_frames": -3,
+            "mae": 0.20666710150951612,
+            "bias": 0.17372964096377455,
+            "max_abs": 1.5304169151073186,
+            "count": 105
+          },
+          {
+            "lag_frames": -2,
+            "mae": 0.14651497688964002,
+            "bias": 0.12289029769319455,
+            "max_abs": 1.4433126312910511,
+            "count": 105
+          },
+          {
+            "lag_frames": -1,
+            "mae": 0.08740508359327194,
+            "bias": 0.07118149391754128,
+            "max_abs": 1.224024694337218,
+            "count": 105
+          },
+          {
+            "lag_frames": 0,
+            "mae": 0.024388581260823283,
+            "bias": 0.019269557476372087,
+            "max_abs": 0.5074718884650196,
+            "count": 105
+          },
+          {
+            "lag_frames": 1,
+            "mae": 0.045694554746577916,
+            "bias": -0.032893917447141714,
+            "max_abs": 0.6518847401922905,
+            "count": 105
+          },
+          {
+            "lag_frames": 2,
+            "mae": 0.10626931565847013,
+            "bias": -0.084876280511945,
+            "max_abs": 1.3601217267903438,
+            "count": 105
+          },
+          {
+            "lag_frames": 3,
+            "mae": 0.16758049387472623,
+            "bias": -0.13703798050679977,
+            "max_abs": 1.4600115907772535,
+            "count": 105
+          }
+        ],
+        "best_lag_frames": 0
+      },
+      "3d": {
+        "errors": {
+          "mae": 0.024400880717789297,
+          "bias": 0.01928629251059386,
+          "max_abs": 0.5074837244436159,
+          "count": 105
+        },
+        "lag_candidates": [
+          {
+            "lag_frames": -3,
+            "mae": 0.20666592387244678,
+            "bias": 0.17374637599799628,
+            "max_abs": 1.5304169922150033,
+            "count": 105
+          },
+          {
+            "lag_frames": -2,
+            "mae": 0.14651402113672404,
+            "bias": 0.12290703272741632,
+            "max_abs": 1.4433127083987358,
+            "count": 105
+          },
+          {
+            "lag_frames": -1,
+            "mae": 0.08740477307529908,
+            "bias": 0.07119822895176305,
+            "max_abs": 1.2240247714449026,
+            "count": 105
+          },
+          {
+            "lag_frames": 0,
+            "mae": 0.024400880717789297,
+            "bias": 0.01928629251059386,
+            "max_abs": 0.5074837244436159,
+            "count": 105
+          },
+          {
+            "lag_frames": 1,
+            "mae": 0.04569098415195018,
+            "bias": -0.03287718241291994,
+            "max_abs": 0.6518729042136941,
+            "count": 105
+          },
+          {
+            "lag_frames": 2,
+            "mae": 0.10626333608663693,
+            "bias": -0.08485954547772323,
+            "max_abs": 1.3601055620857516,
+            "count": 105
+          },
+          {
+            "lag_frames": 3,
+            "mae": 0.16757396650961429,
+            "bias": -0.13702124547257802,
+            "max_abs": 1.4599954260726613,
+            "count": 105
+          }
+        ],
+        "best_lag_frames": 0
+      }
+    }
+  },
+  "max_speed_error_sample": {
+    "frame": 333686.0,
+    "time_s": 830.9328306354582,
+    "speed_2d": 4.518814749490251,
+    "speed_3d": 4.518826585468847,
+    "gt_speed": 4.0113428610252315
+  },
+  "baseline_proposal": "Keep 3D for next controlled comparison provisionally; this zero-noise run alone does not settle 2D/3D choice. No adoption/change made."
+}

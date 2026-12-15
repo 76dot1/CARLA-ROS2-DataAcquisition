@@ -1,0 +1,56 @@
+{
+  "verdict": "M3-D2 SENSOR-BASED STOPPED-LEAD RESPONSE FAIL",
+  "runtime": "ABORTED",
+  "actual_attempts": 1,
+  "primary_cause": "Control consumed frame3226 at3231, age0.2500000037252903 exceeded unchanged0.25s freshness",
+  "future_stamp": false,
+  "rounding_excess_s": 3.725290298461914e-09,
+  "publication_delay_root_cause": "NOT_ESTABLISHED; frame3228 eventually completed but was not consumed before abort",
+  "safe_abort_commands": true,
+  "normal_stopped_lead_response_verified": false,
+  "cleanup": true,
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "server_exit": 0,
+  "source_mismatches": [],
+  "source_count": 150,
+  "protected_evidence": {
+    "m3d-20260923-follow-sustained-01": {
+      "count": 63,
+      "mismatches": []
+    },
+    "m3d-20260923-follow-01": {
+      "count": 63,
+      "mismatches": []
+    },
+    "m3b4g-20260923-sensor-only-lead-02": {
+      "count": 63,
+      "mismatches": []
+    }
+  },
+  "raw": {
+    "checks": {
+      "inventory_matches_ledger": true,
+      "files_match": true,
+      "byte_totals": true,
+      "hashes_match": true,
+      "count_match": true,
+      "final_frame_boundary": true,
+      "budget": true
+    },
+    "passed": true,
+    "live_final_bytes": 81100800,
+    "live_final_count": 22,
+    "inventory_bytes": 81100800,
+    "actual_bytes": 81100800
+  },
+  "evidence_file_count": 60,
+  "evidence_bytes": 100424797,
+  "historical_status_preserved": "Sustained M3-D PASS unchanged; production NOT_VERIFIED"
+}

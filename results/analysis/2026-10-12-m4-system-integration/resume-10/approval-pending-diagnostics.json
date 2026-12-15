@@ -1,0 +1,36 @@
+{
+  "approval_id": "m4-resume10",
+  "run_id": "m4sr-20261013-town02-brake-only-10",
+  "scope": "BRAKE_ONLY",
+  "scenario": "m4_town02_stationary_lead",
+  "initial_map_profile": "M4Town02",
+  "execution_authorized": true,
+  "observation_ready": false,
+  "observation_status": "NOT_CONFIRMED",
+  "observation_confirmation_waiver": {
+    "authorized": true,
+    "run_id": "m4sr-20261013-town02-brake-only-10",
+    "instruction_sha256": "d3360e56fc68b9d139c94430341d5e0286806f678a43b57fb86652d4286fcaef"
+  },
+  "criteria_confirmed": true,
+  "diagnostics_ready": false,
+  "host": "172.29.80.1",
+  "port": 2000,
+  "dt_s": 0.05,
+  "observation_s": 18,
+  "requested_speed_kmh": 10.0,
+  "lead_ready_timeout_s": 2.0,
+  "max_server_starts": 1,
+  "max_positive_throttle_applications": 0,
+  "normal_driving_authorized": false,
+  "criteria": {
+    "approved": true,
+    "initial_gap_min_m": 9.5,
+    "initial_gap_max_m": 10.5,
+    "approach_m": 1.0,
+    "minimum_safe_gap_m": 2.0,
+    "final_gap_min_m": 2.5,
+    "final_gap_max_m": 4.5
+  },
+  "authorization": "Fresh resume10 user instruction only. BRAKE_ONLY and M4Town02. Driving criteria retained for schema compatibility; normal FOLLOW evaluator/core NOT_RUN. No saved RGB warmup. No reuse of old authorization, budget or receipts."
+}

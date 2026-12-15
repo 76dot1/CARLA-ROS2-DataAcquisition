@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "python": 60,
+  "powershell": "PASS",
+  "first_test_errors": [
+    "AST picked helper try instead of execution try/finally; test selector corrected",
+    "stub wrapper did not forward nested script exit; explicit forwarding added"
+  ],
+  "production_changes": [
+    "scenario_runtime.py",
+    "invoke_m4_scenario_session.ps1"
+  ],
+  "new_run_wrappers": "resume28 isolated paths; tested independent Process.ExitCode and restore finally",
+  "instruction_sha256": "9889cd6674323c2aa93db81b71a7024e72c5ead4e9f66d552e5ef33b95c1ab3d",
+  "counts_before_live": {
+    "WSL": 0,
+    "UAC": 0,
+    "CARLA": 0,
+    "inference": 0
+  },
+  "source_count": 148
+}

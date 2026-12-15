@@ -1,0 +1,2320 @@
+{
+  "verdict": "M3-B4G CORRECTED SENSOR-ONLY LEAD OBSERVATION SHADOW PASS",
+  "summary": {
+    "frames": 79,
+    "valid_lead_frames": 79,
+    "valid_absence_frames": 0,
+    "invalid_frames": 0,
+    "failure_reasons": {},
+    "gt_visible_frames": 79,
+    "selected_gt_overlap_frames": 79,
+    "selected_gt_iou": {
+      "count": 79,
+      "mean": 0.6622402482384134,
+      "min": 0.10973920408162939,
+      "max": 0.9506329075715834,
+      "p95": 0.9157547108457554,
+      "rmse": 0.6912367809563454
+    },
+    "frame_local_index_changes": 72,
+    "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+    "gap": {
+      "valid_frames": 79,
+      "bias": 0.024061976595168417,
+      "mae": 0.027587757673376328,
+      "rmse": 0.03626133929434268,
+      "p95_absolute_error": 0.07140432459453754,
+      "max_absolute_error": 0.13926835258921244,
+      "max_adjacent_change": 0.5305225181233197
+    },
+    "relative_speed": {
+      "valid_frames": 79,
+      "bias": 0.01415699702084743,
+      "mae": 0.03314304807349087,
+      "rmse": 0.05290223259699752,
+      "p95_absolute_error": 0.10448994715243401,
+      "max_absolute_error": 0.20710893793550467,
+      "max_adjacent_change": 1.348098635673523
+    },
+    "supporting_points": {
+      "count": 79,
+      "mean": 10.974683544303797,
+      "min": 6,
+      "max": 20,
+      "p95": 18.0,
+      "rmse": 11.589497646412571
+    },
+    "ambiguity_frames": 79,
+    "measurement_age_s": {
+      "count": 79,
+      "mean": 0.05949367177260073,
+      "min": 0.05000000074505806,
+      "max": 0.10000000149011612,
+      "p95": 0.10000000149011612,
+      "rmse": 0.0626422441317136
+    },
+    "gt_role": "evaluation only after sensor selection persisted; no feedback",
+    "production_estimators": "NOT_VERIFIED",
+    "follow_control": "NOT_IMPLEMENTED / NOT_RUN"
+  },
+  "iou_counts": {
+    "0.3": 76,
+    "0.5": 60,
+    "0.7": 39
+  },
+  "support_rejected_candidates": 355,
+  "support_rejected_frames": 73,
+  "reject_support_counts": {
+    "1": 162,
+    "2": 84,
+    "3": 42,
+    "4": 29,
+    "5": 38
+  },
+  "worst_frame": {
+    "camera_frame": 6745,
+    "radar_frame": 6745,
+    "timestamp_s": 6.338189896196127,
+    "valid": true,
+    "exists": true,
+    "candidate_index": 31,
+    "selected_bbox": [
+      638.1604614257812,
+      370.2690124511719,
+      661.2454223632812,
+      399.8836669921875
+    ],
+    "selected_gt_iou": 0.4719339381235673,
+    "gt_visible": true,
+    "gap_estimate_m": 31.852199868667455,
+    "relative_speed_estimate_mps": 4.1666083335876465,
+    "gt_gap_m": 31.991468221256667,
+    "gt_longitudinal_relative_speed_mps": 4.165356389838961,
+    "diagnostics": {
+      "reason": null,
+      "confidence": 0.10524715483188629,
+      "supporting_point_count": 7,
+      "velocity_supporting_point_count": 7,
+      "ambiguity_present": true,
+      "eligible_candidate_count": 4,
+      "route_rejected_indices": [],
+      "measurement_age_s": 0.05000000074505806,
+      "minimum_support": 6,
+      "support_rejected": [
+        {
+          "candidate_index": 2,
+          "supporting_point_count": 4
+        },
+        {
+          "candidate_index": 14,
+          "supporting_point_count": 1
+        },
+        {
+          "candidate_index": 18,
+          "supporting_point_count": 2
+        },
+        {
+          "candidate_index": 20,
+          "supporting_point_count": 1
+        },
+        {
+          "candidate_index": 23,
+          "supporting_point_count": 1
+        },
+        {
+          "candidate_index": 33,
+          "supporting_point_count": 4
+        }
+      ]
+    }
+  },
+  "original_files": 63,
+  "original_changed": [],
+  "source_changed": [],
+  "runtime_checks": {
+    "environment": true,
+    "sensor_control": true,
+    "no_invalid": true,
+    "intentional_stop": true,
+    "eight_seconds": true,
+    "collision": true,
+    "raw_front": true,
+    "warmup": true,
+    "detector": true,
+    "bounded_full_diagnostics": true,
+    "detector_drain": true,
+    "same_frame_gt": true,
+    "overlays": true,
+    "cleanup": true,
+    "restoration": true,
+    "association_same_frame": true,
+    "association_point_observed": true,
+    "gap_relative_speed_same_frame": true,
+    "sensor_lead_complete": true,
+    "budget": true
+  },
+  "run": {
+    "status": "COMPLETED_WINDOW",
+    "errors": [],
+    "collisions": [],
+    "gt_fallback_count": 0,
+    "stale_reuse_count": 0,
+    "termination": "intentional observation-window termination; NOT route completion",
+    "sample_count": 192,
+    "environment": {
+      "client_version": "0.9.16",
+      "server_version": "0.9.16",
+      "host": "172.29.80.1",
+      "port": 2000,
+      "map": "Town02",
+      "original_settings": {
+        "synchronous_mode": false,
+        "no_rendering_mode": false,
+        "fixed_delta_seconds": null,
+        "substepping": true,
+        "max_substep_delta_time": 0.01,
+        "max_substeps": 10,
+        "max_culling_distance": 0.0,
+        "deterministic_ragdolls": true,
+        "tile_stream_distance": 3000.0,
+        "actor_active_distance": 2000.0,
+        "spectator_as_ego": true
+      },
+      "original_weather": "WeatherParameters(cloudiness=10.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=250.000000, sun_altitude_angle=30.000000, fog_density=10.000000, fog_distance=60.000000, fog_falloff=0.900000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+      "original_view": "Transform(Location(x=108.279999, y=307.859985, z=4.310000), Rotation(pitch=0.000000, yaw=-5.801944, roll=0.000000))",
+      "route_map_validation": {
+        "status": "PASS",
+        "mode": "canonical_xodr",
+        "position_tolerance_m": 0.15,
+        "heading_tolerance_rad": 0.001,
+        "points": [
+          {
+            "index": 0,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 45.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 44.99726486206057,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 1,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 47.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 46.997268676757834,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 2,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 49.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 48.99726486206057,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 3,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 51.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 50.997268676757834,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 4,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 53.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 52.99726486206057,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 5,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 55.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 54.9972724914551,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 6,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 57.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 56.99726486206057,
+            "nearest_distance_m": 0.002738963262595814,
+            "nearest_along_m": -0.0027389571924488812,
+            "nearest_cross_m": -5.766435818385338e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 7,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 59.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 58.99726486206057,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 8,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 61.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 60.997268676757834,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 9,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 63.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 62.997268676757834,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 10,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 65.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 64.99726867675784,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 11,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 67.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 66.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 12,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 69.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 68.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 13,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 71.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 70.99726104736331,
+            "nearest_distance_m": 0.002738963262595814,
+            "nearest_along_m": -0.0027389571924488812,
+            "nearest_cross_m": -5.766435818385338e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 14,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 73.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 72.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 15,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 75.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 74.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 16,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 77.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 76.99725341796878,
+            "nearest_distance_m": 0.002746592627610853,
+            "nearest_along_m": -0.0027465865852153264,
+            "nearest_cross_m": -5.761246523265394e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 17,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 79.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 78.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 18,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 81.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 80.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 19,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 83.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 82.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 20,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 85.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 84.99726867675784,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 21,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 87.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 86.99724578857425,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 22,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 89.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 88.99726104736331,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 23,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 91.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 90.99725341796878,
+            "nearest_distance_m": 0.002746592627610853,
+            "nearest_along_m": -0.0027465865852153264,
+            "nearest_cross_m": -5.761246523265394e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 24,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 93.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 92.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 25,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 95.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 94.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 26,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 97.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 96.99724578857425,
+            "nearest_distance_m": 0.002746592627610853,
+            "nearest_along_m": -0.0027465865852153264,
+            "nearest_cross_m": -5.761246523265394e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 27,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 99.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 98.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 28,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 101.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 100.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 29,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 103.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 102.99999415874476,
+            "nearest_distance_m": 0.0,
+            "nearest_along_m": -0.0,
+            "nearest_cross_m": 0.0,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 30,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 105.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 104.99998831748957,
+            "nearest_distance_m": 1.52587890625e-05,
+            "nearest_along_m": -1.5258785532890036e-05,
+            "nearest_cross_m": 1.0378590239886798e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 31,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 107.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 106.99998188018793,
+            "nearest_distance_m": 1.52587890625e-05,
+            "nearest_along_m": -1.5258785532890036e-05,
+            "nearest_cross_m": 1.0378590239886798e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 32,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 109.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 108.99997663497919,
+            "nearest_distance_m": 2.288818359375e-05,
+            "nearest_along_m": -2.2888178299335056e-05,
+            "nearest_cross_m": 1.5567885359830198e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 33,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 111.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 110.99997043609613,
+            "nearest_distance_m": 3.0517578125e-05,
+            "nearest_along_m": -3.0517571065780072e-05,
+            "nearest_cross_m": 2.0757180479773596e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 34,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 113.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 112.99996376037592,
+            "nearest_distance_m": 3.814697265625e-05,
+            "nearest_along_m": -3.814696383222509e-05,
+            "nearest_cross_m": 2.5946475599716994e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 35,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 115.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 114.99995803833002,
+            "nearest_distance_m": 4.57763671875e-05,
+            "nearest_along_m": -4.577635659867011e-05,
+            "nearest_cross_m": 3.1135770719660395e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 36,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 117.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 116.99995326995844,
+            "nearest_distance_m": 4.57763671875e-05,
+            "nearest_along_m": -4.577635659867011e-05,
+            "nearest_cross_m": 3.1135770719660395e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 37,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 119.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 118.99994277954096,
+            "nearest_distance_m": 6.103515625e-05,
+            "nearest_along_m": -6.1035142131560144e-05,
+            "nearest_cross_m": 4.151436095954719e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 38,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 121.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 120.99993705749506,
+            "nearest_distance_m": 6.866455078125e-05,
+            "nearest_along_m": -6.866453489800517e-05,
+            "nearest_cross_m": 4.670365607949059e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 39,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 123.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 122.99993133544916,
+            "nearest_distance_m": 6.866455078125e-05,
+            "nearest_along_m": -6.866453489800517e-05,
+            "nearest_cross_m": 4.670365607949059e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 40,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 125.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 124.99992561340326,
+            "nearest_distance_m": 7.62939453125e-05,
+            "nearest_along_m": -7.629392766445018e-05,
+            "nearest_cross_m": 5.189295119943399e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 41,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 127.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 126.99991989135737,
+            "nearest_distance_m": 8.392333984375e-05,
+            "nearest_along_m": -8.39233204308952e-05,
+            "nearest_cross_m": 5.7082246319377386e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 42,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 129.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 128.99990653991694,
+            "nearest_distance_m": 9.1552734375e-05,
+            "nearest_along_m": -9.155271319734022e-05,
+            "nearest_cross_m": 6.227154143932079e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 43,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 131.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 130.99990081787104,
+            "nearest_distance_m": 9.918212890625e-05,
+            "nearest_along_m": -9.918210596378523e-05,
+            "nearest_cross_m": 6.746083655926418e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 44,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 133.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 133.00667953491205,
+            "nearest_distance_m": 0.006706307229647102,
+            "nearest_along_m": 0.006706295968685832,
+            "nearest_cross_m": -1.2289784584844312e-05,
+            "nearest_heading_error_rad": -1.3315805450275775e-05
+          },
+          {
+            "index": 45,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 135.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 135.00848770141596,
+            "nearest_distance_m": 0.00848775627890011,
+            "nearest_along_m": 0.008487756277984168,
+            "nearest_cross_m": 1.2469404711646444e-07,
+            "nearest_heading_error_rad": 0.0
+          }
+        ]
+      },
+      "vehicle_id": 135,
+      "spawn": "Transform(Location(x=136.501373, y=105.449432, z=0.500000), Rotation(pitch=0.000000, yaw=-179.961029, roll=0.000000))",
+      "offset_m": 0,
+      "wheelbase_m": 2.86046875,
+      "max_steer_rad": 1.2217303432379762,
+      "settings": {
+        "synchronous_mode": true,
+        "no_rendering_mode": false,
+        "fixed_delta_seconds": 0.05,
+        "substepping": true,
+        "max_substep_delta_time": 0.01,
+        "max_substeps": 10,
+        "max_culling_distance": 0.0,
+        "deterministic_ragdolls": true,
+        "tile_stream_distance": 3000.0,
+        "actor_active_distance": 2000.0,
+        "spectator_as_ego": true
+      },
+      "weather": "WeatherParameters(cloudiness=5.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=-1.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+      "sensor_ids": [
+        136,
+        137,
+        138,
+        140,
+        141,
+        142
+      ],
+      "collision_listening": true,
+      "front_shadow": {
+        "ego_blueprint": "vehicle.lincoln.mkz_2020",
+        "ego_id": 135,
+        "bounding_box_corners": [
+          [
+            -2.452479839324951,
+            -0.9183523654937744,
+            0.0037063956260681152
+          ],
+          [
+            -2.452479839324951,
+            -0.9183523654937744,
+            1.4939839839935303
+          ],
+          [
+            -2.452479839324951,
+            0.9183609485626221,
+            0.0037063956260681152
+          ],
+          [
+            -2.452479839324951,
+            0.9183609485626221,
+            1.4939839839935303
+          ],
+          [
+            2.439901828765869,
+            -0.9183523654937744,
+            0.0037063956260681152
+          ],
+          [
+            2.439901828765869,
+            -0.9183523654937744,
+            1.4939839839935303
+          ],
+          [
+            2.439901828765869,
+            0.9183609485626221,
+            0.0037063956260681152
+          ],
+          [
+            2.439901828765869,
+            0.9183609485626221,
+            1.4939839839935303
+          ]
+        ],
+        "armed_after_frame": 6703,
+        "selected_windows": [
+          [
+            6713,
+            6714
+          ],
+          [
+            6763,
+            6782
+          ]
+        ],
+        "sensors": [
+          {
+            "kind": "rgb",
+            "actor_id": 141,
+            "type_id": "sensor.camera.rgb",
+            "requested_attributes": {
+              "image_size_x": "1280",
+              "image_size_y": "720",
+              "fov": "90",
+              "sensor_tick": "0",
+              "lens_k": "0",
+              "lens_kcube": "0"
+            },
+            "actual_attributes": {
+              "tint": "0.0",
+              "blur_amount": "1.0",
+              "min_fstop": "1.2",
+              "chromatic_aberration_offset": "0.0",
+              "slope": "0.88",
+              "focal_distance": "1000.0",
+              "exposure_speed_down": "1.0",
+              "exposure_speed_up": "3.0",
+              "motion_blur_min_object_screen_size": "0.1",
+              "lens_flare_intensity": "0.1",
+              "motion_blur_intensity": "0.45",
+              "exposure_min_bright": "10.0",
+              "gamma": "2.2",
+              "blade_count": "5",
+              "enable_postprocess_effects": "true",
+              "calibration_constant": "16.0",
+              "exposure_compensation": "0.0",
+              "exposure_mode": "histogram",
+              "exposure_max_bright": "12.0",
+              "lens_x_size": "0.08",
+              "chromatic_aberration_intensity": "0.0",
+              "lens_kcube": "0",
+              "fstop": "1.4",
+              "lens_k": "0",
+              "toe": "0.55",
+              "motion_blur_max_distortion": "0.35",
+              "lens_circle_multiplier": "0.0",
+              "bloom_intensity": "0.675",
+              "shutter_speed": "200.0",
+              "lens_circle_falloff": "5.0",
+              "temp": "6500.0",
+              "fov": "90",
+              "image_size_y": "720",
+              "white_clip": "0.04",
+              "shoulder": "0.26",
+              "image_size_x": "1280",
+              "lens_y_size": "0.08",
+              "sensor_tick": "0",
+              "ros_publish_tf": "true",
+              "blur_radius": "0.0",
+              "ros_frame_id": "",
+              "iso": "100.0",
+              "ros_name": "",
+              "black_clip": "0.0",
+              "role_name": "front"
+            },
+            "mounting": {
+              "translation_m": [
+                1.5,
+                0.0,
+                2.0
+              ],
+              "rotation_deg": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "config": {
+              "reference": "m3b4g-20260923-sensor-only-lead-02-rgb-141",
+              "sensor_id": "141",
+              "sensor_type": "sensor.camera.rgb",
+              "parent_ego_reference": "135",
+              "mounting": {
+                "translation_m": [
+                  1.5,
+                  0.0,
+                  2.0
+                ],
+                "rotation_deg": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "requested_sensor_tick_s": 0.0,
+              "spec": {
+                "width": 1280,
+                "height": 720,
+                "horizontal_fov_deg": 90.0
+              }
+            }
+          },
+          {
+            "kind": "radar",
+            "actor_id": 142,
+            "type_id": "sensor.other.radar",
+            "requested_attributes": {
+              "horizontal_fov": "30",
+              "vertical_fov": "10",
+              "range": "60",
+              "points_per_second": "1500",
+              "sensor_tick": "0"
+            },
+            "actual_attributes": {
+              "points_per_second": "1500",
+              "range": "60",
+              "vertical_fov": "10",
+              "sensor_tick": "0",
+              "ros_publish_tf": "true",
+              "ros_frame_id": "",
+              "noise_seed": "0",
+              "horizontal_fov": "30",
+              "ros_name": "",
+              "role_name": "default"
+            },
+            "mounting": {
+              "translation_m": [
+                2.5399018287658692,
+                0.0,
+                0.8
+              ],
+              "rotation_deg": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "config": {
+              "reference": "m3b4g-20260923-sensor-only-lead-02-radar-142",
+              "sensor_id": "142",
+              "sensor_type": "sensor.other.radar",
+              "parent_ego_reference": "135",
+              "mounting": {
+                "translation_m": [
+                  2.5399018287658692,
+                  0.0,
+                  0.8
+                ],
+                "rotation_deg": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "requested_sensor_tick_s": 0.0,
+              "spec": {
+                "horizontal_fov_deg": 30.0,
+                "vertical_fov_deg": 10.0,
+                "range_m": 60.0,
+                "points_per_second": 1500
+              }
+            }
+          }
+        ],
+        "control_path": "unchanged M2 GNSS/IMU only; Front raw Shadow has no control output"
+      }
+    },
+    "shadow_start": {
+      "timestamp_s": 5.838189888745546,
+      "frame": 6735
+    },
+    "overlay_frames": [
+      6737,
+      6777,
+      6817,
+      6857,
+      6893
+    ],
+    "initialization_s": 0.10000000149011612,
+    "shadow_end": {
+      "timestamp_s": 13.838190007954836,
+      "frame": 6895
+    },
+    "observation_duration_s": 8.00000011920929,
+    "intentional_stop": true,
+    "gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 22,
+      "first_timestamp": 14.288190014660358,
+      "last_timestamp": 15.338190030306578,
+      "duration_s": 1.0500000156462193,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 22,
+      "stop_start_timestamp_s": 14.288190014660358,
+      "stop_end_timestamp_s": 15.338190030306578,
+      "stop_hold_duration_s": 1.0500000156462193,
+      "time_tolerance_s": 3.9968028886505635e-15
+    },
+    "sensor_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 14.338190015405416,
+      "last_timestamp": 15.338190030306578,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 14.338190015405416,
+      "stop_end_timestamp_s": 15.338190030306578,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 3.9968028886505635e-15
+    },
+    "final_gt_speed_mps": 0.0003368356370450977
+  },
+  "front": {
+    "summary_kind": "FINAL",
+    "checks": {
+      "rgb_actor": true,
+      "radar_actor": true,
+      "mount_review": true,
+      "rgb_received": true,
+      "radar_received": true,
+      "source_preserved": true,
+      "original_stamp": true,
+      "no_rejection": true,
+      "no_ingress_failure": true,
+      "bounded": true,
+      "callback_accounting": true,
+      "packet_accounting": true,
+      "callback_quiescent": true,
+      "drained": true,
+      "selected_complete": true,
+      "writer_accounting": true,
+      "raw_integrity": true,
+      "no_stray": true
+    },
+    "passed": true,
+    "raw_audit": {
+      "checks": {
+        "inventory_matches_ledger": true,
+        "files_match": true,
+        "byte_totals": true,
+        "hashes_match": true,
+        "count_match": true,
+        "final_frame_boundary": true,
+        "budget": true
+      },
+      "passed": true,
+      "live_final_bytes": 81100800,
+      "live_final_count": 22,
+      "inventory_bytes": 81100800,
+      "actual_bytes": 81100800
+    },
+    "callbacks": {
+      "rgb": 222,
+      "radar": 222
+    },
+    "accepted": {
+      "rgb": 222,
+      "radar": 222
+    },
+    "pairs": 222,
+    "pair_ratio_rgb": 1.0,
+    "streams": {
+      "rgb": {
+        "received": 222,
+        "accepted": 222,
+        "rejected": 0,
+        "duplicates": 0,
+        "out_of_order_arrivals": 0,
+        "arrival_timestamp_regressions": 0,
+        "missing_frame_gaps": 0,
+        "recovered_gap_frames": 0,
+        "evicted_unpaired": 0,
+        "finalized_unpaired": 0,
+        "too_old": 0,
+        "unresolved_gap_frames": 0,
+        "pending_unpaired": 0,
+        "retained_stamp_count": 16,
+        "pending_frames": [],
+        "high_frame": 6925
+      },
+      "radar": {
+        "received": 222,
+        "accepted": 222,
+        "rejected": 0,
+        "duplicates": 0,
+        "out_of_order_arrivals": 0,
+        "arrival_timestamp_regressions": 0,
+        "missing_frame_gaps": 0,
+        "recovered_gap_frames": 0,
+        "evicted_unpaired": 0,
+        "finalized_unpaired": 0,
+        "too_old": 0,
+        "unresolved_gap_frames": 0,
+        "pending_unpaired": 0,
+        "retained_stamp_count": 16,
+        "pending_frames": [],
+        "high_frame": 6925
+      }
+    },
+    "ingress": {
+      "state": "FINISHED",
+      "failure": null,
+      "failure_context": null,
+      "active_callbacks": 0,
+      "quiescent": true,
+      "queued_packets": 0,
+      "occupied_packets": 0,
+      "reserved_payload_bytes": 0,
+      "peak_packets": 1,
+      "peak_bytes": 3686400,
+      "final_clock": {
+        "timestamp_s": 15.338190030306578,
+        "frame": 6925
+      },
+      "sensor_stop_requested": true,
+      "collector_finished": true,
+      "counts": {
+        "received": 444,
+        "enqueued": 444,
+        "events": 444,
+        "consumed": 444
+      },
+      "recent_events": [
+        {
+          "sequence": 317,
+          "kind": "radar",
+          "frame": 6862,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 318,
+          "kind": "rgb",
+          "frame": 6862,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 319,
+          "kind": "radar",
+          "frame": 6863,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 320,
+          "kind": "rgb",
+          "frame": 6863,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 321,
+          "kind": "radar",
+          "frame": 6864,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 322,
+          "kind": "rgb",
+          "frame": 6864,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 323,
+          "kind": "radar",
+          "frame": 6865,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 324,
+          "kind": "rgb",
+          "frame": 6865,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 325,
+          "kind": "radar",
+          "frame": 6866,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 326,
+          "kind": "rgb",
+          "frame": 6866,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 327,
+          "kind": "radar",
+          "frame": 6867,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 328,
+          "kind": "rgb",
+          "frame": 6867,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 329,
+          "kind": "radar",
+          "frame": 6868,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 330,
+          "kind": "rgb",
+          "frame": 6868,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 331,
+          "kind": "radar",
+          "frame": 6869,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 332,
+          "kind": "rgb",
+          "frame": 6869,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 333,
+          "kind": "radar",
+          "frame": 6870,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 334,
+          "kind": "rgb",
+          "frame": 6870,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 335,
+          "kind": "radar",
+          "frame": 6871,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 336,
+          "kind": "rgb",
+          "frame": 6871,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 337,
+          "kind": "radar",
+          "frame": 6872,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 338,
+          "kind": "rgb",
+          "frame": 6872,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 339,
+          "kind": "radar",
+          "frame": 6873,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 340,
+          "kind": "rgb",
+          "frame": 6873,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 341,
+          "kind": "radar",
+          "frame": 6874,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 342,
+          "kind": "rgb",
+          "frame": 6874,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 343,
+          "kind": "radar",
+          "frame": 6875,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 344,
+          "kind": "rgb",
+          "frame": 6875,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 345,
+          "kind": "radar",
+          "frame": 6876,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 346,
+          "kind": "rgb",
+          "frame": 6876,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 347,
+          "kind": "radar",
+          "frame": 6877,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 348,
+          "kind": "rgb",
+          "frame": 6877,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 349,
+          "kind": "radar",
+          "frame": 6878,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 350,
+          "kind": "rgb",
+          "frame": 6878,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 351,
+          "kind": "radar",
+          "frame": 6879,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 352,
+          "kind": "rgb",
+          "frame": 6879,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 353,
+          "kind": "radar",
+          "frame": 6880,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 354,
+          "kind": "rgb",
+          "frame": 6880,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 355,
+          "kind": "radar",
+          "frame": 6881,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 356,
+          "kind": "rgb",
+          "frame": 6881,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 357,
+          "kind": "radar",
+          "frame": 6882,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 358,
+          "kind": "rgb",
+          "frame": 6882,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 359,
+          "kind": "radar",
+          "frame": 6883,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 360,
+          "kind": "rgb",
+          "frame": 6883,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 361,
+          "kind": "radar",
+          "frame": 6884,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 362,
+          "kind": "rgb",
+          "frame": 6884,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 363,
+          "kind": "radar",
+          "frame": 6885,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 364,
+          "kind": "rgb",
+          "frame": 6885,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 365,
+          "kind": "radar",
+          "frame": 6886,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 366,
+          "kind": "rgb",
+          "frame": 6886,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 367,
+          "kind": "radar",
+          "frame": 6887,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 368,
+          "kind": "rgb",
+          "frame": 6887,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 369,
+          "kind": "radar",
+          "frame": 6888,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 370,
+          "kind": "rgb",
+          "frame": 6888,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 371,
+          "kind": "radar",
+          "frame": 6889,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 372,
+          "kind": "rgb",
+          "frame": 6889,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 373,
+          "kind": "radar",
+          "frame": 6890,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 374,
+          "kind": "rgb",
+          "frame": 6890,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 375,
+          "kind": "radar",
+          "frame": 6891,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 376,
+          "kind": "rgb",
+          "frame": 6891,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 377,
+          "kind": "radar",
+          "frame": 6892,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 378,
+          "kind": "rgb",
+          "frame": 6892,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 379,
+          "kind": "radar",
+          "frame": 6893,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 380,
+          "kind": "rgb",
+          "frame": 6893,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 381,
+          "kind": "radar",
+          "frame": 6894,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 382,
+          "kind": "rgb",
+          "frame": 6894,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 383,
+          "kind": "radar",
+          "frame": 6895,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 384,
+          "kind": "rgb",
+          "frame": 6895,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 385,
+          "kind": "radar",
+          "frame": 6896,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 386,
+          "kind": "rgb",
+          "frame": 6896,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 387,
+          "kind": "radar",
+          "frame": 6897,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 388,
+          "kind": "rgb",
+          "frame": 6897,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 389,
+          "kind": "radar",
+          "frame": 6898,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 390,
+          "kind": "rgb",
+          "frame": 6898,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 391,
+          "kind": "radar",
+          "frame": 6899,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 392,
+          "kind": "rgb",
+          "frame": 6899,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 393,
+          "kind": "radar",
+          "frame": 6900,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 394,
+          "kind": "rgb",
+          "frame": 6900,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 395,
+          "kind": "radar",
+          "frame": 6901,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 396,
+          "kind": "rgb",
+          "frame": 6901,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 397,
+          "kind": "radar",
+          "frame": 6902,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 398,
+          "kind": "rgb",
+          "frame": 6902,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 399,
+          "kind": "radar",
+          "frame": 6903,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 400,
+          "kind": "rgb",
+          "frame": 6903,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 401,
+          "kind": "radar",
+          "frame": 6904,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 402,
+          "kind": "rgb",
+          "frame": 6904,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 403,
+          "kind": "radar",
+          "frame": 6905,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 404,
+          "kind": "rgb",
+          "frame": 6905,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 405,
+          "kind": "radar",
+          "frame": 6906,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 406,
+          "kind": "rgb",
+          "frame": 6906,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 407,
+          "kind": "radar",
+          "frame": 6907,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 408,
+          "kind": "rgb",
+          "frame": 6907,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 409,
+          "kind": "radar",
+          "frame": 6908,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 410,
+          "kind": "rgb",
+          "frame": 6908,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 411,
+          "kind": "radar",
+          "frame": 6909,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 412,
+          "kind": "rgb",
+          "frame": 6909,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 413,
+          "kind": "radar",
+          "frame": 6910,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 414,
+          "kind": "rgb",
+          "frame": 6910,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 415,
+          "kind": "radar",
+          "frame": 6911,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 416,
+          "kind": "rgb",
+          "frame": 6911,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 417,
+          "kind": "radar",
+          "frame": 6912,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 418,
+          "kind": "rgb",
+          "frame": 6912,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 419,
+          "kind": "radar",
+          "frame": 6913,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 420,
+          "kind": "rgb",
+          "frame": 6913,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 421,
+          "kind": "radar",
+          "frame": 6914,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 422,
+          "kind": "rgb",
+          "frame": 6914,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 423,
+          "kind": "radar",
+          "frame": 6915,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 424,
+          "kind": "rgb",
+          "frame": 6915,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 425,
+          "kind": "radar",
+          "frame": 6916,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 426,
+          "kind": "rgb",
+          "frame": 6916,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 427,
+          "kind": "radar",
+          "frame": 6917,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 428,
+          "kind": "rgb",
+          "frame": 6917,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 429,
+          "kind": "radar",
+          "frame": 6918,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 430,
+          "kind": "rgb",
+          "frame": 6918,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 431,
+          "kind": "radar",
+          "frame": 6919,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 432,
+          "kind": "rgb",
+          "frame": 6919,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 433,
+          "kind": "radar",
+          "frame": 6920,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 434,
+          "kind": "rgb",
+          "frame": 6920,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 435,
+          "kind": "radar",
+          "frame": 6921,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 436,
+          "kind": "rgb",
+          "frame": 6921,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 437,
+          "kind": "radar",
+          "frame": 6922,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 438,
+          "kind": "rgb",
+          "frame": 6922,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 439,
+          "kind": "radar",
+          "frame": 6923,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 440,
+          "kind": "rgb",
+          "frame": 6923,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 441,
+          "kind": "radar",
+          "frame": 6924,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 442,
+          "kind": "rgb",
+          "frame": 6924,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 443,
+          "kind": "radar",
+          "frame": 6925,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 444,
+          "kind": "rgb",
+          "frame": 6925,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        }
+      ],
+      "discarded_event_samples": 316,
+      "retained_ticks": 64,
+      "actual_carla_collection": "NOT_RUN"
+    },
+    "in_flight_peak": 1,
+    "simulation_frames_total": 242,
+    "armed_frame": 6703,
+    "final_frame": 6925,
+    "not_received_rgb_frames": [],
+    "not_received_radar_frames": [],
+    "queue_wait_s": {
+      "count": 444,
+      "mean": 0.0019008476418918927,
+      "min": 0.000560284,
+      "max": 0.004798234,
+      "p95": 0.0037299470999999996,
+      "rmse": 0.00226321641062645
+    },
+    "frame_lag": {
+      "rgb": {
+        "count": 222,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "radar": {
+        "count": 222,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "actual_timing_tolerance": "NOT_YET_DEFINED",
+    "pair_ratio_is_hard_gate": false,
+    "radar_raw_file": "front/packets.jsonl (kind=radar, all named raw detection fields)",
+    "radar_buffer_encoding": "named decoded measurements; no point association or target identity"
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  }
+}

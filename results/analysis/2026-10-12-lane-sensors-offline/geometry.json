@@ -1,0 +1,346 @@
+{
+  "kind": "STATIC_GEOMETRY_NOT_SENSOR_SUCCESS",
+  "map_source_sha256": "a90b613175fa837fdc128ddfaf5ddad25797b128fdbd8cd945974bc21a60496e",
+  "road": 40,
+  "section": 0,
+  "from_lane": -3,
+  "to_lane": -4,
+  "target_shift_project_left_m": -3.5,
+  "target_shift_vehicle_right_m": 3.5,
+  "body_bounds_project": [
+    [
+      -2.452479839324951,
+      2.439901828765869
+    ],
+    [
+      -0.9183595180511475,
+      0.918353796005249
+    ],
+    [
+      0.0037063956260681152,
+      1.4939839839935303
+    ]
+  ],
+  "mounts": {
+    "right_forward": {
+      "reference": "lane-risk-v1-right_forward",
+      "sensor_id": "proposed-rf",
+      "sensor_type": "sensor.other.radar",
+      "parent_ego_reference": "STATIC_DESIGN_ONLY",
+      "mounting": {
+        "translation_m": [
+          0.0,
+          1.0183595180511475,
+          0.8
+        ],
+        "rotation_deg": [
+          0.0,
+          45.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "horizontal_fov_deg": 120.0,
+        "vertical_fov_deg": 10.0,
+        "range_m": 60.0,
+        "points_per_second": 3000
+      }
+    },
+    "right_rear": {
+      "reference": "lane-risk-v1-right_rear",
+      "sensor_id": "proposed-rr",
+      "sensor_type": "sensor.other.radar",
+      "parent_ego_reference": "STATIC_DESIGN_ONLY",
+      "mounting": {
+        "translation_m": [
+          0.0,
+          1.0183595180511475,
+          0.8
+        ],
+        "rotation_deg": [
+          0.0,
+          135.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "horizontal_fov_deg": 120.0,
+        "vertical_fov_deg": 10.0,
+        "range_m": 60.0,
+        "points_per_second": 3000
+      }
+    }
+  },
+  "samples": [
+    {
+      "x_forward_m": -50.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -50.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -50.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -20.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -20.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -20.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -5.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -5.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -5.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -2.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -2.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": -2.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 0.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward",
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 0.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward",
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 0.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward",
+        "right_rear"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 2.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 2.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 2.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 5.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 5.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 5.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 20.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": [
+        "existing_front"
+      ]
+    },
+    {
+      "x_forward_m": 20.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": [
+        "existing_front"
+      ]
+    },
+    {
+      "x_forward_m": 20.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": []
+    },
+    {
+      "x_forward_m": 50.0,
+      "y_right_m": 1.75,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": [
+        "existing_front"
+      ]
+    },
+    {
+      "x_forward_m": 50.0,
+      "y_right_m": 3.5,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": [
+        "existing_front"
+      ]
+    },
+    {
+      "x_forward_m": 50.0,
+      "y_right_m": 5.25,
+      "z_m": 0.8,
+      "new_visible": [
+        "right_forward"
+      ],
+      "old_visible": [
+        "existing_front"
+      ]
+    }
+  ],
+  "new_nominal_visible": 27,
+  "old_front_visible": 5,
+  "old_left_visible": 0,
+  "georeference": {
+    "latitude_origin_deg": 0.0,
+    "longitude_origin_deg": 0.0,
+    "map_id": "Town06",
+    "projection": "carla-0.9.16-spherical-tmerc"
+  },
+  "actual": "NOT_RUN",
+  "occlusion_other_traffic": "UNRESOLVED",
+  "free_space": "NOT_IMPLEMENTED"
+}

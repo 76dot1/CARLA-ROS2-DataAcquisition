@@ -1,0 +1,74 @@
+{
+  "reference": "m3b2b-20260922-front-empty-geometry-03",
+  "reference_checkpoint": "e445899367b7bfcbbf70b809bdb7e4ac455a4e3e",
+  "head": "ef35b7533a1157d5beb89fada2f5000e8d6258eb",
+  "python": "D:\\CARLA\\client-check\\Scripts\\python.exe",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "carla": "0.9.16",
+  "historical_python_executable": "NOT_RECORDED in inspected run artifacts; exact equivalence not claimed",
+  "route_gate": "PASS",
+  "route_points": 46,
+  "source_comparison": {
+    "src/autonomy/adapters/m3_front_adapter.py": {
+      "historical": "14e593e04b41c9b2f987a679ed52755956ebe80fdfacfe9cd4bbd273f337b03c",
+      "current": "d98626ee8b05d4cc7c4da94babdf6f5c3c88ff9831f085e8f0feb4633a8bb732"
+    },
+    "src/autonomy/adapters/m2_control_adapter.py": {
+      "historical": "a13a9a8cf58d28e66e820a9fe48cfdc53f4043909974f5e963fff4d5e1244c28",
+      "current": "a13a9a8cf58d28e66e820a9fe48cfdc53f4043909974f5e963fff4d5e1244c28"
+    },
+    "src/autonomy/adapters/m1_adapter.py": {
+      "historical": "eb299238704ece8aef300b0c919018714db4797253d8806e9199d901f0013d17",
+      "current": "908d9865c81ec0c6c6152ef32fc598a6cb50864df239d0c52d2242348ac0660b"
+    },
+    "src/autonomy/m3_raw_writer.py": {
+      "historical": "1d4443897ad9da7dafb1cfe7caba4cb1f2ed03cb7f659a6ea6682827b14f2487",
+      "current": "1d4443897ad9da7dafb1cfe7caba4cb1f2ed03cb7f659a6ea6682827b14f2487"
+    },
+    "src/autonomy/m3_sensor_bridge.py": {
+      "historical": "dbfd317ad8315d27b451da7e8017d1d0d96965c724faeb79cb13f611269ead63",
+      "current": "dbfd317ad8315d27b451da7e8017d1d0d96965c724faeb79cb13f611269ead63"
+    },
+    "src/autonomy/m3_shadow_ingress.py": {
+      "historical": "c37dcf3daa846901b22d6159cb38f026fba8891e7e0449b7b80e232edfa9dc9d",
+      "current": "581b9d808213fe715fa51125cd7b8b5d47446342f94020ca64a89e7b5ecfda05"
+    },
+    "src/autonomy/m3_shadow_collector.py": {
+      "historical": "6bacd61c2b0c6431d5411689badfbec2580fd4dc1f9cf6e6e7d134e19d8ccaab",
+      "current": "6bacd61c2b0c6431d5411689badfbec2580fd4dc1f9cf6e6e7d134e19d8ccaab"
+    },
+    "src/autonomy/m3_evidence_handoff.py": {
+      "historical": "5857dbf72b7dcf84c0da4bed73693954a23173e50d09705968f6de4891f61022",
+      "current": "5857dbf72b7dcf84c0da4bed73693954a23173e50d09705968f6de4891f61022"
+    },
+    "src/autonomy/m3_raw.py": {
+      "historical": "5f27f2e0786ba18c11ada9c2d2ff5b4482bc19014f87992bbac092cd68dc8dec",
+      "current": "5f27f2e0786ba18c11ada9c2d2ff5b4482bc19014f87992bbac092cd68dc8dec"
+    },
+    "config/m1_route.json": {
+      "historical": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171",
+      "current": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+    }
+  },
+  "changes": [
+    "Stationary brake instead of original moving closed loop",
+    "30 Front startup ticks then 200 observation ticks",
+    "Current no-catch-up TickPacer instead of original startup sleep(.05)",
+    "Original dynamic spectator-follow ON retained",
+    "No mount-review wait before stationary observation; image inspected after collection",
+    "First valid image additionally written immediately by original RawWriter in sole consumer",
+    "No signal target/ROI/generation/freeze/state mutation",
+    "Original renderer Default with no dx11/dx12 override; RHI RECORD_ONLY",
+    "Original RGB and Radar retained"
+  ],
+  "launch_arguments": [
+    "/Game/Carla/Maps/Town02",
+    "-windowed",
+    "-ResX=1280",
+    "-ResY=720",
+    "-quality-level=Low",
+    "-nosound",
+    "-carla-rpc-port=2000",
+    "-NoSplash"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "status": "FAIL",
+  "classification": "FORENSIC_OFFLINE_ANALYSIS_ONLY; original run remains FAIL; no rerun",
+  "run_id": "m2c1-20260917-N0-01",
+  "process_exit_code": 2,
+  "run_status": "FAIL",
+  "errors": [
+    {
+      "stage": "evaluation_observation",
+      "type": "RuntimeError",
+      "message": "Capture budget exceeded",
+      "traceback": "Traceback (most recent call last):\n  File \"/mnt/c/Users/thk0631/OneDrive/Desktop/2026-2-2/\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex/Codex/src/autonomy/m2_closed_loop.py\", line 124, in drive\n    raise RuntimeError('Capture budget exceeded')\nRuntimeError: Capture budget exceeded\n"
+    }
+  ],
+  "outer_result_exists": false,
+  "row_count": 881,
+  "sample_count": 880,
+  "cycle_count": 881,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 880
+  },
+  "initialization_from_arming_s": 0.10000000149011612,
+  "localization": {
+    "horizontal_position": {
+      "count": 880,
+      "mean": 1.0608604665362492e-09,
+      "min": 3.673505943879718e-12,
+      "max": 1.4154579730529804e-09,
+      "p95": 1.3623733253384597e-09,
+      "rmse": 1.1392595729062614e-09
+    },
+    "heading_abs_rad": {
+      "count": 880,
+      "mean": 1.3817241313380195e-07,
+      "min": 3.1688935919760297e-09,
+      "max": 6.682872939478557e-07,
+      "p95": 3.263178214085724e-07,
+      "rmse": 1.6288632280670822e-07
+    },
+    "speed": {
+      "2D": {
+        "all": {
+          "mae": 0.014895598854831694,
+          "bias": -0.0003802732534836655,
+          "max_abs": 0.2056217165215082,
+          "count": 880,
+          "p95": 0.07116770715850533
+        },
+        "phases": {
+          "endpoint_stop": {
+            "estimate": {
+              "count": 493,
+              "mean": 0.0030528894625065643,
+              "min": 0.0,
+              "max": 0.21476798888963763,
+              "p95": 0.00030516061744401525,
+              "rmse": 0.018142164515906452
+            }
+          }
+        }
+      }
+    },
+    "state_age_s": {
+      "count": 880,
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0,
+      "rmse": 0.0
+    },
+    "state_frame_difference_max": 0,
+    "states": {
+      "INITIALIZING": 1,
+      "READY": 880
+    },
+    "row_count": 881,
+    "ready_ratio": 0.9988649262202043,
+    "initialization_s": 0.05000000074505806,
+    "longest_invalid_s": 0.05,
+    "steady_longest_invalid_s": 0.0,
+    "invalid_count": 0,
+    "raw_counts": {
+      "duplicate": 0,
+      "out_of_order": 0,
+      "missing": 0,
+      "callback_error": 0
+    },
+    "unconsumed": 0,
+    "collector_contract": "PASS",
+    "cleanup_ok": true,
+    "restoration_ok": true,
+    "capture_status": "INCOMPLETE",
+    "noise": {
+      "profile": "N0",
+      "seed": 2042
+    },
+    "speed_reference": "independent GT 3D velocity magnitude"
+  },
+  "localization_gates": {
+    "checks": {
+      "position": true,
+      "speed": true,
+      "heading": true,
+      "timing": true,
+      "availability": true,
+      "contract": true,
+      "cleanup": false
+    },
+    "overall": false,
+    "estimator": "2D"
+  },
+  "forensic_driving": {
+    "pass": true,
+    "checks": {
+      "endpoint_stop": true,
+      "cross_track_rmse": true,
+      "cross_track_max": true,
+      "lane_footprint": true,
+      "speed_mae": true,
+      "cruise_samples": true,
+      "speed_peak": true,
+      "frames": true,
+      "recovery": true
+    },
+    "sample_count": 880,
+    "cruise_sample_count": 219,
+    "cruise_speed_mae_mps": 0.3944927991925398,
+    "cross_track_rmse_m": 0.0010201372567862903,
+    "cross_track_max_m": 0.004116445507306894,
+    "min_lane_margin_m": 1.074293338036966,
+    "peak_speed_mps": 6.1227844637273074,
+    "final_speed_mps": 0.0,
+    "remaining_m": 0.2480918002290764,
+    "endpoint_distance_m": 0.24809272468613205,
+    "simulation_seconds": 44.05000065639615
+  },
+  "driving_caveat": "Route progress/lateral and actual target reconstructed with independent sequential hints; original C1 logged target/progress were wrong. Not a successful trial.",
+  "actual_commands_match_c0_reconstruction": true,
+  "max_command_delta": 0,
+  "first_stop": {
+    "frame": 6624,
+    "input_frame": 6623,
+    "simulation_seconds": 24.091773729771376,
+    "elapsed_s": 20.35000030323863,
+    "source": "ground_truth",
+    "x_m": 46.77194595336914,
+    "y_m": -105.39930725097656,
+    "z_m": 0.21553127467632294,
+    "yaw_rad": -3.1404980943817704,
+    "speed_mps": 0.003731339943590322,
+    "target_speed_mps": 0.30113119694404294,
+    "progress_m": 89.72946121102802,
+    "remaining_m": 0.27912025110148875,
+    "cross_track_m": 0.0008163534195477651,
+    "endpoint_distance_m": 0.27912144490859814,
+    "lane_margin_m": 1.076028354017469
+  },
+  "last_route_audit": {
+    "frame": 7098,
+    "sensor_progress_reconstructed": 89.7604896632628,
+    "gt_progress_reconstructed": 89.76048966190044,
+    "logged_progress": 18.000004159955527,
+    "target_speed_reconstructed": 0.0,
+    "logged_target_speed": 5.555555555555555,
+    "actual_command": {
+      "steer": 0.0,
+      "throttle": 0.0,
+      "brake": 1.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 47.791774082928896,
+        "frame": 7098,
+        "valid": true
+      }
+    }
+  },
+  "first_projection_divergence": {
+    "frame": 6309,
+    "sensor_progress_reconstructed": 18.252382763963592,
+    "gt_progress_reconstructed": 18.25238276346843,
+    "logged_progress": 18.000004159955527,
+    "target_speed_reconstructed": 5.555555555555555,
+    "logged_target_speed": 5.555555555555555,
+    "actual_command": {
+      "steer": 0.0003955621790703648,
+      "throttle": 0.08953014709252319,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 8.341773495078087,
+        "frame": 6309,
+        "valid": true
+      }
+    }
+  },
+  "final_endpoint_direct_m": 0.24809272468613205,
+  "final_speed": 0.0,
+  "collisions": [],
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "evidence": {
+    "png_count": 450,
+    "inventory_count": 450,
+    "bytes": 213713842,
+    "budget_bytes": 209715200,
+    "inventory_matches": true,
+    "inventory_unique": true,
+    "invalid_pngs": []
+  },
+  "protected_during_run": true,
+  "changed_source_during_run": [],
+  "gt_to_control": "Control invoked before evaluation_snapshot; C0 command replay matches sensor-only input; GT used for independent supervisor abort only"
+}

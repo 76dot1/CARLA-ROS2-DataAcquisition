@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "mode_config_delta": {
+    "endpoint_position_tolerance_m": {
+      "b_stop": "ABSENT",
+      "endpoint": 0.5
+    },
+    "termination_mode": {
+      "b_stop": "ABSENT",
+      "endpoint": "endpoint"
+    }
+  },
+  "existing_baseline_default": "baseline",
+  "production_changes": 0,
+  "historical_FAIL_status": "FAIL",
+  "historical_fail_and_test_hashes": {
+    "results/m3/m3urban-20261002-ego-only-01-checks/assessment.json": {
+      "expected": "a70c61ac55f364997e078df4dad737ef46c464429ece1b06448af55f3285157a",
+      "actual": "a70c61ac55f364997e078df4dad737ef46c464429ece1b06448af55f3285157a"
+    },
+    "results/m3/m3urban-20261002-ego-only-01-checks/invocation.json": {
+      "expected": "a0c5517c774df1978c5afdc3798af4f62f3adada78d5457067f6a1e1f6c6614a",
+      "actual": "a0c5517c774df1978c5afdc3798af4f62f3adada78d5457067f6a1e1f6c6614a"
+    },
+    "results/m3/m3urban-20261002-ego-only-01-checks/server-close.json": {
+      "expected": "0a32545a6b7f242712ff059f8b1cdc11865726c58e5da259aca5093eb8c742f0",
+      "actual": "0a32545a6b7f242712ff059f8b1cdc11865726c58e5da259aca5093eb8c742f0"
+    },
+    "results/m3/m3urban-20261002-ego-only-01-checks/source-manifest.json": {
+      "expected": "442a60dc0719e08dfd89a2f4898db0d89b7c695ed770178c5a22d2314cfbeed5",
+      "actual": "442a60dc0719e08dfd89a2f4898db0d89b7c695ed770178c5a22d2314cfbeed5"
+    },
+    "results/m3/m3urban-20261002-ego-only-01-server/server-observation.json": {
+      "expected": "d757edfe2df3af3032221028a3c33b467c95a0dc055467774a345a91e828d995",
+      "actual": "d757edfe2df3af3032221028a3c33b467c95a0dc055467774a345a91e828d995"
+    },
+    "results/m3/m3urban-20261002-ego-only-01/result.json": {
+      "expected": "fa88cde2932ed712d83fb71bb578ceea630f93ffef3d5563863e5d8cec1b82e6",
+      "actual": "fa88cde2932ed712d83fb71bb578ceea630f93ffef3d5563863e5d8cec1b82e6"
+    },
+    "results/m3/m3urban-20261002-ego-only-01/scenario.json": {
+      "expected": "62066d68cbb0785667edfd162160619efae353362a56c608dbd1078ea9a04ccd",
+      "actual": "62066d68cbb0785667edfd162160619efae353362a56c608dbd1078ea9a04ccd"
+    },
+    "tests/test_m3_urban.py": {
+      "expected": "c942b52a34f24d3b660b2e07813760a064fc82190094a25da64269be5e13f981",
+      "actual": "c942b52a34f24d3b660b2e07813760a064fc82190094a25da64269be5e13f981"
+    },
+    "tests/test_m3_urban_boundary.py": {
+      "expected": "d2099b073745216b7be2a6efea0cacb2774e8175812ed55c9a0e419d1ebe986e",
+      "actual": "d2099b073745216b7be2a6efea0cacb2774e8175812ed55c9a0e419d1ebe986e"
+    },
+    "tests/test_m3_urban_ego.py": {
+      "expected": "e44c2a1fb5b82c95226503920b3c0129bd5fd3169b56b419ec338781c164fce3",
+      "actual": "e44c2a1fb5b82c95226503920b3c0129bd5fd3169b56b419ec338781c164fce3"
+    }
+  },
+  "same_29_ids": true,
+  "former_12_errors": {
+    "test_m3_urban_boundary.BoundaryTests.test_pose_missing_records_invalid_instead_of_old_sample": "PASS",
+    "test_m3_urban_boundary.BoundaryTests.test_preobserve_saved_activation_boundary": "PASS",
+    "test_m3_urban_ego.BindingTests.test_actual_adapter_constructor_and_default_follow": "PASS",
+    "test_m3_urban_ego.BindingTests.test_real_rgb_drain_same_frame_and_target_switch": "PASS",
+    "test_m3_urban_ego.BindingTests.test_registration_uses_fresh_actor_geometry_no_mutation": "PASS",
+    "test_m3_urban_ego.RunnerTests.test_actual_runner_start_normal_apply_json_cleanup": "PASS",
+    "test_m3_urban_ego.RunnerTests.test_display_independent": "PASS",
+    "test_m3_urban_ego.RunnerTests.test_failure_records_primary_and_attempts_cleanup": "PASS",
+    "test_m3_urban.UrbanTests.test_command_exception_preserved_not_completed": "PASS",
+    "test_m3_urban.UrbanTests.test_display_exception_does_not_change_commands": "PASS",
+    "test_m3_urban.UrbanTests.test_first_startup_normal_real_apply_json_and_finish": "PASS",
+    "test_m3_urban.UrbanTests.test_meaningful_stale_safe_not_cruise": "PASS"
+  },
+  "endpoint_tests_passed": [
+    "test_m3_urban_endpoint.CompletionTests.test_configuration_keeps_base_and_rejects_weak_or_unknown_policy",
+    "test_m3_urban_endpoint.CompletionTests.test_either_speed_excess_breaks_hold",
+    "test_m3_urban_endpoint.CompletionTests.test_exact_speed_and_elapsed_time_boundaries",
+    "test_m3_urban_endpoint.CompletionTests.test_invalid_evaluation_is_not_success",
+    "test_m3_urban_endpoint.CompletionTests.test_missing_frame_or_time_gap_cannot_count_as_hold",
+    "test_m3_urban_endpoint.CompletionTests.test_position_requires_both_origins_and_planar_distance",
+    "test_m3_urban_endpoint.CompletionTests.test_signal_retirement_safety_stop_and_applied_command_required",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_corridor_aborts_and_attempts_cleanup",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_default_b_stop_still_ends_at_red",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_existing_output_directory_is_never_overwritten",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_forever_red_is_timeout_not_endpoint_success",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_gt_evaluation_cannot_change_control_commands",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_interruption_keeps_cause_and_attempts_all_cleanup",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_primary_command_error_and_secondary_cleanup_errors_preserved",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_red_boundary_crossing_is_not_retirement_success",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_red_wait_green_two_then_endpoint_and_real_apply",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_timeout_before_b_acquisition_is_distinct",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_config_fails_before_external_snapshot",
+    "test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_is_safe_stop_not_abort_or_success"
+  ],
+  "unique_suite_size": 72,
+  "duplicate_counting": "same-29 is a subset of endpoint-72; not 101 unique tests",
+  "carla_actual_this_task": 0,
+  "previous_actual_verdicts": "PRESERVED_NOT_REEVALUATED",
+  "current_rpc_issue": "PREVIOUS_STRAIGHT_PRECHECK_BLOCKED; NOT_TESTED_OR_AUTHORIZED_HERE"
+}

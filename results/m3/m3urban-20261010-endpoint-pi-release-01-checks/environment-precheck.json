@@ -1,0 +1,22 @@
+{
+  "Processes": [
+    {
+      "ProcessId": 5528,
+      "Name": "wslservice.exe",
+      "ExecutablePath": null,
+      "CreationDate": "2026-10-10T08:00:34.589834+09:00",
+      "CommandLine": null
+    },
+    {
+      "ProcessId": 26100,
+      "Name": "pwsh.exe",
+      "ExecutablePath": "C:\\Users\\thk0631\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+      "CreationDate": "2026-10-10T15:02:53.208587+09:00",
+      "CommandLine": "\"C:\\Users\\thk0631\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe\" -Command \"try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}\n$ErrorActionPreference='Stop'\n$piProcesses=@(Get-CimInstance Win32_Process -ErrorAction Stop | Where-Object { $_.Name -match 'Carla|python|wsl' -or $_.CommandLine -match 'run_m3_|manual_control|ScenarioRunner' } | Select-Object ProcessId,Name,ExecutablePath,CreationDate,CommandLine)\n$piPorts=@(Get-NetTCPConnection -ErrorAction Stop | Where-Object { $_.LocalPort -in 2000,2001,2002 -or $_.RemotePort -in 2000,2001,2002 } | Select-Object LocalAddress,LocalPort,RemoteAddress,RemotePort,State,OwningProcess)\n$piData=@{ObservedAt=[DateTimeOffset]::Now.ToString('o');Processes=$piProcesses;Ports=$piPorts;CFree=(Get-PSDrive C).Free;DFree=(Get-PSDrive D).Free}\n$piData | ConvertTo-Json -Depth 7 | Set-Content -LiteralPath 'results/m3/m3urban-20261010-endpoint-pi-release-01-checks/environment-precheck.json' -Encoding utf8\n$piData | ConvertTo-Json -Depth 7\""
+    }
+  ],
+  "DFree": 195067342848,
+  "CFree": 27365158912,
+  "ObservedAt": "2026-10-10T15:02:54.3596300+09:00",
+  "Ports": []
+}

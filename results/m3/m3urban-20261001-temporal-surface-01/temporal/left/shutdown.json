@@ -1,0 +1,2335 @@
+{
+  "ok": true,
+  "errors": [],
+  "callbacks": {
+    "rgb": 430,
+    "radar": 430
+  },
+  "final": {
+    "unpaired": [],
+    "evidence": {
+      "selected_image_count": 0,
+      "selected_payload_bytes": 0,
+      "expected_selected_frames": 0,
+      "missing_selected_frames": 0,
+      "selection_complete": true,
+      "written_image_count": 0,
+      "written_raw_bytes": 0,
+      "pending_images": 0,
+      "pending_bytes": 0,
+      "rejected_by_budget": 0,
+      "rejected_by_handoff": 0,
+      "failure": null,
+      "finished": true,
+      "accounting_match": true,
+      "actual_file_integrity": "NOT_VERIFIED",
+      "encoding": "RAW_BGRA8"
+    },
+    "collector": {
+      "received": 860,
+      "unknown_packets": 0,
+      "paired_frames": 430,
+      "streams": {
+        "rgb": {
+          "received": 430,
+          "accepted": 430,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 1798
+        },
+        "radar": {
+          "received": 430,
+          "accepted": 430,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 1798
+        }
+      },
+      "rejections": {},
+      "closed": true,
+      "timing_samples": [
+        {
+          "kind": "radar",
+          "frame": 1735,
+          "measurement_timestamp_s": 25.87665992230177,
+          "arrival_monotonic_s": 52715.125,
+          "collection_frame": 1735,
+          "collection_timestamp_s": 25.87665992230177,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1735,
+          "measurement_timestamp_s": 25.87665992230177,
+          "arrival_monotonic_s": 52715.14,
+          "collection_frame": 1735,
+          "collection_timestamp_s": 25.87665992230177,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "radar",
+          "frame": 1736,
+          "measurement_timestamp_s": 25.926659923046827,
+          "arrival_monotonic_s": 52715.203,
+          "collection_frame": 1736,
+          "collection_timestamp_s": 25.926659923046827,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1736,
+          "measurement_timestamp_s": 25.926659923046827,
+          "arrival_monotonic_s": 52715.234,
+          "collection_frame": 1736,
+          "collection_timestamp_s": 25.926659923046827,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1737,
+          "measurement_timestamp_s": 25.976659923791885,
+          "arrival_monotonic_s": 52715.296,
+          "collection_frame": 1737,
+          "collection_timestamp_s": 25.976659923791885,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1737,
+          "measurement_timestamp_s": 25.976659923791885,
+          "arrival_monotonic_s": 52715.312,
+          "collection_frame": 1737,
+          "collection_timestamp_s": 25.976659923791885,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "radar",
+          "frame": 1738,
+          "measurement_timestamp_s": 26.026659924536943,
+          "arrival_monotonic_s": 52715.375,
+          "collection_frame": 1738,
+          "collection_timestamp_s": 26.026659924536943,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1738,
+          "measurement_timestamp_s": 26.026659924536943,
+          "arrival_monotonic_s": 52715.406,
+          "collection_frame": 1738,
+          "collection_timestamp_s": 26.026659924536943,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1739,
+          "measurement_timestamp_s": 26.076659925282,
+          "arrival_monotonic_s": 52715.468,
+          "collection_frame": 1739,
+          "collection_timestamp_s": 26.076659925282,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1739,
+          "measurement_timestamp_s": 26.076659925282,
+          "arrival_monotonic_s": 52715.484,
+          "collection_frame": 1739,
+          "collection_timestamp_s": 26.076659925282,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1740,
+          "measurement_timestamp_s": 26.12665992602706,
+          "arrival_monotonic_s": 52715.546,
+          "collection_frame": 1740,
+          "collection_timestamp_s": 26.12665992602706,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1740,
+          "measurement_timestamp_s": 26.12665992602706,
+          "arrival_monotonic_s": 52715.578,
+          "collection_frame": 1740,
+          "collection_timestamp_s": 26.12665992602706,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1741,
+          "measurement_timestamp_s": 26.176659926772118,
+          "arrival_monotonic_s": 52715.64,
+          "collection_frame": 1741,
+          "collection_timestamp_s": 26.176659926772118,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1741,
+          "measurement_timestamp_s": 26.176659926772118,
+          "arrival_monotonic_s": 52715.656,
+          "collection_frame": 1741,
+          "collection_timestamp_s": 26.176659926772118,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1742,
+          "measurement_timestamp_s": 26.226659927517176,
+          "arrival_monotonic_s": 52715.734,
+          "collection_frame": 1742,
+          "collection_timestamp_s": 26.226659927517176,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "rgb",
+          "frame": 1742,
+          "measurement_timestamp_s": 26.226659927517176,
+          "arrival_monotonic_s": 52715.75,
+          "collection_frame": 1742,
+          "collection_timestamp_s": 26.226659927517176,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1743,
+          "measurement_timestamp_s": 26.276659928262234,
+          "arrival_monotonic_s": 52715.828,
+          "collection_frame": 1743,
+          "collection_timestamp_s": 26.276659928262234,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "rgb",
+          "frame": 1743,
+          "measurement_timestamp_s": 26.276659928262234,
+          "arrival_monotonic_s": 52715.843,
+          "collection_frame": 1743,
+          "collection_timestamp_s": 26.276659928262234,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1744,
+          "measurement_timestamp_s": 26.326659929007292,
+          "arrival_monotonic_s": 52715.906,
+          "collection_frame": 1744,
+          "collection_timestamp_s": 26.326659929007292,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1744,
+          "measurement_timestamp_s": 26.326659929007292,
+          "arrival_monotonic_s": 52715.921,
+          "collection_frame": 1744,
+          "collection_timestamp_s": 26.326659929007292,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "radar",
+          "frame": 1745,
+          "measurement_timestamp_s": 26.37665992975235,
+          "arrival_monotonic_s": 52716.0,
+          "collection_frame": 1745,
+          "collection_timestamp_s": 26.37665992975235,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1745,
+          "measurement_timestamp_s": 26.37665992975235,
+          "arrival_monotonic_s": 52716.015,
+          "collection_frame": 1745,
+          "collection_timestamp_s": 26.37665992975235,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "radar",
+          "frame": 1746,
+          "measurement_timestamp_s": 26.426659930497408,
+          "arrival_monotonic_s": 52716.078,
+          "collection_frame": 1746,
+          "collection_timestamp_s": 26.426659930497408,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1746,
+          "measurement_timestamp_s": 26.426659930497408,
+          "arrival_monotonic_s": 52716.109,
+          "collection_frame": 1746,
+          "collection_timestamp_s": 26.426659930497408,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1747,
+          "measurement_timestamp_s": 26.476659931242466,
+          "arrival_monotonic_s": 52716.171,
+          "collection_frame": 1747,
+          "collection_timestamp_s": 26.476659931242466,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1747,
+          "measurement_timestamp_s": 26.476659931242466,
+          "arrival_monotonic_s": 52716.187,
+          "collection_frame": 1747,
+          "collection_timestamp_s": 26.476659931242466,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "radar",
+          "frame": 1748,
+          "measurement_timestamp_s": 26.526659931987524,
+          "arrival_monotonic_s": 52716.25,
+          "collection_frame": 1748,
+          "collection_timestamp_s": 26.526659931987524,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1748,
+          "measurement_timestamp_s": 26.526659931987524,
+          "arrival_monotonic_s": 52716.281,
+          "collection_frame": 1748,
+          "collection_timestamp_s": 26.526659931987524,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1749,
+          "measurement_timestamp_s": 26.576659932732582,
+          "arrival_monotonic_s": 52716.328,
+          "collection_frame": 1749,
+          "collection_timestamp_s": 26.576659932732582,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1749,
+          "measurement_timestamp_s": 26.576659932732582,
+          "arrival_monotonic_s": 52716.39,
+          "collection_frame": 1749,
+          "collection_timestamp_s": 26.576659932732582,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.06199999999807915
+        },
+        {
+          "kind": "radar",
+          "frame": 1750,
+          "measurement_timestamp_s": 26.62665993347764,
+          "arrival_monotonic_s": 52716.406,
+          "collection_frame": 1750,
+          "collection_timestamp_s": 26.62665993347764,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1750,
+          "measurement_timestamp_s": 26.62665993347764,
+          "arrival_monotonic_s": 52716.437,
+          "collection_frame": 1750,
+          "collection_timestamp_s": 26.62665993347764,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1751,
+          "measurement_timestamp_s": 26.676659934222698,
+          "arrival_monotonic_s": 52716.5,
+          "collection_frame": 1751,
+          "collection_timestamp_s": 26.676659934222698,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1751,
+          "measurement_timestamp_s": 26.676659934222698,
+          "arrival_monotonic_s": 52716.515,
+          "collection_frame": 1751,
+          "collection_timestamp_s": 26.676659934222698,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "radar",
+          "frame": 1752,
+          "measurement_timestamp_s": 26.726659934967756,
+          "arrival_monotonic_s": 52716.593,
+          "collection_frame": 1752,
+          "collection_timestamp_s": 26.726659934967756,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1752,
+          "measurement_timestamp_s": 26.726659934967756,
+          "arrival_monotonic_s": 52716.609,
+          "collection_frame": 1752,
+          "collection_timestamp_s": 26.726659934967756,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "radar",
+          "frame": 1753,
+          "measurement_timestamp_s": 26.776659935712814,
+          "arrival_monotonic_s": 52716.671,
+          "collection_frame": 1753,
+          "collection_timestamp_s": 26.776659935712814,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1753,
+          "measurement_timestamp_s": 26.776659935712814,
+          "arrival_monotonic_s": 52716.703,
+          "collection_frame": 1753,
+          "collection_timestamp_s": 26.776659935712814,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1754,
+          "measurement_timestamp_s": 26.826659936457872,
+          "arrival_monotonic_s": 52716.765,
+          "collection_frame": 1754,
+          "collection_timestamp_s": 26.826659936457872,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1754,
+          "measurement_timestamp_s": 26.826659936457872,
+          "arrival_monotonic_s": 52716.781,
+          "collection_frame": 1754,
+          "collection_timestamp_s": 26.826659936457872,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1755,
+          "measurement_timestamp_s": 26.87665993720293,
+          "arrival_monotonic_s": 52716.843,
+          "collection_frame": 1755,
+          "collection_timestamp_s": 26.87665993720293,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1755,
+          "measurement_timestamp_s": 26.87665993720293,
+          "arrival_monotonic_s": 52716.875,
+          "collection_frame": 1755,
+          "collection_timestamp_s": 26.87665993720293,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1756,
+          "measurement_timestamp_s": 26.92665993794799,
+          "arrival_monotonic_s": 52716.937,
+          "collection_frame": 1756,
+          "collection_timestamp_s": 26.92665993794799,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1756,
+          "measurement_timestamp_s": 26.92665993794799,
+          "arrival_monotonic_s": 52716.968,
+          "collection_frame": 1756,
+          "collection_timestamp_s": 26.92665993794799,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1757,
+          "measurement_timestamp_s": 26.976659938693047,
+          "arrival_monotonic_s": 52717.031,
+          "collection_frame": 1757,
+          "collection_timestamp_s": 26.976659938693047,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "rgb",
+          "frame": 1757,
+          "measurement_timestamp_s": 26.976659938693047,
+          "arrival_monotonic_s": 52717.046,
+          "collection_frame": 1757,
+          "collection_timestamp_s": 26.976659938693047,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1758,
+          "measurement_timestamp_s": 27.026659939438105,
+          "arrival_monotonic_s": 52717.109,
+          "collection_frame": 1758,
+          "collection_timestamp_s": 27.026659939438105,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1758,
+          "measurement_timestamp_s": 27.026659939438105,
+          "arrival_monotonic_s": 52717.14,
+          "collection_frame": 1758,
+          "collection_timestamp_s": 27.026659939438105,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1759,
+          "measurement_timestamp_s": 27.076659940183163,
+          "arrival_monotonic_s": 52717.203,
+          "collection_frame": 1759,
+          "collection_timestamp_s": 27.076659940183163,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1759,
+          "measurement_timestamp_s": 27.076659940183163,
+          "arrival_monotonic_s": 52717.234,
+          "collection_frame": 1759,
+          "collection_timestamp_s": 27.076659940183163,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1760,
+          "measurement_timestamp_s": 27.12665994092822,
+          "arrival_monotonic_s": 52717.281,
+          "collection_frame": 1760,
+          "collection_timestamp_s": 27.12665994092822,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1760,
+          "measurement_timestamp_s": 27.12665994092822,
+          "arrival_monotonic_s": 52717.312,
+          "collection_frame": 1760,
+          "collection_timestamp_s": 27.12665994092822,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1761,
+          "measurement_timestamp_s": 27.17665994167328,
+          "arrival_monotonic_s": 52717.375,
+          "collection_frame": 1761,
+          "collection_timestamp_s": 27.17665994167328,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1761,
+          "measurement_timestamp_s": 27.17665994167328,
+          "arrival_monotonic_s": 52717.406,
+          "collection_frame": 1761,
+          "collection_timestamp_s": 27.17665994167328,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1762,
+          "measurement_timestamp_s": 27.226659942418337,
+          "arrival_monotonic_s": 52717.468,
+          "collection_frame": 1762,
+          "collection_timestamp_s": 27.226659942418337,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1762,
+          "measurement_timestamp_s": 27.226659942418337,
+          "arrival_monotonic_s": 52717.5,
+          "collection_frame": 1762,
+          "collection_timestamp_s": 27.226659942418337,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.046999999998661224
+        },
+        {
+          "kind": "radar",
+          "frame": 1763,
+          "measurement_timestamp_s": 27.276659943163395,
+          "arrival_monotonic_s": 52717.546,
+          "collection_frame": 1763,
+          "collection_timestamp_s": 27.276659943163395,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1763,
+          "measurement_timestamp_s": 27.276659943163395,
+          "arrival_monotonic_s": 52717.562,
+          "collection_frame": 1763,
+          "collection_timestamp_s": 27.276659943163395,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "radar",
+          "frame": 1764,
+          "measurement_timestamp_s": 27.326659943908453,
+          "arrival_monotonic_s": 52717.64,
+          "collection_frame": 1764,
+          "collection_timestamp_s": 27.326659943908453,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1764,
+          "measurement_timestamp_s": 27.326659943908453,
+          "arrival_monotonic_s": 52717.687,
+          "collection_frame": 1764,
+          "collection_timestamp_s": 27.326659943908453,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.046999999998661224
+        },
+        {
+          "kind": "radar",
+          "frame": 1765,
+          "measurement_timestamp_s": 27.37665994465351,
+          "arrival_monotonic_s": 52717.718,
+          "collection_frame": 1765,
+          "collection_timestamp_s": 27.37665994465351,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1765,
+          "measurement_timestamp_s": 27.37665994465351,
+          "arrival_monotonic_s": 52717.734,
+          "collection_frame": 1765,
+          "collection_timestamp_s": 27.37665994465351,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "radar",
+          "frame": 1766,
+          "measurement_timestamp_s": 27.42665994539857,
+          "arrival_monotonic_s": 52717.796,
+          "collection_frame": 1766,
+          "collection_timestamp_s": 27.42665994539857,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1766,
+          "measurement_timestamp_s": 27.42665994539857,
+          "arrival_monotonic_s": 52717.828,
+          "collection_frame": 1766,
+          "collection_timestamp_s": 27.42665994539857,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1767,
+          "measurement_timestamp_s": 27.476659946143627,
+          "arrival_monotonic_s": 52717.89,
+          "collection_frame": 1767,
+          "collection_timestamp_s": 27.476659946143627,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1767,
+          "measurement_timestamp_s": 27.476659946143627,
+          "arrival_monotonic_s": 52717.921,
+          "collection_frame": 1767,
+          "collection_timestamp_s": 27.476659946143627,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1768,
+          "measurement_timestamp_s": 27.526659946888685,
+          "arrival_monotonic_s": 52717.968,
+          "collection_frame": 1768,
+          "collection_timestamp_s": 27.526659946888685,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1768,
+          "measurement_timestamp_s": 27.526659946888685,
+          "arrival_monotonic_s": 52718.0,
+          "collection_frame": 1768,
+          "collection_timestamp_s": 27.526659946888685,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1769,
+          "measurement_timestamp_s": 27.576659947633743,
+          "arrival_monotonic_s": 52718.062,
+          "collection_frame": 1769,
+          "collection_timestamp_s": 27.576659947633743,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1769,
+          "measurement_timestamp_s": 27.576659947633743,
+          "arrival_monotonic_s": 52718.093,
+          "collection_frame": 1769,
+          "collection_timestamp_s": 27.576659947633743,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1770,
+          "measurement_timestamp_s": 27.6266599483788,
+          "arrival_monotonic_s": 52718.156,
+          "collection_frame": 1770,
+          "collection_timestamp_s": 27.6266599483788,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1770,
+          "measurement_timestamp_s": 27.6266599483788,
+          "arrival_monotonic_s": 52718.187,
+          "collection_frame": 1770,
+          "collection_timestamp_s": 27.6266599483788,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1771,
+          "measurement_timestamp_s": 27.67665994912386,
+          "arrival_monotonic_s": 52718.25,
+          "collection_frame": 1771,
+          "collection_timestamp_s": 27.67665994912386,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1771,
+          "measurement_timestamp_s": 27.67665994912386,
+          "arrival_monotonic_s": 52718.265,
+          "collection_frame": 1771,
+          "collection_timestamp_s": 27.67665994912386,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "radar",
+          "frame": 1772,
+          "measurement_timestamp_s": 27.726659949868917,
+          "arrival_monotonic_s": 52718.328,
+          "collection_frame": 1772,
+          "collection_timestamp_s": 27.726659949868917,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1772,
+          "measurement_timestamp_s": 27.726659949868917,
+          "arrival_monotonic_s": 52718.359,
+          "collection_frame": 1772,
+          "collection_timestamp_s": 27.726659949868917,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1773,
+          "measurement_timestamp_s": 27.776659950613976,
+          "arrival_monotonic_s": 52718.421,
+          "collection_frame": 1773,
+          "collection_timestamp_s": 27.776659950613976,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1773,
+          "measurement_timestamp_s": 27.776659950613976,
+          "arrival_monotonic_s": 52718.437,
+          "collection_frame": 1773,
+          "collection_timestamp_s": 27.776659950613976,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1774,
+          "measurement_timestamp_s": 27.826659951359034,
+          "arrival_monotonic_s": 52718.515,
+          "collection_frame": 1774,
+          "collection_timestamp_s": 27.826659951359034,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1774,
+          "measurement_timestamp_s": 27.826659951359034,
+          "arrival_monotonic_s": 52718.531,
+          "collection_frame": 1774,
+          "collection_timestamp_s": 27.826659951359034,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1775,
+          "measurement_timestamp_s": 27.87665995210409,
+          "arrival_monotonic_s": 52718.593,
+          "collection_frame": 1775,
+          "collection_timestamp_s": 27.87665995210409,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1775,
+          "measurement_timestamp_s": 27.87665995210409,
+          "arrival_monotonic_s": 52718.625,
+          "collection_frame": 1775,
+          "collection_timestamp_s": 27.87665995210409,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1776,
+          "measurement_timestamp_s": 27.92665995284915,
+          "arrival_monotonic_s": 52718.671,
+          "collection_frame": 1776,
+          "collection_timestamp_s": 27.92665995284915,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1776,
+          "measurement_timestamp_s": 27.92665995284915,
+          "arrival_monotonic_s": 52718.703,
+          "collection_frame": 1776,
+          "collection_timestamp_s": 27.92665995284915,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1777,
+          "measurement_timestamp_s": 27.976659953594208,
+          "arrival_monotonic_s": 52718.765,
+          "collection_frame": 1777,
+          "collection_timestamp_s": 27.976659953594208,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1777,
+          "measurement_timestamp_s": 27.976659953594208,
+          "arrival_monotonic_s": 52718.796,
+          "collection_frame": 1777,
+          "collection_timestamp_s": 27.976659953594208,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1778,
+          "measurement_timestamp_s": 28.026659954339266,
+          "arrival_monotonic_s": 52718.843,
+          "collection_frame": 1778,
+          "collection_timestamp_s": 28.026659954339266,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1778,
+          "measurement_timestamp_s": 28.026659954339266,
+          "arrival_monotonic_s": 52718.859,
+          "collection_frame": 1778,
+          "collection_timestamp_s": 28.026659954339266,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01599999999598367
+        },
+        {
+          "kind": "radar",
+          "frame": 1779,
+          "measurement_timestamp_s": 28.076659955084324,
+          "arrival_monotonic_s": 52718.937,
+          "collection_frame": 1779,
+          "collection_timestamp_s": 28.076659955084324,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1779,
+          "measurement_timestamp_s": 28.076659955084324,
+          "arrival_monotonic_s": 52718.953,
+          "collection_frame": 1779,
+          "collection_timestamp_s": 28.076659955084324,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "radar",
+          "frame": 1780,
+          "measurement_timestamp_s": 28.126659955829382,
+          "arrival_monotonic_s": 52719.015,
+          "collection_frame": 1780,
+          "collection_timestamp_s": 28.126659955829382,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1780,
+          "measurement_timestamp_s": 28.126659955829382,
+          "arrival_monotonic_s": 52719.046,
+          "collection_frame": 1780,
+          "collection_timestamp_s": 28.126659955829382,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1781,
+          "measurement_timestamp_s": 28.17665995657444,
+          "arrival_monotonic_s": 52719.109,
+          "collection_frame": 1781,
+          "collection_timestamp_s": 28.17665995657444,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1781,
+          "measurement_timestamp_s": 28.17665995657444,
+          "arrival_monotonic_s": 52719.125,
+          "collection_frame": 1781,
+          "collection_timestamp_s": 28.17665995657444,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "radar",
+          "frame": 1782,
+          "measurement_timestamp_s": 28.226659957319498,
+          "arrival_monotonic_s": 52719.187,
+          "collection_frame": 1782,
+          "collection_timestamp_s": 28.226659957319498,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1782,
+          "measurement_timestamp_s": 28.226659957319498,
+          "arrival_monotonic_s": 52719.203,
+          "collection_frame": 1782,
+          "collection_timestamp_s": 28.226659957319498,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "radar",
+          "frame": 1783,
+          "measurement_timestamp_s": 28.276659958064556,
+          "arrival_monotonic_s": 52719.265,
+          "collection_frame": 1783,
+          "collection_timestamp_s": 28.276659958064556,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1783,
+          "measurement_timestamp_s": 28.276659958064556,
+          "arrival_monotonic_s": 52719.281,
+          "collection_frame": 1783,
+          "collection_timestamp_s": 28.276659958064556,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "radar",
+          "frame": 1784,
+          "measurement_timestamp_s": 28.326659958809614,
+          "arrival_monotonic_s": 52719.359,
+          "collection_frame": 1784,
+          "collection_timestamp_s": 28.326659958809614,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1784,
+          "measurement_timestamp_s": 28.326659958809614,
+          "arrival_monotonic_s": 52719.375,
+          "collection_frame": 1784,
+          "collection_timestamp_s": 28.326659958809614,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "radar",
+          "frame": 1785,
+          "measurement_timestamp_s": 28.376659959554672,
+          "arrival_monotonic_s": 52719.437,
+          "collection_frame": 1785,
+          "collection_timestamp_s": 28.376659959554672,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1785,
+          "measurement_timestamp_s": 28.376659959554672,
+          "arrival_monotonic_s": 52719.468,
+          "collection_frame": 1785,
+          "collection_timestamp_s": 28.376659959554672,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1786,
+          "measurement_timestamp_s": 28.42665996029973,
+          "arrival_monotonic_s": 52719.515,
+          "collection_frame": 1786,
+          "collection_timestamp_s": 28.42665996029973,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1786,
+          "measurement_timestamp_s": 28.42665996029973,
+          "arrival_monotonic_s": 52719.546,
+          "collection_frame": 1786,
+          "collection_timestamp_s": 28.42665996029973,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1787,
+          "measurement_timestamp_s": 28.47665996104479,
+          "arrival_monotonic_s": 52719.609,
+          "collection_frame": 1787,
+          "collection_timestamp_s": 28.47665996104479,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1787,
+          "measurement_timestamp_s": 28.47665996104479,
+          "arrival_monotonic_s": 52719.64,
+          "collection_frame": 1787,
+          "collection_timestamp_s": 28.47665996104479,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1788,
+          "measurement_timestamp_s": 28.526659961789846,
+          "arrival_monotonic_s": 52719.703,
+          "collection_frame": 1788,
+          "collection_timestamp_s": 28.526659961789846,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1788,
+          "measurement_timestamp_s": 28.526659961789846,
+          "arrival_monotonic_s": 52719.734,
+          "collection_frame": 1788,
+          "collection_timestamp_s": 28.526659961789846,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1789,
+          "measurement_timestamp_s": 28.576659962534904,
+          "arrival_monotonic_s": 52719.781,
+          "collection_frame": 1789,
+          "collection_timestamp_s": 28.576659962534904,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1789,
+          "measurement_timestamp_s": 28.576659962534904,
+          "arrival_monotonic_s": 52719.812,
+          "collection_frame": 1789,
+          "collection_timestamp_s": 28.576659962534904,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1790,
+          "measurement_timestamp_s": 28.626659963279963,
+          "arrival_monotonic_s": 52719.875,
+          "collection_frame": 1790,
+          "collection_timestamp_s": 28.626659963279963,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1790,
+          "measurement_timestamp_s": 28.626659963279963,
+          "arrival_monotonic_s": 52719.89,
+          "collection_frame": 1790,
+          "collection_timestamp_s": 28.626659963279963,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "radar",
+          "frame": 1791,
+          "measurement_timestamp_s": 28.67665996402502,
+          "arrival_monotonic_s": 52719.968,
+          "collection_frame": 1791,
+          "collection_timestamp_s": 28.67665996402502,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.014999999999417923
+        },
+        {
+          "kind": "rgb",
+          "frame": 1791,
+          "measurement_timestamp_s": 28.67665996402502,
+          "arrival_monotonic_s": 52719.984,
+          "collection_frame": 1791,
+          "collection_timestamp_s": 28.67665996402502,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.030999999995401595
+        },
+        {
+          "kind": "radar",
+          "frame": 1792,
+          "measurement_timestamp_s": 28.72665996477008,
+          "arrival_monotonic_s": 52720.046,
+          "collection_frame": 1792,
+          "collection_timestamp_s": 28.72665996477008,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1792,
+          "measurement_timestamp_s": 28.72665996477008,
+          "arrival_monotonic_s": 52720.078,
+          "collection_frame": 1792,
+          "collection_timestamp_s": 28.72665996477008,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1793,
+          "measurement_timestamp_s": 28.776659965515137,
+          "arrival_monotonic_s": 52720.14,
+          "collection_frame": 1793,
+          "collection_timestamp_s": 28.776659965515137,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1793,
+          "measurement_timestamp_s": 28.776659965515137,
+          "arrival_monotonic_s": 52720.171,
+          "collection_frame": 1793,
+          "collection_timestamp_s": 28.776659965515137,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1794,
+          "measurement_timestamp_s": 28.826659966260195,
+          "arrival_monotonic_s": 52720.218,
+          "collection_frame": 1794,
+          "collection_timestamp_s": 28.826659966260195,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1794,
+          "measurement_timestamp_s": 28.826659966260195,
+          "arrival_monotonic_s": 52720.25,
+          "collection_frame": 1794,
+          "collection_timestamp_s": 28.826659966260195,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1795,
+          "measurement_timestamp_s": 28.876659967005253,
+          "arrival_monotonic_s": 52720.312,
+          "collection_frame": 1795,
+          "collection_timestamp_s": 28.876659967005253,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1795,
+          "measurement_timestamp_s": 28.876659967005253,
+          "arrival_monotonic_s": 52720.328,
+          "collection_frame": 1795,
+          "collection_timestamp_s": 28.876659967005253,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01600000000325963
+        },
+        {
+          "kind": "radar",
+          "frame": 1796,
+          "measurement_timestamp_s": 28.92665996775031,
+          "arrival_monotonic_s": 52720.39,
+          "collection_frame": 1796,
+          "collection_timestamp_s": 28.92665996775031,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1796,
+          "measurement_timestamp_s": 28.92665996775031,
+          "arrival_monotonic_s": 52720.421,
+          "collection_frame": 1796,
+          "collection_timestamp_s": 28.92665996775031,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031000000002677552
+        },
+        {
+          "kind": "radar",
+          "frame": 1797,
+          "measurement_timestamp_s": 28.97665996849537,
+          "arrival_monotonic_s": 52720.468,
+          "collection_frame": 1797,
+          "collection_timestamp_s": 28.97665996849537,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1797,
+          "measurement_timestamp_s": 28.97665996849537,
+          "arrival_monotonic_s": 52720.5,
+          "collection_frame": 1797,
+          "collection_timestamp_s": 28.97665996849537,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        },
+        {
+          "kind": "radar",
+          "frame": 1798,
+          "measurement_timestamp_s": 29.026659969240427,
+          "arrival_monotonic_s": 52720.546,
+          "collection_frame": 1798,
+          "collection_timestamp_s": 29.026659969240427,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0
+        },
+        {
+          "kind": "rgb",
+          "frame": 1798,
+          "measurement_timestamp_s": 29.026659969240427,
+          "arrival_monotonic_s": 52720.578,
+          "collection_frame": 1798,
+          "collection_timestamp_s": 29.026659969240427,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0319999999992433
+        }
+      ],
+      "pair_timing_samples": [
+        [
+          1671,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1672,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1673,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1674,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1675,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1676,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1677,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1678,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1679,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1680,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1681,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1682,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1683,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1684,
+          0.0,
+          0.046999999998661224,
+          0
+        ],
+        [
+          1685,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1686,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1687,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1688,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1689,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1690,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1691,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1692,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1693,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1694,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1695,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1696,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1697,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1698,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1699,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1700,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1701,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1702,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1703,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1704,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1705,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1706,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1707,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1708,
+          0.0,
+          0.046999999998661224,
+          0
+        ],
+        [
+          1709,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1710,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1711,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1712,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1713,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1714,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1715,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1716,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1717,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1718,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1719,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1720,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1721,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1722,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1723,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1724,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1725,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1726,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1727,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1728,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1729,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1730,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1731,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1732,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1733,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1734,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1735,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1736,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1737,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1738,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1739,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1740,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1741,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1742,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1743,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1744,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1745,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1746,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1747,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1748,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1749,
+          0.0,
+          0.06199999999807915,
+          0
+        ],
+        [
+          1750,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1751,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1752,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1753,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1754,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1755,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1756,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1757,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1758,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1759,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1760,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1761,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1762,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1763,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1764,
+          0.0,
+          0.046999999998661224,
+          0
+        ],
+        [
+          1765,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1766,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1767,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1768,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1769,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1770,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1771,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1772,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1773,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1774,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1775,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1776,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1777,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1778,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1779,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1780,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1781,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1782,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1783,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1784,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1785,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1786,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1787,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1788,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1789,
+          0.0,
+          0.030999999995401595,
+          0
+        ],
+        [
+          1790,
+          0.0,
+          0.014999999999417923,
+          0
+        ],
+        [
+          1791,
+          0.0,
+          0.01599999999598367,
+          0
+        ],
+        [
+          1792,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1793,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1794,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1795,
+          0.0,
+          0.01600000000325963,
+          0
+        ],
+        [
+          1796,
+          0.0,
+          0.031000000002677552,
+          0
+        ],
+        [
+          1797,
+          0.0,
+          0.0319999999992433,
+          0
+        ],
+        [
+          1798,
+          0.0,
+          0.0319999999992433,
+          0
+        ]
+      ],
+      "timing_samples_discarded": 732,
+      "pair_samples_discarded": 302,
+      "history_policy": {
+        "rgb_frames": 16,
+        "radar_frames": 16,
+        "diagnostic_samples": 128,
+        "max_image_bytes": 3686400,
+        "max_radar_detections": 256
+      },
+      "sensors": [
+        {
+          "reference": "temporal-left-rgb-142",
+          "sensor_id": "142",
+          "sensor_type": "sensor.camera.rgb",
+          "parent_ego_reference": "135",
+          "mounting": {
+            "translation_m": [
+              1.5,
+              0.0,
+              2.0
+            ],
+            "rotation_deg": [
+              0.0,
+              -45.0,
+              0.0
+            ]
+          },
+          "requested_sensor_tick_s": 0.0,
+          "spec": {
+            "width": 1280,
+            "height": 720,
+            "horizontal_fov_deg": 90.0
+          }
+        },
+        {
+          "reference": "temporal-left-radar-143",
+          "sensor_id": "143",
+          "sensor_type": "sensor.other.radar",
+          "parent_ego_reference": "135",
+          "mounting": {
+            "translation_m": [
+              2.539896821975708,
+              0.0,
+              0.8
+            ],
+            "rotation_deg": [
+              0.0,
+              -45.0,
+              0.0
+            ]
+          },
+          "requested_sensor_tick_s": 0.0,
+          "spec": {
+            "horizontal_fov_deg": 80.0,
+            "vertical_fov_deg": 10.0,
+            "range_m": 60.0,
+            "points_per_second": 3500
+          }
+        }
+      ],
+      "timing_tolerance": "NOT_YET_DEFINED",
+      "actual_carla_collection": "NOT_RUN"
+    },
+    "actual_carla_collection": "NOT_RUN"
+  },
+  "image_count": 201,
+  "arm_frame": 1368,
+  "raw_integrity": {
+    "checks": {
+      "inventory_matches_ledger": true,
+      "files_match": true,
+      "byte_totals": true,
+      "hashes_match": true,
+      "count_match": true,
+      "final_frame_boundary": true,
+      "budget": true
+    },
+    "passed": true,
+    "live_final_bytes": 740966400,
+    "live_final_count": 201,
+    "inventory_bytes": 740966400,
+    "actual_bytes": 740966400
+  }
+}

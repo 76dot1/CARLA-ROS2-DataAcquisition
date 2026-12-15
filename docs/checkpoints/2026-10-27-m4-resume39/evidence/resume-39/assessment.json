@@ -1,0 +1,68 @@
+{
+  "phase": 1,
+  "status": "OFFLINE_B_SUPERVISOR_PASS",
+  "date": "2026-10-27",
+  "categories": {
+    "B_PROFILE_DISPATCH": "PASS_OFFLINE",
+    "ORIGINAL_TIMING_FIDELITY": "PASS_OFFLINE",
+    "DEADLINE_CLASSIFICATION": "PASS_OFFLINE",
+    "EXPECTED_FAIL_CLOSED": "PASS_OFFLINE",
+    "NO_TIMEOUT_VALID": "PASS_OFFLINE",
+    "NO_POST_DEADLINE_STEP": "PASS_OFFLINE",
+    "NO_AUTO_RESUME": "PASS_OFFLINE",
+    "WORKER_CLEANUP": "PASS_OFFLINE",
+    "EXISTING_A163_REGRESSION": "PASS_OFFLINE",
+    "SMOKE10_REGRESSION": "PASS_OFFLINE",
+    "PHASE2_EXECUTION_READY": "READY_FOR_SEPARATE_ACTUAL_APPROVAL",
+    "ACTUAL_B_DDS": "NOT_RUN",
+    "ACTUAL_CARLA_INTEGRATION": "NOT_RUN"
+  },
+  "unique_tests": 93,
+  "expected_fail_closed": {
+    "normal": 56,
+    "blocked": 107,
+    "violations": {
+      "post_deadline_step": 0,
+      "post_abort_step": 0,
+      "expired_consume": 0,
+      "post_abort_request": 0,
+      "reply_publish_after_deadline_or_abort": 0
+    }
+  },
+  "no_timeout_valid": {
+    "normal": 163,
+    "timeout_verified": false
+  },
+  "existing_commands": 163,
+  "v1_bytes_identical_samples": 329,
+  "b_contract": {
+    "version": "resume39-b-v1",
+    "timing_sha256": "1f0ae6967f0043915bedd9a7866cea9ea9fb5f1f39abe3aa5754c51dd49b76b4",
+    "intervals_max": 162,
+    "fidelity_tolerance_s": 0.01,
+    "core_active_seconds": 25,
+    "schedule": "first_publish_plus_original_offsets",
+    "no_catchup": "previous_publish_plus_original_gap"
+  },
+  "core_safety_code_changed": false,
+  "approval_created": false,
+  "actual_counts": {
+    "wsl": 0,
+    "ros2_processes": 0,
+    "dds_sessions": 0,
+    "carla": 0,
+    "inference": 0,
+    "vehicle_apply": 0,
+    "uac": 0,
+    "install": 0,
+    "git_commit": 0,
+    "git_push": 0,
+    "notion": 0
+  },
+  "limitations": [
+    "Actual Linux DDS readiness/timing/cleanup remain NOT_RUN",
+    "decode internal timestamps NOT_VERIFIED; existing guard admission timestamps are observed",
+    "Per-interval 10ms tolerance, cumulative drift reported separately; no catch-up",
+    "API-double Windows clock scheduling is not a DDS performance prediction"
+  ]
+}

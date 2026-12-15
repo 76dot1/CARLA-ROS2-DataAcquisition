@@ -1,0 +1,72 @@
+{
+  "frames": 179,
+  "frame_status": {
+    "SUCCESS": 179
+  },
+  "point_status": {
+    "UNMATCHED": 3191,
+    "AMBIGUOUS": 8241,
+    "UNIQUE": 504
+  },
+  "retained_radar_frames": 64,
+  "evicted_radar_frames": 348,
+  "history_frames": 64,
+  "max_detections_per_frame": 256,
+  "record_capacity": 256,
+  "input_confidence_threshold": 0.1,
+  "generation": {
+    "session_reference": "m3d2-20260927-stopped-lead-04",
+    "sensor_id": "142",
+    "config_reference": "m3d2-20260927-stopped-lead-04-radar-142"
+  },
+  "camera_config": {
+    "reference": "m3d2-20260927-stopped-lead-04-rgb-141",
+    "sensor_id": "141",
+    "sensor_type": "sensor.camera.rgb",
+    "parent_ego_reference": "135",
+    "mounting": {
+      "translation_m": [
+        1.5,
+        0.0,
+        2.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "requested_sensor_tick_s": 0.0,
+    "spec": {
+      "width": 1280,
+      "height": 720,
+      "horizontal_fov_deg": 90.0
+    }
+  },
+  "radar_config": {
+    "reference": "m3d2-20260927-stopped-lead-04-radar-142",
+    "sensor_id": "142",
+    "sensor_type": "sensor.other.radar",
+    "parent_ego_reference": "135",
+    "mounting": {
+      "translation_m": [
+        2.5399018287658692,
+        0.0,
+        0.8
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "requested_sensor_tick_s": 0.0,
+    "spec": {
+      "horizontal_fov_deg": 30.0,
+      "vertical_fov_deg": 10.0,
+      "range_m": 60.0,
+      "points_per_second": 1500
+    }
+  },
+  "semantics": "same-frame bbox membership only; no object identity, gap or relative-speed estimate"
+}

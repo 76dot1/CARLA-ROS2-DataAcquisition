@@ -1,0 +1,71 @@
+{
+  "utc": "2026-10-14T04:42:06.951762+00:00",
+  "run_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+  "statuses": {
+    "NETWORK_PREFLIGHT": "PASS",
+    "WSL_STOP_PROTOCOL": "PASS",
+    "WINDOWS_APPLY": "PASS",
+    "ACTUAL_CLEARNOON_READBACK": "PASS",
+    "WEATHER_MAINTAINED": "PASS",
+    "BRAKE_ONLY_SAFETY": "PASS",
+    "SENSOR_READINESS": "PASS",
+    "INITIAL_WEATHER_RESTORED": "PASS",
+    "SAME_WORLD_RESTORED": "PASS",
+    "ACTOR_CLEANUP": "PASS",
+    "SERVER_EXIT": "PASS",
+    "WSL_FINAL_EXIT": "PASS",
+    "WINDOWS_RESTORE": "FAIL",
+    "OVERALL_RESULT": "FAIL"
+  },
+  "actual_only": "PASS",
+  "whole_procedure": "FAIL_WINDOWS_RESTORE_NOT_COMPLETED",
+  "counts": {
+    "wsl_distribution_starts": 1,
+    "plan": 1,
+    "uac_apply": 1,
+    "uac_restore_request": 1,
+    "server": 1,
+    "brake_only_scenario": 1,
+    "normal_follow": 0,
+    "positive_throttle": 0,
+    "automatic_retry": 0
+  },
+  "windows_restore_failure": {
+    "Action": "Restore",
+    "StartedUTC": "2026-10-14T04:34:48.6965184+00:00",
+    "Status": "UAC_OR_LAUNCH_FAILED",
+    "ExitCode": null,
+    "Error": "This command cannot be run due to the error: An error occurred trying to start process 'C:\\Users\\thk0631\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe' with working directory '[PROJECT_ROOT]'. 사용자가 작업을 취소했습니다.",
+    "ScriptSHA256": "BCCCC9A9A3B74029EFE92976492EA529A1777D386ECB0694634BC5C02972EC66",
+    "EndedUTC": "2026-10-14T04:36:50.9259233+00:00"
+  },
+  "remaining_changes": {
+    "firewall": "Two pre-existing CARLA rules remain scoped: host 172.29.80.1, peer 172.29.86.81, local ports 2000-2002, Edge Block",
+    "wer": "App LocalDumps key remains: DumpType1, DumpCount2, run-specific folder; no dump generated"
+  },
+  "additional_restore": "NOT_RUN_PENDING_NEW_USER_APPROVAL_OR_MANUAL_ADMINISTRATOR_ACTION",
+  "network_result_note": "Original NETWORK_NOT_VERIFIED is a wrapper aggregate triggered by final Windows state mismatch, not a failed address/Plan observation; original retained.",
+  "wsl_final": {
+    "windows_pid": 19740,
+    "linux_pid": 305,
+    "exit_code": 0,
+    "received_stop_bytes": [
+      83,
+      84,
+      79,
+      80,
+      10
+    ],
+    "owned_process_residue": 0,
+    "final_distribution": "Stopped"
+  },
+  "preserved_limits": [
+    "resume25 actual exit4 remains FAIL",
+    "resume19 FOLLOW NOT_PASSED and readback64/64 PASS unchanged",
+    "resume20 classification loss CONFIRMED / cause UNKNOWN",
+    "resume21 past driving weather UNKNOWN",
+    "normal-control WeatherGate actual NOT_RUN",
+    "Unreal and earlier RGB timeout root causes OPEN",
+    "M4 incomplete"
+  ]
+}

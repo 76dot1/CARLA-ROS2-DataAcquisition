@@ -1,0 +1,3139 @@
+{
+  "run_id": "m3d-20260923-follow-sustained-01",
+  "status": "RUNTIME_PASS_PENDING_SERVER_EXIT",
+  "errors": [],
+  "started_at": "2026-09-23T15:36:55.019217+09:00",
+  "actual_attempts": 1,
+  "positive_vehicle_detection_observed": "YES",
+  "production_detector_accuracy": "NOT_VERIFIED",
+  "condition": {
+    "map": "Town02",
+    "profile": "N0",
+    "seed": 2042,
+    "ego_kmh": 20,
+    "lead_kmh": 15,
+    "offset_m": 0,
+    "bumper_gap_m": 10.0,
+    "dt_s": 0.05,
+    "sensor_tick_s": 0,
+    "observation_s": 10.0,
+    "warmup_iterations": 10,
+    "raw_collection_confidence": 0.05,
+    "gt_role": "same-frame evaluation/supervision only",
+    "radar_role": "same-frame Radar-camera bbox membership Shadow",
+    "budget_bytes": 209715200,
+    "association_confidence": 0.1,
+    "association_history_frames": 64,
+    "gap_shadow": true,
+    "gt_gap_role": "evaluation/safety only",
+    "gap_supervisor_min_m": null,
+    "ego_supervisor_max_mps": null,
+    "gap_estimator": "P10 longitudinal clearance",
+    "relative_speed_estimator": "median eligible raw radial velocity",
+    "gt_velocity_role": "same-frame world vectors; evaluation only",
+    "sensor_lead_shadow": true,
+    "lead_selection": "sensor-only nearest positive P10 + Route relevance",
+    "selection_gt_feedback": false,
+    "follow_control": true,
+    "signal_behavior": "disabled scenario",
+    "freshness_s": 0.25,
+    "minimum_radar_support": 6
+  },
+  "gap_safety_preflight": {
+    "initial_min_m": 9.5,
+    "follow_entry_gap_m": 11.333333333333334,
+    "lead_kmh": 15,
+    "standstill_gap_m": 3,
+    "closure_during_age_m": 0.4890833333333333,
+    "relative_braking_distance_m": 0.9568100277777777,
+    "passed": true,
+    "limitation": "kinematic planning check using known transient envelope and existing Behavior deceleration; not a braking guarantee; no GT gap input"
+  },
+  "environment_preflight": {
+    "passed": true,
+    "checks": {
+      "python": true,
+      "carla": true,
+      "rfdetr": true,
+      "torch": true,
+      "torchvision": true,
+      "cuda": true
+    },
+    "actual": {
+      "python": "3.10.12",
+      "carla": "0.9.16",
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "rfdetr": "1.10.1"
+    },
+    "api_calls": 0,
+    "model_instances": 0,
+    "inference_calls": 0,
+    "executable": "/home/taeho/.venvs/m3-perception-rfdetr/bin/python"
+  },
+  "entry": {
+    "passed": true,
+    "checks": [
+      [
+        "position",
+        true
+      ],
+      [
+        "speed",
+        true
+      ],
+      [
+        "heading",
+        true
+      ],
+      [
+        "timing",
+        true
+      ],
+      [
+        "availability",
+        true
+      ],
+      [
+        "contract",
+        true
+      ],
+      [
+        "cleanup",
+        true
+      ]
+    ],
+    "reasons": [],
+    "profile": "N0",
+    "gate_sha256": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044",
+    "scope": "ENTRY_EVIDENCE_ONLY; Completion NOT_RUN; live actuation not authorized"
+  },
+  "collision_proof": {
+    "status": "PASS",
+    "sha256": "60209e1e3b4e09f633f45fde6dbc43e784a7ac4c3c37950c361d53befbeffece",
+    "validation_scope": "recorded contact and environment; not current code attestation"
+  },
+  "source_hashes": {
+    "src/autonomy/behavior.py": "e91b9bb3f9745f64d601ba3ea8126820822fa4bd06daf1e19c1cd20c089f537e",
+    "src/autonomy/capture_evidence.py": "10378e8fc895292d0bac128a4a87471008ca6e71901d6e9970a0a8154d244267",
+    "src/autonomy/config.py": "7781f3b03a2f63233f369a7c1979bf850ee509e831cab96325bb32b76fdfa148",
+    "src/autonomy/controller.py": "148088d98dee71aad031e774f219e488bb5f9b23481bd05ac1253c08f375c5d1",
+    "src/autonomy/curve_smoke.py": "ab45063252ffc92a8e2c6ff06e49327c4962d6366a52c660e5162b44ca3e4b46",
+    "src/autonomy/evaluation.py": "33c5445a849c82213922795619687ec5dce64b8e3778ace4a67b9dcc2c7f9485",
+    "src/autonomy/final_capture.py": "67d9ffa53bbbd182082ab5140f42abec7d678ceae477692427fc3018c8af27de",
+    "src/autonomy/ground_truth.py": "c4e2eceaa0de2573905045d283f4a53529828766dcd3aa01649427a09b3f4c66",
+    "src/autonomy/localization.py": "7f02c13aeac6efa62e32683d6ba02f6f7983d3a5af3c65a05adbf5d1c6f83bd9",
+    "src/autonomy/m2_closed_loop.py": "b014b74773dcf893e4aa9ac5048633800a7ef5367c8e1809a966ca91191232f4",
+    "src/autonomy/m2_entry.py": "317e57e2a510914a12cd013c7b4d88cc58d84af3c8ee8a161c04ae6aec4f2631",
+    "src/autonomy/m2_readiness.py": "a6843c79632fe17b264a6b17e9213f5e2cb7ea2d8f27af832192c81454d317d7",
+    "src/autonomy/m3_cleanup_audit.py": "838d1cc9f8c03b6cf50ad4064cfd4918c9ab03314c36528ccd0d3a1f9bafa1ba",
+    "src/autonomy/m3_detector_run.py": "cc0bcd406fc55bc90b134c5b71f1e1b7fced006692f4e5b26df538d7003716ea",
+    "src/autonomy/m3_detector_scheduler.py": "a3577435fce23c352cb35ae24723c2f655b49fb4d05cadd383dd0a4b6a7e7146",
+    "src/autonomy/m3_evidence_handoff.py": "5857dbf72b7dcf84c0da4bed73693954a23173e50d09705968f6de4891f61022",
+    "src/autonomy/m3_follow.py": "ce03f94c296a91c6a8eb2fc40c622f033ea96bfe7dd8a8f02722bd0e3d6e86ac",
+    "src/autonomy/m3_gap.py": "c29171e61d4fe29229701673e82ad494b564229c5ddb472ebe61ad79f2471ae5",
+    "src/autonomy/m3_gap_velocity_shadow.py": "acd49920faee502252cedb07c28267c199aa625da80d6be09e4fee621c34f335",
+    "src/autonomy/m3_radar_camera.py": "1bd4fcefdaddb7e17e62f44c29d4f4a13755461954635cd8319d3a3913c18f03",
+    "src/autonomy/m3_radar_startup.py": "179dc6fd1de6300d8d6b9d8960ac86a53848dacf27b65e2f63bab443a3ba32ae",
+    "src/autonomy/m3_raw.py": "5f27f2e0786ba18c11ada9c2d2ff5b4482bc19014f87992bbac092cd68dc8dec",
+    "src/autonomy/m3_raw_writer.py": "1d4443897ad9da7dafb1cfe7caba4cb1f2ed03cb7f659a6ea6682827b14f2487",
+    "src/autonomy/m3_rfdetr.py": "a59d9690f3fa9afaf09bafa39780936ab244c1f12773b4486d774e6f0752515f",
+    "src/autonomy/m3_sensor_bridge.py": "dbfd317ad8315d27b451da7e8017d1d0d96965c724faeb79cb13f611269ead63",
+    "src/autonomy/m3_sensor_lead.py": "01e5f94f491ce93954739c30709d9c88fc7b125e4524eb4e2ae94d0ccf7b0327",
+    "src/autonomy/m3_sensor_lead_evaluation.py": "72fcfb37f43200895a5081b78e6c3a7cabb47a18ddf8f9f26d0ac7eeeca6779e",
+    "src/autonomy/m3_shadow_collector.py": "6bacd61c2b0c6431d5411689badfbec2580fd4dc1f9cf6e6e7d134e19d8ccaab",
+    "src/autonomy/m3_shadow_ingress.py": "581b9d808213fe715fa51125cd7b8b5d47446342f94020ca64a89e7b5ecfda05",
+    "src/autonomy/m3_single_lead.py": "e35e60db15e14ebac87f6a3984d85f8c7a95b8e5672a9e3878321ba64299c2f1",
+    "src/autonomy/m3_vehicle_detection.py": "d3bc56f985b10b84fdf1cc20aeb03ab574cf0669b63bc8861552c67c180e090d",
+    "src/autonomy/m3_world.py": "ffc7a6567454b94a2499357b52fd52e30d1f650b5d1910744ef321c6fdef4c02",
+    "src/autonomy/metrics.py": "01d58b204624228793f0e34a0c43106a6ab9cf972cf27d9cc2973eaba697f004",
+    "src/autonomy/route.py": "8ecae4ea92bd71caad56b76cfd4ef72a9670209e083f0c694dbfab5dcf0fd597",
+    "src/autonomy/runner.py": "205920c68106b7eefe906f59f50e76bfca29e7b18ec155f95c12f8209373996b",
+    "src/autonomy/sensor_contract.py": "95a981127ebf651342de776551c57f1a051acecf85d0d5beb309d1b53cfdddd7",
+    "src/autonomy/sensor_coordinates.py": "0cf81ec96a37866eac5fa56e2e83c0bfd5843403ddb0538af2a6acae5296048a",
+    "src/autonomy/shadow_metrics.py": "2c42196b9cc80310b8928e380df01d479c85113f0274703114d699521d2eef3d",
+    "src/autonomy/shadow_profiles.py": "d8882f72e29b47341afd3112b13a5109191ddaa7311fb1a42b49bcb81ac33c4f",
+    "src/autonomy/shadow_robustness.py": "5b83e411a4f2b41709c770ffb8cc4e9321dedf44dca776c0a35b8f6c344abe23",
+    "src/autonomy/types.py": "c4081cb9c6f5d23c4ae58ff5bfdcefaba3ff0b49413cc5b848fc7121b5cd17be",
+    "src/autonomy/validation_semantics.py": "d34ec47388ca4be23fdc0796bc3ced3e8802860322f040087419487a1534913b",
+    "src/autonomy/__init__.py": "415a6e4efcfb32656eed0e3687eda93c5d5778f7a65ae12882a89267e76217ea",
+    "src/autonomy/adapters/base.py": "465592e9cdaa0077a3e7c39950140004bb41007070760ba564537f488d107c6e",
+    "src/autonomy/adapters/carla_adapter.py": "789811f7be1ff36f4676bec5af1c1477672d8201865945b6c70602177507aa1c",
+    "src/autonomy/adapters/curve_survey.py": "4fafffda71e6dcf1d74b9510d6002447360e21577facba68151a32d0725ef3ab",
+    "src/autonomy/adapters/m1_adapter.py": "eb299238704ece8aef300b0c919018714db4797253d8806e9199d901f0013d17",
+    "src/autonomy/adapters/m1_session_adapter.py": "20940b7692a468461ee90e8048d829fbb384ea1e39dd0a490d38fc332f8de13c",
+    "src/autonomy/adapters/m2_control_adapter.py": "a13a9a8cf58d28e66e820a9fe48cfdc53f4043909974f5e963fff4d5e1244c28",
+    "src/autonomy/adapters/m2_fault_adapter.py": "be75f7cc12393d2de9c2ee1eccb0dcad06d92c13f5790169fcc4a10e2bf70a2b",
+    "src/autonomy/adapters/m2_map_adapter.py": "ad4371133e05e629484cc82352fb9a109bf514af44411387b64a5bc8e3a91d1b",
+    "src/autonomy/adapters/m2_shadow_adapter.py": "30b4150218bbeab06bdb4a656f0c2e58110d19d267da02855ac1b19943671d9e",
+    "src/autonomy/adapters/m3_detector_adapter.py": "bcfe9e8bcab2e58a1b83cb548ed58dc7f35f81703b2b926f6e5e19e9b002de47",
+    "src/autonomy/adapters/m3_front_adapter.py": "329edc6f037f1da8f6f8c1346495fbc80b73e9a30ff7af1c233aaf4191ca5edf",
+    "src/autonomy/adapters/route_map_validation.py": "fa470acfd4770472db1226d749a1f5e4102d48bfcbfe37d7ea9c279c42aaa73e",
+    "src/autonomy/adapters/__init__.py": "a1d065f3bda01369f4f066be590aee3484416c99ad9b340fadb471b9bd8af417",
+    "scripts/analyze_m2_c1_semantics.py": "7a4814c8f1344d45d21fa9272102f78cd76532d6fabfc8f1f8fe1dda872f65a9",
+    "scripts/analyze_m2_robustness.py": "41162e93b7a8e25a1cd4fb5c993024d1b7796641e2b133243a565757c68b7e84",
+    "scripts/analyze_m2_shadow.py": "080761999487cd9064dcb6b759c26d502b4334decdb64851c7fdcc9a82dd7c0a",
+    "scripts/analyze_m3_confidence.py": "c215304b8f40c74a367cc214ec1ab6bbb6504f5bf29fc96109e8f461a10188f5",
+    "scripts/analyze_m3_gap.py": "2f6ee8fb197816003b4638219a6e405cd5271387ca7e6aff535bcb59c90240d0",
+    "scripts/analyze_m3_lead_duplicates.py": "97507955996d632905c07b515e3cf56e4179d8dc78554a7b68d3c1a6163046f0",
+    "scripts/analyze_m3_lead_support.py": "643a691caf23de2abb9d38b5547b8c913e1d2194f0f3cbaf0c2018c2825fb9e9",
+    "scripts/analyze_m3_point_lane.py": "60d4e8ea7d99b2e4d770351dae98ade5bb776a872b2b69813da673345f47535e",
+    "scripts/analyze_m3_relative_speed.py": "cb18b881181b0e81f4dd151915ebe54c2cefa2b6163cbe7348b05147e562b903",
+    "scripts/assess_m2_n1.py": "65de9fc29fedb3dd82c2537de89821adb0bfaea4949e601eac66f49f687075cd",
+    "scripts/benchmark_m3_rfdetr.py": "267e8b67470f387e20d32b9106a71b3ae70bc9bcd79e7e52ea148e87af3d84c9",
+    "scripts/carla_connection_probe.py": "d2dee6bb63874d81a66bfa926e33c8642234c683d019fe94088b327de426bbd8",
+    "scripts/carla_wsl_probe.py": "f06fadacc5c7665d0b16eade2161eb76f4f2b44bc6db7555e6d196fde73a072a",
+    "scripts/check_config.py": "f5dcb5c7baa9d3a939047465e57a1dc767c857f639c5e5834c896c979a2e35e8",
+    "scripts/check_m1_collision.py": "2e8064d9ffe9475ea005a972445596e0af181d116e2994db43fe93c89c1a6588",
+    "scripts/check_m2_entry.py": "b2e8058a72a5e9acae647c38f4f1bd37f1032138897b9aad5cd795488b738a7f",
+    "scripts/check_m2_georeference.py": "7fec1ce96d3c04823d66f81f4c41673c4df07e94dde71b50a8196b8433eb46ac",
+    "scripts/doctor.py": "b8fc67beae46c87e7739ad6a1e90d706f90be2ca840d7ec2863b809576092715",
+    "scripts/evidence_scope.py": "849b3efda5619e7b6802a625fbf5fe7b82c519ba497cc782fec162a1f66a46d6",
+    "scripts/inspect_m1_route.py": "e113cabf43dcb58802ea4e30bfb8c10ca400468797c17c4685d687daa2135dcd",
+    "scripts/m2_b2_offline_checks.py": "252d073d78da351dbbcaaccc548461f9ad77e02cbf10c5474a343a31888faca1",
+    "scripts/reaudit_m2_final_capture.py": "6f2ba47dd747a3958e9314188f544c45108d451d0b8bda3865ac048dbcdd5029",
+    "scripts/reaudit_m3_cleanup.py": "2aa03b8d8b5121b356b13d927fbf53761b0504030979579f382f7d17f4575a97",
+    "scripts/replay_m2_c1.py": "fa3ef98aaf5443aeff1445a38ef4ad7a05ea4f93961fbd8bd925cd343f3f4bca",
+    "scripts/run_curve_smoke.py": "33e562e5ba5dbef28b975e747b76623cd205b3fb49826237fe2a7548fcafec33",
+    "scripts/run_m1.py": "3cd4dbf3543c4c64c7bdf5b7685df7a1e8fd7c85db6de0bcee4551c7917c267c",
+    "scripts/run_m1_direct_recovery.py": "a5fbeb75c34b6e5b770ceb79050e18350306d5af716bb7235181633a9b57f48e",
+    "scripts/run_m1_session.py": "38e06690daf1ca36d062f76a0f5f31c252672e025683baaa50f26059dc9de0b2",
+    "scripts/run_m2_closed_loop.py": "679401fc7ec37c1d71ffa50025deadf843918627777f9d7b06df6bcd6f14f41b",
+    "scripts/run_m2_sensor_loss.py": "b2467b84ce638b023d753ea5187df5a4ecc04be7a0a8f3e0113b42bd91ea575d",
+    "scripts/run_m2_shadow.py": "8ebc821b8a84cb6be8154540359e22b1968ceaa8d901fbe041bcfa1bc40b29eb",
+    "scripts/run_m3_detector_shadow.py": "37f93b497c8805a3fda85d6920b697854e850821888cd38ee4df41d2f67a35b9",
+    "scripts/run_m3_front_shadow.py": "40720be2570e8caf905f5e3a5b88197e87c8c799cc46f3e52f7a9efb53b00587",
+    "scripts/run_tests.py": "8ea112421d4a853c6b988225b90c1d973a09164a2359898b65840b35897f99ef",
+    "config/m1_route.json": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171",
+    "config/m2_c0_scope.json": "f61883ac3598dc567286c308c9ec3b22fce708cc88072914c6313725d036b47e",
+    "config/m2_entry_gates_v1.json": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044",
+    "config/project.json": "001d535b3ce0c22be656527c124bcb8c3b626dbaa635adffa8af23fb8594883f",
+    "config/scenarios/lead_vehicle.json": "34ba4dcb1e6997ade44326ee25872d4612cfb729c594acde958cf8192169285e",
+    "config/scenarios/normal.json": "cb2a94d3653b8092c1c93b367614f3ff2c89e2a90685c95aeb2e79bf056614ff",
+    "config/scenarios/red_light.json": "fcdb6165cb2a187fc8311181615d2e44cbdac5b8166ee7edb2fe799c155a107e"
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_142": true,
+    "destroy_141": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true,
+    "lead_absent": true,
+    "detector_errors": [],
+    "scenario_cleanup": {
+      "owned_actor_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "requested_destroy_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "destroy_call_results": [
+        {
+          "actor_id": 140,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 139,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 135,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD",
+          "error": null
+        },
+        {
+          "actor_id": 136,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD",
+          "error": null
+        },
+        {
+          "actor_id": 137,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD",
+          "error": null
+        },
+        {
+          "actor_id": 138,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD",
+          "error": null
+        },
+        {
+          "actor_id": 141,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD",
+          "error": null
+        },
+        {
+          "actor_id": 142,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD",
+          "error": null
+        }
+      ],
+      "action_verdict": "PASS",
+      "post_world_actor_ids": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      },
+      "enumeration_scope": [
+        "vehicle.*",
+        "walker.*",
+        "sensor.*"
+      ],
+      "owned_actor_ids_remaining": [],
+      "unexpected_actor_ids_remaining": [],
+      "all_dynamic_actors_absent": true,
+      "verification_error": null,
+      "absence_verdict": "PASS",
+      "handle_level_diagnostics": {},
+      "cleanup_verdict": "PASS"
+    }
+  },
+  "independent_cleanup": {
+    "owned_actor_ids": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "requested_destroy_ids": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "destroy_call_results": [
+      {
+        "actor_id": 140,
+        "result": true,
+        "evidence": "DIRECT_DESTROY_RETURN"
+      },
+      {
+        "actor_id": 139,
+        "result": true,
+        "evidence": "DIRECT_DESTROY_RETURN"
+      },
+      {
+        "actor_id": 135,
+        "result": true,
+        "evidence": "BASE_CLEANUP_RECORD",
+        "error": null
+      },
+      {
+        "actor_id": 136,
+        "result": true,
+        "evidence": "BASE_CLEANUP_RECORD",
+        "error": null
+      },
+      {
+        "actor_id": 137,
+        "result": true,
+        "evidence": "BASE_CLEANUP_RECORD",
+        "error": null
+      },
+      {
+        "actor_id": 138,
+        "result": true,
+        "evidence": "BASE_CLEANUP_RECORD",
+        "error": null
+      },
+      {
+        "actor_id": 141,
+        "result": true,
+        "evidence": "BASE_CLEANUP_RECORD",
+        "error": null
+      },
+      {
+        "actor_id": 142,
+        "result": true,
+        "evidence": "BASE_CLEANUP_RECORD",
+        "error": null
+      }
+    ],
+    "action_verdict": "PASS",
+    "post_world_actor_ids": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "enumeration_scope": [
+      "vehicle.*",
+      "walker.*",
+      "sensor.*"
+    ],
+    "owned_actor_ids_remaining": [],
+    "unexpected_actor_ids_remaining": [],
+    "all_dynamic_actors_absent": true,
+    "verification_error": null,
+    "absence_verdict": "PASS",
+    "handle_level_diagnostics": {},
+    "cleanup_verdict": "PASS"
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "front": {
+    "summary_kind": "FINAL",
+    "checks": {
+      "rgb_actor": true,
+      "radar_actor": true,
+      "mount_review": true,
+      "rgb_received": true,
+      "radar_received": true,
+      "source_preserved": true,
+      "original_stamp": true,
+      "no_rejection": true,
+      "no_ingress_failure": true,
+      "bounded": true,
+      "callback_accounting": true,
+      "packet_accounting": true,
+      "callback_quiescent": true,
+      "drained": true,
+      "selected_complete": true,
+      "writer_accounting": true,
+      "raw_integrity": true,
+      "no_stray": true
+    },
+    "passed": true,
+    "raw_audit": {
+      "checks": {
+        "inventory_matches_ledger": true,
+        "files_match": true,
+        "byte_totals": true,
+        "hashes_match": true,
+        "count_match": true,
+        "final_frame_boundary": true,
+        "budget": true
+      },
+      "passed": true,
+      "live_final_bytes": 81100800,
+      "live_final_count": 22,
+      "inventory_bytes": 81100800,
+      "actual_bytes": 81100800
+    },
+    "callbacks": {
+      "rgb": 264,
+      "radar": 264
+    },
+    "accepted": {
+      "rgb": 264,
+      "radar": 264
+    },
+    "pairs": 264,
+    "pair_ratio_rgb": 1.0,
+    "streams": {
+      "rgb": {
+        "received": 264,
+        "accepted": 264,
+        "rejected": 0,
+        "duplicates": 0,
+        "out_of_order_arrivals": 0,
+        "arrival_timestamp_regressions": 0,
+        "missing_frame_gaps": 0,
+        "recovered_gap_frames": 0,
+        "evicted_unpaired": 0,
+        "finalized_unpaired": 0,
+        "too_old": 0,
+        "unresolved_gap_frames": 0,
+        "pending_unpaired": 0,
+        "retained_stamp_count": 16,
+        "pending_frames": [],
+        "high_frame": 6015
+      },
+      "radar": {
+        "received": 264,
+        "accepted": 264,
+        "rejected": 0,
+        "duplicates": 0,
+        "out_of_order_arrivals": 0,
+        "arrival_timestamp_regressions": 0,
+        "missing_frame_gaps": 0,
+        "recovered_gap_frames": 0,
+        "evicted_unpaired": 0,
+        "finalized_unpaired": 0,
+        "too_old": 0,
+        "unresolved_gap_frames": 0,
+        "pending_unpaired": 0,
+        "retained_stamp_count": 16,
+        "pending_frames": [],
+        "high_frame": 6015
+      }
+    },
+    "ingress": {
+      "state": "FINISHED",
+      "failure": null,
+      "failure_context": null,
+      "active_callbacks": 0,
+      "quiescent": true,
+      "queued_packets": 0,
+      "occupied_packets": 0,
+      "reserved_payload_bytes": 0,
+      "peak_packets": 1,
+      "peak_bytes": 3686400,
+      "final_clock": {
+        "timestamp_s": 17.45859533175826,
+        "frame": 6015
+      },
+      "sensor_stop_requested": true,
+      "collector_finished": true,
+      "counts": {
+        "received": 528,
+        "enqueued": 528,
+        "events": 528,
+        "consumed": 528
+      },
+      "recent_events": [
+        {
+          "sequence": 401,
+          "kind": "radar",
+          "frame": 5952,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 402,
+          "kind": "rgb",
+          "frame": 5952,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 403,
+          "kind": "radar",
+          "frame": 5953,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 404,
+          "kind": "rgb",
+          "frame": 5953,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 405,
+          "kind": "radar",
+          "frame": 5954,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 406,
+          "kind": "rgb",
+          "frame": 5954,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 407,
+          "kind": "radar",
+          "frame": 5955,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 408,
+          "kind": "rgb",
+          "frame": 5955,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 409,
+          "kind": "radar",
+          "frame": 5956,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 410,
+          "kind": "rgb",
+          "frame": 5956,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 411,
+          "kind": "radar",
+          "frame": 5957,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 412,
+          "kind": "rgb",
+          "frame": 5957,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 413,
+          "kind": "radar",
+          "frame": 5958,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 414,
+          "kind": "rgb",
+          "frame": 5958,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 415,
+          "kind": "radar",
+          "frame": 5959,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 416,
+          "kind": "rgb",
+          "frame": 5959,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 417,
+          "kind": "radar",
+          "frame": 5960,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 418,
+          "kind": "rgb",
+          "frame": 5960,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 419,
+          "kind": "radar",
+          "frame": 5961,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 420,
+          "kind": "rgb",
+          "frame": 5961,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 421,
+          "kind": "radar",
+          "frame": 5962,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 422,
+          "kind": "rgb",
+          "frame": 5962,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 423,
+          "kind": "radar",
+          "frame": 5963,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 424,
+          "kind": "rgb",
+          "frame": 5963,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 425,
+          "kind": "radar",
+          "frame": 5964,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 426,
+          "kind": "rgb",
+          "frame": 5964,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 427,
+          "kind": "radar",
+          "frame": 5965,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 428,
+          "kind": "rgb",
+          "frame": 5965,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 429,
+          "kind": "radar",
+          "frame": 5966,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 430,
+          "kind": "rgb",
+          "frame": 5966,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 431,
+          "kind": "radar",
+          "frame": 5967,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 432,
+          "kind": "rgb",
+          "frame": 5967,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 433,
+          "kind": "radar",
+          "frame": 5968,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 434,
+          "kind": "rgb",
+          "frame": 5968,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 435,
+          "kind": "radar",
+          "frame": 5969,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 436,
+          "kind": "rgb",
+          "frame": 5969,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 437,
+          "kind": "radar",
+          "frame": 5970,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 438,
+          "kind": "rgb",
+          "frame": 5970,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 439,
+          "kind": "radar",
+          "frame": 5971,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 440,
+          "kind": "rgb",
+          "frame": 5971,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 441,
+          "kind": "radar",
+          "frame": 5972,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 442,
+          "kind": "rgb",
+          "frame": 5972,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 443,
+          "kind": "radar",
+          "frame": 5973,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 444,
+          "kind": "rgb",
+          "frame": 5973,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 445,
+          "kind": "radar",
+          "frame": 5974,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 446,
+          "kind": "rgb",
+          "frame": 5974,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 447,
+          "kind": "radar",
+          "frame": 5975,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 448,
+          "kind": "rgb",
+          "frame": 5975,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 449,
+          "kind": "radar",
+          "frame": 5976,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 450,
+          "kind": "rgb",
+          "frame": 5976,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 451,
+          "kind": "radar",
+          "frame": 5977,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 452,
+          "kind": "rgb",
+          "frame": 5977,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 453,
+          "kind": "radar",
+          "frame": 5978,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 454,
+          "kind": "rgb",
+          "frame": 5978,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 455,
+          "kind": "radar",
+          "frame": 5979,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 456,
+          "kind": "rgb",
+          "frame": 5979,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 457,
+          "kind": "radar",
+          "frame": 5980,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 458,
+          "kind": "rgb",
+          "frame": 5980,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 459,
+          "kind": "radar",
+          "frame": 5981,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 460,
+          "kind": "rgb",
+          "frame": 5981,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 461,
+          "kind": "radar",
+          "frame": 5982,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 462,
+          "kind": "rgb",
+          "frame": 5982,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 463,
+          "kind": "radar",
+          "frame": 5983,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 464,
+          "kind": "rgb",
+          "frame": 5983,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 465,
+          "kind": "radar",
+          "frame": 5984,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 466,
+          "kind": "rgb",
+          "frame": 5984,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 467,
+          "kind": "radar",
+          "frame": 5985,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 468,
+          "kind": "rgb",
+          "frame": 5985,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 469,
+          "kind": "radar",
+          "frame": 5986,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 470,
+          "kind": "rgb",
+          "frame": 5986,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 471,
+          "kind": "radar",
+          "frame": 5987,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 472,
+          "kind": "rgb",
+          "frame": 5987,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 473,
+          "kind": "radar",
+          "frame": 5988,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 474,
+          "kind": "rgb",
+          "frame": 5988,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 475,
+          "kind": "radar",
+          "frame": 5989,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 476,
+          "kind": "rgb",
+          "frame": 5989,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 477,
+          "kind": "radar",
+          "frame": 5990,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 478,
+          "kind": "rgb",
+          "frame": 5990,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 479,
+          "kind": "radar",
+          "frame": 5991,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 480,
+          "kind": "rgb",
+          "frame": 5991,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 481,
+          "kind": "radar",
+          "frame": 5992,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 482,
+          "kind": "rgb",
+          "frame": 5992,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 483,
+          "kind": "radar",
+          "frame": 5993,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 484,
+          "kind": "rgb",
+          "frame": 5993,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 485,
+          "kind": "radar",
+          "frame": 5994,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 486,
+          "kind": "rgb",
+          "frame": 5994,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 487,
+          "kind": "radar",
+          "frame": 5995,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 488,
+          "kind": "rgb",
+          "frame": 5995,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 489,
+          "kind": "radar",
+          "frame": 5996,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 490,
+          "kind": "rgb",
+          "frame": 5996,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 491,
+          "kind": "radar",
+          "frame": 5997,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 492,
+          "kind": "rgb",
+          "frame": 5997,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 493,
+          "kind": "radar",
+          "frame": 5998,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 494,
+          "kind": "rgb",
+          "frame": 5998,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 495,
+          "kind": "radar",
+          "frame": 5999,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 496,
+          "kind": "rgb",
+          "frame": 5999,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 497,
+          "kind": "radar",
+          "frame": 6000,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 498,
+          "kind": "rgb",
+          "frame": 6000,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 499,
+          "kind": "radar",
+          "frame": 6001,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 500,
+          "kind": "rgb",
+          "frame": 6001,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 501,
+          "kind": "radar",
+          "frame": 6002,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 502,
+          "kind": "rgb",
+          "frame": 6002,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 503,
+          "kind": "radar",
+          "frame": 6003,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 504,
+          "kind": "rgb",
+          "frame": 6003,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 505,
+          "kind": "radar",
+          "frame": 6004,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 506,
+          "kind": "rgb",
+          "frame": 6004,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 507,
+          "kind": "radar",
+          "frame": 6005,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 508,
+          "kind": "rgb",
+          "frame": 6005,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 509,
+          "kind": "radar",
+          "frame": 6006,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 510,
+          "kind": "rgb",
+          "frame": 6006,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 511,
+          "kind": "radar",
+          "frame": 6007,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 512,
+          "kind": "rgb",
+          "frame": 6007,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 513,
+          "kind": "radar",
+          "frame": 6008,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 514,
+          "kind": "rgb",
+          "frame": 6008,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 515,
+          "kind": "radar",
+          "frame": 6009,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 516,
+          "kind": "rgb",
+          "frame": 6009,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 517,
+          "kind": "radar",
+          "frame": 6010,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 518,
+          "kind": "rgb",
+          "frame": 6010,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 519,
+          "kind": "radar",
+          "frame": 6011,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 520,
+          "kind": "rgb",
+          "frame": 6011,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 521,
+          "kind": "radar",
+          "frame": 6012,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 522,
+          "kind": "rgb",
+          "frame": 6012,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 523,
+          "kind": "radar",
+          "frame": 6013,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 524,
+          "kind": "rgb",
+          "frame": 6013,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 525,
+          "kind": "radar",
+          "frame": 6014,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 526,
+          "kind": "rgb",
+          "frame": 6014,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 527,
+          "kind": "radar",
+          "frame": 6015,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 528,
+          "kind": "rgb",
+          "frame": 6015,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        }
+      ],
+      "discarded_event_samples": 400,
+      "retained_ticks": 64,
+      "actual_carla_collection": "NOT_RUN"
+    },
+    "in_flight_peak": 1,
+    "simulation_frames_total": 284,
+    "armed_frame": 5751,
+    "final_frame": 6015,
+    "not_received_rgb_frames": [],
+    "not_received_radar_frames": [],
+    "queue_wait_s": {
+      "count": 528,
+      "mean": 0.0019736796363636383,
+      "min": 0.000526331,
+      "max": 0.011326907,
+      "p95": 0.0037218311999999997,
+      "rmse": 0.002362866037020037
+    },
+    "frame_lag": {
+      "rgb": {
+        "count": 264,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      },
+      "radar": {
+        "count": 264,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0,
+        "p95": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "actual_timing_tolerance": "NOT_YET_DEFINED",
+    "pair_ratio_is_hard_gate": false,
+    "radar_raw_file": "front/packets.jsonl (kind=radar, all named raw detection fields)",
+    "radar_buffer_encoding": "named decoded measurements; no point association or target identity"
+  },
+  "gap_relative_speed": {
+    "frames": 99,
+    "gap_estimator": "P10 longitudinal clearance",
+    "relative_speed_estimator": "median eligible raw radial velocity",
+    "gap": {
+      "valid_frames": 99,
+      "bias": 0.019501580655444724,
+      "mae": 0.019501580655444724,
+      "rmse": 0.020851951841702722,
+      "p95_absolute_error": 0.033049319535493275,
+      "max_absolute_error": 0.050790702604125215,
+      "max_adjacent_change": 0.42479766375329575
+    },
+    "relative_speed": {
+      "valid_frames": 99,
+      "bias": 0.009801833226145648,
+      "mae": 0.028053414833243306,
+      "rmse": 0.05194045946537011,
+      "p95_absolute_error": 0.12046745998326358,
+      "max_absolute_error": 0.2185429777704586,
+      "max_adjacent_change": 1.346647024154663
+    },
+    "sign_agreement": 99,
+    "sign_compared": 99,
+    "startup_ineligible_excluded_point_count": 0,
+    "supporting_points": 3332,
+    "ambiguity_frames": 99,
+    "gt_gap_range": [
+      9.62217249619287,
+      13.99972869184366
+    ],
+    "gt_relative_speed_range": [
+      -1.545946887832015,
+      4.167392250285601
+    ],
+    "comparison_complete": true,
+    "production_estimator": "NOT_VERIFIED",
+    "scope": "post-drain actual evidence, GT oracle evaluation; no Behavior/control connection"
+  },
+  "sensor_lead": {
+    "frames": 99,
+    "valid_lead_frames": 99,
+    "valid_absence_frames": 0,
+    "invalid_frames": 0,
+    "failure_reasons": {},
+    "gt_visible_frames": 99,
+    "selected_gt_overlap_frames": 99,
+    "selected_gt_iou": {
+      "count": 99,
+      "mean": 0.8402479629660231,
+      "min": 0.3621608263932623,
+      "max": 0.9200004233787742,
+      "p95": 0.8905750172808781,
+      "rmse": 0.8437502442756557
+    },
+    "frame_local_index_changes": 24,
+    "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+    "gap": {
+      "valid_frames": 99,
+      "bias": 0.01935656920693077,
+      "mae": 0.01935656920693077,
+      "rmse": 0.020700628456949397,
+      "p95_absolute_error": 0.03234608146606454,
+      "max_absolute_error": 0.050790702604125215,
+      "max_adjacent_change": 0.4246903102371
+    },
+    "relative_speed": {
+      "valid_frames": 99,
+      "bias": 0.009819101715251162,
+      "mae": 0.028050989104821098,
+      "rmse": 0.05196062605209612,
+      "p95_absolute_error": 0.12046745998326377,
+      "max_absolute_error": 0.2185429777704584,
+      "max_adjacent_change": 1.346647024154663
+    },
+    "supporting_points": {
+      "count": 99,
+      "mean": 33.09090909090909,
+      "min": 14,
+      "max": 46,
+      "p95": 43.099999999999994,
+      "rmse": 33.66681668133394
+    },
+    "ambiguity_frames": 99,
+    "measurement_age_s": {
+      "count": 99,
+      "mean": 0.05555555638339785,
+      "min": 0.05000000074505806,
+      "max": 0.10000000149011612,
+      "p95": 0.10000000149011612,
+      "rmse": 0.057735027779281425
+    },
+    "gt_role": "evaluation only after sensor selection persisted; no feedback",
+    "production_estimators": "NOT_VERIFIED",
+    "follow_control": "NOT_IMPLEMENTED / NOT_RUN"
+  },
+  "association": {
+    "frames": 99,
+    "frame_status": {
+      "SUCCESS": 99
+    },
+    "point_status": {
+      "UNMATCHED": 2703,
+      "AMBIGUOUS": 3309,
+      "UNIQUE": 106
+    },
+    "retained_radar_frames": 64,
+    "evicted_radar_frames": 200,
+    "history_frames": 64,
+    "max_detections_per_frame": 256,
+    "record_capacity": 128,
+    "input_confidence_threshold": 0.1,
+    "generation": {
+      "session_reference": "m3d-20260923-follow-sustained-01",
+      "sensor_id": "142",
+      "config_reference": "m3d-20260923-follow-sustained-01-radar-142"
+    },
+    "camera_config": {
+      "reference": "m3d-20260923-follow-sustained-01-rgb-141",
+      "sensor_id": "141",
+      "sensor_type": "sensor.camera.rgb",
+      "parent_ego_reference": "135",
+      "mounting": {
+        "translation_m": [
+          1.5,
+          0.0,
+          2.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "width": 1280,
+        "height": 720,
+        "horizontal_fov_deg": 90.0
+      }
+    },
+    "radar_config": {
+      "reference": "m3d-20260923-follow-sustained-01-radar-142",
+      "sensor_id": "142",
+      "sensor_type": "sensor.other.radar",
+      "parent_ego_reference": "135",
+      "mounting": {
+        "translation_m": [
+          2.5399018287658692,
+          0.0,
+          0.8
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "horizontal_fov_deg": 30.0,
+        "vertical_fov_deg": 10.0,
+        "range_m": 60.0,
+        "points_per_second": 1500
+      }
+    },
+    "semantics": "same-frame bbox membership only; no object identity, gap or relative-speed estimate"
+  },
+  "scheduler": {
+    "phase": "DETECTOR_FINISHED",
+    "sealed": true,
+    "failure": null,
+    "worker_alive": false,
+    "unfinished_frame_at_seal": null,
+    "failed_frames_total": 0,
+    "anchor": {
+      "timestamp_s": 5.858595158904791,
+      "frame": 5783
+    },
+    "camera_hz": 20.0,
+    "nominal_detector_hz": 10.0,
+    "counts": {
+      "camera_frames": 199,
+      "eligible": 99,
+      "scheduled": 99,
+      "processed": 99,
+      "success_empty": 0,
+      "success_detected": 99,
+      "failure": 0,
+      "superseded": 0,
+      "cancelled_pending": 0,
+      "not_scheduled": 100,
+      "rejected_input": 0,
+      "skipped_busy": 0,
+      "events": 397,
+      "results_evicted": 0,
+      "candidate_count": 5734,
+      "abandoned_active": 0
+    },
+    "pending_count": 0,
+    "active_frame": null,
+    "peak_pending": 1,
+    "warmup_completed": 10,
+    "warmup_recent_durations_s": [
+      1.6398366150000072,
+      0.023579803999993487,
+      0.01645917800000518,
+      0.017006670000000668,
+      0.02176659799999925,
+      0.02089682800000503,
+      0.05796436100000335,
+      0.01987435300000584,
+      0.01589535199998693,
+      0.03259254300000691
+    ],
+    "retained_results": 99,
+    "event_samples_discarded": 0,
+    "durations": {
+      "completed": 99,
+      "retained": 99,
+      "discarded": 0,
+      "lifetime_mean_s": 0.019961636919191648,
+      "lifetime_max_s": 0.05283160000000464,
+      "recent_p50_s": 0.018206993999996257,
+      "recent_p95_s": 0.02913091729999735
+    },
+    "policy": {
+      "frame_stride": 2,
+      "fixed_delta_s": 0.05,
+      "event_capacity": 1024,
+      "result_capacity": 128,
+      "duration_capacity": 128
+    },
+    "actual_shadow": "NOT_RUN"
+  },
+  "lead_initial": {
+    "ego_id": 135,
+    "lead_id": 139,
+    "ego_blueprint": "vehicle.lincoln.mkz_2020",
+    "lead_blueprint": "vehicle.lincoln.mkz_2020",
+    "ego_road_lane": [
+      12,
+      -1
+    ],
+    "lead_road_lane": [
+      12,
+      -1
+    ],
+    "bumper_gap_m": 9.997270921730317,
+    "requested_gap_m": 10.0,
+    "initial_condition_tolerance_m": 0.5,
+    "frame": 5781,
+    "timestamp_s": 5.758595157414675
+  },
+  "memory": [
+    {
+      "label": "before_model_load",
+      "frame": 5781,
+      "torch_allocated_bytes": 0,
+      "torch_reserved_bytes": 0,
+      "torch_peak_allocated_bytes": 0,
+      "torch_peak_reserved_bytes": 0,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3158, 8188, 0",
+      "error": ""
+    },
+    {
+      "label": "after_model_load",
+      "frame": 5781,
+      "torch_allocated_bytes": 122735616,
+      "torch_reserved_bytes": 140509184,
+      "torch_peak_allocated_bytes": 122735616,
+      "torch_peak_reserved_bytes": 140509184,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3410, 8188, 9",
+      "error": ""
+    },
+    {
+      "label": "after_warmup",
+      "frame": 5781,
+      "torch_allocated_bytes": 133549056,
+      "torch_reserved_bytes": 195035136,
+      "torch_peak_allocated_bytes": 168234496,
+      "torch_peak_reserved_bytes": 195035136,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3494, 8188, 16",
+      "error": ""
+    },
+    {
+      "label": "observation_1",
+      "frame": 5784,
+      "torch_allocated_bytes": 133549056,
+      "torch_reserved_bytes": 195035136,
+      "torch_peak_allocated_bytes": 168234496,
+      "torch_peak_reserved_bytes": 195035136,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3495, 8188, 14",
+      "error": ""
+    },
+    {
+      "label": "observation_80",
+      "frame": 5863,
+      "torch_allocated_bytes": 133549056,
+      "torch_reserved_bytes": 195035136,
+      "torch_peak_allocated_bytes": 168234496,
+      "torch_peak_reserved_bytes": 195035136,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3512, 8188, 16",
+      "error": ""
+    },
+    {
+      "label": "observation_159",
+      "frame": 5942,
+      "torch_allocated_bytes": 133549056,
+      "torch_reserved_bytes": 195035136,
+      "torch_peak_allocated_bytes": 168234496,
+      "torch_peak_reserved_bytes": 195035136,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3510, 8188, 17",
+      "error": ""
+    },
+    {
+      "label": "after_run_cleanup",
+      "frame": null,
+      "torch_allocated_bytes": 133549056,
+      "torch_reserved_bytes": 195035136,
+      "torch_peak_allocated_bytes": 168234496,
+      "torch_peak_reserved_bytes": 195035136,
+      "nvidia_smi_exit": 0,
+      "nvidia_smi_memory_mib_util_percent": "3537, 8188, 10",
+      "error": ""
+    }
+  ],
+  "processed_gt_visible": 99,
+  "positive_frames": 99,
+  "confidence": {
+    "count": 5734,
+    "mean": 0.10876683441043046,
+    "min": 0.05000511556863785,
+    "max": 0.9282242059707642,
+    "p95": 0.26433937251567824,
+    "rmse": 0.1519973542659729
+  },
+  "iou": {
+    "count": 5734,
+    "mean": 0.12283406313532065,
+    "min": 0.0,
+    "max": 0.9360712511006762,
+    "p95": 0.8584036400410678,
+    "rmse": 0.2962797897732488
+  },
+  "inference_s": {
+    "count": 99,
+    "mean": 0.019961636919191648,
+    "min": 0.015041807000002905,
+    "max": 0.05283160000000464,
+    "p95": 0.02913091729999735,
+    "rmse": 0.020595880192925495
+  },
+  "simulation_age_s": {
+    "count": 99,
+    "mean": 0.000505050512576344,
+    "min": 0.0,
+    "max": 0.05000000074505806,
+    "p95": 0.0,
+    "rmse": 0.0050251891511772125
+  },
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 233
+  },
+  "run": {
+    "status": "COMPLETED_WINDOW",
+    "errors": [],
+    "collisions": [],
+    "gt_fallback_count": 0,
+    "stale_reuse_count": 0,
+    "termination": "intentional observation-window termination; NOT route completion",
+    "sample_count": 234,
+    "environment": {
+      "client_version": "0.9.16",
+      "server_version": "0.9.16",
+      "host": "172.29.80.1",
+      "port": 2000,
+      "map": "Town02",
+      "original_settings": {
+        "synchronous_mode": false,
+        "no_rendering_mode": false,
+        "fixed_delta_seconds": null,
+        "substepping": true,
+        "max_substep_delta_time": 0.01,
+        "max_substeps": 10,
+        "max_culling_distance": 0.0,
+        "deterministic_ragdolls": true,
+        "tile_stream_distance": 3000.0,
+        "actor_active_distance": 2000.0,
+        "spectator_as_ego": true
+      },
+      "original_weather": "WeatherParameters(cloudiness=10.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=250.000000, sun_altitude_angle=30.000000, fog_density=10.000000, fog_distance=60.000000, fog_falloff=0.900000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+      "original_view": "Transform(Location(x=108.279999, y=307.859985, z=4.310000), Rotation(pitch=0.000000, yaw=-5.801944, roll=0.000000))",
+      "route_map_validation": {
+        "status": "PASS",
+        "mode": "canonical_xodr",
+        "position_tolerance_m": 0.15,
+        "heading_tolerance_rad": 0.001,
+        "points": [
+          {
+            "index": 0,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 45.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 44.99726486206057,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 1,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 47.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 46.997268676757834,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 2,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 49.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 48.99726486206057,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 3,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 51.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 50.997268676757834,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 4,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 53.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 52.99726486206057,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 5,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 55.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 54.9972724914551,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 6,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 57.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 56.99726486206057,
+            "nearest_distance_m": 0.002738963262595814,
+            "nearest_along_m": -0.0027389571924488812,
+            "nearest_cross_m": -5.766435818385338e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 7,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 59.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 58.99726486206057,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 8,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 61.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 60.997268676757834,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 9,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 63.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 62.997268676757834,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 10,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 65.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 64.99726867675784,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 11,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 67.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 66.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 12,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 69.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 68.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 13,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 71.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 70.99726104736331,
+            "nearest_distance_m": 0.002738963262595814,
+            "nearest_along_m": -0.0027389571924488812,
+            "nearest_cross_m": -5.766435818385338e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 14,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 73.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 72.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 15,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 75.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 74.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 16,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 77.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 76.99725341796878,
+            "nearest_distance_m": 0.002746592627610853,
+            "nearest_along_m": -0.0027465865852153264,
+            "nearest_cross_m": -5.761246523265394e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 17,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 79.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 78.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 18,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 81.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 80.99726104736331,
+            "nearest_distance_m": 0.00273895263671875,
+            "nearest_along_m": -0.0027389520031537613,
+            "nearest_cross_m": 1.8629569480596801e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 19,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 83.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 82.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 20,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 85.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 84.99726867675784,
+            "nearest_distance_m": 0.0027313338977456693,
+            "nearest_along_m": -0.002731327799682436,
+            "nearest_cross_m": -5.771625113505281e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 21,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 87.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 86.99724578857425,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 22,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 89.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 88.99726104736331,
+            "nearest_distance_m": 0.0027313232421875,
+            "nearest_along_m": -0.002731322610387316,
+            "nearest_cross_m": 1.8577676529397369e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 23,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 91.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 90.99725341796878,
+            "nearest_distance_m": 0.002746592627610853,
+            "nearest_along_m": -0.0027465865852153264,
+            "nearest_cross_m": -5.761246523265394e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 24,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 93.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 92.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 25,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 95.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 94.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 26,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 97.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 96.99724578857425,
+            "nearest_distance_m": 0.002746592627610853,
+            "nearest_along_m": -0.0027465865852153264,
+            "nearest_cross_m": -5.761246523265394e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 27,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 99.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 98.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 28,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 101.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 100.99725341796878,
+            "nearest_distance_m": 0.00274658203125,
+            "nearest_along_m": -0.0027465813959202065,
+            "nearest_cross_m": 1.8681462431796236e-06,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 29,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 103.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 102.99999415874476,
+            "nearest_distance_m": 0.0,
+            "nearest_along_m": -0.0,
+            "nearest_cross_m": 0.0,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 30,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 105.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 104.99998831748957,
+            "nearest_distance_m": 1.52587890625e-05,
+            "nearest_along_m": -1.5258785532890036e-05,
+            "nearest_cross_m": 1.0378590239886798e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 31,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 107.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 106.99998188018793,
+            "nearest_distance_m": 1.52587890625e-05,
+            "nearest_along_m": -1.5258785532890036e-05,
+            "nearest_cross_m": 1.0378590239886798e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 32,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 109.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 108.99997663497919,
+            "nearest_distance_m": 2.288818359375e-05,
+            "nearest_along_m": -2.2888178299335056e-05,
+            "nearest_cross_m": 1.5567885359830198e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 33,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 111.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 110.99997043609613,
+            "nearest_distance_m": 3.0517578125e-05,
+            "nearest_along_m": -3.0517571065780072e-05,
+            "nearest_cross_m": 2.0757180479773596e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 34,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 113.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 112.99996376037592,
+            "nearest_distance_m": 3.814697265625e-05,
+            "nearest_along_m": -3.814696383222509e-05,
+            "nearest_cross_m": 2.5946475599716994e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 35,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 115.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 114.99995803833002,
+            "nearest_distance_m": 4.57763671875e-05,
+            "nearest_along_m": -4.577635659867011e-05,
+            "nearest_cross_m": 3.1135770719660395e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 36,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 117.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 116.99995326995844,
+            "nearest_distance_m": 4.57763671875e-05,
+            "nearest_along_m": -4.577635659867011e-05,
+            "nearest_cross_m": 3.1135770719660395e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 37,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 119.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 118.99994277954096,
+            "nearest_distance_m": 6.103515625e-05,
+            "nearest_along_m": -6.1035142131560144e-05,
+            "nearest_cross_m": 4.151436095954719e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 38,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 121.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 120.99993705749506,
+            "nearest_distance_m": 6.866455078125e-05,
+            "nearest_along_m": -6.866453489800517e-05,
+            "nearest_cross_m": 4.670365607949059e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 39,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 123.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 122.99993133544916,
+            "nearest_distance_m": 6.866455078125e-05,
+            "nearest_along_m": -6.866453489800517e-05,
+            "nearest_cross_m": 4.670365607949059e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 40,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 125.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 124.99992561340326,
+            "nearest_distance_m": 7.62939453125e-05,
+            "nearest_along_m": -7.629392766445018e-05,
+            "nearest_cross_m": 5.189295119943399e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 41,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 127.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 126.99991989135737,
+            "nearest_distance_m": 8.392333984375e-05,
+            "nearest_along_m": -8.39233204308952e-05,
+            "nearest_cross_m": 5.7082246319377386e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 42,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 129.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 128.99990653991694,
+            "nearest_distance_m": 9.1552734375e-05,
+            "nearest_along_m": -9.155271319734022e-05,
+            "nearest_cross_m": 6.227154143932079e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 43,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 131.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 130.99990081787104,
+            "nearest_distance_m": 9.918212890625e-05,
+            "nearest_along_m": -9.918210596378523e-05,
+            "nearest_cross_m": 6.746083655926418e-08,
+            "nearest_heading_error_rad": 0.0
+          },
+          {
+            "index": 44,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 133.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 133.00667953491205,
+            "nearest_distance_m": 0.006706307229647102,
+            "nearest_along_m": 0.006706295968685832,
+            "nearest_cross_m": -1.2289784584844312e-05,
+            "nearest_heading_error_rad": -1.3315805450275775e-05
+          },
+          {
+            "index": 45,
+            "mode": "canonical_xodr",
+            "road_id": 12,
+            "lane_id": -1,
+            "stored_s": 135.0,
+            "canonical_position_error_m": 0.0,
+            "canonical_heading_error_rad": 0.0,
+            "nearest_s": 135.00848770141596,
+            "nearest_distance_m": 0.00848775627890011,
+            "nearest_along_m": 0.008487756277984168,
+            "nearest_cross_m": 1.2469404711646444e-07,
+            "nearest_heading_error_rad": 0.0
+          }
+        ]
+      },
+      "vehicle_id": 135,
+      "spawn": "Transform(Location(x=136.501373, y=105.449432, z=0.500000), Rotation(pitch=0.000000, yaw=-179.961029, roll=0.000000))",
+      "offset_m": 0,
+      "wheelbase_m": 2.86046875,
+      "max_steer_rad": 1.2217303432379762,
+      "settings": {
+        "synchronous_mode": true,
+        "no_rendering_mode": false,
+        "fixed_delta_seconds": 0.05,
+        "substepping": true,
+        "max_substep_delta_time": 0.01,
+        "max_substeps": 10,
+        "max_culling_distance": 0.0,
+        "deterministic_ragdolls": true,
+        "tile_stream_distance": 3000.0,
+        "actor_active_distance": 2000.0,
+        "spectator_as_ego": true
+      },
+      "weather": "WeatherParameters(cloudiness=5.000000, precipitation=0.000000, precipitation_deposits=0.000000, wind_intensity=10.000000, sun_azimuth_angle=-1.000000, sun_altitude_angle=45.000000, fog_density=2.000000, fog_distance=0.750000, fog_falloff=0.100000, wetness=0.000000, scattering_intensity=1.000000, mie_scattering_scale=0.030000, rayleigh_scattering_scale=0.033100, dust_storm=0.000000)",
+      "sensor_ids": [
+        136,
+        137,
+        138,
+        140,
+        141,
+        142
+      ],
+      "collision_listening": true,
+      "front_shadow": {
+        "ego_blueprint": "vehicle.lincoln.mkz_2020",
+        "ego_id": 135,
+        "bounding_box_corners": [
+          [
+            -2.452479839324951,
+            -0.9183523654937744,
+            0.0037063956260681152
+          ],
+          [
+            -2.452479839324951,
+            -0.9183523654937744,
+            1.4939839839935303
+          ],
+          [
+            -2.452479839324951,
+            0.9183609485626221,
+            0.0037063956260681152
+          ],
+          [
+            -2.452479839324951,
+            0.9183609485626221,
+            1.4939839839935303
+          ],
+          [
+            2.439901828765869,
+            -0.9183523654937744,
+            0.0037063956260681152
+          ],
+          [
+            2.439901828765869,
+            -0.9183523654937744,
+            1.4939839839935303
+          ],
+          [
+            2.439901828765869,
+            0.9183609485626221,
+            0.0037063956260681152
+          ],
+          [
+            2.439901828765869,
+            0.9183609485626221,
+            1.4939839839935303
+          ]
+        ],
+        "armed_after_frame": 5751,
+        "selected_windows": [
+          [
+            5761,
+            5762
+          ],
+          [
+            5811,
+            5830
+          ]
+        ],
+        "sensors": [
+          {
+            "kind": "rgb",
+            "actor_id": 141,
+            "type_id": "sensor.camera.rgb",
+            "requested_attributes": {
+              "image_size_x": "1280",
+              "image_size_y": "720",
+              "fov": "90",
+              "sensor_tick": "0",
+              "lens_k": "0",
+              "lens_kcube": "0"
+            },
+            "actual_attributes": {
+              "tint": "0.0",
+              "blur_amount": "1.0",
+              "min_fstop": "1.2",
+              "chromatic_aberration_offset": "0.0",
+              "slope": "0.88",
+              "focal_distance": "1000.0",
+              "exposure_speed_down": "1.0",
+              "exposure_speed_up": "3.0",
+              "motion_blur_min_object_screen_size": "0.1",
+              "lens_flare_intensity": "0.1",
+              "motion_blur_intensity": "0.45",
+              "exposure_min_bright": "10.0",
+              "gamma": "2.2",
+              "blade_count": "5",
+              "enable_postprocess_effects": "true",
+              "calibration_constant": "16.0",
+              "exposure_compensation": "0.0",
+              "exposure_mode": "histogram",
+              "exposure_max_bright": "12.0",
+              "lens_x_size": "0.08",
+              "chromatic_aberration_intensity": "0.0",
+              "lens_kcube": "0",
+              "fstop": "1.4",
+              "lens_k": "0",
+              "toe": "0.55",
+              "motion_blur_max_distortion": "0.35",
+              "lens_circle_multiplier": "0.0",
+              "bloom_intensity": "0.675",
+              "shutter_speed": "200.0",
+              "lens_circle_falloff": "5.0",
+              "temp": "6500.0",
+              "fov": "90",
+              "image_size_y": "720",
+              "white_clip": "0.04",
+              "shoulder": "0.26",
+              "image_size_x": "1280",
+              "lens_y_size": "0.08",
+              "sensor_tick": "0",
+              "ros_publish_tf": "true",
+              "blur_radius": "0.0",
+              "ros_frame_id": "",
+              "iso": "100.0",
+              "ros_name": "",
+              "black_clip": "0.0",
+              "role_name": "front"
+            },
+            "mounting": {
+              "translation_m": [
+                1.5,
+                0.0,
+                2.0
+              ],
+              "rotation_deg": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "config": {
+              "reference": "m3d-20260923-follow-sustained-01-rgb-141",
+              "sensor_id": "141",
+              "sensor_type": "sensor.camera.rgb",
+              "parent_ego_reference": "135",
+              "mounting": {
+                "translation_m": [
+                  1.5,
+                  0.0,
+                  2.0
+                ],
+                "rotation_deg": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "requested_sensor_tick_s": 0.0,
+              "spec": {
+                "width": 1280,
+                "height": 720,
+                "horizontal_fov_deg": 90.0
+              }
+            }
+          },
+          {
+            "kind": "radar",
+            "actor_id": 142,
+            "type_id": "sensor.other.radar",
+            "requested_attributes": {
+              "horizontal_fov": "30",
+              "vertical_fov": "10",
+              "range": "60",
+              "points_per_second": "1500",
+              "sensor_tick": "0"
+            },
+            "actual_attributes": {
+              "points_per_second": "1500",
+              "range": "60",
+              "vertical_fov": "10",
+              "sensor_tick": "0",
+              "ros_publish_tf": "true",
+              "ros_frame_id": "",
+              "noise_seed": "0",
+              "horizontal_fov": "30",
+              "ros_name": "",
+              "role_name": "default"
+            },
+            "mounting": {
+              "translation_m": [
+                2.5399018287658692,
+                0.0,
+                0.8
+              ],
+              "rotation_deg": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "config": {
+              "reference": "m3d-20260923-follow-sustained-01-radar-142",
+              "sensor_id": "142",
+              "sensor_type": "sensor.other.radar",
+              "parent_ego_reference": "135",
+              "mounting": {
+                "translation_m": [
+                  2.5399018287658692,
+                  0.0,
+                  0.8
+                ],
+                "rotation_deg": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "requested_sensor_tick_s": 0.0,
+              "spec": {
+                "horizontal_fov_deg": 30.0,
+                "vertical_fov_deg": 10.0,
+                "range_m": 60.0,
+                "points_per_second": 1500
+              }
+            }
+          }
+        ],
+        "control_path": "unchanged M2 GNSS/IMU only; Front raw Shadow has no control output"
+      }
+    },
+    "shadow_start": {
+      "timestamp_s": 5.858595158904791,
+      "frame": 5783
+    },
+    "overlay_frames": [
+      5785,
+      5835,
+      5885,
+      5935,
+      5981
+    ],
+    "initialization_s": 0.10000000149011612,
+    "shadow_end": {
+      "timestamp_s": 15.858595307916403,
+      "frame": 5983
+    },
+    "observation_duration_s": 10.000000149011612,
+    "intentional_stop": true,
+    "gt_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 22,
+      "first_timestamp": 16.40859531611204,
+      "last_timestamp": 17.45859533175826,
+      "duration_s": 1.0500000156462193,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 22,
+      "stop_start_timestamp_s": 16.40859531611204,
+      "stop_end_timestamp_s": 17.45859533175826,
+      "stop_hold_duration_s": 1.0500000156462193,
+      "time_tolerance_s": 7.549516567451064e-15
+    },
+    "sensor_stop": {
+      "criterion": "elapsed_time_v1",
+      "required_s": 1.0,
+      "samples": 21,
+      "first_timestamp": 16.4585953168571,
+      "last_timestamp": 17.45859533175826,
+      "duration_s": 1.0000000149011612,
+      "sample_count_20_pass": true,
+      "elapsed_time_pass": true,
+      "status": "PASS",
+      "consecutive_stop_samples": 21,
+      "stop_start_timestamp_s": 16.4585953168571,
+      "stop_end_timestamp_s": 17.45859533175826,
+      "stop_hold_duration_s": 1.0000000149011612,
+      "time_tolerance_s": 7.549516567451064e-15
+    },
+    "final_gt_speed_mps": 0.0
+  },
+  "checks": {
+    "environment": true,
+    "sensor_control": true,
+    "no_invalid": true,
+    "intentional_stop": true,
+    "observation_duration": true,
+    "collision": true,
+    "raw_front": true,
+    "warmup": true,
+    "detector": true,
+    "bounded_full_diagnostics": true,
+    "detector_drain": true,
+    "same_frame_gt": true,
+    "overlays": true,
+    "cleanup": true,
+    "restoration": true,
+    "association_same_frame": true,
+    "association_point_observed": true,
+    "gap_relative_speed_same_frame": true,
+    "sensor_lead_complete": true,
+    "sensor_follow_entered": true,
+    "sustained_follow": true,
+    "perception_control_no_abort": true,
+    "budget": true
+  },
+  "association_point_observed": true,
+  "continuous_follow_duration_s": 5.4000000804662704,
+  "evidence_bytes_before_result": 104183965,
+  "finished_at": "2026-09-23T15:37:34.004438+09:00",
+  "observer_events": [
+    {
+      "stage": "client",
+      "started_at": "2026-09-23T15:36:55.044512+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.045735+09:00",
+      "elapsed_s": 0.0012494710000012788
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-23T15:36:55.045762+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.045778+09:00",
+      "elapsed_s": 2.0564999999805877e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-23T15:36:55.045784+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.046262+09:00",
+      "elapsed_s": 0.00049897099999896
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-23T15:36:55.046285+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.066746+09:00",
+      "elapsed_s": 0.020512917000004904
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-23T15:36:55.066804+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.089878+09:00",
+      "elapsed_s": 0.02313281900000419,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-23T15:36:55.089949+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.093699+09:00",
+      "elapsed_s": 0.0037907769999989682
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-23T15:36:55.093844+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.096248+09:00",
+      "elapsed_s": 0.0024252679999960947
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-23T15:36:55.096271+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.099627+09:00",
+      "elapsed_s": 0.0033892570000020328
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-23T15:36:55.099681+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.102785+09:00",
+      "elapsed_s": 0.003131567000004054
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-23T15:36:55.102816+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.102834+09:00",
+      "elapsed_s": 2.373500000629747e-05
+    },
+    {
+      "stage": "snapshot",
+      "started_at": "2026-09-23T15:36:55.102857+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:36:55.102868+09:00",
+      "elapsed_s": 1.5830999998911466e-05
+    },
+    {
+      "stage": "client",
+      "started_at": "2026-09-23T15:37:30.673551+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.674787+09:00",
+      "elapsed_s": 0.0012618610000032504
+    },
+    {
+      "stage": "client_version",
+      "started_at": "2026-09-23T15:37:30.674814+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.674836+09:00",
+      "elapsed_s": 3.183799999817438e-05
+    },
+    {
+      "stage": "server_version",
+      "started_at": "2026-09-23T15:37:30.674847+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.675418+09:00",
+      "elapsed_s": 0.0005895090000080927
+    },
+    {
+      "stage": "world",
+      "started_at": "2026-09-23T15:37:30.675440+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.693143+09:00",
+      "elapsed_s": 0.01788833100000886
+    },
+    {
+      "stage": "map",
+      "started_at": "2026-09-23T15:37:30.693341+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.715248+09:00",
+      "elapsed_s": 0.021969288999997616,
+      "map_name": "Carla/Maps/Town02"
+    },
+    {
+      "stage": "actors",
+      "started_at": "2026-09-23T15:37:30.715321+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.716856+09:00",
+      "elapsed_s": 0.001572740999989719
+    },
+    {
+      "stage": "settings",
+      "started_at": "2026-09-23T15:37:30.717015+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.718675+09:00",
+      "elapsed_s": 0.0016800369999998566
+    },
+    {
+      "stage": "weather",
+      "started_at": "2026-09-23T15:37:30.718696+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.721288+09:00",
+      "elapsed_s": 0.0026247289999901113
+    },
+    {
+      "stage": "spectator",
+      "started_at": "2026-09-23T15:37:30.721344+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.724141+09:00",
+      "elapsed_s": 0.002832724000001008
+    },
+    {
+      "stage": "view",
+      "started_at": "2026-09-23T15:37:30.724182+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.724205+09:00",
+      "elapsed_s": 3.195699999025692e-05
+    },
+    {
+      "stage": "snapshot",
+      "started_at": "2026-09-23T15:37:30.724236+09:00",
+      "ok": true,
+      "finished_at": "2026-09-23T15:37:30.724248+09:00",
+      "elapsed_s": 1.7655000007721355e-05
+    }
+  ]
+}

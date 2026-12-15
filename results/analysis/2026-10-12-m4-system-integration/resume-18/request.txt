@@ -1,0 +1,246 @@
+# M4 재개18 — 정상 FOLLOW readback 및 FOLLOW_ACTIVE 기준 18초 종료 경계 보완
+
+## 1. 작업 목표
+
+재개17 사전검사에서 확인된 두 가지 필수조건 실패를 최소 수정합니다.
+
+문제 A:
+`ScenarioActuation.step()`의 정상 FOLLOW 경로에서 `get_control()` 검사가 누락되어 있습니다. 요청한 throttle/brake/steer와 실제 적용된 제어값이 달라도 정상 반환할 수 있습니다.
+
+문제 B:
+`ProposalLoop.normal_start`는 기록되지만 실제 종료 시계에 연결되지 않습니다. 공식 XOSC의 두 SimulationTimeCondition은 ScenarioRunner 초기화 기준으로 동작하여 정상 FOLLOW 관측창 18초를 보장하지 못합니다.
+
+**이번 목표는 이 두 실행 경계를 수정하고, 실제 CARLA 실행 없이 오프라인으로 검증하는 것입니다.**
+
+CARLA 서버, Client/RPC, 실제 추론, Windows UAC 및 시스템 변경은 이번 작업에서 금지합니다.
+
+## 2. 작업 전 확인
+
+다음 자료를 우선 확인하세요.
+
+- AGENTS.md
+- 최신 CHATGPT_HANDOFF_V2.md
+- docs/M4_SYSTEM_INTEGRATION_2026-10-12.md
+- 재개17 preflight-result.json과 재현 로그
+- 재개16 BRAKE_ONLY 실제 PASS 원본
+- `scenario_actuation.py`
+- `scenario_session.py` 및 `ProposalLoop`
+- `scenario_runtime.py`
+- 공식 ScenarioRunner v0.9.16의 timer, scenario manager, OpenSCENARIO parser 및 StopTrigger 처리 코드
+- 기존 정지 선행차 XOSC
+
+코드의 실제 함수·호출 경로를 확인한 뒤 수정 범위를 결정하세요.
+
+원본 XOSC와 공식 ScenarioRunner 소스는 변경하지 않습니다.
+
+## 3. 문제 A — 정상 제어 명령 readback
+
+기존 BRAKE_ONLY 경로에서 검증된 제어값 readback 정책을 정상 FOLLOW에도 적용하세요.
+
+필수 동작:
+
+1. Controller가 ControlCommand 생성
+2. 기존 독립 안전감독 통과
+3. 최종 actuation에서 CARLA apply_control 수행
+4. Ego Actor의 get_control()을 통해 적용값 조회
+5. 요청한 명령과 실제 적용값 비교
+6. 일치하면 정상 적용 확정
+7. 불일치·조회 실패·예외·비유한값이면 안전중단
+
+비교 대상은 최소한 throttle, brake, steer이며 기존 차량 명령 계약에서 중요한 hand_brake, reverse 등도 확인하세요.
+
+### 주의사항
+
+CARLA의 get_control()이 같은 호출 시점의 명령을 반환하는지, 다음 simulation frame에서 반영되는지 실제 API·기존 코드를 확인해야 합니다.
+
+서로 다른 frame의 제어값을 비교하여 거짓 FAIL을 만들지 마세요.
+
+반대로 오래된 제어값을 읽고 정상 명령과 일치한다고 처리해서도 안 됩니다.
+
+필요하다면 ScenarioRunner가 소유한 기존 tick 경계에 읽기 검증을 연결하되, 추가 world.tick을 호출하지 않습니다.
+
+검증 완료 전에는 다음 양의 throttle 명령을 적용해서는 안 됩니다.
+
+불일치 시 기존 fail-closed 제동 정책을 적용하고, 해당 제동의 요청·적용·확인 여부도 가능한 범위에서 기록하세요.
+
+안전제동 확인 실패는 정상 종료 PASS가 아닙니다.
+
+기존 수치 정밀도에 필요한 최소 비교 허용오차만 사용하고, 임의로 비교 기준을 넓히지 않습니다.
+
+BRAKE_ONLY 경로의 기존 PASS 동작을 보존하세요.
+
+### 오프라인 검증
+
+- 정상 throttle/brake/steer 일치 → PASS
+- throttle 불일치 → ABORT
+- steer 불일치 → ABORT
+- brake 불일치 → ABORT
+- readback 호출 실패·예외 → ABORT
+- 비유한 제어값 → ABORT
+- frame 불일치 또는 적용 시점 미확인 → 정상 적용 미확정 및 가속 차단
+- 정상 BRAKE_ONLY 기존 계약 유지
+- 동일 frame에서 중복 제어 명령 적용 차단
+
+재개17에서 재현한 throttle 요청0.2/steer0.1과 readback throttle0.9/steer0.8 사례가 이제 반드시 차단되어야 합니다.
+
+## 4. 문제 B — FOLLOW_ACTIVE 기준 18초 관측창
+
+이번 시험의 시간 원점은 ScenarioRunner 초기화나 차량 Actor 생성 시점이 아닙니다.
+
+**실제 센서 준비 및 안전조건을 모두 통과하고, 정상 FOLLOW 제어 상태로 전환된 simulation time이 관측창 시작점입니다.**
+
+다음 단계를 명시적으로 구분하세요.
+
+- Actor 물리 안정화
+- 센서 및 인지 준비
+- 선행차 준비
+- FOLLOW_ACTIVE 진입
+- 정상 접근·감속·정지
+- 정상 완료 또는 18초 시간 초과
+
+`normal_start`의 현재 저장 위치와 실제 의미를 확인하고, 필요하다면 FOLLOW_ACTIVE 전이와 일치하도록 수정합니다.
+
+한 세션에서 시작 시각을 정확히 한 번만 확정하고 중복 전이로 다시 설정하지 마세요.
+
+정상 관측 시간은 같은 World의 simulation time을 사용합니다.
+
+`elapsed_follow = current_sim_time - follow_active_start_sim_time`
+
+정상 FOLLOW 이전의 준비 시간은 이 값에 포함되면 안 됩니다.
+
+FOLLOW_ACTIVE에 진입하지 못했다면 종료 시계를 시작하지 않습니다.
+
+다만 이 경우 기존 준비단계의 제한 및 실패 차단 조건은 계속 작동해야 하며, 무기한 대기해서는 안 됩니다.
+
+## 5. 기존 XOSC 종료 트리거와의 관계
+
+재개17에서 확인된 기존 XOSC의 Act 및 Storyboard StopTrigger는 각각 ScenarioRunner 초기화 기준 18초 조건을 사용합니다.
+
+프로젝트에서 FOLLOW_ACTIVE 기준 18초를 새로 측정하더라도 **기존 XOSC의 초기화 기준 종료가 먼저 발생한다면 문제는 해결되지 않습니다.**
+
+다음 사항을 실제 공식 코드에서 확인하세요.
+
+1. Act StopTrigger와 Storyboard StopTrigger의 실행 및 종료 우선순위
+2. 공식 ScenarioRunner가 실행 종료를 처리하는 인터페이스
+3. M4 런타임이 정상 완료·시간 초과·안전중단을 전달하는 기존 경계
+4. 원본 XOSC를 변경하지 않고 실행별 사본이나 프로젝트 Adapter에서 종료 조건을 제어할 수 있는지
+
+권장 방향은 다음과 같습니다.
+
+- 원본 XOSC는 바이트 단위로 보존
+- 필요한 경우 이번 M4 실행 전용 사본만 생성
+- 기존 초기화 기준 18초 트리거가 정상 FOLLOW를 조기 종료하지 않도록 실행 사본 또는 프로젝트 종료 Adapter를 제한적으로 구성
+- FOLLOW_ACTIVE부터 정확히 18 simulation초를 계산하는 단일 종료 판단 주체 사용
+- 정상 완료·안전중단·시간 초과 모두 ScenarioRunner의 올바른 종료·cleanup 경로로 연결
+
+실행 사본의 변경은 공식 OpenSCENARIO 스키마와 parser 요구조건을 만족해야 합니다.
+
+기존 트리거를 임의로 30초·60초로 늘려 문제를 숨기지 마세요.
+
+공식 GameTime을 리셋하거나 내부 시간을 조작하지 않습니다.
+
+프로젝트와 ScenarioRunner의 종료 조건이 동시에 서로 다른 결론을 내리는 구조를 남기지 마세요.
+
+공식 구조상 두 트리거를 안전하게 단일화할 수 없다면, 억지로 수정하지 말고 구체적인 차단 근거를 보고하세요.
+
+## 6. 시간 판정과 성공 판정 분리
+
+FOLLOW_ACTIVE 이후 18초는 **최대 정상 관측창**입니다.
+
+그 전에 실제 정상 접근·정지 조건을 모두 만족하면 성공 종료가 가능해야 합니다.
+
+반대로 18초가 경과했다는 사실만으로 정상 정지 성공을 부여해서는 안 됩니다.
+
+- 정상 정지 조건 충족 → 정상 완료 후보
+- 18초 만료, 정지 조건 불충족 → TIME_WINDOW_EXPIRED / NOT_PASSED
+- 센서 실패 또는 제어 불일치 → 안전중단 / NOT_PASSED
+- FOLLOW_ACTIVE 미진입 → 실제 FOLLOW NOT_RUN
+
+기존 정지 평가 기준을 유지하세요.
+
+- 요청 속도 상한 10km/h
+- 초기 범퍼 간격 10±0.5m
+- 정상 접근 최소 1m
+- 최종 GT 간격 2.5~4.5m
+- GT 간격 2m 미만 안전중단
+- 센서·GT 속도 각각 0.2m/s 이하
+- 연속 정지 최소 1초
+- 충돌 0회
+
+위 수치와 정상 정지 판정을 이번 작업에서 수정하지 않습니다.
+
+## 7. 시간 경계 오프라인 검증
+
+CARLA 없는 대역으로 다음을 검증하세요.
+
+- Actor 준비 1.3초 후 FOLLOW 진입 → 준비 1.3초는 관측창 제외
+- 시나리오 초기화 0초, FOLLOW_ACTIVE 1.4초 → simulation 18.05초에서는 아직 FOLLOW 관측창 종료 아님
+- 동일 사례에서 simulation 19.4초 → FOLLOW 경과 18초
+- FOLLOW_ACTIVE 이전에는 종료 시계 미시작
+- FOLLOW_ACTIVE 전이 중복 시 시작 시각 불변
+- 정상 정지 완료 시 조기 성공 종료
+- 18초 경과·정지 미완료 시 시간초과 판정
+- sensor INVALID/STALE 또는 명령 불일치 시 즉시 안전중단
+- 기존 XOSC 타이머가 정상 FOLLOW를 먼저 종료하지 않는지 검증
+- 종료 시 ScenarioRunner cleanup 경로 호출 및 단일 tick 소유 유지
+
+가능한 경우 공식 ScenarioRunner의 실제 parser·timer 클래스를 사용한 오프라인 검증을 포함하세요.
+
+단순 가짜 시계만 통과한 테스트를 공식 실행경로 검증 PASS로 확대하지 마세요.
+
+## 8. 수정 허용 범위
+
+필요한 경우 다음 부분만 수정할 수 있습니다.
+
+- `scenario_actuation.py`의 정상 명령 적용·readback 경계
+- `scenario_session.py`의 FOLLOW_ACTIVE 전이·시간 기록
+- M4 관련 종료 Adapter 및 runtime 연결
+- M4 전용 실행 XOSC 사본 생성·검증
+- 직접 관련된 테스트
+
+기존 소유권과 정리 구조는 그대로 유지합니다.
+
+금지 사항:
+
+- 공식 ScenarioRunner 원본 변경
+- 기존 XOSC 원본 변경
+- FOLLOW/Behavior/Baseline Controller의 PI 로직 수정
+- RF-DETR 모델·센서 freshness 변경
+- timeout 2초 완화
+- ActorPreparation 기준 변경
+- 평가 기준·안전 임계값 변경
+- 임의 world.tick·sleep 추가
+- 기존 실패 원본 수정
+
+## 9. 최종 보고
+
+첫 문장에서 다음 두 질문에 답하세요.
+
+**1. 정상 FOLLOW에서도 명령 readback과 불일치 안전중단이 보장되는가?**
+
+**2. FOLLOW_ACTIVE 기준 정확히 18초 관측창이 기존 XOSC 조기 종료 없이 보장되는가?**
+
+다음 내용을 보고하세요.
+
+- 실제 수정한 파일 및 함수
+- 정상 명령 readback 위치와 frame 연계 방식
+- 불일치·조회 실패 시 안전중단 동작
+- FOLLOW_ACTIVE 진입 조건과 시간 원점
+- 공식 XOSC의 기존 종료 트리거 처리 방식
+- 실제 종료 판단의 단일 책임자
+- 신규·관련 오프라인 검사 결과
+- 공식 parser 및 XOSC 스키마 검증 결과
+- 남아 있는 미확정 사항
+- 다음 실제시험을 위한 필수 사전조건
+
+테스트가 실패하면 원본 로그와 실패 근거를 보존하세요. 기준 완화로 PASS를 만들지 않습니다.
+
+이번에는 실제 CARLA 서버, Client/RPC, UAC, 추론 및 주행을 실행하지 않습니다.
+
+Git commit/push, Notion 수정, ROS2 확장, PI 튜닝 및 환경 B 시험도 수행하지 않습니다.
+
+V1 원문, 기존 V2 이력, 재개16 BRAKE_ONLY 실제 PASS, 재개17 PREFLIGHT_BLOCKED와 이전 실패 원본을 보존하세요.
+
+M4 보고서와 HANDOFF V2 최상단에 이번 오프라인 결과를 추가하되, 과거 결과를 소급 변경하지 마세요.
+
+**이번 작업은 두 실행 경계의 최소 수정과 오프라인 검증으로 종료합니다. 실제 정지 선행차 FOLLOW 시험은 별도 지시를 기다리세요.**

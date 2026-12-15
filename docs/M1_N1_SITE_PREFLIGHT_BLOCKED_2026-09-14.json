@@ -1,0 +1,21 @@
+{
+  "status": "BLOCKED",
+  "N1": "NOT_RUN",
+  "drive_attempts": 0,
+  "windows_session_invocations": 0,
+  "exit_code": 1,
+  "error_output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/usr/lib/python3.10/importlib/metadata/__init__.py\", line 996, in version\n    return distribution(distribution_name).version\n  File \"/usr/lib/python3.10/importlib/metadata/__init__.py\", line 969, in distribution\n    return Distribution.from_name(distribution_name)\n  File \"/usr/lib/python3.10/importlib/metadata/__init__.py\", line 548, in from_name\n    raise PackageNotFoundError(name)\nimportlib.metadata.PackageNotFoundError: No package metadata was found for carla\nException: \r\nLine |\r\n  12 |  if ($LASTEXITCODE -ne 0) { throw 'WSL preparation failed; stopping' }\r\n     |                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | WSL preparation failed; stopping\r\n",
+  "cause": "Diagnostic command included -S, disabling site initialization. This differs from production worker arguments (-B -X utf8 without -S). Package absence is not established.",
+  "completed_before_failure": [
+    "Output path did not exist",
+    "40 code hashes matched preflight baseline",
+    "Get-M1ServerEvidence succeeded"
+  ],
+  "not_completed": [
+    "WSL preparation result",
+    "CARLA API",
+    "N1 drive"
+  ],
+  "server_policy": "No start, stop, restart or additional check after failure",
+  "code_changes": false
+}

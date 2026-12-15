@@ -1,0 +1,318 @@
+{
+  "scope": "OFFLINE saved dump and Unreal-reported PCallStack; not a newly unwound stack",
+  "debugger": "Windows System32 dbghelp.dll; local exact PDB; no network symbol path, installation or live attachment",
+  "inventory_verified": true,
+  "exception_code": "0xc0000005",
+  "exception_address": "0x7ff7ab281d26",
+  "exception_parameters": [
+    "0x0",
+    "0x1000002e0"
+  ],
+  "crash_thread_id": 16828,
+  "module": {
+    "path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+    "base": 140701668278272,
+    "size": 94093312,
+    "timestamp": 1757964013,
+    "pdb_guid": "4d1d5fa3-51de-469f-99b3-cddee0ccb5dd",
+    "pdb_age": 1,
+    "pdb_path": "CarlaUE4-Win64-Shipping.pdb"
+  },
+  "pdb": {
+    "path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.pdb",
+    "bytes": 838332416,
+    "guid": "4d1d5fa3-51de-469f-99b3-cddee0ccb5dd",
+    "age": 1,
+    "matches_dump": true
+  },
+  "process_id": "15136",
+  "seconds_since_start": "275",
+  "context_stacks": {
+    "GameThread": "ntdll                    0x00007ffe9bbc0000 + 161c44          \nKERNELBASE               0x00007ffe98f10000 + 1be9f           \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120f7ad         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 22bbf92         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 7c2c5d          \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 7cc330          \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 7cc39a          \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 7d7230          \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 398d55e         \nKERNEL32                 0x00007ffe9b010000 + 2cdf7           \nntdll                    0x00007ffe9bbc0000 + 7ee4c           \n",
+    "RenderThread 1": "ntdll                    0x00007ffe9bbc0000 + 161c44          \nKERNELBASE               0x00007ffe98f10000 + 1be9f           \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120f7ad         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1071aff         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1071f9e         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 10778f2         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 7d700d          \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 23321e0         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 232412f         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1b9f5d1         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1837eeb         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 183b471         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1bde1e1         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1bb6b3e         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1bc6d16         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1071cfa         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 1071f9e         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 22c58d2         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 22c6493         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120e07b         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120bce1         \nKERNEL32                 0x00007ffe9b010000 + 2cdf7           \nntdll                    0x00007ffe9bbc0000 + 7ee4c           \n",
+    "FAsyncPurge": "ntdll                    0x00007ffe9bbc0000 + 161c44          \nKERNELBASE               0x00007ffe98f10000 + 1be9f           \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120f7ad         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 13bc112         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120e07b         \nCarlaUE4-Win64-Shipping  0x00007ff7a8f50000 + 120bce1         \nKERNEL32                 0x00007ffe9b010000 + 2cdf7           \nntdll                    0x00007ffe9bbc0000 + 7ee4c           \n"
+  },
+  "resolved": [
+    {
+      "address": "0x7ff7ab281d26",
+      "offset": "0x2331d26",
+      "symbol": "FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask",
+      "displacement": 118,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab281d26",
+      "offset": "0x2331d26",
+      "symbol": "FLandscapeRenderSystem::FGetSectionLODBiasesTask::AnyThreadTask",
+      "displacement": 118,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab28c69c",
+      "offset": "0x233c69c",
+      "symbol": "TGraphTask<FLandscapeRenderSystem::FGetSectionLODBiasesTask>::ExecuteTask",
+      "displacement": 460,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc1353",
+      "offset": "0x1071353",
+      "symbol": "FTaskThreadAnyThread::ProcessTasks",
+      "displacement": 1763,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc2028",
+      "offset": "0x1072028",
+      "symbol": "FTaskThreadAnyThread::ProcessTasksUntilQuit",
+      "displacement": 72,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc501c",
+      "offset": "0x107501c",
+      "symbol": "FTaskThreadBase::Run",
+      "displacement": 12,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15e07b",
+      "offset": "0x120e07b",
+      "symbol": "FRunnableThreadWin::Run",
+      "displacement": 59,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15bce1",
+      "offset": "0x120bce1",
+      "symbol": "FRunnableThreadWin::GuardedRun",
+      "displacement": 113,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15f7ad",
+      "offset": "0x120f7ad",
+      "symbol": "FEventWin::Wait",
+      "displacement": 477,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab20bf92",
+      "offset": "0x22bbf92",
+      "symbol": "GameThreadWaitForTask",
+      "displacement": 898,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9712c5d",
+      "offset": "0x7c2c5d",
+      "symbol": "FEngineLoop::Tick",
+      "displacement": 22829,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a971c330",
+      "offset": "0x7cc330",
+      "symbol": "GuardedMain",
+      "displacement": 832,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a971c39a",
+      "offset": "0x7cc39a",
+      "symbol": "GuardedMainWrapper",
+      "displacement": 26,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9727230",
+      "offset": "0x7d7230",
+      "symbol": "WinMain",
+      "displacement": 400,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ac8dd55e",
+      "offset": "0x398d55e",
+      "symbol": "__scrt_common_main_seh",
+      "displacement": 262,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15f7ad",
+      "offset": "0x120f7ad",
+      "symbol": "FEventWin::Wait",
+      "displacement": 477,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc1aff",
+      "offset": "0x1071aff",
+      "symbol": "FNamedTaskThread::ProcessTasksNamedThread",
+      "displacement": 1439,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc1f9e",
+      "offset": "0x1071f9e",
+      "symbol": "FNamedTaskThread::ProcessTasksUntilQuit",
+      "displacement": 110,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc78f2",
+      "offset": "0x10778f2",
+      "symbol": "FTaskGraphImplementation::WaitUntilTasksComplete",
+      "displacement": 706,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a972700d",
+      "offset": "0x7d700d",
+      "symbol": "FTaskGraphInterface::WaitUntilTaskCompletes",
+      "displacement": 157,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab2821e0",
+      "offset": "0x23321e0",
+      "symbol": "FLandscapeRenderSystem::BeginRenderView",
+      "displacement": 64,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab27412f",
+      "offset": "0x232412f",
+      "symbol": "FLandscapePersistentViewUniformBufferExtension::BeginRenderView",
+      "displacement": 335,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aaaef5d1",
+      "offset": "0x1b9f5d1",
+      "symbol": "FPersistentUniformBuffers::UpdateViewUniformBuffer",
+      "displacement": 337,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa787eeb",
+      "offset": "0x1837eeb",
+      "symbol": "FDeferredShadingSceneRenderer::RenderPrePass",
+      "displacement": 1019,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa78b471",
+      "offset": "0x183b471",
+      "symbol": "FDeferredShadingSceneRenderer::Render_CARLA",
+      "displacement": 8865,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aab2e1e1",
+      "offset": "0x1bde1e1",
+      "symbol": "RenderViewFamily_RenderThread",
+      "displacement": 1249,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aab06b3e",
+      "offset": "0x1bb6b3e",
+      "symbol": "<lambda_ef3881250cd992758879fe7fd0bcaf7b>::operator()",
+      "displacement": 94,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aab16d16",
+      "offset": "0x1bc6d16",
+      "symbol": "TGraphTask<TEnqueueUniqueRenderCommandType<`FRendererModule::BeginRenderingViewFamily'::`22'::FDrawSceneCommandName,<lambda_ef3881250cd992758879fe7fd0bcaf7b> > >::ExecuteTask",
+      "displacement": 470,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc1cfa",
+      "offset": "0x1071cfa",
+      "symbol": "FNamedTaskThread::ProcessTasksNamedThread",
+      "displacement": 1946,
+      "error": null
+    },
+    {
+      "address": "0x7ff7a9fc1f9e",
+      "offset": "0x1071f9e",
+      "symbol": "FNamedTaskThread::ProcessTasksUntilQuit",
+      "displacement": 110,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab2158d2",
+      "offset": "0x22c58d2",
+      "symbol": "RenderingThreadMain",
+      "displacement": 114,
+      "error": null
+    },
+    {
+      "address": "0x7ff7ab216493",
+      "offset": "0x22c6493",
+      "symbol": "FRenderingThread::Run",
+      "displacement": 51,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15e07b",
+      "offset": "0x120e07b",
+      "symbol": "FRunnableThreadWin::Run",
+      "displacement": 59,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15bce1",
+      "offset": "0x120bce1",
+      "symbol": "FRunnableThreadWin::GuardedRun",
+      "displacement": 113,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15f7ad",
+      "offset": "0x120f7ad",
+      "symbol": "FEventWin::Wait",
+      "displacement": 477,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa30c112",
+      "offset": "0x13bc112",
+      "symbol": "FAsyncPurge::Run",
+      "displacement": 66,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15e07b",
+      "offset": "0x120e07b",
+      "symbol": "FRunnableThreadWin::Run",
+      "displacement": 59,
+      "error": null
+    },
+    {
+      "address": "0x7ff7aa15bce1",
+      "offset": "0x120bce1",
+      "symbol": "FRunnableThreadWin::GuardedRun",
+      "displacement": 113,
+      "error": null
+    }
+  ],
+  "stream_types": [
+    3,
+    4,
+    13,
+    5,
+    6,
+    7,
+    15,
+    21,
+    22,
+    24,
+    65536,
+    0
+  ],
+  "thread_count": 42
+}

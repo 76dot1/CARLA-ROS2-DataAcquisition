@@ -1,0 +1,1427 @@
+test_block_risk_unknown_ambiguous_stale_and_incomplete_coverage (test_lane_change.LaneChangeTest.test_block_risk_unknown_ambiguous_stale_and_incomplete_coverage) ... ok
+test_default_live_not_ready_even_with_clear_fixture (test_lane_change.LaneChangeTest.test_default_live_not_ready_even_with_clear_fixture) ... ok
+test_generator_config_and_source_checks (test_lane_change.LaneChangeTest.test_generator_config_and_source_checks) ... ok
+test_hazard_mid_change_brakes_retains_path_and_latches (test_lane_change.LaneChangeTest.test_hazard_mid_change_brakes_retains_path_and_latches) ... ok
+test_invalid_map_topology_direction_marking_and_grade (test_lane_change.LaneChangeTest.test_invalid_map_topology_direction_marking_and_grade) ... ok
+test_no_complete_without_target_body_alignment_and_hold (test_lane_change.LaneChangeTest.test_no_complete_without_target_body_alignment_and_hold) ... ok
+test_nominal_continuity_curvature_and_whole_body (test_lane_change.LaneChangeTest.test_nominal_continuity_curvature_and_whole_body) ... ok
+test_prescribed_pose_flow_through_real_behavior_controller_and_endpoint (test_lane_change.LaneChangeTest.test_prescribed_pose_flow_through_real_behavior_controller_and_endpoint) ... ok
+test_real_map_pair_direction_and_corridor (test_lane_change.LaneChangeTest.test_real_map_pair_direction_and_corridor) ... ok
+test_reject_abrupt_or_wide_body_and_config_hash (test_lane_change.LaneChangeTest.test_reject_abrupt_or_wide_body_and_config_hash) ... ok
+test_sensor_ego_provider_output_reused_without_gt (test_lane_change.LaneChangeTest.test_sensor_ego_provider_output_reused_without_gt) ... ok
+test_stale_mid_change_boundary_and_clock_faults (test_lane_change.LaneChangeTest.test_stale_mid_change_boundary_and_clock_faults) ... ok
+test_bad_numeric_and_missing_route (test_behavior.BehaviorTests.test_bad_numeric_and_missing_route) ... ok
+test_close_lead_stops (test_behavior.BehaviorTests.test_close_lead_stops) ... ok
+test_combined_constraints_in_both_orders (test_behavior.BehaviorTests.test_combined_constraints_in_both_orders) ... ok
+test_cruise (test_behavior.BehaviorTests.test_cruise) ... ok
+test_finished (test_behavior.BehaviorTests.test_finished) ... ok
+test_follow (test_behavior.BehaviorTests.test_follow) ... ok
+test_invalid_policy (test_behavior.BehaviorTests.test_invalid_policy) ... ok
+test_off_route_lead_ignored (test_behavior.BehaviorTests.test_off_route_lead_ignored) ... ok
+test_red_and_green (test_behavior.BehaviorTests.test_red_and_green) ... ok
+test_stale_invalid_future_inputs (test_behavior.BehaviorTests.test_stale_invalid_future_inputs) ... ok
+test_unknown_relevant_signal (test_behavior.BehaviorTests.test_unknown_relevant_signal) ... ok
+test_brake_and_invalid_target (test_m1.M1Tests.test_brake_and_invalid_target) ... ok
+test_coordinate_handedness (test_m1.M1Tests.test_coordinate_handedness) ... ok
+test_empty_result_not_pass (test_m1.M1Tests.test_empty_result_not_pass) ... ok
+test_endpoint_is_constraint_not_early_finish (test_m1.M1Tests.test_endpoint_is_constraint_not_early_finish) ... ok
+test_evaluation_requires_full_stop_and_cruise_data (test_m1.M1Tests.test_evaluation_requires_full_stop_and_cruise_data) ... ok
+test_pi_does_not_discard_integral_on_small_overspeed (test_m1.M1Tests.test_pi_does_not_discard_integral_on_small_overspeed) ... ok
+test_projection_signed_progress_and_target (test_m1.M1Tests.test_projection_signed_progress_and_target) ... ok
+test_steering_recovers_both_sides (test_m1.M1Tests.test_steering_recovers_both_sides) ... ok
+test_subscription_binding_returns_plain_bool (test_m1.M1Tests.test_subscription_binding_returns_plain_bool) ... ok
+test_configuration_keeps_base_and_rejects_weak_or_unknown_policy (test_m3_urban_endpoint.CompletionTests.test_configuration_keeps_base_and_rejects_weak_or_unknown_policy) ... ok
+test_either_speed_excess_breaks_hold (test_m3_urban_endpoint.CompletionTests.test_either_speed_excess_breaks_hold) ... ok
+test_exact_speed_and_elapsed_time_boundaries (test_m3_urban_endpoint.CompletionTests.test_exact_speed_and_elapsed_time_boundaries) ... ok
+test_invalid_evaluation_is_not_success (test_m3_urban_endpoint.CompletionTests.test_invalid_evaluation_is_not_success) ... ok
+test_missing_frame_or_time_gap_cannot_count_as_hold (test_m3_urban_endpoint.CompletionTests.test_missing_frame_or_time_gap_cannot_count_as_hold) ... ok
+test_position_requires_both_origins_and_planar_distance (test_m3_urban_endpoint.CompletionTests.test_position_requires_both_origins_and_planar_distance) ... ok
+test_signal_retirement_safety_stop_and_applied_command_required (test_m3_urban_endpoint.CompletionTests.test_signal_retirement_safety_stop_and_applied_command_required) ... ok
+test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) ... 
+  test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'cleanup_ok': False}) ... ERROR
+  test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'collision': True}) ... ERROR
+  test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'close_error': True}) ... ERROR
+  test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'observer_error': True}) ... ERROR
+  test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'restoration_ok': False}) ... ERROR
+test_corridor_aborts_and_attempts_cleanup (test_m3_urban_endpoint.EndpointRunnerTests.test_corridor_aborts_and_attempts_cleanup) ... ERROR
+test_default_b_stop_still_ends_at_red (test_m3_urban_endpoint.EndpointRunnerTests.test_default_b_stop_still_ends_at_red) ... ERROR
+test_existing_output_directory_is_never_overwritten (test_m3_urban_endpoint.EndpointRunnerTests.test_existing_output_directory_is_never_overwritten) ... ERROR
+test_forever_red_is_timeout_not_endpoint_success (test_m3_urban_endpoint.EndpointRunnerTests.test_forever_red_is_timeout_not_endpoint_success) ... ERROR
+test_gt_evaluation_cannot_change_control_commands (test_m3_urban_endpoint.EndpointRunnerTests.test_gt_evaluation_cannot_change_control_commands) ... ERROR
+test_interruption_keeps_cause_and_attempts_all_cleanup (test_m3_urban_endpoint.EndpointRunnerTests.test_interruption_keeps_cause_and_attempts_all_cleanup) ... ERROR
+test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) ... 
+  test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='missing') ... ERROR
+  test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='stale') ... ERROR
+  test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='future') ... ERROR
+  test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='identity') ... ERROR
+test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) ... 
+  test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='far_stop') ... ERROR
+  test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='gt_far') ... ERROR
+  test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='sensor_fast') ... ERROR
+  test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='gt_fast') ... ERROR
+test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) ... ERROR
+test_primary_command_error_and_secondary_cleanup_errors_preserved (test_m3_urban_endpoint.EndpointRunnerTests.test_primary_command_error_and_secondary_cleanup_errors_preserved) ... ERROR
+test_red_boundary_crossing_is_not_retirement_success (test_m3_urban_endpoint.EndpointRunnerTests.test_red_boundary_crossing_is_not_retirement_success) ... ERROR
+test_red_wait_green_two_then_endpoint_and_real_apply (test_m3_urban_endpoint.EndpointRunnerTests.test_red_wait_green_two_then_endpoint_and_real_apply) ... ERROR
+test_timeout_before_b_acquisition_is_distinct (test_m3_urban_endpoint.EndpointRunnerTests.test_timeout_before_b_acquisition_is_distinct) ... ERROR
+test_unknown_config_fails_before_external_snapshot (test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_config_fails_before_external_snapshot) ... ERROR
+test_unknown_is_safe_stop_not_abort_or_success (test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_is_safe_stop_not_abort_or_success) ... ERROR
+test_current_distance_does_not_restamp_image_color (test_m3_signal_control.SignalControlTests.test_current_distance_does_not_restamp_image_color) ... ok
+test_disabled_lead_is_none_not_sensor_absence (test_m3_signal_control.SignalControlTests.test_disabled_lead_is_none_not_sensor_absence) ... ok
+test_evaluator_label_cannot_change_perception_or_command (test_m3_signal_control.SignalControlTests.test_evaluator_label_cannot_change_perception_or_command) ... ERROR
+test_fake_plant_red_stop_and_restart_not_actual_replay (test_m3_signal_control.SignalControlTests.test_fake_plant_red_stop_and_restart_not_actual_replay) ... ok
+test_inclusive_float_boundary_only (test_m3_signal_control.SignalControlTests.test_inclusive_float_boundary_only) ... ok
+test_red_yellow_unknown_and_endpoint_are_distinct (test_m3_signal_control.SignalControlTests.test_red_yellow_unknown_and_endpoint_are_distinct) ... ok
+test_true_stale_future_missing_wrong_source_pose_abort (test_m3_signal_control.SignalControlTests.test_true_stale_future_missing_wrong_source_pose_abort) ... ok
+test_two_greens_must_have_distinct_frames (test_m3_signal_control.SignalControlTests.test_two_greens_must_have_distinct_frames) ... ok
+
+======================================================================
+ERROR: test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'cleanup_ok': False})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp8fm_gh6v\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp8fm_gh6v'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 275, in test_completed_stop_does_not_bypass_cleanup_or_collision
+    result,_,_=self.run_case(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp8fm_gh6v'
+
+======================================================================
+ERROR: test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'collision': True})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpawxvzbz2\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpawxvzbz2'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 275, in test_completed_stop_does_not_bypass_cleanup_or_collision
+    result,_,_=self.run_case(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpawxvzbz2'
+
+======================================================================
+ERROR: test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'close_error': True})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpzftx5lxr\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpzftx5lxr'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 275, in test_completed_stop_does_not_bypass_cleanup_or_collision
+    result,_,_=self.run_case(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpzftx5lxr'
+
+======================================================================
+ERROR: test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'observer_error': True})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpbod2t509\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpbod2t509'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 275, in test_completed_stop_does_not_bypass_cleanup_or_collision
+    result,_,_=self.run_case(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpbod2t509'
+
+======================================================================
+ERROR: test_completed_stop_does_not_bypass_cleanup_or_collision (test_m3_urban_endpoint.EndpointRunnerTests.test_completed_stop_does_not_bypass_cleanup_or_collision) (kwargs={'restoration_ok': False})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpvwpjaqdi\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpvwpjaqdi'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 275, in test_completed_stop_does_not_bypass_cleanup_or_collision
+    result,_,_=self.run_case(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpvwpjaqdi'
+
+======================================================================
+ERROR: test_corridor_aborts_and_attempts_cleanup (test_m3_urban_endpoint.EndpointRunnerTests.test_corridor_aborts_and_attempts_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp_lr703px\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp_lr703px'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 261, in test_corridor_aborts_and_attempts_cleanup
+    result,_,_=self.run_case('corridor')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp_lr703px'
+
+======================================================================
+ERROR: test_default_b_stop_still_ends_at_red (test_m3_urban_endpoint.EndpointRunnerTests.test_default_b_stop_still_ends_at_red)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp54bgb0qp\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp54bgb0qp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 189, in test_default_b_stop_still_ends_at_red
+    result,rows,_=self.run_case(endpoint=False)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp54bgb0qp'
+
+======================================================================
+ERROR: test_existing_output_directory_is_never_overwritten (test_m3_urban_endpoint.EndpointRunnerTests.test_existing_output_directory_is_never_overwritten)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 298, in test_existing_output_directory_is_never_overwritten
+    p=Path(td);sentinel=p/'result.json';sentinel.write_text('historical result')
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmplin55jxq\\result.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmplin55jxq'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 297, in test_existing_output_directory_is_never_overwritten
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmplin55jxq'
+
+======================================================================
+ERROR: test_forever_red_is_timeout_not_endpoint_success (test_m3_urban_endpoint.EndpointRunnerTests.test_forever_red_is_timeout_not_endpoint_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpu1ry2e5w\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpu1ry2e5w'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 216, in test_forever_red_is_timeout_not_endpoint_success
+    result,_,_=self.run_case('red_forever')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpu1ry2e5w'
+
+======================================================================
+ERROR: test_gt_evaluation_cannot_change_control_commands (test_m3_urban_endpoint.EndpointRunnerTests.test_gt_evaluation_cannot_change_control_commands)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp72fgvgre\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp72fgvgre'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 255, in test_gt_evaluation_cannot_change_control_commands
+    _,rows,_=self.run_case();result,other,_=self.run_case('gt_far')
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp72fgvgre'
+
+======================================================================
+ERROR: test_interruption_keeps_cause_and_attempts_all_cleanup (test_m3_urban_endpoint.EndpointRunnerTests.test_interruption_keeps_cause_and_attempts_all_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpop59mbgq\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpop59mbgq'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 280, in test_interruption_keeps_cause_and_attempts_all_cleanup
+    result,_,_=self.run_case('interrupt')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpop59mbgq'
+
+======================================================================
+ERROR: test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='missing')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpmwfpgfbl\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpmwfpgfbl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 234, in test_missing_stale_future_and_identity_preserve_abort
+    result,rows,_=self.run_case(case)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpmwfpgfbl'
+
+======================================================================
+ERROR: test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='stale')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpudscungt\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpudscungt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 234, in test_missing_stale_future_and_identity_preserve_abort
+    result,rows,_=self.run_case(case)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpudscungt'
+
+======================================================================
+ERROR: test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='future')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp05j9q8ue\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp05j9q8ue'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 234, in test_missing_stale_future_and_identity_preserve_abort
+    result,rows,_=self.run_case(case)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp05j9q8ue'
+
+======================================================================
+ERROR: test_missing_stale_future_and_identity_preserve_abort (test_m3_urban_endpoint.EndpointRunnerTests.test_missing_stale_future_and_identity_preserve_abort) (case='identity')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpwh9rjt0n\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpwh9rjt0n'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 234, in test_missing_stale_future_and_identity_preserve_abort
+    result,rows,_=self.run_case(case)
+                  ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpwh9rjt0n'
+
+======================================================================
+ERROR: test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='far_stop')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpo8y2jfjv\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpo8y2jfjv'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 248, in test_position_speed_and_hold_timeout_reasons
+    result,_,_=self.run_case(case)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpo8y2jfjv'
+
+======================================================================
+ERROR: test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='gt_far')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp7kyjijer\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp7kyjijer'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 248, in test_position_speed_and_hold_timeout_reasons
+    result,_,_=self.run_case(case)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp7kyjijer'
+
+======================================================================
+ERROR: test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='sensor_fast')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp0nfvyznx\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp0nfvyznx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 248, in test_position_speed_and_hold_timeout_reasons
+    result,_,_=self.run_case(case)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp0nfvyznx'
+
+======================================================================
+ERROR: test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons) (case='gt_fast')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmptjn_sr1o\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmptjn_sr1o'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 248, in test_position_speed_and_hold_timeout_reasons
+    result,_,_=self.run_case(case)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmptjn_sr1o'
+
+======================================================================
+ERROR: test_position_speed_and_hold_timeout_reasons (test_m3_urban_endpoint.EndpointRunnerTests.test_position_speed_and_hold_timeout_reasons)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp24c_kg2x\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp24c_kg2x'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 251, in test_position_speed_and_hold_timeout_reasons
+    result,_,_=self.run_case(ticks=85)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp24c_kg2x'
+
+======================================================================
+ERROR: test_primary_command_error_and_secondary_cleanup_errors_preserved (test_m3_urban_endpoint.EndpointRunnerTests.test_primary_command_error_and_secondary_cleanup_errors_preserved)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpcu7_zjjl\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpcu7_zjjl'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 265, in test_primary_command_error_and_secondary_cleanup_errors_preserved
+    result,rows,_=self.run_case(fail_command=70,close_error=True,observer_error=True)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpcu7_zjjl'
+
+======================================================================
+ERROR: test_red_boundary_crossing_is_not_retirement_success (test_m3_urban_endpoint.EndpointRunnerTests.test_red_boundary_crossing_is_not_retirement_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpmqf2ne5h\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpmqf2ne5h'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 240, in test_red_boundary_crossing_is_not_retirement_success
+    result,rows,_=self.run_case('red_cross')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpmqf2ne5h'
+
+======================================================================
+ERROR: test_red_wait_green_two_then_endpoint_and_real_apply (test_m3_urban_endpoint.EndpointRunnerTests.test_red_wait_green_two_then_endpoint_and_real_apply)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpy5gu43jp\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpy5gu43jp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 197, in test_red_wait_green_two_then_endpoint_and_real_apply
+    result,rows,a=self.run_case()
+                  ^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpy5gu43jp'
+
+======================================================================
+ERROR: test_timeout_before_b_acquisition_is_distinct (test_m3_urban_endpoint.EndpointRunnerTests.test_timeout_before_b_acquisition_is_distinct)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpcnwuc969\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpcnwuc969'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 222, in test_timeout_before_b_acquisition_is_distinct
+    result,_,_=self.run_case(ticks=10)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpcnwuc969'
+
+======================================================================
+ERROR: test_unknown_config_fails_before_external_snapshot (test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_config_fails_before_external_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 290, in test_unknown_config_fails_before_external_snapshot
+    cfg=p/'cfg.json';cfg.write_text(json.dumps(plan))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp5mivg9qf\\cfg.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp5mivg9qf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 288, in test_unknown_config_fails_before_external_snapshot
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmp5mivg9qf'
+
+======================================================================
+ERROR: test_unknown_is_safe_stop_not_abort_or_success (test_m3_urban_endpoint.EndpointRunnerTests.test_unknown_is_safe_stop_not_abort_or_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 176, in run_case
+    p=Path(td);doc=p/'route.json';doc.write_text(json.dumps(small_doc()))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1047, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpaj2seaah\\route.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpaj2seaah'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 227, in test_unknown_is_safe_stop_not_abort_or_success
+    result,rows,_=self.run_case('unknown_forever')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_urban_endpoint.py", line 175, in run_case
+    with tempfile.TemporaryDirectory() as td:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpaj2seaah'
+
+======================================================================
+ERROR: test_evaluator_label_cannot_change_perception_or_command (test_m3_signal_control.SignalControlTests.test_evaluator_label_cannot_change_perception_or_command)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_signal_control.py", line 77, in test_evaluator_label_cannot_change_perception_or_command
+    a=SignalControlAdapter(Path(d),{**self.geometry,'lamp_world_points':[]},policy);a.front_bumper=2.44
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\src\autonomy\adapters\m3_signal_control_adapter.py", line 25, in __init__
+    super().__init__(folder,target);self.policy=policy;self.latest=None;self.front_bumper=None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\src\autonomy\adapters\m3_signal_natural.py", line 30, in __init__
+    super().__init__(folder)
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\src\autonomy\adapters\m3_rgb_positive.py", line 13, in __init__
+    super().__init__(folder/'sensors',folder/'front')
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\src\autonomy\adapters\m3_front_adapter.py", line 40, in __init__
+    front_folder.mkdir(parents=True,exist_ok=False)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpllu8mtvt\\front'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 637, in _rmtree_unsafe
+    os.rmdir(path)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpllu8mtvt'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_m3_signal_control.py", line 76, in test_evaluator_label_cannot_change_perception_or_command
+    with tempfile.TemporaryDirectory() as d:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\shutil.py", line 639, in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] 액세스가 거부되었습니다: 'C:\\Users\\thk0631\\AppData\\Local\\Packages\\sandbox.{0739e7dd-27ea-47a2-9c6e-81fd5bbdd99b}\\AC\\Temp\\tmpllu8mtvt'
+
+----------------------------------------------------------------------
+Ran 62 tests in 0.442s
+
+FAILED (errors=27)

@@ -1,0 +1,201 @@
+{
+  "policy": {
+    "contract": "OFFLINE_SINGLE_ROUTE_BODY_ENVELOPE_V1",
+    "coordinate_frame": "project_world_y_left",
+    "minimum_support": 6,
+    "corridor_half_width_m": 2.0,
+    "body_length_min_m": 4.0,
+    "body_length_max_m": 5.5,
+    "body_width_max_m": 2.2,
+    "center_lateral_bound_m": 0.25,
+    "heading_error_deg": 10.0,
+    "point_pose_error_bound_m": 0.15,
+    "center_cell_step_m": 0.25,
+    "max_interval_width_m": 5.5,
+    "ego_front_m": 2.4399,
+    "maximum_points": 300,
+    "note": "Fixed before GT-error replay. Sedan-sized route-tangent body prior, not calibrated measurement guarantees. Cell envelopes are necessary compatibility tests, not proof of common reflector identity. No live FOLLOW connection."
+  },
+  "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+  "source": "results/m3/m3urban-20261001-split-static-02",
+  "source_detector_sha256": "2df159e7ca826d3a0bc7ce925f62ac08fdc011137522d1a983ab71e0030dddaa",
+  "fixed_samples": [
+    {
+      "setup": "straight",
+      "direction": "front",
+      "frame": 6017,
+      "time": 8.019655779004097
+    },
+    {
+      "setup": "straight",
+      "direction": "front",
+      "frame": 6037,
+      "time": 9.019655793905258
+    },
+    {
+      "setup": "straight",
+      "direction": "left",
+      "frame": 6017,
+      "time": 8.019655779004097
+    },
+    {
+      "setup": "straight",
+      "direction": "left",
+      "frame": 6037,
+      "time": 9.019655793905258
+    },
+    {
+      "setup": "entry",
+      "direction": "front",
+      "frame": 6927,
+      "time": 14.867700450122356
+    },
+    {
+      "setup": "entry",
+      "direction": "front",
+      "frame": 6947,
+      "time": 15.867700465023518
+    },
+    {
+      "setup": "entry",
+      "direction": "left",
+      "frame": 6927,
+      "time": 14.867700450122356
+    },
+    {
+      "setup": "entry",
+      "direction": "left",
+      "frame": 6947,
+      "time": 15.867700465023518
+    },
+    {
+      "setup": "middle",
+      "direction": "front",
+      "frame": 7855,
+      "time": 21.717613022774458
+    },
+    {
+      "setup": "middle",
+      "direction": "front",
+      "frame": 7875,
+      "time": 22.71761303767562
+    },
+    {
+      "setup": "middle",
+      "direction": "left",
+      "frame": 7855,
+      "time": 21.717613022774458
+    },
+    {
+      "setup": "middle",
+      "direction": "left",
+      "frame": 7875,
+      "time": 22.71761303767562
+    },
+    {
+      "setup": "difficult",
+      "direction": "front",
+      "frame": 8790,
+      "time": 28.56501479446888
+    },
+    {
+      "setup": "difficult",
+      "direction": "front",
+      "frame": 8810,
+      "time": 29.56501480937004
+    },
+    {
+      "setup": "difficult",
+      "direction": "left",
+      "frame": 8790,
+      "time": 28.56501479446888
+    },
+    {
+      "setup": "difficult",
+      "direction": "left",
+      "frame": 8810,
+      "time": 29.56501480937004
+    },
+    {
+      "setup": "exit",
+      "direction": "front",
+      "frame": 9704,
+      "time": 35.42032906413078
+    },
+    {
+      "setup": "exit",
+      "direction": "front",
+      "frame": 9724,
+      "time": 36.420329079031944
+    },
+    {
+      "setup": "exit",
+      "direction": "left",
+      "frame": 9704,
+      "time": 35.42032906413078
+    },
+    {
+      "setup": "exit",
+      "direction": "left",
+      "frame": 9724,
+      "time": 36.420329079031944
+    }
+  ],
+  "startup_excluded": [
+    {
+      "setup": "straight",
+      "direction": "front",
+      "frame": 5978
+    },
+    {
+      "setup": "straight",
+      "direction": "left",
+      "frame": 5978
+    },
+    {
+      "setup": "entry",
+      "direction": "front",
+      "frame": 6888
+    },
+    {
+      "setup": "entry",
+      "direction": "left",
+      "frame": 6888
+    },
+    {
+      "setup": "middle",
+      "direction": "front",
+      "frame": 7816
+    },
+    {
+      "setup": "middle",
+      "direction": "left",
+      "frame": 7816
+    },
+    {
+      "setup": "difficult",
+      "direction": "front",
+      "frame": 8751
+    },
+    {
+      "setup": "difficult",
+      "direction": "left",
+      "frame": 8751
+    },
+    {
+      "setup": "exit",
+      "direction": "front",
+      "frame": 9665
+    },
+    {
+      "setup": "exit",
+      "direction": "left",
+      "frame": 9665
+    }
+  ],
+  "frames": 10,
+  "images": 20,
+  "setups": 5,
+  "actual": 0,
+  "inference": 0
+}

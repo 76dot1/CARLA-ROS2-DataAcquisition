@@ -1,0 +1,4 @@
+DDS precheck01 failed because process PYTHONPATH replaced the ROS-sourced path; preserved failure and fixed invocation only. No reinstall.
+PowerShell stdin added a trailing CR to the final folder argument. WSL-created NTFS name appeared as dds-01 U+F00D on Windows. The new result directory was renamed once to dds-01 after verifying both absolute paths remained in this task evidence directory. Raw contents and original JSON-escaped session values were not edited.
+Actual DDS suite ran once: five bounded scenarios, 10 child processes, all exit0.
+An initial post-check incorrectly assumed the first emitted integral was pre-step zero; corrected by comparing the first recorded PI state to a fresh Baseline recomputation. Original check error preserved separately.

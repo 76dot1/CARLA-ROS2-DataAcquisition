@@ -1,0 +1,57 @@
+test_no_start_no_actuation_or_no_approval_never_pass (test_scenario_hook.EvaluationTests.test_no_start_no_actuation_or_no_approval_never_pass) ... ok
+test_only_complete_approved_synthetic_evidence_passes (test_scenario_hook.EvaluationTests.test_only_complete_approved_synthetic_evidence_passes) ... ok
+test_duplicate_tick_and_controller_blocked (test_scenario_hook.HookTests.test_duplicate_tick_and_controller_blocked) ... ok
+test_interrupt_or_record_failure_still_closes_owned_resources (test_scenario_hook.HookTests.test_interrupt_or_record_failure_still_closes_owned_resources) ... ok
+test_invalid_detector_result_never_reaches_acceleration (test_scenario_hook.HookTests.test_invalid_detector_result_never_reaches_acceleration) ... ok
+test_partial_sensor_spawn_failure_cleans_only_owned (test_scenario_hook.HookTests.test_partial_sensor_spawn_failure_cleans_only_owned) ... ok
+test_sensor_callback_doubles_provider_core_and_owned_cleanup (test_scenario_hook.HookTests.test_sensor_callback_doubles_provider_core_and_owned_cleanup) ... ok
+test_sensor_time_error_aborts_and_cleans (test_scenario_hook.HookTests.test_sensor_time_error_aborts_and_cleans) ... ok
+test_source_chain_four_origins_retained (test_scenario_hook.HookTests.test_source_chain_four_origins_retained) ... ok
+test_stop_failure_still_destroys_all_owned_sensors (test_scenario_hook.HookTests.test_stop_failure_still_destroys_all_owned_sensors) ... ok
+test_world_reload_or_actor_loss (test_scenario_hook.HookTests.test_world_reload_or_actor_loss) ... ok
+test_core_exception_safe_and_cleanup_idempotent (test_scenario_bridge.ScenarioBridgeTests.test_core_exception_safe_and_cleanup_idempotent) ... ok
+test_duplicate_skipped_and_wrong_time_ticks (test_scenario_bridge.ScenarioBridgeTests.test_duplicate_skipped_and_wrong_time_ticks) ... ok
+test_existing_core_commands_and_world_unchanged (test_scenario_bridge.ScenarioBridgeTests.test_existing_core_commands_and_world_unchanged) ... ok
+test_invalid_and_gt_inputs_stop (test_scenario_bridge.ScenarioBridgeTests.test_invalid_and_gt_inputs_stop) ... ok
+test_invalid_initial_clock_has_no_fabricated_stamp (test_scenario_bridge.ScenarioBridgeTests.test_invalid_initial_clock_has_no_fabricated_stamp) ... ok
+test_missing_startup_wait_then_abort (test_scenario_bridge.ScenarioBridgeTests.test_missing_startup_wait_then_abort) ... ok
+test_ownership_and_actuation_fail_closed (test_scenario_bridge.ScenarioBridgeTests.test_ownership_and_actuation_fail_closed) ... ok
+test_real_config_to_core_without_actor_or_simulator (test_scenario_bridge.ScenarioBridgeTests.test_real_config_to_core_without_actor_or_simulator) ... ok
+test_stale_lead_latches_no_resume (test_scenario_bridge.ScenarioBridgeTests.test_stale_lead_latches_no_resume) ... ok
+test_timeout_not_success_and_closed_rejects_input (test_scenario_bridge.ScenarioBridgeTests.test_timeout_not_success_and_closed_rejects_input) ... ok
+test_xosc_geometry_and_contract (test_scenario_bridge.ScenarioBridgeTests.test_xosc_geometry_and_contract) ... ok
+cycle=0 state=INITIALIZING phase=INITIALIZING
+SHADOW_START {"timestamp_s":0.1,"frame":2}
+cycle=40 state=READY phase=OBSERVATION
+cycle=80 state=READY phase=OBSERVATION
+cycle=120 state=READY phase=OBSERVATION
+cycle=160 state=READY phase=OBSERVATION
+SHADOW_END {"timestamp_s":8.1,"frame":162}
+test_runner_routes_behavior_command_to_vehicle_before_evaluation (test_m3_follow.FollowRunnerTests.test_runner_routes_behavior_command_to_vehicle_before_evaluation) ... ok
+test_existing_rule_not_tuned_and_transition (test_m3_follow.FollowTests.test_existing_rule_not_tuned_and_transition) ... ok
+test_failure_safe (test_m3_follow.FollowTests.test_failure_safe) ... ok
+test_fresh_lead_follow_and_controller_response (test_m3_follow.FollowTests.test_fresh_lead_follow_and_controller_response) ... ok
+test_gt_inputs_rejected (test_m3_follow.FollowTests.test_gt_inputs_rejected) ... ok
+test_reuse_original_observation_stamp (test_m3_follow.FollowTests.test_reuse_original_observation_stamp) ... ok
+test_stale_safe_latched_never_absence (test_m3_follow.FollowTests.test_stale_safe_latched_never_absence) ... ok
+test_startup_wait_then_timeout (test_m3_follow.FollowTests.test_startup_wait_then_timeout) ... ok
+test_valid_absence_cruise (test_m3_follow.FollowTests.test_valid_absence_cruise) ... ok
+test_invalid_future_reset_are_not_rescued (test_m3_follow_freshness.FollowFreshnessTests.test_invalid_future_reset_are_not_rescued) ... ok
+test_no_meaningful_timestamp_or_six_tick_extension (test_m3_follow_freshness.FollowFreshnessTests.test_no_meaningful_timestamp_or_six_tick_extension) ... ok
+test_point_two_and_exact_inclusive_boundary (test_m3_follow_freshness.FollowFreshnessTests.test_point_two_and_exact_inclusive_boundary) ... ok
+test_recorded_boundary_then_real_stale_uses_safe_latched_path (test_m3_follow_freshness.FollowFreshnessTests.test_recorded_boundary_then_real_stale_uses_safe_latched_path) ... ok
+test_recorded_five_tick_boundary (test_m3_follow_freshness.FollowFreshnessTests.test_recorded_five_tick_boundary) ... ok
+test_adapter_retains_history_but_latest_completed_is_control_input (test_m3_follow_handoff.HandoffTests.test_adapter_retains_history_but_latest_completed_is_control_input) ... ok
+cycle=0 state=INITIALIZING phase=INITIALIZING
+SHADOW_START {"timestamp_s":0.1,"frame":2}
+cycle=40 state=READY phase=OBSERVATION
+cycle=80 state=READY phase=OBSERVATION
+cycle=120 state=READY phase=OBSERVATION
+cycle=160 state=READY phase=OBSERVATION
+SHADOW_END {"timestamp_s":8.1,"frame":162}
+test_completed_result_consumed_before_next_tick_and_evaluator (test_m3_follow_handoff.HandoffTests.test_completed_result_consumed_before_next_tick_and_evaluator) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.277s
+
+OK

@@ -1,0 +1,21 @@
+{
+  "status": "PREPARATION_BLOCKED",
+  "N1": "NOT_RUN",
+  "server_start_attempts": 1,
+  "server_pid": 2008,
+  "server_started_at": "2026-09-14T21:22:54.164776+09:00",
+  "session_invocations": 1,
+  "runner_invocations": 0,
+  "carla_api_connect_attempts": 0,
+  "invocation": "wsl --exec /bin/bash -lc exec existing Python -B run_m1_session.py",
+  "exit_code": 1,
+  "error": "[Errno 8] Exec format error: 'powershell.exe'",
+  "server_observed_after_failure": {
+    "at": "2026-09-14T21:23:46+09:00",
+    "pid": 2008,
+    "responding": true
+  },
+  "actual_map": "NOT_VERIFIED",
+  "code_hash_differences": [],
+  "retry_after_failure": false
+}

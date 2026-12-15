@@ -1,0 +1,1 @@
+param($Action); if($Action -eq "Apply"){New-Item -ItemType Directory (Join-Path $PSScriptRoot "diagnostics-settings")|Out-Null; "{}"|Set-Content (Join-Path $PSScriptRoot "diagnostics-settings/before.json"); exit 7}; exit 0

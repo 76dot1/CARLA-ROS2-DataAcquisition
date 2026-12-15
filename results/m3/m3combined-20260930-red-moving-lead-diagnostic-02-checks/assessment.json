@@ -1,0 +1,434 @@
+{
+  "run_id": "m3combined-20260930-red-moving-lead-diagnostic-02",
+  "actual_runs": 1,
+  "status": "FAIL",
+  "layer": "CRITICAL_LEAD_OBSERVATION_LOSS",
+  "diagnostic_collection": "COMPLETE_4_SOURCES",
+  "primary": "4 association candidates: 3 NO_RADAR; candidate30 support4<6; gap/route NOT_EVALUATED",
+  "upstream_evidence": "Full-body-looking raw boxes labeled bench; vehicle truck raw69 confidence0.087856 filtered by0.10; remaining car30 covers upper body. Why detector output changed remains unresolved.",
+  "failure": {
+    "cycle": 536,
+    "frame": 11697,
+    "time": 50.863079737871885,
+    "phase": "LEAD_GREEN",
+    "signal_source": {
+      "source": "derived",
+      "timestamp_s": 50.81307973712683,
+      "frame": 11696,
+      "valid": true
+    },
+    "lead_source": {
+      "source": "derived",
+      "timestamp_s": 50.81307973712683,
+      "frame": 11696,
+      "valid": true
+    },
+    "command_attempted": false
+  },
+  "green_to_abort_s": 3.8000000566244125,
+  "completed_cycles": 536,
+  "attempts": 536,
+  "returns": 536,
+  "modes": {
+    "STARTUP": 536
+  },
+  "lead_age_range": [
+    0.05000000074505806,
+    0.20000000298023224
+  ],
+  "signal_age_range": [
+    0.0,
+    0.05000000074505806
+  ],
+  "gap_range": [
+    8.0000001867338,
+    11.677313789067007
+  ],
+  "ego_speed_range": [
+    0.0,
+    0.0
+  ],
+  "lead_speed_range": [
+    0.0,
+    1.0458521889422152
+  ],
+  "ego_margin_range": [
+    19.563261664421926,
+    19.563261664421926
+  ],
+  "failed_detector_timing": {
+    "enqueued_monotonic_s": 70.023048702,
+    "inference_start_monotonic_s": 70.023106181,
+    "inference_end_monotonic_s": 70.049001237,
+    "processing_duration_s": 0.025895055999995975,
+    "completion_reference": {
+      "timestamp_s": 50.81307973712683,
+      "frame": 11696
+    },
+    "age_frames_at_publication": 0,
+    "age_simulation_s_at_publication": 0.0,
+    "produced_monotonic_s": 70.049017261
+  },
+  "failed_assembly": {
+    "source_frame": 11696,
+    "detector_produced_monotonic_s": 70.049017261,
+    "assembly_start_monotonic_s": 70.062819534,
+    "assembled_monotonic_s": 70.067607547
+  },
+  "ready_to_assembly_ms": 13.802272999996035,
+  "assembly_ms": 4.788012999995317,
+  "raw_bbox_diagnostics": [
+    {
+      "index": 0,
+      "bbox_xyxy_px": [
+        595.5885009765625,
+        393.7914123535156,
+        683.98486328125,
+        453.84698486328125
+      ],
+      "raw_label": "bench",
+      "confidence": 0.5444551110267639,
+      "raw_class_id": 15,
+      "geometric_points": 29,
+      "point_depth_range": [
+        11.581748008728027,
+        12.342041015625
+      ],
+      "velocity_range": [
+        0.951216995716095,
+        0.9540697336196899
+      ],
+      "analysis_only": true
+    },
+    {
+      "index": 11,
+      "bbox_xyxy_px": [
+        596.0206298828125,
+        391.9821472167969,
+        683.8989868164062,
+        453.2559814453125
+      ],
+      "raw_label": "bench",
+      "confidence": 0.20543038845062256,
+      "raw_class_id": 15,
+      "geometric_points": 29,
+      "point_depth_range": [
+        11.581748008728027,
+        12.342041015625
+      ],
+      "velocity_range": [
+        0.951216995716095,
+        0.9540697336196899
+      ],
+      "analysis_only": true
+    },
+    {
+      "index": 69,
+      "bbox_xyxy_px": [
+        595.5885009765625,
+        393.7914123535156,
+        683.98486328125,
+        453.84698486328125
+      ],
+      "raw_label": "truck",
+      "confidence": 0.08785582333803177,
+      "raw_class_id": 8,
+      "geometric_points": 29,
+      "point_depth_range": [
+        11.581748008728027,
+        12.342041015625
+      ],
+      "velocity_range": [
+        0.951216995716095,
+        0.9540697336196899
+      ],
+      "analysis_only": true
+    },
+    {
+      "index": 30,
+      "bbox_xyxy_px": [
+        602.0813598632812,
+        382.1938781738281,
+        683.2950439453125,
+        413.03851318359375
+      ],
+      "raw_label": "car",
+      "confidence": 0.13631223142147064,
+      "raw_class_id": 3,
+      "geometric_points": 4,
+      "point_depth_range": [
+        11.68146800994873,
+        13.075420379638672
+      ],
+      "velocity_range": [
+        0.9524248242378235,
+        0.9535070061683655
+      ],
+      "analysis_only": true
+    }
+  ],
+  "bundles": [
+    {
+      "frame": 11690,
+      "bytes": 3686400,
+      "sha256": "59984602cdf666928a0f0a9f4d80fa5cf5483b013ab018bad76d9a826c774a4c",
+      "metadata_bytes": 116450
+    },
+    {
+      "frame": 11692,
+      "bytes": 3686400,
+      "sha256": "596c9c612120ae1b3baf81eb8b2b09fe5ad3a1373d53d71033af707363ff6863",
+      "metadata_bytes": 135969
+    },
+    {
+      "frame": 11694,
+      "bytes": 3686400,
+      "sha256": "c7e54db396ed256cb999c3b48022c11eb0dbbb1ef13d3bb7f4dd91da7316c744",
+      "metadata_bytes": 135373
+    },
+    {
+      "frame": 11696,
+      "bytes": 3686400,
+      "sha256": "b836033143320cb664e12c960ad07334bb08eecdf3a7fa748673bd078db5a00c",
+      "metadata_bytes": 108270
+    }
+  ],
+  "callback_counts": {
+    "rgb": 567,
+    "radar": 567
+  },
+  "selection_counts": {
+    "true": 267,
+    "false": 1
+  },
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_142": true,
+    "destroy_141": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true,
+    "scenario_cleanup": {
+      "owned_actor_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "requested_destroy_ids": [
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "destroy_call_results": [
+        {
+          "actor_id": 140,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 139,
+          "result": true,
+          "evidence": "DIRECT_DESTROY_RETURN"
+        },
+        {
+          "actor_id": 135,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 136,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 137,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 138,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 141,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        },
+        {
+          "actor_id": 142,
+          "result": true,
+          "evidence": "BASE_CLEANUP_RECORD"
+        }
+      ],
+      "action_verdict": "PASS",
+      "post_world_actor_ids": {
+        "vehicle.*": [],
+        "walker.*": [],
+        "sensor.*": []
+      },
+      "enumeration_scope": [
+        "vehicle.*",
+        "walker.*",
+        "sensor.*"
+      ],
+      "owned_actor_ids_remaining": [],
+      "unexpected_actor_ids_remaining": [],
+      "all_dynamic_actors_absent": true,
+      "verification_error": null,
+      "absence_verdict": "PASS",
+      "handle_level_diagnostics": {},
+      "cleanup_verdict": "PASS"
+    },
+    "detector_errors": []
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post": {
+    "observed_at": "2026-09-30T14:37:34.679285+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599853515625,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    },
+    "simulation_snapshot": {
+      "id": 16552799167688643723,
+      "frame": 11804,
+      "timestamp": {
+        "elapsed_seconds": 51.38738903775811,
+        "delta_seconds": 0.002290599048137665,
+        "platform_timestamp": 16801053.8387133
+      }
+    }
+  },
+  "server": {
+    "State": "EXIT_OBSERVED",
+    "Plan": {
+      "Executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "WorkingDirectory": "D:\\CARLA\\0.9.16",
+      "MapEvidence": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\Town02.umap",
+      "Arguments": [
+        "/Game/Carla/Maps/Town02",
+        "-windowed",
+        "-ResX=1280",
+        "-ResY=720",
+        "-quality-level=Low",
+        "-nosound",
+        "-carla-rpc-port=2000",
+        "-NoSplash"
+      ],
+      "RequestedRenderer": "Default",
+      "Stdout": null,
+      "Stderr": null,
+      "Blockers": [],
+      "CanStart": true,
+      "EngineLogCandidate": "C:\\Users\\thk0631\\AppData\\Local\\CarlaUE4\\Saved\\Logs",
+      "DirectMapStart": "NOT_RUN",
+      "Environment": {
+        "PortCount": 0,
+        "CFree": 68149788672,
+        "ProcessCount": 0,
+        "DFree": 194354958336
+      }
+    },
+    "ObservedAt": "2026-09-30T14:37:51.2728715+09:00",
+    "ExitCode": 0,
+    "ServerPid": 17120,
+    "CreatedAt": "2026-09-30T05:36:04.8619714Z"
+  },
+  "close": {
+    "request_at": "2026-09-30T14:37:49.9183514+09:00",
+    "exited": true,
+    "close_messages": 3,
+    "identity_match": true,
+    "forced_termination": false,
+    "pid": 17120,
+    "exit_code": null,
+    "ports": [],
+    "created_utc": "2026-09-30T05:36:04.8619714Z",
+    "finished_at": "2026-09-30T14:37:51.4139533+09:00",
+    "path": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe"
+  },
+  "source_files": 212,
+  "source_changes": [],
+  "original33_records_unchanged": true,
+  "total_run_bytes": 119826695,
+  "red_function": "NOT_EXERCISED; no normal approach/control",
+  "next_candidate": "Evaluate detector input resolution 384->512 only on saved frames after approval; do not lower support/confidence or add hold. Possible latency/memory/false-positive regression; no implementation or new inference this turn."
+}

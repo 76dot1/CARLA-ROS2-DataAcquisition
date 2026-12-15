@@ -1,0 +1,138 @@
+{
+  "scope": "ACTUAL_CARLA",
+  "actual_date_kst": "2026-10-11",
+  "recorded_utc": "2026-10-11T15:04:23.414819+00:00",
+  "comparison_validity": "PASS",
+  "baseline_functional": "PASS",
+  "candidate_functional": "PASS",
+  "candidate_performance": "FAIL",
+  "failed_absolute_checks": [
+    "spatial_peak",
+    "spatial_reach",
+    "temporal_peak",
+    "temporal_reach",
+    "temporal_crossings"
+  ],
+  "tracking_checks": {
+    "spatial_sensor_mae_kmh": false,
+    "spatial_sensor_rmse_kmh": false,
+    "spatial_gt_mae_kmh": false,
+    "spatial_gt_rmse_kmh": false,
+    "temporal_sensor_mae_kmh": false,
+    "temporal_sensor_rmse_kmh": false,
+    "temporal_gt_mae_kmh": false,
+    "temporal_gt_rmse_kmh": false
+  },
+  "server_starts": 2,
+  "baseline_runner_calls": 1,
+  "candidate_runner_calls": 1,
+  "retries": 0,
+  "default_policy": "baseline",
+  "raw_status_preserved": "FUNCTIONAL_PASS_PENDING_SERVER_EXIT",
+  "final_status_basis": "Original runner result + independent completion-gate/lifecycle receipts",
+  "runs": {
+    "baseline": {
+      "run_id": "m3pi-20261011-candidate2-baseline-01",
+      "functional": "PASS",
+      "runner": {
+        "RunId": "m3pi-20261011-candidate2-baseline-01",
+        "argv": [
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\run_m3_pi_straight.py",
+          "--config",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\config\\m3_pi_straight_baseline.json",
+          "--output",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-candidate2-baseline-01",
+          "--actual-authorized",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "2000",
+          "--connect-timeout",
+          "30"
+        ],
+        "pid": 8684,
+        "started": "2026-10-11T14:48:06.099803+00:00",
+        "runner_invoked": 1,
+        "watchdog_fired": false,
+        "exit_code": 0,
+        "wall_s": 38.42199999999866,
+        "finished": "2026-10-11T14:48:44.515772+00:00"
+      },
+      "lifecycle_status": "SERVER_EXIT_PASS",
+      "server_exit": 0,
+      "supervisor_exit": 0,
+      "gate": "BASELINE_VALID_FOR_COMPARISON",
+      "first5_peak": {
+        "frame": 68343,
+        "relative_s": 4.6000000685453415,
+        "sensor_kmh": 21.971559303616832,
+        "gt_kmh": 22.013255744831582,
+        "throttle": 0.011721095279618343,
+        "brake": 0.0,
+        "integral_before": 1.7658913483463516,
+        "integral_after": 1.7385085802405622,
+        "trace": null,
+        "mode": "CRUISE"
+      },
+      "below_target_fraction_after_gt_reach": 0.6666666808582489
+    },
+    "candidate": {
+      "run_id": "m3pi-20261011-candidate2-candidate-01",
+      "functional": "PASS",
+      "runner": {
+        "RunId": "m3pi-20261011-candidate2-candidate-01",
+        "argv": [
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\scripts\\run_m3_pi_straight.py",
+          "--config",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\config\\m3_pi_straight_candidate2.json",
+          "--output",
+          "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\m3\\m3pi-20261011-candidate2-candidate-01",
+          "--actual-authorized",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "2000",
+          "--connect-timeout",
+          "30"
+        ],
+        "pid": 2588,
+        "started": "2026-10-11T14:54:50.532313+00:00",
+        "runner_invoked": 1,
+        "watchdog_fired": false,
+        "exit_code": 0,
+        "wall_s": 39.23399999999674,
+        "finished": "2026-10-11T14:55:29.776597+00:00"
+      },
+      "lifecycle_status": "SERVER_EXIT_PASS",
+      "server_exit": 0,
+      "supervisor_exit": 0,
+      "gate": "CANDIDATE_FUNCTIONAL_PASS",
+      "first5_peak": {
+        "frame": 60721,
+        "relative_s": 4.6500000692903996,
+        "sensor_kmh": 19.462280022815353,
+        "gt_kmh": 19.675058079597473,
+        "throttle": 0.3297866727559283,
+        "brake": 0.0,
+        "integral_before": 1.4705930330539467,
+        "integral_after": 1.375750053194115,
+        "trace": {
+          "sensor_dt_s": 0.05000000074505806,
+          "filtered_rise_mps2": 2.510125447975663,
+          "weight": 1.0,
+          "error_mps": 0.14936666032906842,
+          "integral_before": 1.4705930330539467,
+          "integral_trial": 1.4705930330539467,
+          "positive_decay": 0.09484297985983174,
+          "integral_used": 1.375750053194115,
+          "p_term": 0.08215166318098764,
+          "i_term": 0.24763500957494067,
+          "effort": 0.3297866727559283,
+          "integral_stored": 1.375750053194115
+        },
+        "mode": "CRUISE"
+      },
+      "below_target_fraction_after_gt_reach": 0.8726114613409481
+    }
+  }
+}

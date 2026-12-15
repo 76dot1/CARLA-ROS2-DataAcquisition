@@ -1,0 +1,5919 @@
+{
+  "id": "core-11692",
+  "group": "core",
+  "frame": 11692,
+  "detection": {
+    "status": "SUCCESS",
+    "failure_reason": null,
+    "origin": {
+      "sensor_id": "141",
+      "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+      "stamp": {
+        "source": "sensor",
+        "timestamp_s": 50.613079734146595,
+        "frame": 11692,
+        "valid": true
+      },
+      "width": 1280,
+      "height": 720,
+      "horizontal_fov_deg": 90.0,
+      "encoding": "BGRA8",
+      "image_reference": null
+    },
+    "backend": {
+      "backend_name": "rfdetr",
+      "model_config_id": "RFDETRNano-512-fp32-eager",
+      "device": "cuda:0",
+      "version": "1.10.1",
+      "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+    },
+    "policy_reference": "B3B4-collection-0.05-NOT-production",
+    "candidates": [
+      {
+        "bbox_xyxy_px": [
+          591.3684692382812,
+          379.0963439941406,
+          685.2191772460938,
+          457.17120361328125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.7194652557373047,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 0,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.2494077980518341,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 5,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          370.56689453125,
+          353.7645263671875,
+          406.4673156738281,
+          387.56268310546875
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.1902674436569214,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 11,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          437.5498046875,
+          359.3215637207031,
+          488.1790771484375,
+          382.43896484375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.175466388463974,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 15,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.14609064161777496,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 23,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          608.012451171875,
+          380.4087219238281,
+          674.3554077148438,
+          404.2633972167969
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.14198128879070282,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 24,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          477.2393798828125,
+          362.07574462890625,
+          495.2085876464844,
+          382.69122314453125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.12189784646034241,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 33,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          437.5498046875,
+          359.3215637207031,
+          488.1790771484375,
+          382.43896484375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.1138310357928276,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 35,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          439.4532775878906,
+          361.6673889160156,
+          498.6317443847656,
+          383.3839416503906
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10082141309976578,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 51,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          370.56689453125,
+          353.7645263671875,
+          406.4673156738281,
+          387.56268310546875
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.09978997707366943,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 54,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          591.3684692382812,
+          379.0963439941406,
+          685.2191772460938,
+          457.17120361328125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.09906453639268875,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 55,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          623.758056640625,
+          357.78900146484375,
+          637.5612182617188,
+          369.5062561035156
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.09789305925369263,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 57,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          645.4703369140625,
+          356.76739501953125,
+          652.2400512695312,
+          371.863037109375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.0925702378153801,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 63,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          439.4532775878906,
+          361.6673889160156,
+          498.6317443847656,
+          383.3839416503906
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.08559484034776688,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 72,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          477.2393798828125,
+          362.07574462890625,
+          495.2085876464844,
+          382.69122314453125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.0840696170926094,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 73,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          367.64520263671875,
+          354.9859924316406,
+          416.4150390625,
+          382.08868408203125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.0792459174990654,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 82,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          624.45263671875,
+          379.2122497558594,
+          670.258056640625,
+          394.5595703125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.07536683231592178,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 86,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          646.2623291015625,
+          379.1763000488281,
+          683.759765625,
+          401.6124267578125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06884358823299408,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 101,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06877606362104416,
+        "raw_label": "bus",
+        "raw_class_id": 6,
+        "raw_detection_index": 103,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          638.3081665039062,
+          357.30133056640625,
+          645.893798828125,
+          369.9354553222656
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06797805428504944,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 107,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          348.7443542480469,
+          350.0191650390625,
+          405.383544921875,
+          383.4010925292969
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06583329290151596,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 112,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          344.7366027832031,
+          353.0203857421875,
+          375.2552490234375,
+          383.28741455078125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.0657353475689888,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 113,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          348.7443542480469,
+          350.0191650390625,
+          405.383544921875,
+          383.4010925292969
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06320623308420181,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 120,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          347.9405517578125,
+          352.0406494140625,
+          383.8791198730469,
+          411.3962707519531
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06296869367361069,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 123,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          650.0970458984375,
+          362.2986755371094,
+          658.1161499023438,
+          373.5362243652344
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.06033565476536751,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 130,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          270.4972839355469,
+          322.900146484375,
+          389.8311767578125,
+          416.54595947265625
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05990325286984444,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 131,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          432.0337219238281,
+          357.7664794921875,
+          500.60870361328125,
+          384.63946533203125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05883369594812393,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 136,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          599.9180908203125,
+          358.7400207519531,
+          608.6517944335938,
+          372.529296875
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05729139596223831,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 141,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          637.3413696289062,
+          355.0888366699219,
+          645.9129638671875,
+          370.503662109375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05704135820269585,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 143,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          368.1576843261719,
+          354.587890625,
+          387.9726867675781,
+          381.18768310546875
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05503563582897186,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 149,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          432.0337219238281,
+          357.7664794921875,
+          500.60870361328125,
+          384.63946533203125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05446439981460571,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 150,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          399.6946716308594,
+          353.6554260253906,
+          423.56866455078125,
+          379.4408264160156
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.053632643073797226,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 154,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          594.1294555664062,
+          359.0055236816406,
+          603.9732055664062,
+          375.0538024902344
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.053583934903144836,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 155,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          592.0116577148438,
+          358.2727355957031,
+          601.221435546875,
+          374.6140441894531
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05202470347285271,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 163,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          607.6729736328125,
+          358.63079833984375,
+          615.8128662109375,
+          370.9330749511719
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.051986124366521835,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 164,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      {
+        "bbox_xyxy_px": [
+          370.56689453125,
+          353.7645263671875,
+          406.4673156738281,
+          387.56268310546875
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.05076984316110611,
+        "raw_label": "bus",
+        "raw_class_id": 6,
+        "raw_detection_index": 171,
+        "origin": {
+          "sensor_id": "141",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 50.613079734146595,
+            "frame": 11692,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "RFDETRNano-512-fp32-eager",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      }
+    ],
+    "raw_detections": [
+      {
+        "bbox_xyxy_px": [
+          591.3684692382812,
+          379.0963439941406,
+          685.2191772460938,
+          457.17120361328125
+        ],
+        "raw_label": "car",
+        "confidence": 0.7194652557373047,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          58.02396774291992,
+          0.0,
+          321.10955810546875,
+          468.5943603515625
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.5140519142150879,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          656.688232421875,
+          355.6985168457031,
+          664.4447021484375,
+          374.6708679199219
+        ],
+        "raw_label": "person",
+        "confidence": 0.3350636661052704,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          693.10546875,
+          335.0555419921875,
+          702.825927734375,
+          352.591796875
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.3012576699256897,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          648.8536987304688,
+          355.2701416015625,
+          657.0382080078125,
+          372.8363342285156
+        ],
+        "raw_label": "person",
+        "confidence": 0.27916327118873596,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "raw_label": "truck",
+        "confidence": 0.2494077980518341,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          668.8604125976562,
+          356.0716247558594,
+          675.7314453125,
+          373.33721923828125
+        ],
+        "raw_label": "person",
+        "confidence": 0.22573113441467285,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          645.4703369140625,
+          356.76739501953125,
+          652.2400512695312,
+          371.863037109375
+        ],
+        "raw_label": "person",
+        "confidence": 0.2136031985282898,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          401.25897216796875,
+          355.4714660644531,
+          415.82904052734375,
+          402.48223876953125
+        ],
+        "raw_label": "person",
+        "confidence": 0.19990791380405426,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          567.9715576171875,
+          360.1885681152344,
+          578.573486328125,
+          381.0104064941406
+        ],
+        "raw_label": "person",
+        "confidence": 0.19954298436641693,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          456.1808776855469,
+          357.9656677246094,
+          468.13720703125,
+          396.0779113769531
+        ],
+        "raw_label": "person",
+        "confidence": 0.191178098320961,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          370.56689453125,
+          353.7645263671875,
+          406.4673156738281,
+          387.56268310546875
+        ],
+        "raw_label": "car",
+        "confidence": 0.1902674436569214,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          1167.0172119140625,
+          376.0941162109375,
+          1270.353271484375,
+          388.8284606933594
+        ],
+        "raw_label": "bench",
+        "confidence": 0.18941713869571686,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          665.2127075195312,
+          354.8095703125,
+          672.598388671875,
+          373.0327453613281
+        ],
+        "raw_label": "person",
+        "confidence": 0.18818305432796478,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          437.34039306640625,
+          356.9605712890625,
+          450.50201416015625,
+          383.1001281738281
+        ],
+        "raw_label": "person",
+        "confidence": 0.17705103754997253,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          437.5498046875,
+          359.3215637207031,
+          488.1790771484375,
+          382.43896484375
+        ],
+        "raw_label": "car",
+        "confidence": 0.175466388463974,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          647.673583984375,
+          354.0503845214844,
+          655.8551635742188,
+          372.1236572265625
+        ],
+        "raw_label": "person",
+        "confidence": 0.167656809091568,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          584.9822387695312,
+          359.00128173828125,
+          593.3411865234375,
+          376.1917419433594
+        ],
+        "raw_label": "person",
+        "confidence": 0.16558833420276642,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          592.0116577148438,
+          358.2727355957031,
+          601.221435546875,
+          374.6140441894531
+        ],
+        "raw_label": "person",
+        "confidence": 0.1646973341703415,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          1223.8753662109375,
+          375.7518615722656,
+          1268.65283203125,
+          387.3998718261719
+        ],
+        "raw_label": "bench",
+        "confidence": 0.16306819021701813,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          140.06362915039062,
+          412.579833984375,
+          243.71762084960938,
+          467.09375
+        ],
+        "raw_label": "vase",
+        "confidence": 0.15895657241344452,
+        "raw_class_id": 86
+      },
+      {
+        "bbox_xyxy_px": [
+          344.7366027832031,
+          353.0203857421875,
+          375.2552490234375,
+          383.28741455078125
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.15363608300685883,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          590.1825561523438,
+          358.7722473144531,
+          598.0834350585938,
+          374.1645812988281
+        ],
+        "raw_label": "person",
+        "confidence": 0.15269924700260162,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "raw_label": "car",
+        "confidence": 0.14609064161777496,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          608.012451171875,
+          380.4087219238281,
+          674.3554077148438,
+          404.2633972167969
+        ],
+        "raw_label": "car",
+        "confidence": 0.14198128879070282,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          583.3446044921875,
+          356.54119873046875,
+          591.23583984375,
+          374.4997253417969
+        ],
+        "raw_label": "person",
+        "confidence": 0.1383461058139801,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          637.3413696289062,
+          355.0888366699219,
+          645.9129638671875,
+          370.503662109375
+        ],
+        "raw_label": "person",
+        "confidence": 0.13792702555656433,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          407.91717529296875,
+          374.91412353515625,
+          420.6756591796875,
+          401.2846374511719
+        ],
+        "raw_label": "person",
+        "confidence": 0.13600914180278778,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          594.1294555664062,
+          359.0055236816406,
+          603.9732055664062,
+          375.0538024902344
+        ],
+        "raw_label": "person",
+        "confidence": 0.1309807300567627,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          140.06362915039062,
+          412.579833984375,
+          243.71762084960938,
+          467.09375
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.13029909133911133,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          1164.8577880859375,
+          375.092041015625,
+          1180.1939697265625,
+          388.7975769042969
+        ],
+        "raw_label": "bench",
+        "confidence": 0.12972664833068848,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          693.2249755859375,
+          332.7550354003906,
+          702.59716796875,
+          348.92578125
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.12871244549751282,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          262.01318359375,
+          356.16558837890625,
+          277.6110534667969,
+          377.78436279296875
+        ],
+        "raw_label": "person",
+        "confidence": 0.12500330805778503,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          477.2393798828125,
+          362.07574462890625,
+          495.2085876464844,
+          382.69122314453125
+        ],
+        "raw_label": "car",
+        "confidence": 0.12189784646034241,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          138.09518432617188,
+          278.03143310546875,
+          246.81466674804688,
+          466.21881103515625
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.11976966261863708,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          437.5498046875,
+          359.3215637207031,
+          488.1790771484375,
+          382.43896484375
+        ],
+        "raw_label": "truck",
+        "confidence": 0.1138310357928276,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          577.6830444335938,
+          357.1274719238281,
+          587.8394165039062,
+          377.32403564453125
+        ],
+        "raw_label": "person",
+        "confidence": 0.11327404528856277,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          638.3081665039062,
+          357.30133056640625,
+          645.893798828125,
+          369.9354553222656
+        ],
+        "raw_label": "person",
+        "confidence": 0.11304772645235062,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          776.7316284179688,
+          379.7942199707031,
+          847.6522216796875,
+          387.6447448730469
+        ],
+        "raw_label": "bench",
+        "confidence": 0.11293016374111176,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          623.758056640625,
+          357.78900146484375,
+          637.5612182617188,
+          369.5062561035156
+        ],
+        "raw_label": "person",
+        "confidence": 0.11189579963684082,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          948.147216796875,
+          380.6142272949219,
+          1051.3431396484375,
+          392.4824523925781
+        ],
+        "raw_label": "bench",
+        "confidence": 0.1109839677810669,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          385.43084716796875,
+          378.3392333984375,
+          398.11151123046875,
+          403.26507568359375
+        ],
+        "raw_label": "person",
+        "confidence": 0.10956452786922455,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          347.9405517578125,
+          352.0406494140625,
+          383.8791198730469,
+          411.3962707519531
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.10770969092845917,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          131.1170654296875,
+          94.23404693603516,
+          262.304443359375,
+          466.9275207519531
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.10605931282043457,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          555.6255493164062,
+          367.212646484375,
+          564.861328125,
+          382.40478515625
+        ],
+        "raw_label": "person",
+        "confidence": 0.10595452785491943,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          1252.658935546875,
+          375.80328369140625,
+          1270.086181640625,
+          388.2604064941406
+        ],
+        "raw_label": "bench",
+        "confidence": 0.10554134100675583,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          662.7654418945312,
+          361.28564453125,
+          669.2386474609375,
+          374.2723693847656
+        ],
+        "raw_label": "person",
+        "confidence": 0.10501749813556671,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          619.91259765625,
+          384.451904296875,
+          667.4571533203125,
+          404.2726135253906
+        ],
+        "raw_label": "chair",
+        "confidence": 0.10219261050224304,
+        "raw_class_id": 62
+      },
+      {
+        "bbox_xyxy_px": [
+          807.2991333007812,
+          336.77093505859375,
+          817.7636108398438,
+          346.2069091796875
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.10201825201511383,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          433.84130859375,
+          360.2043762207031,
+          445.65826416015625,
+          398.3414306640625
+        ],
+        "raw_label": "person",
+        "confidence": 0.10168662667274475,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          948.3753662109375,
+          380.3862609863281,
+          1010.1849365234375,
+          389.4834289550781
+        ],
+        "raw_label": "bench",
+        "confidence": 0.10161708295345306,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          439.4532775878906,
+          361.6673889160156,
+          498.6317443847656,
+          383.3839416503906
+        ],
+        "raw_label": "car",
+        "confidence": 0.10082141309976578,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          429.12957763671875,
+          491.1541442871094,
+          508.41119384765625,
+          560.720947265625
+        ],
+        "raw_label": "frisbee",
+        "confidence": 0.10054530948400497,
+        "raw_class_id": 34
+      },
+      {
+        "bbox_xyxy_px": [
+          601.9569091796875,
+          358.8461608886719,
+          609.91259765625,
+          372.07965087890625
+        ],
+        "raw_label": "person",
+        "confidence": 0.10043289512395859,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          370.56689453125,
+          353.7645263671875,
+          406.4673156738281,
+          387.56268310546875
+        ],
+        "raw_label": "truck",
+        "confidence": 0.09978997707366943,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          591.3684692382812,
+          379.0963439941406,
+          685.2191772460938,
+          457.17120361328125
+        ],
+        "raw_label": "truck",
+        "confidence": 0.09906453639268875,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          445.7986755371094,
+          357.19512939453125,
+          455.7815246582031,
+          381.9400329589844
+        ],
+        "raw_label": "person",
+        "confidence": 0.09855829924345016,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          623.758056640625,
+          357.78900146484375,
+          637.5612182617188,
+          369.5062561035156
+        ],
+        "raw_label": "car",
+        "confidence": 0.09789305925369263,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          554.2084350585938,
+          360.4384765625,
+          564.05224609375,
+          380.63116455078125
+        ],
+        "raw_label": "person",
+        "confidence": 0.09739964455366135,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          650.0970458984375,
+          362.2986755371094,
+          658.1161499023438,
+          373.5362243652344
+        ],
+        "raw_label": "person",
+        "confidence": 0.09604334831237793,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          688.121826171875,
+          333.7484130859375,
+          696.7149658203125,
+          349.2729797363281
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.09568603336811066,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          599.9180908203125,
+          358.7400207519531,
+          608.6517944335938,
+          372.529296875
+        ],
+        "raw_label": "person",
+        "confidence": 0.09468763321638107,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          660.1099243164062,
+          351.17352294921875,
+          669.2196044921875,
+          371.63433837890625
+        ],
+        "raw_label": "person",
+        "confidence": 0.09449999779462814,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          645.4703369140625,
+          356.76739501953125,
+          652.2400512695312,
+          371.863037109375
+        ],
+        "raw_label": "car",
+        "confidence": 0.0925702378153801,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          1164.8577880859375,
+          375.092041015625,
+          1180.1939697265625,
+          388.7975769042969
+        ],
+        "raw_label": "person",
+        "confidence": 0.09209121018648148,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          420.87469482421875,
+          355.1209411621094,
+          432.1595764160156,
+          379.4614562988281
+        ],
+        "raw_label": "person",
+        "confidence": 0.09122202545404434,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          140.06362915039062,
+          412.579833984375,
+          243.71762084960938,
+          467.09375
+        ],
+        "raw_label": "bowl",
+        "confidence": 0.09052912145853043,
+        "raw_class_id": 51
+      },
+      {
+        "bbox_xyxy_px": [
+          571.7879638671875,
+          363.6585388183594,
+          582.28466796875,
+          380.0434265136719
+        ],
+        "raw_label": "person",
+        "confidence": 0.08784563839435577,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          693.10546875,
+          335.0555419921875,
+          702.825927734375,
+          352.591796875
+        ],
+        "raw_label": "person",
+        "confidence": 0.08780559152364731,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          137.82662963867188,
+          124.10749816894531,
+          311.79730224609375,
+          466.737548828125
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.08756601810455322,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          430.5967712402344,
+          355.7535400390625,
+          441.7574462890625,
+          395.30242919921875
+        ],
+        "raw_label": "person",
+        "confidence": 0.08694605529308319,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          608.012451171875,
+          380.4087219238281,
+          674.3554077148438,
+          404.2633972167969
+        ],
+        "raw_label": "chair",
+        "confidence": 0.08559492975473404,
+        "raw_class_id": 62
+      },
+      {
+        "bbox_xyxy_px": [
+          439.4532775878906,
+          361.6673889160156,
+          498.6317443847656,
+          383.3839416503906
+        ],
+        "raw_label": "truck",
+        "confidence": 0.08559484034776688,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          477.2393798828125,
+          362.07574462890625,
+          495.2085876464844,
+          382.69122314453125
+        ],
+        "raw_label": "truck",
+        "confidence": 0.0840696170926094,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          683.7673950195312,
+          350.5091247558594,
+          692.174560546875,
+          366.8252258300781
+        ],
+        "raw_label": "person",
+        "confidence": 0.08313317596912384,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          638.7738647460938,
+          354.6501159667969,
+          645.906982421875,
+          370.2618713378906
+        ],
+        "raw_label": "person",
+        "confidence": 0.0823005959391594,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "raw_label": "bench",
+        "confidence": 0.08214569836854935,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          477.2393798828125,
+          362.07574462890625,
+          495.2085876464844,
+          382.69122314453125
+        ],
+        "raw_label": "person",
+        "confidence": 0.08151963353157043,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          366.40045166015625,
+          75.22941589355469,
+          460.146728515625,
+          417.96282958984375
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.08139664679765701,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          607.6729736328125,
+          358.63079833984375,
+          615.8128662109375,
+          370.9330749511719
+        ],
+        "raw_label": "person",
+        "confidence": 0.0810043215751648,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          137.47003173828125,
+          1.6774964332580566,
+          320.33099365234375,
+          469.0129699707031
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.08068519085645676,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          488.56805419921875,
+          203.85386657714844,
+          534.6468505859375,
+          399.466064453125
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.07977449893951416,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          367.64520263671875,
+          354.9859924316406,
+          416.4150390625,
+          382.08868408203125
+        ],
+        "raw_label": "car",
+        "confidence": 0.0792459174990654,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          385.43084716796875,
+          378.3392333984375,
+          398.11151123046875,
+          403.26507568359375
+        ],
+        "raw_label": "fire hydrant",
+        "confidence": 0.07757797837257385,
+        "raw_class_id": 11
+      },
+      {
+        "bbox_xyxy_px": [
+          113.54606628417969,
+          75.8567123413086,
+          256.7362976074219,
+          469.82843017578125
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.07569542527198792,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          383.7525634765625,
+          376.3072204589844,
+          396.97674560546875,
+          403.8338928222656
+        ],
+        "raw_label": "person",
+        "confidence": 0.07557466626167297,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          624.45263671875,
+          379.2122497558594,
+          670.258056640625,
+          394.5595703125
+        ],
+        "raw_label": "car",
+        "confidence": 0.07536683231592178,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          262.01318359375,
+          356.16558837890625,
+          277.6110534667969,
+          377.78436279296875
+        ],
+        "raw_label": "bench",
+        "confidence": 0.0745503306388855,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          1050.68603515625,
+          380.2065734863281,
+          1130.1776123046875,
+          389.2138977050781
+        ],
+        "raw_label": "bench",
+        "confidence": 0.07388506829738617,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          140.06362915039062,
+          412.579833984375,
+          243.71762084960938,
+          467.09375
+        ],
+        "raw_label": "bench",
+        "confidence": 0.07377170026302338,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          872.021484375,
+          380.0645446777344,
+          923.300048828125,
+          388.8787536621094
+        ],
+        "raw_label": "bench",
+        "confidence": 0.07350597530603409,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          401.7367858886719,
+          355.3215026855469,
+          414.9566955566406,
+          383.38092041015625
+        ],
+        "raw_label": "person",
+        "confidence": 0.07300311326980591,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          687.4984130859375,
+          334.19488525390625,
+          704.943603515625,
+          384.6107177734375
+        ],
+        "raw_label": "person",
+        "confidence": 0.07291471213102341,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          672.1829833984375,
+          388.9487609863281,
+          696.8875732421875,
+          406.1138610839844
+        ],
+        "raw_label": "bench",
+        "confidence": 0.07261189818382263,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          138.64230346679688,
+          276.61248779296875,
+          246.29702758789062,
+          468.46148681640625
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.07176065444946289,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          587.4200439453125,
+          115.76927947998047,
+          638.217041015625,
+          128.33123779296875
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.07169807702302933,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          407.91717529296875,
+          374.91412353515625,
+          420.6756591796875,
+          401.2846374511719
+        ],
+        "raw_label": "bicycle",
+        "confidence": 0.07081911712884903,
+        "raw_class_id": 2
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "raw_label": "couch",
+        "confidence": 0.07058151811361313,
+        "raw_class_id": 63
+      },
+      {
+        "bbox_xyxy_px": [
+          404.76605224609375,
+          352.4158935546875,
+          422.3377685546875,
+          402.72369384765625
+        ],
+        "raw_label": "person",
+        "confidence": 0.06945515424013138,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          492.55657958984375,
+          243.46510314941406,
+          531.3502197265625,
+          389.35089111328125
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.06907817721366882,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          796.5552978515625,
+          337.4454650878906,
+          807.6527099609375,
+          347.6170959472656
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.06907504796981812,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          646.2623291015625,
+          379.1763000488281,
+          683.759765625,
+          401.6124267578125
+        ],
+        "raw_label": "car",
+        "confidence": 0.06884358823299408,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          610.0294799804688,
+          383.3560791015625,
+          634.0523681640625,
+          400.3111572265625
+        ],
+        "raw_label": "chair",
+        "confidence": 0.06879504770040512,
+        "raw_class_id": 62
+      },
+      {
+        "bbox_xyxy_px": [
+          592.256591796875,
+          380.1710205078125,
+          684.5699462890625,
+          456.75140380859375
+        ],
+        "raw_label": "bus",
+        "confidence": 0.06877606362104416,
+        "raw_class_id": 6
+      },
+      {
+        "bbox_xyxy_px": [
+          736.6043090820312,
+          130.63612365722656,
+          745.60009765625,
+          145.1218719482422
+        ],
+        "raw_label": "bird",
+        "confidence": 0.06872555613517761,
+        "raw_class_id": 16
+      },
+      {
+        "bbox_xyxy_px": [
+          787.66552734375,
+          339.1415710449219,
+          795.560791015625,
+          352.121826171875
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.06847843527793884,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          608.012451171875,
+          380.4087219238281,
+          674.3554077148438,
+          404.2633972167969
+        ],
+        "raw_label": "bench",
+        "confidence": 0.06806272268295288,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          638.3081665039062,
+          357.30133056640625,
+          645.893798828125,
+          369.9354553222656
+        ],
+        "raw_label": "car",
+        "confidence": 0.06797805428504944,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          121.04080200195312,
+          72.73194122314453,
+          249.75079345703125,
+          466.8411865234375
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.06778410077095032,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          514.4957275390625,
+          365.1845703125,
+          524.2858276367188,
+          381.79656982421875
+        ],
+        "raw_label": "person",
+        "confidence": 0.0670555979013443,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          450.0247497558594,
+          357.31683349609375,
+          457.9269104003906,
+          383.1634826660156
+        ],
+        "raw_label": "person",
+        "confidence": 0.06699766218662262,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          646.2623291015625,
+          379.1763000488281,
+          683.759765625,
+          401.6124267578125
+        ],
+        "raw_label": "bench",
+        "confidence": 0.06597654521465302,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          348.7443542480469,
+          350.0191650390625,
+          405.383544921875,
+          383.4010925292969
+        ],
+        "raw_label": "car",
+        "confidence": 0.06583329290151596,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          344.7366027832031,
+          353.0203857421875,
+          375.2552490234375,
+          383.28741455078125
+        ],
+        "raw_label": "car",
+        "confidence": 0.0657353475689888,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          1173.9346923828125,
+          376.4598083496094,
+          1183.1588134765625,
+          388.25274658203125
+        ],
+        "raw_label": "person",
+        "confidence": 0.06565619260072708,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          671.806884765625,
+          382.0469055175781,
+          707.6245727539062,
+          399.902587890625
+        ],
+        "raw_label": "bench",
+        "confidence": 0.0651790201663971,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          548.7128295898438,
+          431.2157287597656,
+          573.4099731445312,
+          450.47332763671875
+        ],
+        "raw_label": "frisbee",
+        "confidence": 0.06490698456764221,
+        "raw_class_id": 34
+      },
+      {
+        "bbox_xyxy_px": [
+          618.2156982421875,
+          382.02392578125,
+          641.1165771484375,
+          396.37225341796875
+        ],
+        "raw_label": "chair",
+        "confidence": 0.06473223119974136,
+        "raw_class_id": 62
+      },
+      {
+        "bbox_xyxy_px": [
+          79.49826049804688,
+          19.244291305541992,
+          245.98388671875,
+          469.08282470703125
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.06377626210451126,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          946.7171630859375,
+          380.3812561035156,
+          968.7676391601562,
+          391.8547668457031
+        ],
+        "raw_label": "bench",
+        "confidence": 0.06321015954017639,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          348.7443542480469,
+          350.0191650390625,
+          405.383544921875,
+          383.4010925292969
+        ],
+        "raw_label": "truck",
+        "confidence": 0.06320623308420181,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          240.286865234375,
+          366.7731018066406,
+          272.4242858886719,
+          381.1294860839844
+        ],
+        "raw_label": "bench",
+        "confidence": 0.06314413249492645,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          370.4412841796875,
+          176.334228515625,
+          457.6011657714844,
+          406.0726318359375
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.063140369951725,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          347.9405517578125,
+          352.0406494140625,
+          383.8791198730469,
+          411.3962707519531
+        ],
+        "raw_label": "car",
+        "confidence": 0.06296869367361069,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          638.7738647460938,
+          354.6501159667969,
+          645.906982421875,
+          370.2618713378906
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.0623917356133461,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          656.9420776367188,
+          365.483154296875,
+          666.2713012695312,
+          376.4123229980469
+        ],
+        "raw_label": "person",
+        "confidence": 0.06163856387138367,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          1169.269287109375,
+          368.61474609375,
+          1182.02685546875,
+          388.4536437988281
+        ],
+        "raw_label": "person",
+        "confidence": 0.06120796874165535,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          440.659423828125,
+          356.8886413574219,
+          450.3975830078125,
+          380.4220275878906
+        ],
+        "raw_label": "person",
+        "confidence": 0.060953881591558456,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          1178.6204833984375,
+          377.7001647949219,
+          1212.016845703125,
+          388.6156921386719
+        ],
+        "raw_label": "bench",
+        "confidence": 0.06074943020939827,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          687.4984130859375,
+          334.19488525390625,
+          704.943603515625,
+          384.6107177734375
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.060699641704559326,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          650.0970458984375,
+          362.2986755371094,
+          658.1161499023438,
+          373.5362243652344
+        ],
+        "raw_label": "car",
+        "confidence": 0.06033565476536751,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          270.4972839355469,
+          322.900146484375,
+          389.8311767578125,
+          416.54595947265625
+        ],
+        "raw_label": "truck",
+        "confidence": 0.05990325286984444,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          1258.706298828125,
+          373.96929931640625,
+          1271.5023193359375,
+          387.0752868652344
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05937616154551506,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          1105.9898681640625,
+          379.7190856933594,
+          1135.7366943359375,
+          386.666748046875
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05920620635151863,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          571.7879638671875,
+          363.6585388183594,
+          582.28466796875,
+          380.0434265136719
+        ],
+        "raw_label": "bicycle",
+        "confidence": 0.059178151190280914,
+        "raw_class_id": 2
+      },
+      {
+        "bbox_xyxy_px": [
+          399.6946716308594,
+          353.6554260253906,
+          423.56866455078125,
+          379.4408264160156
+        ],
+        "raw_label": "person",
+        "confidence": 0.05903121829032898,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          432.0337219238281,
+          357.7664794921875,
+          500.60870361328125,
+          384.63946533203125
+        ],
+        "raw_label": "truck",
+        "confidence": 0.05883369594812393,
+        "raw_class_id": 8
+      },
+      {
+        "bbox_xyxy_px": [
+          266.209716796875,
+          361.1086730957031,
+          278.308837890625,
+          377.9449768066406
+        ],
+        "raw_label": "person",
+        "confidence": 0.058539967983961105,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          567.9715576171875,
+          360.1885681152344,
+          578.573486328125,
+          381.0104064941406
+        ],
+        "raw_label": "bicycle",
+        "confidence": 0.058211300522089005,
+        "raw_class_id": 2
+      },
+      {
+        "bbox_xyxy_px": [
+          385.43084716796875,
+          378.3392333984375,
+          398.11151123046875,
+          403.26507568359375
+        ],
+        "raw_label": "bicycle",
+        "confidence": 0.057880084961652756,
+        "raw_class_id": 2
+      },
+      {
+        "bbox_xyxy_px": [
+          407.91717529296875,
+          374.91412353515625,
+          420.6756591796875,
+          401.2846374511719
+        ],
+        "raw_label": "fire hydrant",
+        "confidence": 0.05771761015057564,
+        "raw_class_id": 11
+      },
+      {
+        "bbox_xyxy_px": [
+          599.9180908203125,
+          358.7400207519531,
+          608.6517944335938,
+          372.529296875
+        ],
+        "raw_label": "car",
+        "confidence": 0.05729139596223831,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          662.592529296875,
+          386.04443359375,
+          685.5194702148438,
+          405.4244689941406
+        ],
+        "raw_label": "chair",
+        "confidence": 0.05707986652851105,
+        "raw_class_id": 62
+      },
+      {
+        "bbox_xyxy_px": [
+          637.3413696289062,
+          355.0888366699219,
+          645.9129638671875,
+          370.503662109375
+        ],
+        "raw_label": "car",
+        "confidence": 0.05704135820269585,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          59.4438362121582,
+          4.775898456573486,
+          327.6607666015625,
+          590.50146484375
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.05686008930206299,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          589.0051879882812,
+          118.12740325927734,
+          628.4429931640625,
+          128.4099578857422
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.056545186787843704,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          1106.639892578125,
+          380.0354919433594,
+          1136.7110595703125,
+          387.554443359375
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05551714822649956,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          1252.658935546875,
+          375.80328369140625,
+          1270.086181640625,
+          388.2604064941406
+        ],
+        "raw_label": "chair",
+        "confidence": 0.05531634762883186,
+        "raw_class_id": 62
+      },
+      {
+        "bbox_xyxy_px": [
+          597.99267578125,
+          359.2486877441406,
+          609.4849243164062,
+          373.1444091796875
+        ],
+        "raw_label": "person",
+        "confidence": 0.05522890016436577,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          368.1576843261719,
+          354.587890625,
+          387.9726867675781,
+          381.18768310546875
+        ],
+        "raw_label": "car",
+        "confidence": 0.05503563582897186,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          432.0337219238281,
+          357.7664794921875,
+          500.60870361328125,
+          384.63946533203125
+        ],
+        "raw_label": "car",
+        "confidence": 0.05446439981460571,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          514.459716796875,
+          365.4543151855469,
+          524.7540893554688,
+          382.2595520019531
+        ],
+        "raw_label": "person",
+        "confidence": 0.05421782657504082,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          662.592529296875,
+          386.04443359375,
+          685.5194702148438,
+          405.4244689941406
+        ],
+        "raw_label": "bench",
+        "confidence": 0.054176490753889084,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          624.45263671875,
+          379.2122497558594,
+          670.258056640625,
+          394.5595703125
+        ],
+        "raw_label": "bench",
+        "confidence": 0.053715914487838745,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          399.6946716308594,
+          353.6554260253906,
+          423.56866455078125,
+          379.4408264160156
+        ],
+        "raw_label": "car",
+        "confidence": 0.053632643073797226,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          594.1294555664062,
+          359.0055236816406,
+          603.9732055664062,
+          375.0538024902344
+        ],
+        "raw_label": "car",
+        "confidence": 0.053583934903144836,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          619.91259765625,
+          384.451904296875,
+          667.4571533203125,
+          404.2726135253906
+        ],
+        "raw_label": "person",
+        "confidence": 0.053537458181381226,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          692.14208984375,
+          331.4149169921875,
+          704.21728515625,
+          381.95367431640625
+        ],
+        "raw_label": "person",
+        "confidence": 0.05332063511013985,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          453.3743896484375,
+          361.12744140625,
+          461.48260498046875,
+          383.1881408691406
+        ],
+        "raw_label": "person",
+        "confidence": 0.053263239562511444,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          440.5594482421875,
+          358.8021240234375,
+          448.8992919921875,
+          383.2340087890625
+        ],
+        "raw_label": "person",
+        "confidence": 0.05286819115281105,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          403.38031005859375,
+          380.98760986328125,
+          421.80401611328125,
+          401.332763671875
+        ],
+        "raw_label": "bicycle",
+        "confidence": 0.05261674150824547,
+        "raw_class_id": 2
+      },
+      {
+        "bbox_xyxy_px": [
+          929.4232177734375,
+          380.5281677246094,
+          983.1320190429688,
+          390.53302001953125
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05250939726829529,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          683.7673950195312,
+          350.5091247558594,
+          692.174560546875,
+          366.8252258300781
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.0523415207862854,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          592.0116577148438,
+          358.2727355957031,
+          601.221435546875,
+          374.6140441894531
+        ],
+        "raw_label": "car",
+        "confidence": 0.05202470347285271,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          607.6729736328125,
+          358.63079833984375,
+          615.8128662109375,
+          370.9330749511719
+        ],
+        "raw_label": "car",
+        "confidence": 0.051986124366521835,
+        "raw_class_id": 3
+      },
+      {
+        "bbox_xyxy_px": [
+          868.1592407226562,
+          380.108642578125,
+          909.3892822265625,
+          389.7890319824219
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05171571299433708,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          668.8604125976562,
+          356.0716247558594,
+          675.7314453125,
+          373.33721923828125
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.05152174457907677,
+        "raw_class_id": 10
+      },
+      {
+        "bbox_xyxy_px": [
+          437.5498046875,
+          359.3215637207031,
+          488.1790771484375,
+          382.43896484375
+        ],
+        "raw_label": "person",
+        "confidence": 0.05128668621182442,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          382.01605224609375,
+          355.162841796875,
+          402.0560302734375,
+          380.1515808105469
+        ],
+        "raw_label": "person",
+        "confidence": 0.05116746947169304,
+        "raw_class_id": 1
+      },
+      {
+        "bbox_xyxy_px": [
+          777.6156005859375,
+          379.4364318847656,
+          797.5174560546875,
+          386.86956787109375
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05110915005207062,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          828.1986083984375,
+          379.3871765136719,
+          861.01416015625,
+          387.8018493652344
+        ],
+        "raw_label": "bench",
+        "confidence": 0.0510176420211792,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          370.56689453125,
+          353.7645263671875,
+          406.4673156738281,
+          387.56268310546875
+        ],
+        "raw_label": "bus",
+        "confidence": 0.05076984316110611,
+        "raw_class_id": 6
+      },
+      {
+        "bbox_xyxy_px": [
+          350.35546875,
+          365.7427062988281,
+          367.7030944824219,
+          385.0632019042969
+        ],
+        "raw_label": "potted plant",
+        "confidence": 0.05075652524828911,
+        "raw_class_id": 64
+      },
+      {
+        "bbox_xyxy_px": [
+          682.1053466796875,
+          362.2259216308594,
+          706.72998046875,
+          385.64544677734375
+        ],
+        "raw_label": "bench",
+        "confidence": 0.05025872960686684,
+        "raw_class_id": 15
+      },
+      {
+        "bbox_xyxy_px": [
+          660.1099243164062,
+          351.17352294921875,
+          669.2196044921875,
+          371.63433837890625
+        ],
+        "raw_label": "traffic light",
+        "confidence": 0.05011292174458504,
+        "raw_class_id": 10
+      }
+    ],
+    "diagnostics": {
+      "raw_detection_count": 175,
+      "candidate_count": 36,
+      "rejected_by_class": 139,
+      "rejected_by_confidence": 0,
+      "rejected_malformed": 0,
+      "withheld_due_to_failure": 0,
+      "issues": [],
+      "inference_start_monotonic_s": 182.084363903,
+      "inference_end_monotonic_s": 182.114444903,
+      "processing_duration_s": 0.030080999999995583
+    }
+  },
+  "downstream": {
+    "association": {
+      "camera_frame": 11692,
+      "camera_timestamp_s": 50.613079734146595,
+      "camera_sensor_id": "141",
+      "camera_config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-rgb-141",
+      "status": "SUCCESS",
+      "reason": null,
+      "input_confidence_threshold": 0.1,
+      "candidates": [
+        {
+          "raw_detection_index": 0,
+          "bbox_xyxy_px": [
+            591.3684692382812,
+            379.0963439941406,
+            685.2191772460938,
+            457.17120361328125
+          ],
+          "confidence": 0.7194652557373047
+        },
+        {
+          "raw_detection_index": 5,
+          "bbox_xyxy_px": [
+            592.256591796875,
+            380.1710205078125,
+            684.5699462890625,
+            456.75140380859375
+          ],
+          "confidence": 0.2494077980518341
+        },
+        {
+          "raw_detection_index": 11,
+          "bbox_xyxy_px": [
+            370.56689453125,
+            353.7645263671875,
+            406.4673156738281,
+            387.56268310546875
+          ],
+          "confidence": 0.1902674436569214
+        },
+        {
+          "raw_detection_index": 15,
+          "bbox_xyxy_px": [
+            437.5498046875,
+            359.3215637207031,
+            488.1790771484375,
+            382.43896484375
+          ],
+          "confidence": 0.175466388463974
+        },
+        {
+          "raw_detection_index": 23,
+          "bbox_xyxy_px": [
+            592.256591796875,
+            380.1710205078125,
+            684.5699462890625,
+            456.75140380859375
+          ],
+          "confidence": 0.14609064161777496
+        },
+        {
+          "raw_detection_index": 24,
+          "bbox_xyxy_px": [
+            608.012451171875,
+            380.4087219238281,
+            674.3554077148438,
+            404.2633972167969
+          ],
+          "confidence": 0.14198128879070282
+        },
+        {
+          "raw_detection_index": 33,
+          "bbox_xyxy_px": [
+            477.2393798828125,
+            362.07574462890625,
+            495.2085876464844,
+            382.69122314453125
+          ],
+          "confidence": 0.12189784646034241
+        },
+        {
+          "raw_detection_index": 35,
+          "bbox_xyxy_px": [
+            437.5498046875,
+            359.3215637207031,
+            488.1790771484375,
+            382.43896484375
+          ],
+          "confidence": 0.1138310357928276
+        },
+        {
+          "raw_detection_index": 51,
+          "bbox_xyxy_px": [
+            439.4532775878906,
+            361.6673889160156,
+            498.6317443847656,
+            383.3839416503906
+          ],
+          "confidence": 0.10082141309976578
+        }
+      ],
+      "points": [
+        {
+          "radar_detection_index": 0,
+          "raw": {
+            "depth_m": 11.421161651611328,
+            "azimuth_rad": 0.033887073397636414,
+            "altitude_rad": -0.013682262971997261,
+            "velocity_mps": 0.9534288644790649
+          },
+          "radar_local_xyz_m": [
+            11.413536211480482,
+            0.38691945488648066,
+            -0.15626246155524084
+          ],
+          "camera_local_xyz_m": [
+            12.45343804024635,
+            0.38691945488648066,
+            -1.3562624615552408
+          ],
+          "pixel_uv": [
+            659.8843444137334,
+            429.700268519438
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 1,
+          "raw": {
+            "depth_m": 11.543072700500488,
+            "azimuth_rad": -0.04817775636911392,
+            "altitude_rad": -0.06890588998794556,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            11.502318245790747,
+            -0.5545850342765662,
+            -0.7947564289424687
+          ],
+          "camera_local_xyz_m": [
+            12.542220074556615,
+            -0.5545850342765662,
+            -1.9947564289424686
+          ],
+          "pixel_uv": [
+            611.7008296914652,
+            461.78773031682044
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 2,
+          "raw": {
+            "depth_m": 11.477314949035645,
+            "azimuth_rad": -0.04374624043703079,
+            "altitude_rad": -0.0012991256080567837,
+            "velocity_mps": 0.9531553983688354
+          },
+          "radar_local_xyz_m": [
+            11.466324762974459,
+            -0.5019288268799565,
+            -0.014910469567889783
+          ],
+          "camera_local_xyz_m": [
+            12.506226591740328,
+            -0.5019288268799565,
+            -1.2149104695678896
+          ],
+          "pixel_uv": [
+            614.3140389431829,
+            422.1724462466539
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 3,
+          "raw": {
+            "depth_m": 11.834491729736328,
+            "azimuth_rad": 0.06833778321743011,
+            "altitude_rad": -0.042066290974617004,
+            "velocity_mps": 0.9509912133216858
+          },
+          "radar_local_xyz_m": [
+            11.796423616228237,
+            0.8073986961066023,
+            -0.49768636028692265
+          ],
+          "camera_local_xyz_m": [
+            12.836325444994106,
+            0.8073986961066023,
+            -1.6976863602869225
+          ],
+          "pixel_uv": [
+            680.2556921544663,
+            444.64410436145107
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 4,
+          "raw": {
+            "depth_m": 48.487274169921875,
+            "azimuth_rad": 0.18060795962810516,
+            "altitude_rad": 0.007098339032381773,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            47.69741089240864,
+            8.709437026533685,
+            0.3441762204960669
+          ],
+          "camera_local_xyz_m": [
+            48.73731272117451,
+            8.709437026533685,
+            -0.855823779503933
+          ],
+          "pixel_uv": [
+            754.3690405925859,
+            371.23835493384826
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 5,
+          "raw": {
+            "depth_m": 11.417473793029785,
+            "azimuth_rad": 0.011440858244895935,
+            "altitude_rad": -0.02741914428770542,
+            "velocity_mps": 0.9536425471305847
+          },
+          "radar_local_xyz_m": [
+            11.412435233397957,
+            0.13057375085773193,
+            -0.31301813622503355
+          ],
+          "camera_local_xyz_m": [
+            12.452337062163826,
+            0.13057375085773193,
+            -1.5130181362250334
+          ],
+          "pixel_uv": [
+            646.7109651892467,
+            437.76304177681453
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 6,
+          "raw": {
+            "depth_m": 55.78422546386719,
+            "azimuth_rad": -0.07657304406166077,
+            "altitude_rad": -0.014247454702854156,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            55.61511674537787,
+            -4.2669617254634185,
+            -0.7947563368665718
+          ],
+          "camera_local_xyz_m": [
+            56.65501857414374,
+            -4.2669617254634185,
+            -1.9947563368665717
+          ],
+          "pixel_uv": [
+            591.7985242433069,
+            382.5336446395102
+          ],
+          "status": "UNIQUE",
+          "candidate_indices": [
+            0
+          ]
+        },
+        {
+          "radar_detection_index": 7,
+          "raw": {
+            "depth_m": 11.453910827636719,
+            "azimuth_rad": 0.03189512714743614,
+            "altitude_rad": 0.005673122126609087,
+            "velocity_mps": 0.9535687565803528
+          },
+          "radar_local_xyz_m": [
+            11.447901070832394,
+            0.3652561268737415,
+            0.06497908639993731
+          ],
+          "camera_local_xyz_m": [
+            12.487802899598263,
+            0.3652561268737415,
+            -1.1350209136000626
+          ],
+          "pixel_uv": [
+            658.7193794680019,
+            418.16983103788493
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 8,
+          "raw": {
+            "depth_m": 32.48923873901367,
+            "azimuth_rad": -0.07765776664018631,
+            "altitude_rad": -0.024464577436447144,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            32.38162819966032,
+            -2.519752277974214,
+            -0.7947562124538474
+          ],
+          "camera_local_xyz_m": [
+            33.42153002842619,
+            -2.519752277974214,
+            -1.9947562124538474
+          ],
+          "pixel_uv": [
+            591.7484251459497,
+            398.19825049555277
+          ],
+          "status": "UNIQUE",
+          "candidate_indices": [
+            0
+          ]
+        },
+        {
+          "radar_detection_index": 9,
+          "raw": {
+            "depth_m": 55.78194046020508,
+            "azimuth_rad": -0.0928131714463234,
+            "altitude_rad": -0.01424803864210844,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            55.5362145367839,
+            -5.169344133488508,
+            -0.7947563524404072
+          ],
+          "camera_local_xyz_m": [
+            56.57611636554977,
+            -5.169344133488508,
+            -1.9947563524404073
+          ],
+          "pixel_uv": [
+            581.5233766832539,
+            382.56507069720385
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 10,
+          "raw": {
+            "depth_m": 11.698102951049805,
+            "azimuth_rad": -0.0037186413537710905,
+            "altitude_rad": 0.03025808185338974,
+            "velocity_mps": 0.9536310434341431
+          },
+          "radar_local_xyz_m": [
+            11.692667406372133,
+            -0.0434810369762588,
+            0.35390814732978315
+          ],
+          "camera_local_xyz_m": [
+            12.732569235138001,
+            -0.0434810369762588,
+            -0.8460918526702168
+          ],
+          "pixel_uv": [
+            637.8144345299919,
+            402.5286346933475
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23,
+            24
+          ]
+        },
+        {
+          "radar_detection_index": 11,
+          "raw": {
+            "depth_m": 11.409255027770996,
+            "azimuth_rad": 0.011672950349748135,
+            "altitude_rad": 0.0018100745510309935,
+            "velocity_mps": 0.9540022015571594
+          },
+          "radar_local_xyz_m": [
+            11.408459047582767,
+            0.13317642485873216,
+            0.020651590894944647
+          ],
+          "camera_local_xyz_m": [
+            12.448360876348636,
+            0.13317642485873216,
+            -1.1793484091050552
+          ],
+          "pixel_uv": [
+            646.8469184622955,
+            420.63312184829823
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 12,
+          "raw": {
+            "depth_m": 10.904715538024902,
+            "azimuth_rad": 0.007176254875957966,
+            "altitude_rad": -0.07294659316539764,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            10.875435244200093,
+            0.07804623496212007,
+            -0.794756566289601
+          ],
+          "camera_local_xyz_m": [
+            11.915337072965961,
+            0.07804623496212007,
+            -1.994756566289601
+          ],
+          "pixel_uv": [
+            644.1920417416545,
+            467.14293641946995
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 13,
+          "raw": {
+            "depth_m": 10.705527305603027,
+            "azimuth_rad": -0.08422119915485382,
+            "altitude_rad": -0.07430630177259445,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            10.638144879301697,
+            -0.8980817509259572,
+            -0.7947563064568179
+          ],
+          "camera_local_xyz_m": [
+            11.678046708067566,
+            -0.8980817509259572,
+            -1.994756306456818
+          ],
+          "pixel_uv": [
+            590.7818100953867,
+            469.31999743162675
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 14,
+          "raw": {
+            "depth_m": 12.243467330932617,
+            "azimuth_rad": 0.06972642987966537,
+            "altitude_rad": -0.05690557882189751,
+            "velocity_mps": 0.9501985907554626
+          },
+          "radar_local_xyz_m": [
+            12.193946728041256,
+            0.851620948841344,
+            -0.6963456302733293
+          ],
+          "camera_local_xyz_m": [
+            13.233848556807125,
+            0.851620948841344,
+            -1.8963456302733293
+          ],
+          "pixel_uv": [
+            681.1851023471255,
+            451.7088629331985
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 15,
+          "raw": {
+            "depth_m": 11.392614364624023,
+            "azimuth_rad": 0.006757020950317383,
+            "altitude_rad": -0.0028439213056117296,
+            "velocity_mps": 0.9540425539016724
+          },
+          "radar_local_xyz_m": [
+            11.392308217410712,
+            0.076979236856611,
+            -0.032399655043998964
+          ],
+          "camera_local_xyz_m": [
+            12.43221004617658,
+            0.076979236856611,
+            -1.232399655043999
+          ],
+          "pixel_uv": [
+            643.96282812189,
+            423.4429257789711
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 16,
+          "raw": {
+            "depth_m": 20.26577377319336,
+            "azimuth_rad": -0.11520182341337204,
+            "altitude_rad": -0.03922674059867859,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            20.115957715182574,
+            -2.327701463113081,
+            -0.7947563940351293
+          ],
+          "camera_local_xyz_m": [
+            21.155859543948445,
+            -2.327701463113081,
+            -1.9947563940351292
+          ],
+          "pixel_uv": [
+            569.5831524454177,
+            420.3447044791741
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 17,
+          "raw": {
+            "depth_m": 49.39679718017578,
+            "azimuth_rad": 0.25941798090934753,
+            "altitude_rad": -0.008321989327669144,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            47.74229943964208,
+            12.670731364956733,
+            -0.4110748740496958
+          ],
+          "camera_local_xyz_m": [
+            48.78220126840795,
+            12.670731364956733,
+            -1.6110748740496956
+          ],
+          "pixel_uv": [
+            806.234156366863,
+            381.13655990467885
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 18,
+          "raw": {
+            "depth_m": 11.45921802520752,
+            "azimuth_rad": -0.039060406386852264,
+            "altitude_rad": 0.000306011555949226,
+            "velocity_mps": 0.9533414840698242
+          },
+          "radar_local_xyz_m": [
+            11.450476848070762,
+            -0.447487881870046,
+            0.003506653083126208
+          ],
+          "camera_local_xyz_m": [
+            12.490378676836631,
+            -0.447487881870046,
+            -1.1964933469168737
+          ],
+          "pixel_uv": [
+            617.0709718410745,
+            421.30764821781514
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 19,
+          "raw": {
+            "depth_m": 11.468758583068848,
+            "azimuth_rad": -0.034315384924411774,
+            "altitude_rad": 0.007772872690111399,
+            "velocity_mps": 0.9534801840782166
+          },
+          "radar_local_xyz_m": [
+            11.461660500870785,
+            -0.3934657453770937,
+            0.08914430272676352
+          ],
+          "camera_local_xyz_m": [
+            12.501562329636654,
+            -0.3934657453770937,
+            -1.1108556972732364
+          ],
+          "pixel_uv": [
+            619.8570714282349,
+            416.8687038874712
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 20,
+          "raw": {
+            "depth_m": 11.631692886352539,
+            "azimuth_rad": 0.062338195741176605,
+            "altitude_rad": 0.00026177390827797353,
+            "velocity_mps": 0.9522147178649902
+          },
+          "radar_local_xyz_m": [
+            11.609099132750632,
+            0.7246291859545032,
+            0.003044873671974318
+          ],
+          "camera_local_xyz_m": [
+            12.649000961516501,
+            0.7246291859545032,
+            -1.1969551263280256
+          ],
+          "pixel_uv": [
+            676.6639768960284,
+            420.5621964280485
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 21,
+          "raw": {
+            "depth_m": 50.516845703125,
+            "azimuth_rad": -0.22265470027923584,
+            "altitude_rad": -0.014149341732263565,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            49.26488912709505,
+            -11.153991329242611,
+            -0.7147562630373108
+          ],
+          "camera_local_xyz_m": [
+            50.30479095586092,
+            -11.153991329242611,
+            -1.9147562630373107
+          ],
+          "pixel_uv": [
+            498.0939446308628,
+            384.36038367437254
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 22,
+          "raw": {
+            "depth_m": 11.738840103149414,
+            "azimuth_rad": -0.04493759572505951,
+            "altitude_rad": 0.026458926498889923,
+            "velocity_mps": 0.9527773857116699
+          },
+          "radar_local_xyz_m": [
+            11.722884818682834,
+            -0.5271531486548556,
+            0.3105608685390989
+          ],
+          "camera_local_xyz_m": [
+            12.762786647448703,
+            -0.5271531486548556,
+            -0.8894391314609011
+          ],
+          "pixel_uv": [
+            613.5654896960492,
+            404.601626577278
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 23,
+          "raw": {
+            "depth_m": 11.477213859558105,
+            "azimuth_rad": 0.015227165073156357,
+            "altitude_rad": 0.02186145819723606,
+            "velocity_mps": 0.9537340402603149
+          },
+          "radar_local_xyz_m": [
+            11.473141107137453,
+            0.17471691742472148,
+            0.2508886456399463
+          ],
+          "camera_local_xyz_m": [
+            12.513042935903322,
+            0.17471691742472148,
+            -0.9491113543600536
+          ],
+          "pixel_uv": [
+            648.9361818483802,
+            408.5438489983559
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 24,
+          "raw": {
+            "depth_m": 11.984561920166016,
+            "azimuth_rad": 0.04360836371779442,
+            "altitude_rad": -0.044803157448768616,
+            "velocity_mps": 0.9521964192390442
+          },
+          "radar_local_xyz_m": [
+            11.961153271339501,
+            0.5219372184501002,
+            -0.5367665952853515
+          ],
+          "camera_local_xyz_m": [
+            13.00105510010537,
+            0.5219372184501002,
+            -1.7367665952853515
+          ],
+          "pixel_uv": [
+            665.6932854476831,
+            445.49541651997276
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 25,
+          "raw": {
+            "depth_m": 11.391227722167969,
+            "azimuth_rad": -0.015972265973687172,
+            "altitude_rad": -0.009593041613698006,
+            "velocity_mps": 0.953901469707489
+          },
+          "radar_local_xyz_m": [
+            11.389250650089325,
+            -0.18192761160393486,
+            -0.10927484552256897
+          ],
+          "camera_local_xyz_m": [
+            12.429152478855194,
+            -0.18192761160393486,
+            -1.309274845522569
+          ],
+          "pixel_uv": [
+            630.6322115184765,
+            427.4169781535759
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 26,
+          "raw": {
+            "depth_m": 11.405863761901855,
+            "azimuth_rad": 0.023838993161916733,
+            "altitude_rad": -0.003365292213857174,
+            "velocity_mps": 0.9537913203239441
+          },
+          "radar_local_xyz_m": [
+            11.402558384528247,
+            0.271877015659851,
+            -0.038383992059137
+          ],
+          "camera_local_xyz_m": [
+            12.442460213294115,
+            0.271877015659851,
+            -1.2383839920591369
+          ],
+          "pixel_uv": [
+            653.9844763044847,
+            423.6984761318371
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 27,
+          "raw": {
+            "depth_m": 11.453489303588867,
+            "azimuth_rad": 0.026794053614139557,
+            "altitude_rad": 0.009718368761241436,
+            "velocity_mps": 0.9536826610565186
+          },
+          "radar_local_xyz_m": [
+            11.448837523845617,
+            0.30683419755100705,
+            0.11130748053202773
+          ],
+          "camera_local_xyz_m": [
+            12.488739352611486,
+            0.30683419755100705,
+            -1.0886925194679722
+          ],
+          "pixel_uv": [
+            655.7240759766182,
+            415.7913167043401
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 28,
+          "raw": {
+            "depth_m": 11.414731979370117,
+            "azimuth_rad": 0.005359991453588009,
+            "altitude_rad": -0.025930332019925117,
+            "velocity_mps": 0.953729510307312
+          },
+          "radar_local_xyz_m": [
+            11.410730749248577,
+            0.06116200501440002,
+            -0.2959546217757288
+          ],
+          "camera_local_xyz_m": [
+            12.450632578014446,
+            0.06116200501440002,
+            -1.4959546217757287
+          ],
+          "pixel_uv": [
+            643.1439112000089,
+            436.89657147437475
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 29,
+          "raw": {
+            "depth_m": 11.423304557800293,
+            "azimuth_rad": -0.0030297066550701857,
+            "altitude_rad": 0.00907412450760603,
+            "velocity_mps": 0.9540268778800964
+          },
+          "radar_local_xyz_m": [
+            11.422781839331996,
+            -0.034607784047799246,
+            0.103655065343673
+          ],
+          "camera_local_xyz_m": [
+            12.462683668097865,
+            -0.034607784047799246,
+            -1.096344934656327
+          ],
+          "pixel_uv": [
+            638.2227758979963,
+            416.3009362081595
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 30,
+          "raw": {
+            "depth_m": 52.076683044433594,
+            "azimuth_rad": -0.08840297162532806,
+            "altitude_rad": -0.015261863358318806,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            51.86728250694017,
+            -4.597203995138589,
+            -0.7947563669055098
+          ],
+          "camera_local_xyz_m": [
+            52.90718433570604,
+            -4.597203995138589,
+            -1.9947563669055097
+          ],
+          "pixel_uv": [
+            584.3892054769005,
+            384.1298812410613
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 31,
+          "raw": {
+            "depth_m": 24.64897918701172,
+            "azimuth_rad": 0.0843755230307579,
+            "altitude_rad": -0.028064340353012085,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            24.55161867652845,
+            2.0764856663256226,
+            -0.69166653932412
+          ],
+          "camera_local_xyz_m": [
+            25.59152050529432,
+            2.0764856663256226,
+            -1.8916665393241199
+          ],
+          "pixel_uv": [
+            691.9293422277691,
+            407.30733310343857
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 32,
+          "raw": {
+            "depth_m": 51.298500061035156,
+            "azimuth_rad": -0.126479834318161,
+            "altitude_rad": 0.0019255945226177573,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            50.88863755155155,
+            -6.470928771098021,
+            0.09878004969135035
+          ],
+          "camera_local_xyz_m": [
+            51.92853938031742,
+            -6.470928771098021,
+            -1.1012199503086495
+          ],
+          "pixel_uv": [
+            560.2482014144142,
+            373.57212770873105
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 33,
+          "raw": {
+            "depth_m": 38.3990364074707,
+            "azimuth_rad": -0.14102214574813843,
+            "altitude_rad": -0.020698780193924904,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            38.00969936043084,
+            -5.3960275870584935,
+            -0.7947564605763263
+          ],
+          "camera_local_xyz_m": [
+            39.04960118919671,
+            -5.3960275870584935,
+            -1.9947564605763262
+          ],
+          "pixel_uv": [
+            551.5622810336702,
+            392.69288535325785
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 34,
+          "raw": {
+            "depth_m": 11.406143188476562,
+            "azimuth_rad": 0.005371100269258022,
+            "altitude_rad": 0.002465927740558982,
+            "velocity_mps": 0.9540525078773499
+          },
+          "radar_local_xyz_m": [
+            11.405943983849557,
+            0.06126305792415868,
+            0.02812669639576454
+          ],
+          "camera_local_xyz_m": [
+            12.445845812615426,
+            0.06126305792415868,
+            -1.1718733036042355
+          ],
+          "pixel_uv": [
+            643.1503167933929,
+            420.26098391372426
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 35,
+          "raw": {
+            "depth_m": 11.421561241149902,
+            "azimuth_rad": -0.024485372006893158,
+            "altitude_rad": 0.001180327613838017,
+            "velocity_mps": 0.9537826180458069
+          },
+          "radar_local_xyz_m": [
+            11.418129654518637,
+            -0.2796330375667406,
+            0.013481180995800552
+          ],
+          "camera_local_xyz_m": [
+            12.458031483284506,
+            -0.2796330375667406,
+            -1.1865188190041995
+          ],
+          "pixel_uv": [
+            625.6345567690337,
+            420.9544168500113
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 36,
+          "raw": {
+            "depth_m": 11.47683334350586,
+            "azimuth_rad": -0.024792632088065147,
+            "altitude_rad": 0.01740918681025505,
+            "velocity_mps": 0.9536343812942505
+          },
+          "radar_local_xyz_m": [
+            11.471567645484665,
+            -0.2844686437135733,
+            0.1997922431453649
+          ],
+          "camera_local_xyz_m": [
+            12.511469474250534,
+            -0.2844686437135733,
+            -1.000207756854635
+          ],
+          "pixel_uv": [
+            625.4485572337144,
+            411.16369149958
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 37,
+          "raw": {
+            "depth_m": 11.402813911437988,
+            "azimuth_rad": -0.003686444601044059,
+            "altitude_rad": 0.0016213422641158104,
+            "velocity_mps": 0.9540613293647766
+          },
+          "radar_local_xyz_m": [
+            11.402721442652128,
+            -0.0420356913195601,
+            0.01848785602446545
+          ],
+          "camera_local_xyz_m": [
+            12.442623271417997,
+            -0.0420356913195601,
+            -1.1815121439755345
+          ],
+          "pixel_uv": [
+            637.83784802789,
+            420.7723753785376
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 38,
+          "raw": {
+            "depth_m": 60.10655212402344,
+            "azimuth_rad": -0.24574235081672668,
+            "altitude_rad": 0.004928062669932842,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            58.30006278643421,
+            -14.622330469519225,
+            0.2962076567973074
+          ],
+          "camera_local_xyz_m": [
+            59.33996461520008,
+            -14.622330469519225,
+            -0.9037923432026926
+          ],
+          "pixel_uv": [
+            482.29361171383044,
+            369.7476819105072
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            15,
+            33,
+            35,
+            51
+          ]
+        },
+        {
+          "radar_detection_index": 39,
+          "raw": {
+            "depth_m": 51.21609115600586,
+            "azimuth_rad": -0.12575100362300873,
+            "altitude_rad": -0.004487155470997095,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            50.81116488214054,
+            -6.423449403633412,
+            -0.2298137924318523
+          ],
+          "camera_local_xyz_m": [
+            51.85106671090641,
+            -6.423449403633412,
+            -1.4298137924318524
+          ],
+          "pixel_uv": [
+            560.715081114027,
+            377.64825461081415
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 40,
+          "raw": {
+            "depth_m": 10.2970552444458,
+            "azimuth_rad": 0.10188553482294083,
+            "altitude_rad": -0.07725971937179565,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            10.213099018403234,
+            1.044182661086097,
+            -0.7947563889311269
+          ],
+          "camera_local_xyz_m": [
+            11.253000847169103,
+            1.044182661086097,
+            -1.9947563889311268
+          ],
+          "pixel_uv": [
+            699.3865505007244,
+            473.4492129036927
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 41,
+          "raw": {
+            "depth_m": 16.990739822387695,
+            "azimuth_rad": -0.002888711867853999,
+            "altitude_rad": -0.046792928129434586,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            16.972071126819237,
+            -0.0490275596588916,
+            -0.7947563630784197
+          ],
+          "camera_local_xyz_m": [
+            18.011972955585108,
+            -0.0490275596588916,
+            -1.9947563630784195
+          ],
+          "pixel_uv": [
+            638.2579566236823,
+            430.87752549474766
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 42,
+          "raw": {
+            "depth_m": 51.834720611572266,
+            "azimuth_rad": -0.11761737614870071,
+            "altitude_rad": -0.01533310953527689,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            51.47054588330301,
+            -6.081901821653376,
+            -0.7947563062495522
+          ],
+          "camera_local_xyz_m": [
+            52.51044771206888,
+            -6.081901821653376,
+            -1.9947563062495521
+          ],
+          "pixel_uv": [
+            565.8734721287943,
+            384.312191032915
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 43,
+          "raw": {
+            "depth_m": 11.488282203674316,
+            "azimuth_rad": -0.03370361402630806,
+            "altitude_rad": 0.013028793968260288,
+            "velocity_mps": 0.9534487724304199
+          },
+          "radar_local_xyz_m": [
+            11.48078336105615,
+            -0.38709047191235263,
+            0.14967422727685953
+          ],
+          "camera_local_xyz_m": [
+            12.520685189822018,
+            -0.38709047191235263,
+            -1.0503257727231405
+          ],
+          "pixel_uv": [
+            620.2137104904378,
+            413.6878361169278
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 44,
+          "raw": {
+            "depth_m": 11.401664733886719,
+            "azimuth_rad": -0.010580101981759071,
+            "altitude_rad": -0.0007138080545701087,
+            "velocity_mps": 0.9540150165557861
+          },
+          "radar_local_xyz_m": [
+            11.401023692348728,
+            -0.12062849438832651,
+            -0.00813859943142376
+          ],
+          "camera_local_xyz_m": [
+            12.440925521114597,
+            -0.12062849438832651,
+            -1.2081385994314238
+          ],
+          "pixel_uv": [
+            633.794494125256,
+            422.15041656859296
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 45,
+          "raw": {
+            "depth_m": 9.494549751281738,
+            "azimuth_rad": 0.03985368832945824,
+            "altitude_rad": -0.083804652094841,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            9.453715387977114,
+            0.37696502768524276,
+            -0.7947563844292955
+          ],
+          "camera_local_xyz_m": [
+            10.493617216742983,
+            0.37696502768524276,
+            -1.9947563844292955
+          ],
+          "pixel_uv": [
+            662.9908917712016,
+            481.65910568929587
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 46,
+          "raw": {
+            "depth_m": 12.070340156555176,
+            "azimuth_rad": 0.004721459466964006,
+            "altitude_rad": 0.037857744842767715,
+            "velocity_mps": 0.9533812999725342
+          },
+          "radar_local_xyz_m": [
+            12.061557089988513,
+            0.05694857607877536,
+            0.45684671343773997
+          ],
+          "camera_local_xyz_m": [
+            13.101458918754382,
+            0.05694857607877536,
+            -0.7431532865622601
+          ],
+          "pixel_uv": [
+            642.7819106953228,
+            396.3026824988942
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23,
+            24
+          ]
+        },
+        {
+          "radar_detection_index": 47,
+          "raw": {
+            "depth_m": 12.163458824157715,
+            "azimuth_rad": 0.031656861305236816,
+            "altitude_rad": 0.03803526237607002,
+            "velocity_mps": 0.9529076218605042
+          },
+          "radar_local_xyz_m": [
+            12.148571631132413,
+            0.38471417041976463,
+            0.4625288069981831
+          ],
+          "camera_local_xyz_m": [
+            13.188473459898281,
+            0.38471417041976463,
+            -0.737471193001817
+          ],
+          "pixel_uv": [
+            658.6691105545545,
+            395.7874294516572
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23,
+            24
+          ]
+        },
+        {
+          "radar_detection_index": 48,
+          "raw": {
+            "depth_m": 11.697549819946289,
+            "azimuth_rad": 0.03439174219965935,
+            "altitude_rad": 0.027650918811559677,
+            "velocity_mps": 0.9531447291374207
+          },
+          "radar_local_xyz_m": [
+            11.686163729913318,
+            0.40206606296842806,
+            0.32340678532303435
+          ],
+          "camera_local_xyz_m": [
+            12.726065558679187,
+            0.40206606296842806,
+            -0.8765932146769657
+          ],
+          "pixel_uv": [
+            660.2200970216046,
+            404.0842972878324
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23,
+            24
+          ]
+        },
+        {
+          "radar_detection_index": 49,
+          "raw": {
+            "depth_m": 11.454859733581543,
+            "azimuth_rad": -0.012779629789292812,
+            "altitude_rad": 0.016366014257073402,
+            "velocity_mps": 0.953866183757782
+          },
+          "radar_local_xyz_m": [
+            11.452390436458503,
+            -0.14636527814104117,
+            0.18746202894541916
+          ],
+          "camera_local_xyz_m": [
+            12.492292265224371,
+            -0.14636527814104117,
+            -1.0125379710545808
+          ],
+          "pixel_uv": [
+            632.5014740272262,
+            411.8739305578753
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 50,
+          "raw": {
+            "depth_m": 26.682655334472656,
+            "azimuth_rad": 0.09280867129564285,
+            "altitude_rad": 0.06058931350708008,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            26.519071759052718,
+            2.468290719224737,
+            1.6156947922994558
+          ],
+          "camera_local_xyz_m": [
+            27.55897358781859,
+            2.468290719224737,
+            0.4156947922994556
+          ],
+          "pixel_uv": [
+            697.320932336975,
+            350.34635066418997
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 51,
+          "raw": {
+            "depth_m": 11.396005630493164,
+            "azimuth_rad": -0.0033652479760348797,
+            "altitude_rad": -0.0007689138874411583,
+            "velocity_mps": 0.9540629386901855
+          },
+          "radar_local_xyz_m": [
+            11.395937732473714,
+            -0.038350301160367056,
+            -0.00876254612719917
+          ],
+          "camera_local_xyz_m": [
+            12.435839561239582,
+            -0.038350301160367056,
+            -1.2087625461271991
+          ],
+          "pixel_uv": [
+            638.026334078872,
+            422.20794548786347
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 52,
+          "raw": {
+            "depth_m": 11.407441139221191,
+            "azimuth_rad": 0.02078533172607422,
+            "altitude_rad": -0.0017322850180789828,
+            "velocity_mps": 0.9538605809211731
+          },
+          "radar_local_xyz_m": [
+            11.404959937365266,
+            0.2370900199391145,
+            -0.01976092949695022
+          ],
+          "camera_local_xyz_m": [
+            12.444861766131135,
+            0.2370900199391145,
+            -1.21976092949695
+          ],
+          "pixel_uv": [
+            652.1927921428577,
+            422.72845850345965
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 53,
+          "raw": {
+            "depth_m": 11.637452125549316,
+            "azimuth_rad": -0.11703077703714371,
+            "altitude_rad": -0.06834620237350464,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            11.530864567019005,
+            -1.3556608339714542,
+            -0.7947565757851688
+          ],
+          "camera_local_xyz_m": [
+            12.570766395784874,
+            -1.3556608339714542,
+            -1.9947565757851686
+          ],
+          "pixel_uv": [
+            570.9809039142868,
+            461.5565931549394
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 54,
+          "raw": {
+            "depth_m": 11.47597599029541,
+            "azimuth_rad": 0.02361539751291275,
+            "altitude_rad": 0.01783594861626625,
+            "velocity_mps": 0.9536539316177368
+          },
+          "radar_local_xyz_m": [
+            11.470951320206309,
+            0.2709414439909688,
+            0.20467406582641054
+          ],
+          "camera_local_xyz_m": [
+            12.510853148972178,
+            0.2709414439909688,
+            -0.9953259341735894
+          ],
+          "pixel_uv": [
+            653.8601678150516,
+            410.91647949871674
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 55,
+          "raw": {
+            "depth_m": 12.131820678710938,
+            "azimuth_rad": -0.10712406784296036,
+            "altitude_rad": -0.06555701792240143,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            12.03636658752882,
+            -1.2943394353227016,
+            -0.7947564263261142
+          ],
+          "camera_local_xyz_m": [
+            13.076268416294688,
+            -1.2943394353227016,
+            -1.9947564263261142
+          ],
+          "pixel_uv": [
+            576.6503338540936,
+            457.6306138881222
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 56,
+          "raw": {
+            "depth_m": 12.730828285217285,
+            "azimuth_rad": -0.044438593089580536,
+            "altitude_rad": 0.04634270817041397,
+            "velocity_mps": 0.9521125555038452
+          },
+          "radar_local_xyz_m": [
+            12.704605286848478,
+            -0.5649467171118063,
+            0.5897699041955053
+          ],
+          "camera_local_xyz_m": [
+            13.744507115614347,
+            -0.5649467171118063,
+            -0.6102300958044946
+          ],
+          "pixel_uv": [
+            613.6937893872672,
+            388.41478839726443
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23,
+            24
+          ]
+        },
+        {
+          "radar_detection_index": 57,
+          "raw": {
+            "depth_m": 9.2852783203125,
+            "azimuth_rad": 0.025452274829149246,
+            "altitude_rad": -0.08569803088903427,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            9.248206545070744,
+            0.23543873736476564,
+            -0.7947564320746641
+          ],
+          "camera_local_xyz_m": [
+            10.288108373836613,
+            0.23543873736476564,
+            -1.994756432074664
+          ],
+          "pixel_uv": [
+            654.6461124278825,
+            484.08929514918225
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 58,
+          "raw": {
+            "depth_m": 11.40368366241455,
+            "azimuth_rad": -0.009423989802598953,
+            "altitude_rad": 0.00036140240263193846,
+            "velocity_mps": 0.9540266394615173
+          },
+          "radar_local_xyz_m": [
+            11.40317653186455,
+            -0.10746660079870471,
+            0.0041213185847357985
+          ],
+          "camera_local_xyz_m": [
+            12.44307836063042,
+            -0.10746660079870471,
+            -1.1958786814152642
+          ],
+          "pixel_uv": [
+            634.4725394699125,
+            421.50908432171866
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 59,
+          "raw": {
+            "depth_m": 52.85681915283203,
+            "azimuth_rad": -0.19904600083827972,
+            "altitude_rad": -0.01083546131849289,
+            "velocity_mps": 0.0
+          },
+          "radar_local_xyz_m": [
+            51.81015466855041,
+            -10.450990365938067,
+            -0.5727168123472575
+          ],
+          "camera_local_xyz_m": [
+            52.85005649731628,
+            -10.450990365938067,
+            -1.7727168123472574
+          ],
+          "pixel_uv": [
+            513.4413115615115,
+            381.46712482624986
+          ],
+          "status": "UNMATCHED",
+          "candidate_indices": []
+        },
+        {
+          "radar_detection_index": 60,
+          "raw": {
+            "depth_m": 11.39547061920166,
+            "azimuth_rad": 0.0003452669770922512,
+            "altitude_rad": -9.73154601524584e-05,
+            "velocity_mps": 0.954068660736084
+          },
+          "radar_local_xyz_m": [
+            11.39546988601946,
+            0.003934479596433888,
+            -0.001108955465211073
+          ],
+          "camera_local_xyz_m": [
+            12.43537171478533,
+            0.003934479596433888,
+            -1.201108955465211
+          ],
+          "pixel_uv": [
+            640.2024922937144,
+            421.8163854791538
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        },
+        {
+          "radar_detection_index": 61,
+          "raw": {
+            "depth_m": 11.417285919189453,
+            "azimuth_rad": 0.018312430009245872,
+            "altitude_rad": 0.002655725460499525,
+            "velocity_mps": 0.9539057016372681
+          },
+          "radar_local_xyz_m": [
+            11.415331351696928,
+            0.20906582666579632,
+            0.03032114126348121
+          ],
+          "camera_local_xyz_m": [
+            12.455233180462796,
+            0.20906582666579632,
+            -1.1696788587365188
+          ],
+          "pixel_uv": [
+            650.7426434437206,
+            420.10280648664315
+          ],
+          "status": "AMBIGUOUS",
+          "candidate_indices": [
+            0,
+            5,
+            23
+          ]
+        }
+      ],
+      "radar_frame": 11692,
+      "radar_timestamp_s": 50.613079734146595,
+      "radar_sensor_id": "142",
+      "radar_config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-radar-142",
+      "radar_velocity_validity": {
+        "generation": {
+          "session_reference": "m3combined-20260930-red-moving-lead-diagnostic-02",
+          "sensor_id": "142",
+          "config_reference": "m3combined-20260930-red-moving-lead-diagnostic-02-radar-142"
+        },
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 50.613079734146595,
+          "frame": 11692,
+          "valid": true
+        },
+        "raw_packet_valid": true,
+        "raw_velocity_field_valid": true,
+        "geometry_usable": true,
+        "startup_eligible": true,
+        "reason": "STARTUP_ELIGIBLE",
+        "predecessor": {
+          "source": "sensor",
+          "timestamp_s": 22.563079316169024,
+          "frame": 11131,
+          "valid": true
+        },
+        "raw_rejection_reason": null
+      }
+    },
+    "selection": {
+      "observation": {
+        "exists": true,
+        "on_route": true,
+        "gap_m": 11.499497904386223,
+        "relative_speed_mps": 0.9536482393741608,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 50.613079734146595,
+          "frame": 11692,
+          "valid": true
+        }
+      },
+      "evidence": {
+        "origins": [
+          {
+            "sensor_id": "141",
+            "stamp": {
+              "source": "sensor",
+              "timestamp_s": 50.613079734146595,
+              "frame": 11692,
+              "valid": true
+            }
+          },
+          {
+            "sensor_id": "142",
+            "stamp": {
+              "source": "sensor",
+              "timestamp_s": 50.613079734146595,
+              "frame": 11692,
+              "valid": true
+            }
+          }
+        ],
+        "coverage_valid": true,
+        "invalid_reason": null
+      },
+      "candidate_index": 5,
+      "bbox": [
+        592.256591796875,
+        380.1710205078125,
+        684.5699462890625,
+        456.75140380859375
+      ],
+      "diagnostics": {
+        "reason": null,
+        "confidence": 0.2494077980518341,
+        "supporting_point_count": 38,
+        "velocity_supporting_point_count": 38,
+        "ambiguity_present": true,
+        "eligible_candidate_count": 3,
+        "route_rejected_indices": [],
+        "measurement_age_s": 0.04999999999999716,
+        "minimum_support": 6,
+        "support_rejected": [
+          {
+            "candidate_index": 15,
+            "supporting_point_count": 1
+          },
+          {
+            "candidate_index": 24,
+            "supporting_point_count": 5
+          },
+          {
+            "candidate_index": 33,
+            "supporting_point_count": 1
+          },
+          {
+            "candidate_index": 35,
+            "supporting_point_count": 1
+          },
+          {
+            "candidate_index": 51,
+            "supporting_point_count": 1
+          }
+        ]
+      }
+    },
+    "trace": {
+      "camera": {
+        "sensor_id": "141",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 50.613079734146595,
+          "frame": 11692,
+          "valid": true
+        }
+      },
+      "radar": {
+        "sensor_id": "142",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 50.613079734146595,
+          "frame": 11692,
+          "valid": true
+        }
+      },
+      "pose_stamp": {
+        "source": "derived",
+        "timestamp_s": 50.613079734146595,
+        "frame": 11692,
+        "valid": true
+      },
+      "route": {
+        "sha256": "0509aebe1a99b8c73436847d40c522b18783660aec767644adc8c14ce1315c9b",
+        "point_count": 35,
+        "length_m": 32.71903859289341,
+        "first": {
+          "x_m": 189.70018005371094,
+          "y_m": -147.37142944335938,
+          "z_m": 0.0
+        },
+        "last": {
+          "x_m": 189.68402099609375,
+          "y_m": -180.0904541015625,
+          "z_m": 0.0
+        },
+        "points": [
+          {
+            "x_m": 189.70018005371094,
+            "y_m": -147.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.69882202148438,
+            "y_m": -148.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6974639892578,
+            "y_m": -149.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.69610595703125,
+            "y_m": -150.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6947479248047,
+            "y_m": -151.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.69338989257812,
+            "y_m": -152.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.69203186035156,
+            "y_m": -153.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.690673828125,
+            "y_m": -154.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68931579589844,
+            "y_m": -155.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68795776367188,
+            "y_m": -156.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6865997314453,
+            "y_m": -157.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68524169921875,
+            "y_m": -158.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6838836669922,
+            "y_m": -159.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68252563476562,
+            "y_m": -160.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68116760253906,
+            "y_m": -161.37142944335938,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68008422851562,
+            "y_m": -162.37355041503906,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6802520751953,
+            "y_m": -163.3745880126953,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6804656982422,
+            "y_m": -164.3745880126953,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68069458007812,
+            "y_m": -165.3745880126953,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68092346191406,
+            "y_m": -166.3745880126953,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68093872070312,
+            "y_m": -166.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68116760253906,
+            "y_m": -167.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.681396484375,
+            "y_m": -168.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68161010742188,
+            "y_m": -169.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6818389892578,
+            "y_m": -170.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68206787109375,
+            "y_m": -171.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6822967529297,
+            "y_m": -172.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68252563476562,
+            "y_m": -173.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6827392578125,
+            "y_m": -174.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68296813964844,
+            "y_m": -175.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68319702148438,
+            "y_m": -176.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6834259033203,
+            "y_m": -177.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68365478515625,
+            "y_m": -178.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.6838836669922,
+            "y_m": -179.43785095214844,
+            "z_m": 0.0
+          },
+          {
+            "x_m": 189.68402099609375,
+            "y_m": -180.0904541015625,
+            "z_m": 0.0
+          }
+        ]
+      },
+      "settings": {
+        "confidence": 0.1,
+        "minimum_support": 6,
+        "lane_half_width_m": 2.0,
+        "max_age_s": 3.2,
+        "gap": "P10",
+        "velocity": "eligible median",
+        "tie_m": 1e-06
+      },
+      "input_candidates": 9,
+      "input_points": 62,
+      "velocity_eligible": true,
+      "candidates": [
+        {
+          "candidate": {
+            "index": 0,
+            "category": "VEHICLE",
+            "confidence": 0.7194652557373047,
+            "bbox": [
+              591.3684692382812,
+              379.0963439941406,
+              685.2191772460938,
+              457.17120361328125
+            ]
+          },
+          "stage": "ELIGIBLE_NOT_SELECTED",
+          "support": {
+            "count": 40,
+            "minimum": 6
+          },
+          "gap": {
+            "gap_m": 11.500515096361227,
+            "gap_valid": true,
+            "supporting_radar_point_count": 40,
+            "ambiguity_present": true,
+            "source_camera_frame": 11692,
+            "source_radar_frame": 11692,
+            "reason": null
+          },
+          "relative_speed": 0.9536384642124176,
+          "route_projection": {
+            "local_representative": [
+              13.940416925127096,
+              -0.1124006750655306,
+              0.7917990058989987
+            ],
+            "world_point": {
+              "x_m": 189.79392177949052,
+              "y_m": -161.3119842237868,
+              "z_m": 1.0065554648967252
+            },
+            "projection": {
+              "s": 13.94041462133328,
+              "lateral": 0.1126733445286144,
+              "distance": 0.1126733445286144,
+              "segment": 13
+            },
+            "ego_projection": {
+              "s": 2.0721016046833314e-08,
+              "lateral": -1.5258097134813495e-05,
+              "distance": 1.5258097134813493e-05,
+              "segment": 0
+            },
+            "forward": true,
+            "ahead": true,
+            "lateral_within": true,
+            "distance_within": true,
+            "limit_m": 2.0
+          },
+          "point_refs": [
+            0,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            14,
+            15,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            41,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51,
+            52,
+            54,
+            56,
+            58,
+            60,
+            61
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true,
+          "selection_reason": "FARTHER_GAP"
+        },
+        {
+          "candidate": {
+            "index": 5,
+            "category": "VEHICLE",
+            "confidence": 0.2494077980518341,
+            "bbox": [
+              592.256591796875,
+              380.1710205078125,
+              684.5699462890625,
+              456.75140380859375
+            ]
+          },
+          "stage": "SELECTED",
+          "support": {
+            "count": 38,
+            "minimum": 6
+          },
+          "gap": {
+            "gap_m": 11.499497904386223,
+            "gap_valid": true,
+            "supporting_radar_point_count": 38,
+            "ambiguity_present": true,
+            "source_camera_frame": 11692,
+            "source_radar_frame": 11692,
+            "reason": null
+          },
+          "relative_speed": 0.9536482393741608,
+          "route_projection": {
+            "local_representative": [
+              13.939399733152092,
+              -0.09594503641993869,
+              0.7916742165598436
+            ],
+            "world_point": {
+              "x_m": 189.77746751593003,
+              "y_m": -161.31094502533153,
+              "z_m": 1.00643067555757
+            },
+            "projection": {
+              "s": 13.939397769235866,
+              "lateral": 0.0962176848773128,
+              "distance": 0.0962176848773128,
+              "segment": 13
+            },
+            "ego_projection": {
+              "s": 2.0721016046833314e-08,
+              "lateral": -1.5258097134813495e-05,
+              "distance": 1.5258097134813493e-05,
+              "segment": 0
+            },
+            "forward": true,
+            "ahead": true,
+            "lateral_within": true,
+            "distance_within": true,
+            "limit_m": 2.0
+          },
+          "point_refs": [
+            0,
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            14,
+            15,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            41,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51,
+            52,
+            54,
+            56,
+            58,
+            60,
+            61
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true,
+          "selection_reason": "WINNER"
+        },
+        {
+          "candidate": {
+            "index": 11,
+            "category": "VEHICLE",
+            "confidence": 0.1902674436569214,
+            "bbox": [
+              370.56689453125,
+              353.7645263671875,
+              406.4673156738281,
+              387.56268310546875
+            ]
+          },
+          "stage": "NO_RADAR",
+          "support": {
+            "count": 0,
+            "minimum": 6
+          },
+          "gap": "NOT_EVALUATED",
+          "relative_speed": "NOT_EVALUATED",
+          "route_projection": "NOT_EVALUATED",
+          "point_refs": [],
+          "ambiguity": false,
+          "geometry_eligible": "NOT_EVALUATED",
+          "velocity_eligible": true
+        },
+        {
+          "candidate": {
+            "index": 15,
+            "category": "VEHICLE",
+            "confidence": 0.175466388463974,
+            "bbox": [
+              437.5498046875,
+              359.3215637207031,
+              488.1790771484375,
+              382.43896484375
+            ]
+          },
+          "stage": "INSUFFICIENT_SUPPORT",
+          "support": {
+            "count": 1,
+            "minimum": 6
+          },
+          "gap": "NOT_EVALUATED",
+          "relative_speed": "NOT_EVALUATED",
+          "route_projection": "NOT_EVALUATED",
+          "point_refs": [
+            38
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true
+        },
+        {
+          "candidate": {
+            "index": 23,
+            "category": "VEHICLE",
+            "confidence": 0.14609064161777496,
+            "bbox": [
+              592.256591796875,
+              380.1710205078125,
+              684.5699462890625,
+              456.75140380859375
+            ]
+          },
+          "stage": "ELIGIBLE_NOT_SELECTED",
+          "support": {
+            "count": 38,
+            "minimum": 6
+          },
+          "gap": {
+            "gap_m": 11.499497904386223,
+            "gap_valid": true,
+            "supporting_radar_point_count": 38,
+            "ambiguity_present": true,
+            "source_camera_frame": 11692,
+            "source_radar_frame": 11692,
+            "reason": null
+          },
+          "relative_speed": 0.9536482393741608,
+          "route_projection": {
+            "local_representative": [
+              13.939399733152092,
+              -0.09594503641993869,
+              0.7916742165598436
+            ],
+            "world_point": {
+              "x_m": 189.77746751593003,
+              "y_m": -161.31094502533153,
+              "z_m": 1.00643067555757
+            },
+            "projection": {
+              "s": 13.939397769235866,
+              "lateral": 0.0962176848773128,
+              "distance": 0.0962176848773128,
+              "segment": 13
+            },
+            "ego_projection": {
+              "s": 2.0721016046833314e-08,
+              "lateral": -1.5258097134813495e-05,
+              "distance": 1.5258097134813493e-05,
+              "segment": 0
+            },
+            "forward": true,
+            "ahead": true,
+            "lateral_within": true,
+            "distance_within": true,
+            "limit_m": 2.0
+          },
+          "point_refs": [
+            0,
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            14,
+            15,
+            18,
+            19,
+            20,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            34,
+            35,
+            36,
+            37,
+            41,
+            43,
+            44,
+            46,
+            47,
+            48,
+            49,
+            51,
+            52,
+            54,
+            56,
+            58,
+            60,
+            61
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true,
+          "selection_reason": "TIE_BREAK"
+        },
+        {
+          "candidate": {
+            "index": 24,
+            "category": "VEHICLE",
+            "confidence": 0.14198128879070282,
+            "bbox": [
+              608.012451171875,
+              380.4087219238281,
+              674.3554077148438,
+              404.2633972167969
+            ]
+          },
+          "stage": "INSUFFICIENT_SUPPORT",
+          "support": {
+            "count": 5,
+            "minimum": 6
+          },
+          "gap": "NOT_EVALUATED",
+          "relative_speed": "NOT_EVALUATED",
+          "route_projection": "NOT_EVALUATED",
+          "point_refs": [
+            10,
+            46,
+            47,
+            48,
+            56
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true
+        },
+        {
+          "candidate": {
+            "index": 33,
+            "category": "VEHICLE",
+            "confidence": 0.12189784646034241,
+            "bbox": [
+              477.2393798828125,
+              362.07574462890625,
+              495.2085876464844,
+              382.69122314453125
+            ]
+          },
+          "stage": "INSUFFICIENT_SUPPORT",
+          "support": {
+            "count": 1,
+            "minimum": 6
+          },
+          "gap": "NOT_EVALUATED",
+          "relative_speed": "NOT_EVALUATED",
+          "route_projection": "NOT_EVALUATED",
+          "point_refs": [
+            38
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true
+        },
+        {
+          "candidate": {
+            "index": 35,
+            "category": "VEHICLE",
+            "confidence": 0.1138310357928276,
+            "bbox": [
+              437.5498046875,
+              359.3215637207031,
+              488.1790771484375,
+              382.43896484375
+            ]
+          },
+          "stage": "INSUFFICIENT_SUPPORT",
+          "support": {
+            "count": 1,
+            "minimum": 6
+          },
+          "gap": "NOT_EVALUATED",
+          "relative_speed": "NOT_EVALUATED",
+          "route_projection": "NOT_EVALUATED",
+          "point_refs": [
+            38
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true
+        },
+        {
+          "candidate": {
+            "index": 51,
+            "category": "VEHICLE",
+            "confidence": 0.10082141309976578,
+            "bbox": [
+              439.4532775878906,
+              361.6673889160156,
+              498.6317443847656,
+              383.3839416503906
+            ]
+          },
+          "stage": "INSUFFICIENT_SUPPORT",
+          "support": {
+            "count": 1,
+            "minimum": 6
+          },
+          "gap": "NOT_EVALUATED",
+          "relative_speed": "NOT_EVALUATED",
+          "route_projection": "NOT_EVALUATED",
+          "point_refs": [
+            38
+          ],
+          "ambiguity": true,
+          "geometry_eligible": true,
+          "velocity_eligible": true
+        }
+      ],
+      "nearest_gap_m": 11.499497904386223,
+      "tied_indices": [
+        5,
+        23
+      ],
+      "eligible_count": 3,
+      "final": {
+        "exists": true,
+        "on_route": true,
+        "candidate_index": 5,
+        "invalid_reason": null,
+        "absence_reason": null,
+        "stamp": {
+          "source": "derived",
+          "timestamp_s": 50.613079734146595,
+          "frame": 11692,
+          "valid": true
+        }
+      }
+    }
+  },
+  "A_ms": 33.25730599999588,
+  "B_ms": 3.521325999997771
+}

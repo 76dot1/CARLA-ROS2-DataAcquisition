@@ -1,0 +1,138 @@
+{
+  "checkpoint": "17e3307c9835a89509b15bb5a44dbb6c1e64080a",
+  "startup_total": 222,
+  "startup_reasons": {
+    "STARTUP_NO_PREDECESSOR": 1,
+    "STARTUP_ELIGIBLE": 221
+  },
+  "processed_eligible_frames": 79,
+  "selected_eligible_points": 1029,
+  "processed_ineligible_used": 0,
+  "raw_point_crosschecks": 3992,
+  "original_packet_metadata_match": true,
+  "negative_gt_frames": 68,
+  "positive_gt_frames": 11,
+  "zero_gt_frames": 0,
+  "early_interval_discrepancy": {
+    "frame": "9026",
+    "timestamp_s": "5.8352127857506275",
+    "estimator": "MEDIAN",
+    "estimate_mps": "2.8186246156692505",
+    "support": "20",
+    "geometry_support": "20",
+    "velocity_eligible": "True",
+    "gt_best_iou": "0.8596625526448438",
+    "gt_scalar_speed_difference_proxy_mps": "2.8188093327259143",
+    "gt_backward_interval_longitudinal_mps": "3.28628614803487",
+    "scalar_proxy_error_mps": "-0.00018471705666378568",
+    "interval_error_mps": "-0.4676615323656197"
+  },
+  "low_radial_tail_examples": [
+    {
+      "frame": 9130,
+      "ego_speed_mps": 4.826306521986466,
+      "lead_speed_mps": 4.167484761263047,
+      "points": [
+        {
+          "depth_m": 35.657493591308594,
+          "azimuth_rad": -0.0005980199784971774,
+          "altitude_rad": -0.017991146072745323,
+          "velocity_mps": -4.806000232696533
+        },
+        {
+          "depth_m": 35.043540954589844,
+          "azimuth_rad": 0.010747786611318588,
+          "altitude_rad": -0.018377576023340225,
+          "velocity_mps": -4.8056793212890625
+        },
+        {
+          "depth_m": 33.714962005615234,
+          "azimuth_rad": 0.012420096434652805,
+          "altitude_rad": -0.019261453300714493,
+          "velocity_mps": -4.805479049682617
+        },
+        {
+          "depth_m": 34.62337112426758,
+          "azimuth_rad": 0.014037670567631721,
+          "altitude_rad": -0.01864992268383503,
+          "velocity_mps": -4.805450439453125
+        },
+        {
+          "depth_m": 30.157400131225586,
+          "azimuth_rad": -0.030039357021450996,
+          "altitude_rad": -0.022012896835803986,
+          "velocity_mps": -4.803319931030273
+        },
+        {
+          "depth_m": 29.272069931030273,
+          "azimuth_rad": 0.00048828125,
+          "altitude_rad": 0.013513203710317612,
+          "velocity_mps": -0.6400163769721985
+        }
+      ]
+    },
+    {
+      "frame": 9154,
+      "ego_speed_mps": 5.9869121631490705,
+      "lead_speed_mps": 4.1674847569536375,
+      "points": [
+        {
+          "depth_m": 40.14728927612305,
+          "azimuth_rad": 0.011534254997968674,
+          "altitude_rad": -0.022295020520687103,
+          "velocity_mps": -6.012913703918457
+        },
+        {
+          "depth_m": 40.26493453979492,
+          "azimuth_rad": 0.012964854948222637,
+          "altitude_rad": -0.02223667874932289,
+          "velocity_mps": -6.012813091278076
+        },
+        {
+          "depth_m": 31.881004333496094,
+          "azimuth_rad": 0.005502657033503056,
+          "altitude_rad": -0.02746904268860817,
+          "velocity_mps": -6.012740135192871
+        },
+        {
+          "depth_m": 27.793365478515625,
+          "azimuth_rad": 0.0027186358347535133,
+          "altitude_rad": -0.0180299524217844,
+          "velocity_mps": -1.846615195274353
+        },
+        {
+          "depth_m": 27.780696868896484,
+          "azimuth_rad": 0.007820145227015018,
+          "altitude_rad": -0.014834715984761715,
+          "velocity_mps": -1.8465135097503662
+        },
+        {
+          "depth_m": 27.778268814086914,
+          "azimuth_rad": -0.007469284348189831,
+          "altitude_rad": -0.01443559117615223,
+          "velocity_mps": -1.8465126752853394
+        }
+      ]
+    }
+  ],
+  "protected": [
+    {
+      "run": "original",
+      "files": 55,
+      "mismatches": []
+    },
+    {
+      "run": "corrected",
+      "files": 57,
+      "mismatches": []
+    }
+  ],
+  "selected_temporary": "median raw radial velocity of velocity-eligible points inside the selected Camera bbox",
+  "selection_scope": "Straight, nearly aligned, same-run calibration using evaluation-only GT-best bbox. Not production; instantaneous GT velocity vectors absent; record exact vectors in the next actual Shadow.",
+  "gap_operating_estimator": "P10 longitudinal clearance (unchanged)",
+  "new_tests": 11,
+  "related_tests": 243,
+  "tests_exit": 0,
+  "actual_runs": 0,
+  "new_inference": 0
+}

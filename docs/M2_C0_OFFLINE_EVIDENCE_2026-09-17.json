@@ -1,0 +1,69 @@
+{
+  "status": "M2-C0 closed-loop readiness implemented; actual sensor closed-loop NOT_RUN",
+  "checkpoint": "67cf6a750c32f65d1fb3ac22ce57aed5bdaf9dce",
+  "checkpoint_push": "normal fast-forward; local/remote main matched",
+  "new_tests": 40,
+  "windows_final": {
+    "tests": 268,
+    "passed": 268,
+    "seconds": 4.955,
+    "exit_code": 0,
+    "log": "results/m2/m2c0-windows-final.log"
+  },
+  "wsl_before_summary_label_change": {
+    "tests": 267,
+    "passed": 267,
+    "seconds": 20.458,
+    "exit_code": 0,
+    "log": "results/m2/m2c0-wsl-full-01.log"
+  },
+  "wsl_final": {
+    "status": "NOT_RUN",
+    "tests_intended": 268,
+    "reason": "Automatic approval review failed: Error running remote compact task: Selected model is at capacity. Please try a different model.",
+    "command_started": false,
+    "retries": 0
+  },
+  "carla_connections": 0,
+  "actual_sensor_control_runs": 0,
+  "entry_assessment": {
+    "passed": true,
+    "checks": [
+      [
+        "position",
+        true
+      ],
+      [
+        "speed",
+        true
+      ],
+      [
+        "heading",
+        true
+      ],
+      [
+        "timing",
+        true
+      ],
+      [
+        "availability",
+        true
+      ],
+      [
+        "contract",
+        true
+      ],
+      [
+        "cleanup",
+        true
+      ]
+    ],
+    "reasons": [],
+    "profile": "N0",
+    "gate_sha256": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044",
+    "scope": "ENTRY_EVIDENCE_ONLY; Completion NOT_RUN; live actuation not authorized"
+  },
+  "protected_gate_sha256": "fffc8a598ccaa418ceac958fd524beb4ad36646218dfa6ddfc21bc5c3b5ee044",
+  "old_results_policy": "Unmodified; 3D evidence kept at original paths",
+  "control_changes": "2D provider + offline latched readiness/abort candidates only; no Controller/Route/M1 runner changes"
+}

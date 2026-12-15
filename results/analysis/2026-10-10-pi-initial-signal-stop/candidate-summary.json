@@ -1,0 +1,2402 @@
+{
+  "run": "m3urban-20261010-endpoint-pi-release-01",
+  "first_throttle": {
+    "frame": 35236,
+    "time": 78.05867825821042,
+    "mode": "CRUISE",
+    "signal_id": "467",
+    "source_signal_id": "467",
+    "observation_target": "467",
+    "control_relevant_target": "467",
+    "cache_target_identity": "467",
+    "cache_actor_id": 33,
+    "produced_monotonic": 25558.453,
+    "cache_inserted_monotonic": 25558.453,
+    "control_consume_monotonic": 25558.453,
+    "signal": {
+      "relevant": true,
+      "state": "red",
+      "stop_line_distance_m": 49.87820364488398,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 78.00867825746536,
+        "frame": 35235,
+        "valid": true
+      }
+    },
+    "raw_rgb_color": "red",
+    "signal_age_s": 0.05000000074505806,
+    "pose_stamp": {
+      "source": "derived",
+      "timestamp_s": 78.00867825746536,
+      "frame": 35235,
+      "valid": true
+    },
+    "green_count": 0,
+    "retired_signals": 0,
+    "progress_m": 1.3277342017634498e-09,
+    "front_s": 2.4399018299595205,
+    "remaining_m": 109.14000724812892,
+    "caps": {
+      "request": 5.555555555555555,
+      "lead": null,
+      "signal": 13.838815504931624,
+      "curvature": 5.555555555555555,
+      "endpoint": 18.0740150974925
+    },
+    "binding": [
+      "request",
+      "curvature"
+    ],
+    "target": {
+      "target": {
+        "x_m": 113.70089764178198,
+        "y_m": -187.60435485859298,
+        "z_m": 0.0
+      },
+      "speed_mps": 5.555555555555555,
+      "stop_required": false,
+      "behavior": "CRUISE",
+      "reasons": [
+        "cruise_limit",
+        "signal_stop_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 78.05867825821042,
+        "frame": 35236,
+        "valid": true
+      }
+    },
+    "command": {
+      "steer": -3.3353013680315502e-06,
+      "throttle": 1.0,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 78.05867825821042,
+        "frame": 35236,
+        "valid": true
+      }
+    },
+    "input_error": null,
+    "abort": null,
+    "lead_mode": "DISABLED_BY_SCENARIO",
+    "lead": null,
+    "sensor_speed_mps": 0.0,
+    "panel": "CRUISE speed=0.0 target=20.0 km/h signal=467:red lead=DISABLED gap=None caps_kmh={'request': 20.0, 'lead': None, 'signal': 49.82, 'curvature': 20.0, 'endpoint': 65.07} reasons=request,curvature",
+    "controller_integral_policy": "release_positive_on_target",
+    "evaluation_only": {
+      "ego": {
+        "position": {
+          "x_m": 117.70089721679688,
+          "y_m": -187.606201171875,
+          "z_m": 0.21475623548030853
+        },
+        "speed_mps": 0.0,
+        "yaw_rad": 3.1411340572500817,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 78.05867825821042,
+          "frame": 35236,
+          "valid": true
+        }
+      },
+      "whole_body_margin_m": 1.0816332526048056
+    },
+    "attempted": true,
+    "returned": true,
+    "cycle_completed": true,
+    "endpoint_evaluation": {
+      "scope": "EVALUATION_ONLY_NO_CONTROL_FEEDBACK",
+      "sensor_remaining_m": 109.14000724812892,
+      "gt_remaining_m": 109.14000724945666,
+      "sensor_endpoint_distance_m": 84.47706559238527,
+      "gt_endpoint_distance_m": 84.47706559357741,
+      "position_tolerance_m": 0.5,
+      "position_ok": false,
+      "signals_passed": false,
+      "normal_endpoint_stop": false,
+      "command_applied": true,
+      "sensor_speed_mps": 0.0,
+      "gt_speed_mps": 0.0,
+      "stop_speed_mps": 0.2,
+      "both_speeds_ok": true,
+      "whole_body_margin_m": 1.0816332526048056,
+      "hold": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 0,
+        "first_timestamp": null,
+        "last_timestamp": null,
+        "duration_s": 0.0,
+        "sample_count_20_pass": false,
+        "elapsed_time_pass": false,
+        "status": "FAIL",
+        "consecutive_stop_samples": 0,
+        "stop_start_timestamp_s": null,
+        "stop_end_timestamp_s": null,
+        "stop_hold_duration_s": 0.0,
+        "time_tolerance_s": 0.0
+      },
+      "complete": false
+    }
+  },
+  "signal_transitions": [
+    {
+      "identity": "467",
+      "source_frame": 35202,
+      "source_time": 76.35867823287845,
+      "from_first_throttle_s": -1.700000025331974,
+      "state": [
+        "unknown",
+        false,
+        "SOURCE_OR_POSE_MISMATCH"
+      ],
+      "roi": null,
+      "support": {},
+      "sensor_position": null,
+      "control_frames": []
+    },
+    {
+      "identity": "467",
+      "source_frame": 35203,
+      "source_time": 76.4086782336235,
+      "from_first_throttle_s": -1.650000024586916,
+      "state": [
+        "red",
+        true,
+        null
+      ],
+      "roi": [
+        663,
+        347,
+        669,
+        362
+      ],
+      "support": {
+        "RED": 5,
+        "YELLOW": 0,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 117.70089721546914,
+        "y_m": -187.60620117187506,
+        "z_m": 0.21355414390563965
+      },
+      "control_frames": []
+    },
+    {
+      "identity": "467",
+      "source_frame": 35244,
+      "source_time": 78.45867826417089,
+      "from_first_throttle_s": 0.4000000059604645,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        663,
+        347,
+        669,
+        362
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 0,
+        "GREEN": 6
+      },
+      "sensor_position": {
+        "x_m": 117.70089721546914,
+        "y_m": -187.60620117187506,
+        "z_m": 0.21507255733013153
+      },
+      "control_frames": [
+        35245
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35256,
+      "source_time": 79.05867827311158,
+      "from_first_throttle_s": 1.0000000149011612,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        663,
+        347,
+        669,
+        362
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 0,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 117.06712341248713,
+        "y_m": -187.6058349609375,
+        "z_m": 0.21350917220115662
+      },
+      "control_frames": [
+        35257
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35261,
+      "source_time": 79.30867827683687,
+      "from_first_throttle_s": 1.2500000186264515,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        663,
+        347,
+        670,
+        362
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 0,
+        "GREEN": 3
+      },
+      "sensor_position": {
+        "x_m": 116.30280303933412,
+        "y_m": -187.60534667968747,
+        "z_m": 0.21381618082523346
+      },
+      "control_frames": [
+        35262
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35274,
+      "source_time": 79.95867828652263,
+      "from_first_throttle_s": 1.9000000283122063,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        664,
+        346,
+        671,
+        362
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 0,
+        "GREEN": 1
+      },
+      "sensor_position": {
+        "x_m": 114.43642425437456,
+        "y_m": -187.60406494140625,
+        "z_m": 0.21362395584583282
+      },
+      "control_frames": [
+        35275
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35278,
+      "source_time": 80.15867828950286,
+      "from_first_throttle_s": 2.1000000312924385,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        665,
+        346,
+        671,
+        362
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 0,
+        "GREEN": 2
+      },
+      "sensor_position": {
+        "x_m": 113.4888839715766,
+        "y_m": -187.6036682128906,
+        "z_m": 0.21365119516849518
+      },
+      "control_frames": []
+    },
+    {
+      "identity": "467",
+      "source_frame": 35444,
+      "source_time": 88.4586784131825,
+      "from_first_throttle_s": 10.400000154972076,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        753,
+        298,
+        782,
+        366
+      ],
+      "support": {
+        "RED": 12,
+        "YELLOW": 129,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 71.58779144368005,
+        "y_m": -187.58561706542974,
+        "z_m": 0.21601955592632294
+      },
+      "control_frames": [
+        35445
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35445,
+      "source_time": 88.50867841392756,
+      "from_first_throttle_s": 10.450000155717134,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        755,
+        297,
+        785,
+        366
+      ],
+      "support": {
+        "RED": 26,
+        "YELLOW": 135,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 71.35212707636433,
+        "y_m": -187.5855255126953,
+        "z_m": 0.2161680907011032
+      },
+      "control_frames": [
+        35446
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35448,
+      "source_time": 88.65867841616273,
+      "from_first_throttle_s": 10.600000157952309,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        762,
+        293,
+        793,
+        367
+      ],
+      "support": {
+        "RED": 13,
+        "YELLOW": 152,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 70.7316131593367,
+        "y_m": -187.58523559570312,
+        "z_m": 0.2167631834745407
+      },
+      "control_frames": [
+        35449
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 35505,
+      "source_time": 91.50867845863104,
+      "from_first_throttle_s": 13.450000200420618,
+      "state": [
+        "red",
+        true,
+        null
+      ],
+      "roi": [
+        772,
+        287,
+        806,
+        367
+      ],
+      "support": {
+        "RED": 194,
+        "YELLOW": 0,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 69.80063629188263,
+        "y_m": -187.5852813720703,
+        "z_m": 0.21544070541858673
+      },
+      "control_frames": [
+        35506
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 36150,
+      "source_time": 123.75867893919349,
+      "from_first_throttle_s": 45.70000068098307,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        772,
+        287,
+        806,
+        367
+      ],
+      "support": {
+        "RED": 13,
+        "YELLOW": 0,
+        "GREEN": 173
+      },
+      "sensor_position": {
+        "x_m": 69.80063629188263,
+        "y_m": -187.5852813720703,
+        "z_m": 0.21544070541858673
+      },
+      "control_frames": [
+        36151
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 36163,
+      "source_time": 124.40867894887924,
+      "from_first_throttle_s": 46.35000069066882,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        774,
+        285,
+        809,
+        367
+      ],
+      "support": {
+        "RED": 37,
+        "YELLOW": 0,
+        "GREEN": 184
+      },
+      "sensor_position": {
+        "x_m": 69.58432769824279,
+        "y_m": -187.58523559570312,
+        "z_m": 0.2141989916563034
+      },
+      "control_frames": [
+        36164
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 36164,
+      "source_time": 124.4586789496243,
+      "from_first_throttle_s": 46.40000069141388,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        775,
+        285,
+        810,
+        367
+      ],
+      "support": {
+        "RED": 27,
+        "YELLOW": 0,
+        "GREEN": 187
+      },
+      "sensor_position": {
+        "x_m": 69.51609039410297,
+        "y_m": -187.58515930175784,
+        "z_m": 0.2140991985797882
+      },
+      "control_frames": [
+        36165
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 36172,
+      "source_time": 124.85867895558476,
+      "from_first_throttle_s": 46.800000697374344,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        786,
+        279,
+        824,
+        368
+      ],
+      "support": {
+        "RED": 34,
+        "YELLOW": 0,
+        "GREEN": 216
+      },
+      "sensor_position": {
+        "x_m": 68.8314285291259,
+        "y_m": -187.5839538574219,
+        "z_m": 0.21440356969833374
+      },
+      "control_frames": [
+        36173
+      ]
+    },
+    {
+      "identity": "467",
+      "source_frame": 36173,
+      "source_time": 124.90867895632982,
+      "from_first_throttle_s": 46.8500006981194,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        788,
+        278,
+        826,
+        368
+      ],
+      "support": {
+        "RED": 25,
+        "YELLOW": 0,
+        "GREEN": 219
+      },
+      "sensor_position": {
+        "x_m": 68.71237945590772,
+        "y_m": -187.58378601074222,
+        "z_m": 0.21421951055526733
+      },
+      "control_frames": [
+        36174
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36180,
+      "source_time": 125.25867896154523,
+      "from_first_throttle_s": 47.20000070333481,
+      "state": [
+        "unknown",
+        false,
+        "OUT_OF_VIEW_ROI"
+      ],
+      "roi": null,
+      "support": {},
+      "sensor_position": {
+        "x_m": 67.67793273793608,
+        "y_m": -187.58203125,
+        "z_m": 0.21420405805110931
+      },
+      "control_frames": [
+        36181
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36313,
+      "source_time": 131.90867906063795,
+      "from_first_throttle_s": 53.85000080242753,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        2,
+        331,
+        15,
+        363
+      ],
+      "support": {
+        "RED": 21,
+        "YELLOW": 0,
+        "GREEN": 35
+      },
+      "sensor_position": {
+        "x_m": 44.87519454870978,
+        "y_m": -190.74856567382815,
+        "z_m": 0.21529711782932281
+      },
+      "control_frames": [
+        36314
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36326,
+      "source_time": 132.5586790703237,
+      "from_first_throttle_s": 54.500000812113285,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        180,
+        333,
+        190,
+        363
+      ],
+      "support": {
+        "RED": 1,
+        "YELLOW": 0,
+        "GREEN": 26
+      },
+      "sensor_position": {
+        "x_m": 43.83287811237954,
+        "y_m": -192.06990051269534,
+        "z_m": 0.21530944108963013
+      },
+      "control_frames": [
+        36327
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36333,
+      "source_time": 132.9086790755391,
+      "from_first_throttle_s": 54.85000081732869,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        263,
+        334,
+        272,
+        363
+      ],
+      "support": {
+        "RED": 3,
+        "YELLOW": 0,
+        "GREEN": 23
+      },
+      "sensor_position": {
+        "x_m": 43.36739349231629,
+        "y_m": -192.86517333984375,
+        "z_m": 0.21531462669372559
+      },
+      "control_frames": [
+        36334
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36334,
+      "source_time": 132.95867907628417,
+      "from_first_throttle_s": 54.90000081807375,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        274,
+        334,
+        283,
+        363
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 0,
+        "GREEN": 22
+      },
+      "sensor_position": {
+        "x_m": 43.30690765301092,
+        "y_m": -192.98298645019534,
+        "z_m": 0.2153150886297226
+      },
+      "control_frames": [
+        36335
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36348,
+      "source_time": 133.65867908671498,
+      "from_first_throttle_s": 55.60000082850456,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        414,
+        335,
+        423,
+        363
+      ],
+      "support": {
+        "RED": 4,
+        "YELLOW": 0,
+        "GREEN": 20
+      },
+      "sensor_position": {
+        "x_m": 42.619556427377944,
+        "y_m": -194.72125244140625,
+        "z_m": 0.21531447768211365
+      },
+      "control_frames": [
+        36349
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36350,
+      "source_time": 133.7586790882051,
+      "from_first_throttle_s": 55.70000082999468,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        432,
+        335,
+        440,
+        363
+      ],
+      "support": {
+        "RED": 1,
+        "YELLOW": 21,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.54436874319083,
+        "y_m": -194.98034667968744,
+        "z_m": 0.2153138667345047
+      },
+      "control_frames": [
+        36351
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36352,
+      "source_time": 133.85867908969522,
+      "from_first_throttle_s": 55.800000831484795,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        448,
+        335,
+        457,
+        363
+      ],
+      "support": {
+        "RED": 3,
+        "YELLOW": 19,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.4744033827497,
+        "y_m": -195.24145507812506,
+        "z_m": 0.2153128832578659
+      },
+      "control_frames": [
+        36353
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36353,
+      "source_time": 133.90867909044027,
+      "from_first_throttle_s": 55.85000083222985,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        457,
+        335,
+        465,
+        363
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.44131088208673,
+        "y_m": -195.37266540527347,
+        "z_m": 0.21531283855438232
+      },
+      "control_frames": [
+        36354
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36357,
+      "source_time": 134.1086790934205,
+      "from_first_throttle_s": 56.050000835210085,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        487,
+        334,
+        495,
+        363
+      ],
+      "support": {
+        "RED": 3,
+        "YELLOW": 21,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.321098327980046,
+        "y_m": -195.90173339843753,
+        "z_m": 0.215310201048851
+      },
+      "control_frames": [
+        36358
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36359,
+      "source_time": 134.20867909491062,
+      "from_first_throttle_s": 56.1500008367002,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        501,
+        334,
+        510,
+        363
+      ],
+      "support": {
+        "RED": 2,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.26784133832957,
+        "y_m": -196.1684265136719,
+        "z_m": 0.21530890464782715
+      },
+      "control_frames": [
+        36360
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36360,
+      "source_time": 134.25867909565568,
+      "from_first_throttle_s": 56.20000083744526,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        508,
+        334,
+        516,
+        363
+      ],
+      "support": {
+        "RED": 3,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.242839812823824,
+        "y_m": -196.3022613525391,
+        "z_m": 0.21530799567699432
+      },
+      "control_frames": [
+        36361
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36361,
+      "source_time": 134.30867909640074,
+      "from_first_throttle_s": 56.25000083819032,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        515,
+        334,
+        523,
+        363
+      ],
+      "support": {
+        "RED": 2,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.218833924102746,
+        "y_m": -196.43638610839847,
+        "z_m": 0.21530741453170776
+      },
+      "control_frames": [
+        36362
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36365,
+      "source_time": 134.50867909938097,
+      "from_first_throttle_s": 56.45000084117055,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        540,
+        334,
+        548,
+        363
+      ],
+      "support": {
+        "RED": 3,
+        "YELLOW": 17,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.132694243721495,
+        "y_m": -196.97541809082026,
+        "z_m": 0.21530452370643616
+      },
+      "control_frames": [
+        36366
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36366,
+      "source_time": 134.55867910012603,
+      "from_first_throttle_s": 56.50000084191561,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        546,
+        334,
+        554,
+        363
+      ],
+      "support": {
+        "RED": 1,
+        "YELLOW": 19,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.11349105882519,
+        "y_m": -197.11077880859375,
+        "z_m": 0.21530379354953766
+      },
+      "control_frames": [
+        36367
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36367,
+      "source_time": 134.6086791008711,
+      "from_first_throttle_s": 56.550000842660666,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        549,
+        334,
+        557,
+        363
+      ],
+      "support": {
+        "RED": 5,
+        "YELLOW": 19,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.09008026163002,
+        "y_m": -197.24465942382812,
+        "z_m": 0.21531234681606293
+      },
+      "control_frames": [
+        36368
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36368,
+      "source_time": 134.65867910161614,
+      "from_first_throttle_s": 56.600000843405724,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        551,
+        334,
+        559,
+        363
+      ],
+      "support": {
+        "RED": 2,
+        "YELLOW": 22,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.0662117008522,
+        "y_m": -197.37524414062503,
+        "z_m": 0.21536719799041748
+      },
+      "control_frames": [
+        36369
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36371,
+      "source_time": 134.80867910385132,
+      "from_first_throttle_s": 56.7500008456409,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        558,
+        333,
+        566,
+        363
+      ],
+      "support": {
+        "RED": 3,
+        "YELLOW": 22,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 42.004287719161006,
+        "y_m": -197.7401580810547,
+        "z_m": 0.215661883354187
+      },
+      "control_frames": [
+        36372
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36372,
+      "source_time": 134.85867910459638,
+      "from_first_throttle_s": 56.800000846385956,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        563,
+        333,
+        571,
+        363
+      ],
+      "support": {
+        "RED": 0,
+        "YELLOW": 20,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.990882874878814,
+        "y_m": -197.85383605957034,
+        "z_m": 0.21573325991630554
+      },
+      "control_frames": [
+        36373
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36379,
+      "source_time": 135.20867910981178,
+      "from_first_throttle_s": 57.15000085160136,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        587,
+        333,
+        596,
+        363
+      ],
+      "support": {
+        "RED": 4,
+        "YELLOW": 22,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.91115951506054,
+        "y_m": -198.56468200683594,
+        "z_m": 0.2156534492969513
+      },
+      "control_frames": [
+        36380
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36380,
+      "source_time": 135.25867911055684,
+      "from_first_throttle_s": 57.20000085234642,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        591,
+        332,
+        600,
+        363
+      ],
+      "support": {
+        "RED": 1,
+        "YELLOW": 22,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.90301132155699,
+        "y_m": -198.67041015625006,
+        "z_m": 0.2154836654663086
+      },
+      "control_frames": [
+        36381
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36403,
+      "source_time": 136.40867912769318,
+      "from_first_throttle_s": 58.350000869482756,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        693,
+        326,
+        703,
+        363
+      ],
+      "support": {
+        "RED": 6,
+        "YELLOW": 33,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.73652267583039,
+        "y_m": -203.64228820800784,
+        "z_m": 0.21506427228450775
+      },
+      "control_frames": [
+        36404
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36404,
+      "source_time": 136.45867912843823,
+      "from_first_throttle_s": 58.400000870227814,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        695,
+        326,
+        706,
+        364
+      ],
+      "support": {
+        "RED": 4,
+        "YELLOW": 37,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.737258911877724,
+        "y_m": -203.8916778564453,
+        "z_m": 0.21509799361228943
+      },
+      "control_frames": [
+        36405
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36405,
+      "source_time": 136.5086791291833,
+      "from_first_throttle_s": 58.45000087097287,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        697,
+        325,
+        708,
+        364
+      ],
+      "support": {
+        "RED": 5,
+        "YELLOW": 34,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.73637008692134,
+        "y_m": -204.13995361328125,
+        "z_m": 0.21515242755413055
+      },
+      "control_frames": [
+        36406
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36407,
+      "source_time": 136.6086791306734,
+      "from_first_throttle_s": 58.55000087246299,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        700,
+        325,
+        711,
+        364
+      ],
+      "support": {
+        "RED": 1,
+        "YELLOW": 38,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.736049651179506,
+        "y_m": -204.62115478515625,
+        "z_m": 0.215412899851799
+      },
+      "control_frames": [
+        36408
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36409,
+      "source_time": 136.70867913216352,
+      "from_first_throttle_s": 58.650000873953104,
+      "state": [
+        "unknown",
+        true,
+        null
+      ],
+      "roi": [
+        702,
+        324,
+        714,
+        364
+      ],
+      "support": {
+        "RED": 5,
+        "YELLOW": 39,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.735458373360025,
+        "y_m": -205.06643676757812,
+        "z_m": 0.2158537209033966
+      },
+      "control_frames": [
+        36410
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36410,
+      "source_time": 136.75867913290858,
+      "from_first_throttle_s": 58.70000087469816,
+      "state": [
+        "yellow",
+        true,
+        null
+      ],
+      "roi": [
+        704,
+        323,
+        716,
+        364
+      ],
+      "support": {
+        "RED": 1,
+        "YELLOW": 42,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.736919404114865,
+        "y_m": -205.27688598632807,
+        "z_m": 0.21600043773651123
+      },
+      "control_frames": [
+        36411
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 36411,
+      "source_time": 136.80867913365364,
+      "from_first_throttle_s": 58.75000087544322,
+      "state": [
+        "red",
+        true,
+        null
+      ],
+      "roi": [
+        706,
+        323,
+        717,
+        364
+      ],
+      "support": {
+        "RED": 48,
+        "YELLOW": 0,
+        "GREEN": 0
+      },
+      "sensor_position": {
+        "x_m": 41.737167357693785,
+        "y_m": -205.48439025878903,
+        "z_m": 0.21604396402835846
+      },
+      "control_frames": [
+        36412
+      ]
+    },
+    {
+      "identity": "461",
+      "source_frame": 37056,
+      "source_time": 169.0586796142161,
+      "from_first_throttle_s": 91.00000135600567,
+      "state": [
+        "green",
+        true,
+        null
+      ],
+      "roi": [
+        786,
+        285,
+        812,
+        367
+      ],
+      "support": {
+        "RED": 8,
+        "YELLOW": 0,
+        "GREEN": 166
+      },
+      "sensor_position": {
+        "x_m": 41.83713913040422,
+        "y_m": -215.4911499023437,
+        "z_m": 0.21534793078899384
+      },
+      "control_frames": [
+        37057
+      ]
+    }
+  ],
+  "signal_frequency": {
+    "467": {
+      "raw_samples": 978,
+      "raw_valid_unknown": 14,
+      "raw_invalid": 1,
+      "control_samples": 949,
+      "consumed_raw_unknown": 15,
+      "safety_categories": {
+        "GREEN1_CONFIRMATION_WAIT": 6,
+        "RGB_VALID_UNKNOWN": 15
+      }
+    },
+    "461": {
+      "raw_samples": 902,
+      "raw_valid_unknown": 28,
+      "raw_invalid": 133,
+      "control_samples": 902,
+      "consumed_raw_unknown": 161,
+      "safety_categories": {
+        "RGB_VALID_UNKNOWN": 8,
+        "GREEN1_CONFIRMATION_WAIT": 1
+      }
+    }
+  },
+  "safety": [
+    {
+      "frame": 35245,
+      "identity": "467",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 35244
+    },
+    {
+      "frame": 35257,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35256
+    },
+    {
+      "frame": 35258,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35257
+    },
+    {
+      "frame": 35259,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35258
+    },
+    {
+      "frame": 35260,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35259
+    },
+    {
+      "frame": 35261,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35260
+    },
+    {
+      "frame": 35262,
+      "identity": "467",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 35261
+    },
+    {
+      "frame": 35275,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35274
+    },
+    {
+      "frame": 35276,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35275
+    },
+    {
+      "frame": 35277,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35276
+    },
+    {
+      "frame": 35278,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35277
+    },
+    {
+      "frame": 35279,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35277
+    },
+    {
+      "frame": 35280,
+      "identity": "467",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 35279
+    },
+    {
+      "frame": 35446,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35445
+    },
+    {
+      "frame": 35447,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35446
+    },
+    {
+      "frame": 35448,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 35447
+    },
+    {
+      "frame": 36151,
+      "identity": "467",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 36150
+    },
+    {
+      "frame": 36164,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36163
+    },
+    {
+      "frame": 36165,
+      "identity": "467",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 36164
+    },
+    {
+      "frame": 36173,
+      "identity": "467",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36172
+    },
+    {
+      "frame": 36174,
+      "identity": "467",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 36173
+    },
+    {
+      "frame": 36366,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36365
+    },
+    {
+      "frame": 36368,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36367
+    },
+    {
+      "frame": 36372,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36371
+    },
+    {
+      "frame": 36380,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36379
+    },
+    {
+      "frame": 36404,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36403
+    },
+    {
+      "frame": 36406,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36405
+    },
+    {
+      "frame": 36407,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36406
+    },
+    {
+      "frame": 36410,
+      "identity": "461",
+      "category": "RGB_VALID_UNKNOWN",
+      "raw_rgb": "unknown",
+      "source_frame": 36409
+    },
+    {
+      "frame": 37057,
+      "identity": "461",
+      "category": "GREEN1_CONFIRMATION_WAIT",
+      "raw_rgb": "green",
+      "source_frame": 37056
+    }
+  ],
+  "safety_groups": [
+    {
+      "first": 35245,
+      "last": 35245,
+      "samples": 1,
+      "start_s": 78.50867826491594,
+      "last_s": 78.50867826491594,
+      "relative_start_s": 0.45000000670552254,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 0.0,
+      "sensor_last_kmh": 0.0,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 35257,
+      "last": 35262,
+      "samples": 6,
+      "start_s": 79.10867827385664,
+      "last_s": 79.35867827758193,
+      "relative_start_s": 1.0500000156462193,
+      "observed_span_s": 0.2500000037252903,
+      "command_zoh_s": 0.30000000447034836,
+      "nominal_sample_time_s": 0.30000000000000004,
+      "sensor_before_kmh": 8.627016615563669,
+      "sensor_last_kmh": 10.410097112348538,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 35275,
+      "last": 35280,
+      "samples": 6,
+      "start_s": 80.00867828726768,
+      "last_s": 80.25867829099298,
+      "relative_start_s": 1.9500000290572643,
+      "observed_span_s": 0.2500000037252903,
+      "command_zoh_s": 0.30000000447034836,
+      "nominal_sample_time_s": 0.30000000000000004,
+      "sensor_before_kmh": 15.134767363968313,
+      "sensor_last_kmh": 15.280885587595414,
+      "integral_before": 0.15222756213706243,
+      "integral_after": 0.0
+    },
+    {
+      "first": 35446,
+      "last": 35448,
+      "samples": 3,
+      "start_s": 88.55867841467261,
+      "last_s": 88.65867841616273,
+      "relative_start_s": 10.500000156462193,
+      "observed_span_s": 0.10000000149011612,
+      "command_zoh_s": 0.15000000223517418,
+      "nominal_sample_time_s": 0.15000000000000002,
+      "sensor_before_kmh": 16.967835474307773,
+      "sensor_last_kmh": 13.831788381694244,
+      "integral_before": -0.054522879442007524,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36151,
+      "last": 36151,
+      "samples": 1,
+      "start_s": 123.80867893993855,
+      "last_s": 123.80867893993855,
+      "relative_start_s": 45.750000681728125,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 0.0,
+      "sensor_last_kmh": 0.0,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36164,
+      "last": 36165,
+      "samples": 2,
+      "start_s": 124.4586789496243,
+      "last_s": 124.50867895036936,
+      "relative_start_s": 46.40000069141388,
+      "observed_span_s": 0.05000000074505806,
+      "command_zoh_s": 0.10000000149011612,
+      "nominal_sample_time_s": 0.1,
+      "sensor_before_kmh": 4.232497136771253,
+      "sensor_last_kmh": 5.469018958075899,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36173,
+      "last": 36174,
+      "samples": 2,
+      "start_s": 124.90867895632982,
+      "last_s": 124.95867895707488,
+      "relative_start_s": 46.8500006981194,
+      "observed_span_s": 0.05000000074505806,
+      "command_zoh_s": 0.10000000149011612,
+      "nominal_sample_time_s": 0.1,
+      "sensor_before_kmh": 7.582768504576908,
+      "sensor_last_kmh": 9.617454247538012,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36366,
+      "last": 36366,
+      "samples": 1,
+      "start_s": 134.55867910012603,
+      "last_s": 134.55867910012603,
+      "relative_start_s": 56.50000084191561,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 9.836050660898428,
+      "sensor_last_kmh": 9.843557533204859,
+      "integral_before": 1.7764286135922411,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36368,
+      "last": 36368,
+      "samples": 1,
+      "start_s": 134.65867910161614,
+      "last_s": 134.65867910161614,
+      "relative_start_s": 56.600000843405724,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 9.78566724907338,
+      "sensor_last_kmh": 9.557868047727329,
+      "integral_before": 0.0064483101985056916,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36372,
+      "last": 36372,
+      "samples": 1,
+      "start_s": 134.85867910459638,
+      "last_s": 134.85867910459638,
+      "relative_start_s": 56.800000846385956,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 8.52390899512697,
+      "sensor_last_kmh": 8.24152278353064,
+      "integral_before": 0.056859774701176424,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36380,
+      "last": 36380,
+      "samples": 1,
+      "start_s": 135.25867911055684,
+      "last_s": 135.25867911055684,
+      "relative_start_s": 57.20000085234642,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 7.233283211500262,
+      "sensor_last_kmh": 7.634999739047904,
+      "integral_before": 0.1512978532611736,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36404,
+      "last": 36404,
+      "samples": 1,
+      "start_s": 136.45867912843823,
+      "last_s": 136.45867912843823,
+      "relative_start_s": 58.400000870227814,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 17.95936409793025,
+      "sensor_last_kmh": 17.956132665055303,
+      "integral_before": 0.590853618747491,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36406,
+      "last": 36407,
+      "samples": 2,
+      "start_s": 136.55867912992835,
+      "last_s": 136.6086791306734,
+      "relative_start_s": 58.50000087171793,
+      "observed_span_s": 0.05000000074505806,
+      "command_zoh_s": 0.10000000149011612,
+      "nominal_sample_time_s": 0.1,
+      "sensor_before_kmh": 17.875968776917777,
+      "sensor_last_kmh": 17.12004576437275,
+      "integral_before": 0.029500433653919744,
+      "integral_after": 0.0
+    },
+    {
+      "first": 36410,
+      "last": 36410,
+      "samples": 1,
+      "start_s": 136.75867913290858,
+      "last_s": 136.75867913290858,
+      "relative_start_s": 58.70000087469816,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 15.625901570653758,
+      "sensor_last_kmh": 15.152708671984115,
+      "integral_before": 0.11027014865826833,
+      "integral_after": 0.0
+    },
+    {
+      "first": 37057,
+      "last": 37057,
+      "samples": 1,
+      "start_s": 169.10867961496115,
+      "last_s": 169.10867961496115,
+      "relative_start_s": 91.05000135675073,
+      "observed_span_s": 0.0,
+      "command_zoh_s": 0.05000000074505806,
+      "nominal_sample_time_s": 0.05,
+      "sensor_before_kmh": 0.0,
+      "sensor_last_kmh": 0.0,
+      "integral_before": 0.0,
+      "integral_after": 0.0
+    }
+  ],
+  "first_green2": {
+    "frame": 35246,
+    "time": 78.558678265661,
+    "mode": "CRUISE",
+    "signal_id": "467",
+    "source_signal_id": "467",
+    "observation_target": "467",
+    "control_relevant_target": "467",
+    "cache_target_identity": "467",
+    "cache_actor_id": 33,
+    "produced_monotonic": 25559.078,
+    "cache_inserted_monotonic": 25559.078,
+    "control_consume_monotonic": 25559.078,
+    "signal": {
+      "relevant": true,
+      "state": "green",
+      "stop_line_distance_m": 49.87820364488398,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 78.50867826491594,
+        "frame": 35245,
+        "valid": true
+      }
+    },
+    "raw_rgb_color": "green",
+    "signal_age_s": 0.05000000074505806,
+    "pose_stamp": {
+      "source": "derived",
+      "timestamp_s": 78.50867826491594,
+      "frame": 35245,
+      "valid": true
+    },
+    "green_count": 2,
+    "retired_signals": 0,
+    "progress_m": 1.3277342017634498e-09,
+    "front_s": 2.4399018299595205,
+    "remaining_m": 109.14000724812892,
+    "caps": {
+      "request": 5.555555555555555,
+      "lead": null,
+      "signal": null,
+      "curvature": 5.555555555555555,
+      "endpoint": 18.0740150974925
+    },
+    "binding": [
+      "request",
+      "curvature"
+    ],
+    "target": {
+      "target": {
+        "x_m": 113.70089764178198,
+        "y_m": -187.60435485859298,
+        "z_m": 0.0
+      },
+      "speed_mps": 5.555555555555555,
+      "stop_required": false,
+      "behavior": "CRUISE",
+      "reasons": [
+        "cruise_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 78.558678265661,
+        "frame": 35246,
+        "valid": true
+      }
+    },
+    "command": {
+      "steer": -3.3353013680315502e-06,
+      "throttle": 1.0,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 78.558678265661,
+        "frame": 35246,
+        "valid": true
+      }
+    },
+    "input_error": null,
+    "abort": null,
+    "lead_mode": "DISABLED_BY_SCENARIO",
+    "lead": null,
+    "sensor_speed_mps": 0.0,
+    "panel": "CRUISE speed=0.0 target=20.0 km/h signal=467:green lead=DISABLED gap=None caps_kmh={'request': 20.0, 'lead': None, 'signal': None, 'curvature': 20.0, 'endpoint': 65.07} reasons=request,curvature",
+    "controller_integral_policy": "release_positive_on_target",
+    "evaluation_only": {
+      "ego": {
+        "position": {
+          "x_m": 117.70089721679688,
+          "y_m": -187.606201171875,
+          "z_m": 0.21511290967464447
+        },
+        "speed_mps": 0.000503759365728781,
+        "yaw_rad": 3.1411340572500817,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 78.558678265661,
+          "frame": 35246,
+          "valid": true
+        }
+      },
+      "whole_body_margin_m": 1.0816332526048056
+    },
+    "attempted": true,
+    "returned": true,
+    "cycle_completed": true,
+    "endpoint_evaluation": {
+      "scope": "EVALUATION_ONLY_NO_CONTROL_FEEDBACK",
+      "sensor_remaining_m": 109.14000724812892,
+      "gt_remaining_m": 109.14000724945666,
+      "sensor_endpoint_distance_m": 84.47706559238527,
+      "gt_endpoint_distance_m": 84.47706559357741,
+      "position_tolerance_m": 0.5,
+      "position_ok": false,
+      "signals_passed": false,
+      "normal_endpoint_stop": false,
+      "command_applied": true,
+      "sensor_speed_mps": 0.0,
+      "gt_speed_mps": 0.000503759365728781,
+      "stop_speed_mps": 0.2,
+      "both_speeds_ok": true,
+      "whole_body_margin_m": 1.0816332526048056,
+      "hold": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 0,
+        "first_timestamp": null,
+        "last_timestamp": null,
+        "duration_s": 0.0,
+        "sample_count_20_pass": false,
+        "elapsed_time_pass": false,
+        "status": "FAIL",
+        "consecutive_stop_samples": 0,
+        "stop_start_timestamp_s": null,
+        "stop_end_timestamp_s": null,
+        "stop_hold_duration_s": 0.0,
+        "time_tolerance_s": 0.0
+      },
+      "complete": false
+    }
+  },
+  "a_retire": {
+    "frame": 36180,
+    "time": 125.25867896154523,
+    "mode": "CRUISE",
+    "signal_id": null,
+    "source_signal_id": "467",
+    "observation_target": "467",
+    "control_relevant_target": null,
+    "cache_target_identity": "467",
+    "cache_actor_id": 33,
+    "produced_monotonic": 25617.484,
+    "cache_inserted_monotonic": 25617.484,
+    "control_consume_monotonic": 25617.484,
+    "signal": {
+      "relevant": false,
+      "state": "unknown",
+      "stop_line_distance_m": null,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 125.25867896154523,
+        "frame": 36180,
+        "valid": true
+      }
+    },
+    "raw_rgb_color": "green",
+    "signal_age_s": 0.05000000074505806,
+    "pose_stamp": {
+      "source": "derived",
+      "timestamp_s": 125.20867896080017,
+      "frame": 36179,
+      "valid": true
+    },
+    "green_count": 0,
+    "retired_signals": 1,
+    "progress_m": 50.02297030234281,
+    "front_s": 52.46286930808581,
+    "remaining_m": 59.117036947113846,
+    "caps": {
+      "request": 5.555555555555555,
+      "lead": null,
+      "signal": null,
+      "curvature": 5.555555555555555,
+      "endpoint": 13.28913506746551
+    },
+    "binding": [
+      "request",
+      "curvature"
+    ],
+    "target": {
+      "target": {
+        "x_m": 62.6819754659174,
+        "y_m": -187.58096972662582,
+        "z_m": 0.0
+      },
+      "speed_mps": 5.555555555555555,
+      "stop_required": false,
+      "behavior": "CRUISE",
+      "reasons": [
+        "cruise_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 125.25867896154523,
+        "frame": 36180,
+        "valid": true
+      }
+    },
+    "command": {
+      "steer": 0.0016940706703141534,
+      "throttle": 1.0,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 125.25867896154523,
+        "frame": 36180,
+        "valid": true
+      }
+    },
+    "input_error": null,
+    "abort": null,
+    "lead_mode": "DISABLED_BY_SCENARIO",
+    "lead": null,
+    "sensor_speed_mps": 3.31985744911008,
+    "panel": "CRUISE speed=12.0 target=20.0 km/h signal=None:unknown lead=DISABLED gap=None caps_kmh={'request': 20.0, 'lead': None, 'signal': None, 'curvature': 20.0, 'endpoint': 47.84} reasons=request,curvature",
+    "controller_integral_policy": "release_positive_on_target",
+    "evaluation_only": {
+      "ego": {
+        "position": {
+          "x_m": 67.67793273925781,
+          "y_m": -187.58203125,
+          "z_m": 0.21420405805110931
+        },
+        "speed_mps": 3.4287663170578586,
+        "yaw_rad": 3.1395726459029683,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 125.25867896154523,
+          "frame": 36180,
+          "valid": true
+        }
+      },
+      "whole_body_margin_m": 1.0765459036474279
+    },
+    "attempted": true,
+    "returned": true,
+    "cycle_completed": true,
+    "endpoint_evaluation": {
+      "scope": "EVALUATION_ONLY_NO_CONTROL_FEEDBACK",
+      "sensor_remaining_m": 59.117036947113846,
+      "gt_remaining_m": 59.11703694843558,
+      "sensor_endpoint_distance_m": 45.3012600184533,
+      "gt_endpoint_distance_m": 45.30126001920678,
+      "position_tolerance_m": 0.5,
+      "position_ok": false,
+      "signals_passed": false,
+      "normal_endpoint_stop": false,
+      "command_applied": true,
+      "sensor_speed_mps": 3.31985744911008,
+      "gt_speed_mps": 3.4287663170578586,
+      "stop_speed_mps": 0.2,
+      "both_speeds_ok": false,
+      "whole_body_margin_m": 1.0765459036474279,
+      "hold": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 0,
+        "first_timestamp": null,
+        "last_timestamp": null,
+        "duration_s": 0.0,
+        "sample_count_20_pass": false,
+        "elapsed_time_pass": false,
+        "status": "FAIL",
+        "consecutive_stop_samples": 0,
+        "stop_start_timestamp_s": null,
+        "stop_end_timestamp_s": null,
+        "stop_hold_duration_s": 0.0,
+        "time_tolerance_s": 0.0
+      },
+      "complete": false
+    }
+  },
+  "first_gt20": {
+    "frame": 35355,
+    "time": 84.00867834687233,
+    "relative_s": 5.950000088661909,
+    "mode": "CRUISE",
+    "target_kmh": 20.0,
+    "sensor_kmh": 20.068176931500428,
+    "gt_kmh": 20.78175609459694,
+    "progress_m": 23.135684106358006,
+    "throttle": 0.0,
+    "brake": 0.010586362419094204,
+    "raw_rgb": "green",
+    "signal": "green",
+    "green_count": 76,
+    "identity": "467",
+    "i_before": 1.8531726148760894,
+    "i_after": -0.0009469018263948304,
+    "release_reconstructed": true,
+    "baseline_replay_command": {
+      "steer": -1.932700857036678e-06,
+      "throttle": 0.32298470825860187,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 84.00867834687233,
+        "frame": 35355,
+        "valid": true
+      }
+    },
+    "baseline_replay_i": 1.8522257130496946,
+    "next_dt": 0.05000000074505806
+  },
+  "gt_peak": {
+    "frame": 35357,
+    "time": 84.10867834836245,
+    "relative_s": 6.050000090152025,
+    "mode": "CRUISE",
+    "target_kmh": 20.0,
+    "sensor_kmh": 21.66613848151614,
+    "gt_kmh": 21.668653259643015,
+    "progress_m": 23.732844475636934,
+    "throttle": 0.0,
+    "brake": 0.26220824276355625,
+    "raw_rgb": "green",
+    "signal": "green",
+    "green_count": 78,
+    "identity": "467",
+    "i_before": -0.01941089935382703,
+    "i_after": -0.04255171159710676,
+    "release_reconstructed": false,
+    "baseline_replay_command": {
+      "steer": -1.2525508237233262e-05,
+      "throttle": 0.07136282791413989,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 84.10867834836245,
+        "frame": 35357,
+        "valid": true
+      }
+    },
+    "baseline_replay_i": 1.8106209032789828,
+    "next_dt": 0.05000000074505806
+  },
+  "first_release": {
+    "frame": 35355,
+    "time": 84.00867834687233,
+    "relative_s": 5.950000088661909,
+    "mode": "CRUISE",
+    "target_kmh": 20.0,
+    "sensor_kmh": 20.068176931500428,
+    "gt_kmh": 20.78175609459694,
+    "progress_m": 23.135684106358006,
+    "throttle": 0.0,
+    "brake": 0.010586362419094204,
+    "raw_rgb": "green",
+    "signal": "green",
+    "green_count": 76,
+    "identity": "467",
+    "i_before": 1.8531726148760894,
+    "i_after": -0.0009469018263948304,
+    "release_reconstructed": true,
+    "baseline_replay_command": {
+      "steer": -1.932700857036678e-06,
+      "throttle": 0.32298470825860187,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 84.00867834687233,
+        "frame": 35355,
+        "valid": true
+      }
+    },
+    "baseline_replay_i": 1.8522257130496946,
+    "next_dt": 0.05000000074505806
+  },
+  "counterfactual_command_different_frames": [
+    35355,
+    35356,
+    35357,
+    35358,
+    35359,
+    35360,
+    35361,
+    35362,
+    35363,
+    35364,
+    35365,
+    35366,
+    35367,
+    35368,
+    35369,
+    35370,
+    35371,
+    35372,
+    35373,
+    35374,
+    35375,
+    35376,
+    35377,
+    35378,
+    35379,
+    35380,
+    35381,
+    35382,
+    35383,
+    35384,
+    35385,
+    35386,
+    35387,
+    35388,
+    35389,
+    35390,
+    35391,
+    35392,
+    35393,
+    35394,
+    35395,
+    35396,
+    35397,
+    35398,
+    35399,
+    35400,
+    35401,
+    35402,
+    35403,
+    35404,
+    35405,
+    35406,
+    35407,
+    35408,
+    35409,
+    35410,
+    35411,
+    35412,
+    35413,
+    35414,
+    35415,
+    35416,
+    35417,
+    35418,
+    35419,
+    35420,
+    35421,
+    35422,
+    35423,
+    35424,
+    35425,
+    35426,
+    35427,
+    35428,
+    35429,
+    35430,
+    35431,
+    35432,
+    35433,
+    35434,
+    35435,
+    35436,
+    35437,
+    35438,
+    35439,
+    35440,
+    35441,
+    35442,
+    35443,
+    35444
+  ]
+}

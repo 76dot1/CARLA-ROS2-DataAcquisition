@@ -1,0 +1,16 @@
+{
+  "mode": "RISK_ONLY_COLLECTION",
+  "clearance_ready": false,
+  "body_source": "config/m3_lane_change_town06.json; live static body readback required",
+  "mount_frame": "CARLA vehicle-local x-forward y-right z-up; pitch/yaw/roll degrees",
+  "sensors": [
+    {"name": "right_forward", "translation_m": [0.0, 1.0183595180511475, 0.8], "rotation_deg": [0.0, 45.0, 0.0], "horizontal_fov_deg": 120.0, "vertical_fov_deg": 10.0, "range_m": 60.0, "points_per_second": 3000},
+    {"name": "right_rear", "translation_m": [0.0, 1.0183595180511475, 0.8], "rotation_deg": [0.0, 135.0, 0.0], "horizontal_fov_deg": 120.0, "vertical_fov_deg": 10.0, "range_m": 60.0, "points_per_second": 3000}
+  ],
+  "max_age_s": 0.1,
+  "max_detections": 512,
+  "region_extent_m": 50.0,
+  "lane_boundary_ambiguity_m": 0.25,
+  "return_height_above_ego_m": [0.15, 2.5],
+  "limits": "Geometric FOV is not visibility/free-space proof. No vehicle identity, validated longitudinal velocity, or vehicle TTC. No CLEAR production."
+}

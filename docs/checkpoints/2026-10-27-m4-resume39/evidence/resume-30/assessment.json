@@ -1,0 +1,74 @@
+{
+  "status": "OFFLINE_SCENARIO_CODEC_PASS",
+  "checkpoint": {
+    "status": "PASS",
+    "files": 970,
+    "bytes": 332441379,
+    "destination": "[PROJECT_ROOT]\\results\\analysis\\2026-10-12-m4-system-integration\\resume-30\\checkpoint\\files"
+  },
+  "tests": {
+    "attempt": 3,
+    "tests": 34,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "selected": [
+      "test_ros2_scenario_contract",
+      "test_ros2_thin",
+      "test_scenario_bridge.ScenarioBridgeTests.test_existing_core_commands_and_world_unchanged",
+      "test_scenario_bridge.ScenarioBridgeTests.test_invalid_and_gt_inputs_stop",
+      "test_scenario_bridge.ScenarioBridgeTests.test_duplicate_skipped_and_wrong_time_ticks"
+    ],
+    "scope": "Pure Python + explicit in-memory ROS doubles from existing tests; no DDS or CARLA"
+  },
+  "stored_evidence": {
+    "status": "PASS",
+    "normal_samples": 163,
+    "full_request_roundtrips": 163,
+    "full_reply_roundtrips": 163,
+    "fresh_selection_records": 82,
+    "reused_original_selection_samples": 81,
+    "offline_direct_vs_codec_core_commands_equal": 163,
+    "recorded_command_or_target_mismatches": [],
+    "v1_wire_bytes_identical_samples": 329,
+    "fingerprint_payload": {
+      "files": {
+        "config/scenarios/m4_town02_stationary_lead.json": "ea36d10322adb18fabe8a9fec8db36826acaaf584f2cbf5c2b9e1ecc88d86f60",
+        "config/m1_route.json": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171"
+      },
+      "requested_speed_mps": 2.7777777777777777
+    },
+    "core_config_sha256": "8e65e1ddcf595c757324d6c5cfbc2c7c62031e9d491969f3149cba0f5d54cfa3",
+    "new_fields": "Request IDs and configuration fingerprint constructed for this OFFLINE check; not recorded historical DDS fields",
+    "scope": "Stored evidence roundtrip and command recomputation only; no DDS or new vehicle motion",
+    "exit_code": 0
+  },
+  "operational_files_changed": [
+    "src/autonomy/ros2_contract.py"
+  ],
+  "new_tests": [
+    "tests/test_ros2_scenario_contract.py"
+  ],
+  "pending": [
+    "Single ScenarioCoreBridge remote backend",
+    "SR request state/duplicates/late-reply tracking",
+    "SR response watchdog and local failure braking",
+    "Steady-time ROS timer",
+    "Owned ROS worker lifecycle"
+  ],
+  "not_run": [
+    "CARLA/server/client/RPC",
+    "ScenarioRunner actual",
+    "WSL startup",
+    "real ROS2/DDS",
+    "new inference",
+    "actuation",
+    "UAC/system changes"
+  ],
+  "git_commit": 0,
+  "git_push": 0,
+  "notion": 0,
+  "existing_resume28": "DIRECT_FOLLOW_PASS_PRESERVED",
+  "m4": "INCOMPLETE"
+}

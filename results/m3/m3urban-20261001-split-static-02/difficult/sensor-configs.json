@@ -1,0 +1,104 @@
+{
+  "front": [
+    {
+      "reference": "difficult-front-rgb-167",
+      "sensor_id": "167",
+      "sensor_type": "sensor.camera.rgb",
+      "parent_ego_reference": "162",
+      "mounting": {
+        "translation_m": [
+          1.5,
+          0.0,
+          2.0
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "width": 1280,
+        "height": 720,
+        "horizontal_fov_deg": 90.0
+      }
+    },
+    {
+      "reference": "difficult-front-radar-168",
+      "sensor_id": "168",
+      "sensor_type": "sensor.other.radar",
+      "parent_ego_reference": "162",
+      "mounting": {
+        "translation_m": [
+          2.539896821975708,
+          0.0,
+          0.8
+        ],
+        "rotation_deg": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "horizontal_fov_deg": 30.0,
+        "vertical_fov_deg": 10.0,
+        "range_m": 60.0,
+        "points_per_second": 1500
+      }
+    }
+  ],
+  "left": [
+    {
+      "reference": "difficult-left-rgb-169",
+      "sensor_id": "169",
+      "sensor_type": "sensor.camera.rgb",
+      "parent_ego_reference": "162",
+      "mounting": {
+        "translation_m": [
+          1.5,
+          0.0,
+          2.0
+        ],
+        "rotation_deg": [
+          0.0,
+          -45.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "width": 1280,
+        "height": 720,
+        "horizontal_fov_deg": 90.0
+      }
+    },
+    {
+      "reference": "difficult-left-radar-170",
+      "sensor_id": "170",
+      "sensor_type": "sensor.other.radar",
+      "parent_ego_reference": "162",
+      "mounting": {
+        "translation_m": [
+          2.539896821975708,
+          0.0,
+          0.8
+        ],
+        "rotation_deg": [
+          0.0,
+          -45.0,
+          0.0
+        ]
+      },
+      "requested_sensor_tick_s": 0.0,
+      "spec": {
+        "horizontal_fov_deg": 80.0,
+        "vertical_fov_deg": 10.0,
+        "range_m": 60.0,
+        "points_per_second": 3500
+      }
+    }
+  ]
+}

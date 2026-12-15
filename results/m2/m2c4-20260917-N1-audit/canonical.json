@@ -1,0 +1,91 @@
+{
+  "actor_settings": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\results\\m2\\m2b2-20260917-holdout-N1-minus05-01\\sensors\\sensor-settings.json",
+  "metrics": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\results\\m2\\m2b2-holdout-N1-analysis\\metrics.json",
+  "holdout_seed": 1042,
+  "planned_run_seed": 2042,
+  "planned_noise": {
+    "profile": "N1",
+    "seed": 2042,
+    "label": "low synthetic noise",
+    "angular_std_deg": 2e-08,
+    "altitude_std_m": 0.02,
+    "accel_std_mps2": 0.01,
+    "gyro_std_radps": 0.001,
+    "local_axis_std_approx_m": 0.0022254992599391255,
+    "local_conversion_scope": "near Town02 lat0=0, lon0=0; per-axis first-order conversion",
+    "units": {
+      "noise_lat_stddev": "degree",
+      "noise_lon_stddev": "degree",
+      "noise_alt_stddev": "m",
+      "noise_lat_bias": "degree",
+      "noise_lon_bias": "degree",
+      "noise_alt_bias": "m",
+      "noise_accel_stddev_xyz": "m/s^2",
+      "noise_gyro_stddev_xyz": "rad/s",
+      "noise_gyro_bias_xyz": "rad/s",
+      "sensor_tick": "simulation seconds"
+    },
+    "raw": {
+      "gnss": {
+        "sensor_tick": "0.0",
+        "noise_seed": "2042",
+        "noise_lat_bias": "0.0",
+        "noise_lat_stddev": "2e-08",
+        "noise_lon_bias": "0.0",
+        "noise_lon_stddev": "2e-08",
+        "noise_alt_bias": "0.0",
+        "noise_alt_stddev": "0.02"
+      },
+      "imu": {
+        "sensor_tick": "0.0",
+        "noise_seed": "2042",
+        "noise_accel_stddev_x": "0.01",
+        "noise_gyro_stddev_x": "0.001",
+        "noise_gyro_bias_x": "0.0",
+        "noise_accel_stddev_y": "0.01",
+        "noise_gyro_stddev_y": "0.001",
+        "noise_gyro_bias_y": "0.0",
+        "noise_accel_stddev_z": "0.01",
+        "noise_gyro_stddev_z": "0.001",
+        "noise_gyro_bias_z": "0.0"
+      }
+    },
+    "compass_noise": "NOT AFFECTED by accel/gyro noise in CARLA0.9.16 ComputeCompass; heading-noise robustness NOT_TESTED"
+  },
+  "gate": {
+    "checks": {
+      "position": true,
+      "speed": true,
+      "heading": true,
+      "timing": true,
+      "availability": true,
+      "contract": true,
+      "cleanup": true
+    },
+    "overall": true,
+    "estimator": "2D"
+  },
+  "position": {
+    "count": 430,
+    "mean": 0.002773695746861038,
+    "min": 5.3200027005939584e-05,
+    "max": 0.007351754162991498,
+    "p95": 0.005229430317451231,
+    "rmse": 0.0031139184385086103
+  },
+  "speed": {
+    "mae": 0.06669741820974397,
+    "bias": 0.007450528372545401,
+    "max_abs": 0.5455931440153439,
+    "count": 430,
+    "p95": 0.1591938938896666
+  },
+  "heading": {
+    "count": 430,
+    "mean": 1.7957758017247132e-07,
+    "min": 1.493289936149722e-09,
+    "max": 6.80243382955581e-07,
+    "p95": 4.40344690044725e-07,
+    "rmse": 2.244621478605204e-07
+  }
+}

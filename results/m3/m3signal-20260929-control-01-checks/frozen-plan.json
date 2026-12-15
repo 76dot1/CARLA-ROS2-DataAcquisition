@@ -1,0 +1,63 @@
+{
+  "run": "m3signal-20260929-control-01",
+  "max_observation_ticks": 2400,
+  "startup": 30,
+  "signal_mutations": 0,
+  "request_cap": 2.0,
+  "freshness_inclusive": 0.25,
+  "green_distinct_source_frames": 2,
+  "stop_speed": 0.2,
+  "stop_duration": 1.0,
+  "red_min_approach_m": 1.0,
+  "restart_min_sensor_and_gt_m": 1.0,
+  "guard_front_gap": 0.25,
+  "guard_lane_margin": -0.05,
+  "planned_max_bytes": 201998336,
+  "total_budget": 209715200,
+  "full_sample_period": 480,
+  "crop_stride": 5,
+  "crop_max": 16384,
+  "events": [
+    "APPROACH",
+    "RED_HOLD",
+    "RESTART",
+    "ENDPOINT"
+  ],
+  "before_actual_tests": {
+    "related": 260,
+    "shared_boundary": 52,
+    "final_connection": 16,
+    "constructor_fail_persistence": "PASS"
+  },
+  "replay": {
+    "frames": 1200,
+    "roi_recomputed_matches": 1200,
+    "predictions": {
+      "RED": 920,
+      "GREEN": 219,
+      "YELLOW": 61
+    },
+    "all_label_matches": 1200,
+    "transition_frames": 25,
+    "transition_predictions": {
+      "RED": 10,
+      "GREEN": 10,
+      "YELLOW": 5
+    },
+    "transition_label_matches": 25,
+    "abort_count": 0,
+    "behaviors": {
+      "CRUISE": 1198,
+      "EMERGENCY_STOP": 2
+    },
+    "scope": "saved actual ROI pixels + same-frame sensor pose replay through shared HSV and existing Behavior/Controller; no actual moving/latency replay; all25 transition frames included"
+  },
+  "fake_plant": {
+    "scope": "not actual driving",
+    "model": "3*throttle-5*brake-.05*v acceleration, dt=.05",
+    "red_stop_progress": 17.689806104437096,
+    "restart_distance": 1.17602525751715,
+    "final_gap": 0.6974303231963148
+  },
+  "limitations": "latency travel .5m + nominal braking1m vs 2m buffer; estimator/control transient not safety guarantee; abort guard retained"
+}

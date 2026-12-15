@@ -1,0 +1,25 @@
+{
+  "offline_final": {
+    "passed": 20,
+    "failed": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "source": "tests-final.log"
+  },
+  "first_test_failure": "One test double reused a latched cycle and met CLOCK_GAP before intended readback check. Fixed by independent boundary fixture. Production threshold not changed; tests-first.log preserved.",
+  "environment_checks": [
+    "Sandbox CIM read initially unavailable; authorized read-only OS check used",
+    "WSL initially Stopped; existing Ubuntu started and same approved 172.29.80.1 / 172.29.86.81 confirmed; no network setting change"
+  ],
+  "core_and_criteria_unchanged": {
+    "src/autonomy/controller.py": true,
+    "src/autonomy/behavior.py": true,
+    "src/autonomy/localization.py": true,
+    "src/autonomy/sensor_contract.py": true,
+    "src/autonomy/adapters/scenario_preparation.py": true,
+    "config/scenarios/m4_town02_stationary_lead.json": true,
+    "config/scenarios/m4_town02_stationary_lead.xosc": true,
+    "config/m2_entry_gates_v1.json": true
+  },
+  "brake_only_scope": "No bridge.start/observe; final API clamps throttle0 brake1. Live inference completion stops SR manager without tick."
+}

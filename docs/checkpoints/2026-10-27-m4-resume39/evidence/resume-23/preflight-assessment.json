@@ -1,0 +1,84 @@
+{
+  "run_id": "m4sr-20261014-town02-clearnoon-brake-only-23",
+  "status": "PREFLIGHT_BLOCKED",
+  "scope": "BRAKE_ONLY",
+  "block_stage": "Windows diagnostic Plan / Assert-Network before UAC and server dispatch",
+  "error": "WINDOWS_WSL_ADDRESS_CHANGED",
+  "plan_exit_code": 1,
+  "confirmed": {
+    "wsl_distribution": "Ubuntu-22.04",
+    "wsl_state": "Stopped",
+    "windows_wsl_interfaces": 0,
+    "expected_windows_address": "172.29.80.1/20",
+    "expected_wsl_address": "172.29.86.81/20",
+    "address_change": "NOT_VERIFIED",
+    "related_processes": 0,
+    "related_tcp_connections": 0
+  },
+  "backup": {
+    "local_head": "d5ee2cd3da9906111880d63cc96d5e5c07f30a13",
+    "actual_remote_main": "d5ee2cd3da9906111880d63cc96d5e5c07f30a13",
+    "remote_method": "This turn git ls-remote --symref origin HEAD refs/heads/main, exit0",
+    "source_documents": "PASS",
+    "raw_local_preserved": "PASS",
+    "raw_offsite": "NOT_VERIFIED",
+    "unresolved_blocked_files": 0
+  },
+  "resume22": {
+    "source_match": "PASS",
+    "past_unique_tests_pass": 63,
+    "new_tests_run": 0,
+    "past_official_completion": "PASS"
+  },
+  "observation": {
+    "fresh_user_reply": "이번 무가속 진단을 관찰할 준비가 됐습니다",
+    "confirmation_reused": false
+  },
+  "budgets_used": {
+    "UAC_Apply": 0,
+    "UAC_Restore": 0,
+    "server_starts": 0,
+    "runtime_entries": 0,
+    "FOLLOW": 0,
+    "positive_throttle": 0,
+    "auto_retry": 0
+  },
+  "actual": {
+    "weather_application": "NOT_RUN",
+    "after_SR_readback": "NOT_RUN",
+    "before_sensor_readback": "NOT_RUN",
+    "readiness_weather": "NOT_RUN",
+    "actor_preparation": "NOT_RUN",
+    "sensor_readiness": "NOT_RUN",
+    "live_RGB_inference": "NOT_RUN",
+    "friction_cleanup": "NOT_RUN",
+    "actor_cleanup": "NOT_RUN",
+    "world_settings_weather_view_restore": "NOT_RUN",
+    "server_exit": "NOT_RUN"
+  },
+  "Windows_settings": "NOT_CHANGED / RESTORE_NOT_REQUIRED",
+  "dispatch_update": "NOT_STARTED after first mandatory preflight failure; resume23 exact-ID binding is still required before any later execution",
+  "operational_source_changes": 0,
+  "official_SR_XOSC_changes": 0,
+  "commit_push": 0,
+  "Notion": 0,
+  "weather_reference_14_fields": {
+    "cloudiness": 5.0,
+    "precipitation": 0.0,
+    "precipitation_deposits": 0.0,
+    "wind_intensity": 10.0,
+    "sun_azimuth_angle": -1.0,
+    "sun_altitude_angle": 45.0,
+    "fog_density": 2.0,
+    "fog_distance": 0.75,
+    "fog_falloff": 0.1,
+    "wetness": 0.0,
+    "scattering_intensity": 1.0,
+    "mie_scattering_scale": 0.03,
+    "rayleigh_scattering_scale": 0.0331,
+    "dust_storm": 0.0
+  },
+  "weather_actual_14_fields": null,
+  "next": "Start the existing WSL environment and confirm current Windows/WSL addresses in a separately directed preparation step; review exact dispatch/approval binding before a newly approved single diagnostic. Do not assume addresses changed or reuse old approval.",
+  "limitations": "This is an environment preflight block, not a CARLA weather failure. No weather/model causal conclusion."
+}

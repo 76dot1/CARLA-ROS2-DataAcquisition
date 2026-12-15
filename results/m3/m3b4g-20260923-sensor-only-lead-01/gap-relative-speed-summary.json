@@ -1,0 +1,39 @@
+{
+  "frames": 79,
+  "gap_estimator": "P10 longitudinal clearance",
+  "relative_speed_estimator": "median eligible raw radial velocity",
+  "gap": {
+    "valid_frames": 79,
+    "bias": 0.027539179726630846,
+    "mae": 0.027539179726630846,
+    "rmse": 0.0338718796257333,
+    "p95_absolute_error": 0.06476891704455026,
+    "max_absolute_error": 0.11413911178744485,
+    "max_adjacent_change": 0.43031024905907245
+  },
+  "relative_speed": {
+    "valid_frames": 79,
+    "bias": 0.01417616844930152,
+    "mae": 0.033150771637702185,
+    "rmse": 0.0529132445463073,
+    "p95_absolute_error": 0.10447257724135917,
+    "max_absolute_error": 0.20710893793550467,
+    "max_adjacent_change": 1.3479074239730835
+  },
+  "sign_agreement": 79,
+  "sign_compared": 79,
+  "startup_ineligible_excluded_point_count": 0,
+  "supporting_points": 1030,
+  "ambiguity_frames": 79,
+  "gt_gap_range": [
+    26.29588732731493,
+    33.36890772211945
+  ],
+  "gt_relative_speed_range": [
+    -1.9419662956723744,
+    4.167365535190015
+  ],
+  "comparison_complete": true,
+  "production_estimator": "NOT_VERIFIED",
+  "scope": "post-drain actual evidence, GT oracle evaluation; no Behavior/control connection"
+}

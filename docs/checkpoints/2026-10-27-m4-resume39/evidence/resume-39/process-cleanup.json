@@ -1,0 +1,69 @@
+{
+  "core_exit": 0,
+  "peer_exit": 0,
+  "residual": [],
+  "forced": [],
+  "core_cleanup": {
+    "guard": {
+      "status": "CLOSED",
+      "reason": "SESSION_CLOSED",
+      "fault_wall": 12.62268241
+    },
+    "io": {
+      "status": "PASS",
+      "errors": []
+    },
+    "core": {
+      "state": "CLOSED",
+      "reason": "SESSION_CLOSED",
+      "sensor_cleanup_errors": [],
+      "scenario_performance": "NOT_EVALUATED",
+      "world_vehicle_cleanup": "EXTERNAL_OWNER_MUST_CONFIRM",
+      "actuation_enabled": false
+    }
+  },
+  "peer_cleanup": {
+    "reason": "SESSION_ENDED",
+    "guard": {
+      "status": "CLOSED",
+      "reason": "STREAM_TIMEOUT",
+      "fault_wall": 12.614851575
+    },
+    "io": {
+      "status": "PASS",
+      "errors": []
+    },
+    "worker": {
+      "status": "PASS",
+      "exit_code": 0,
+      "errors": []
+    },
+    "errors": []
+  },
+  "wsl_before": {
+    "State": "Stopped",
+    "Text": "  NAME            STATE           VERSION\r\n\r\n* Ubuntu-22.04    Stopped         2\r\n\r\n\r\n",
+    "ExitCode": 0,
+    "UTC": "2026-10-26T16:21:52.6315205+00:00"
+  },
+  "wsl_final": {
+    "UTC": "2026-10-26T16:22:46.6120562+00:00",
+    "ReadOnlyList": true,
+    "ExitCode": 0,
+    "State": "Stopped",
+    "Text": "  NAME            STATE           VERSION\r\n\r\n* Ubuntu-22.04    Stopped         2\r\n\r\n\r\n"
+  },
+  "windows_owned_final": [
+    {
+      "Residual": false,
+      "Receipt": "holder-start.json",
+      "PID": 8104
+    },
+    {
+      "Residual": false,
+      "Receipt": "phase2-process-start.json",
+      "PID": 23276
+    }
+  ],
+  "source_policy_changed": false
+}

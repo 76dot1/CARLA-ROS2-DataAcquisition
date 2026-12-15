@@ -1,0 +1,219 @@
+test_actor_world_mismatch_blocks_registration (test_scenario_resume15.Resume15Tests.test_actor_world_mismatch_blocks_registration) ... ERROR
+test_already_removed_is_recorded_without_destroy (test_scenario_resume15.Resume15Tests.test_already_removed_is_recorded_without_destroy) ... ERROR
+test_destroy_false_exception_or_success_with_residue_cannot_pass (test_scenario_resume15.Resume15Tests.test_destroy_false_exception_or_success_with_residue_cannot_pass) ... ERROR
+test_exception_path_preserves_worker_manager_friction_base_order (test_scenario_resume15.Resume15Tests.test_exception_path_preserves_worker_manager_friction_base_order) ... ERROR
+test_existing_and_provider_owned_handles_not_registered (test_scenario_resume15.Resume15Tests.test_existing_and_provider_owned_handles_not_registered) ... ERROR
+test_later_provider_ownership_conflict_blocks_second_owner (test_scenario_resume15.Resume15Tests.test_later_provider_ownership_conflict_blocks_second_owner) ... ERROR
+test_logging_failure_does_not_lose_handle_or_skip_cleanup (test_scenario_resume15.Resume15Tests.test_logging_failure_does_not_lose_handle_or_skip_cleanup) ... ERROR
+test_manager_normal_path_then_runner_cleanup_is_single (test_scenario_resume15.Resume15Tests.test_manager_normal_path_then_runner_cleanup_is_single) ... ERROR
+test_manager_timeout_blocks_further_actor_rpc (test_scenario_resume15.Resume15Tests.test_manager_timeout_blocks_further_actor_rpc) ... ERROR
+test_no_spawn_no_destroy (test_scenario_resume15.Resume15Tests.test_no_spawn_no_destroy) ... ok
+test_official_spawn_registers_and_destroys_once_with_final_readback (test_scenario_resume15.Resume15Tests.test_official_spawn_registers_and_destroys_once_with_final_readback) ... ERROR
+test_session_world_and_wrapper_mismatch_block_registration_and_cleanup (test_scenario_resume15.Resume15Tests.test_session_world_and_wrapper_mismatch_block_registration_and_cleanup) ... ERROR
+test_spawn_failure_and_none_do_not_register (test_scenario_resume15.Resume15Tests.test_spawn_failure_and_none_do_not_register) ... ERROR
+test_successful_destroy_return_is_not_final_removal (test_scenario_resume15.Resume15Tests.test_successful_destroy_return_is_not_final_removal) ... ERROR
+test_type_alone_does_not_grant_ownership (test_scenario_resume15.Resume15Tests.test_type_alone_does_not_grant_ownership) ... ok
+test_unbound_or_wrong_action_source_cannot_own (test_scenario_resume15.Resume15Tests.test_unbound_or_wrong_action_source_cannot_own) ... ERROR
+test_vehicle_sensor_other_owner_not_registered (test_scenario_resume15.Resume15Tests.test_vehicle_sensor_other_owner_not_registered) ... ERROR
+test_approval_requires_each_gate_and_fixed_trial (test_scenario_runtime.RuntimeTests.test_approval_requires_each_gate_and_fixed_trial) ... ok
+test_finalization_external_cleanup_and_runtime_failure_cannot_pass (test_scenario_runtime.RuntimeTests.test_finalization_external_cleanup_and_runtime_failure_cannot_pass) ... ok
+test_finalization_requires_complete_pending_evidence (test_scenario_runtime.RuntimeTests.test_finalization_requires_complete_pending_evidence) ... ok
+test_invalid_stale_or_gt_absence_is_not_preparation_wait (test_scenario_runtime.RuntimeTests.test_invalid_stale_or_gt_absence_is_not_preparation_wait) ... ok
+test_live_duplicate_tick_and_wrong_timestamp_are_stopped (test_scenario_runtime.RuntimeTests.test_live_duplicate_tick_and_wrong_timestamp_are_stopped) ... ok
+test_localization_callback_after_close_is_discarded (test_scenario_runtime.RuntimeTests.test_localization_callback_after_close_is_discarded) ... ok
+test_missing_preparation_times_out_and_does_not_resume (test_scenario_runtime.RuntimeTests.test_missing_preparation_times_out_and_does_not_resume) ... ok
+test_observation_waiver_is_explicit_scoped_and_preserves_other_gates (test_scenario_runtime.RuntimeTests.test_observation_waiver_is_explicit_scoped_and_preserves_other_gates) ... ok
+test_paced_world_single_tick_after_delay_has_no_catch_up (test_scenario_runtime.RuntimeTests.test_paced_world_single_tick_after_delay_has_no_catch_up) ... ok
+test_preparation_requires_same_run_identity_hash_and_unconsumed_receipt (test_scenario_runtime.RuntimeTests.test_preparation_requires_same_run_identity_hash_and_unconsumed_receipt) ... ok
+test_rejected_initial_snapshot_is_saved_without_weakening_guard (test_scenario_runtime.RuntimeTests.test_rejected_initial_snapshot_is_saved_without_weakening_guard) ... ok
+test_run_copy_only_selects_same_session_explicit_actuation (test_scenario_runtime.RuntimeTests.test_run_copy_only_selects_same_session_explicit_actuation) ... ok
+test_same_process_registration_first_tick_core_delivery_and_cleanup (test_scenario_runtime.RuntimeTests.test_same_process_registration_first_tick_core_delivery_and_cleanup) ... ok
+test_started_missing_or_worker_failure_stops_without_next_tick (test_scenario_runtime.RuntimeTests.test_started_missing_or_worker_failure_stops_without_next_tick) ... ok
+test_trial_speed_cap_reaches_behavior_without_changing_default (test_scenario_runtime.RuntimeTests.test_trial_speed_cap_reaches_behavior_without_changing_default) ... ok
+test_valid_absence_waits_braked_and_only_real_lead_opens_core (test_scenario_runtime.RuntimeTests.test_valid_absence_waits_braked_and_only_real_lead_opens_core) ... ok
+test_worker_cleanup_precedes_official_actor_cleanup (test_scenario_runtime.RuntimeTests.test_worker_cleanup_precedes_official_actor_cleanup) ... ok
+
+======================================================================
+ERROR: test_actor_world_mismatch_blocks_registration (test_scenario_resume15.Resume15Tests.test_actor_world_mismatch_blocks_registration)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 127, in test_actor_world_mismatch_blocks_registration
+    self.bind();self.actor.get_world=lambda:NS(id=99);self.action.update();self.cleanup()
+                                                      ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_already_removed_is_recorded_without_destroy (test_scenario_resume15.Resume15Tests.test_already_removed_is_recorded_without_destroy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 130, in test_already_removed_is_recorded_without_destroy
+    self.bind();self.action.update();self.actor.is_alive=False;self.actors.clear();self.cleanup()
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_destroy_false_exception_or_success_with_residue_cannot_pass (test_scenario_resume15.Resume15Tests.test_destroy_false_exception_or_success_with_residue_cannot_pass)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 108, in test_destroy_false_exception_or_success_with_residue_cannot_pass
+    for a in cases:self.actor=a;self.action.update()
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_exception_path_preserves_worker_manager_friction_base_order (test_scenario_resume15.Resume15Tests.test_exception_path_preserves_worker_manager_friction_base_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 160, in test_exception_path_preserves_worker_manager_friction_base_order
+    self.bind();self.action.update();r=self.make_runner(RuntimeError('manager failure'))
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_existing_and_provider_owned_handles_not_registered (test_scenario_resume15.Resume15Tests.test_existing_and_provider_owned_handles_not_registered)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 94, in test_existing_and_provider_owned_handles_not_registered
+    self.actors.append(self.actor);self.bind();self.action.update()
+                                               ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_later_provider_ownership_conflict_blocks_second_owner (test_scenario_resume15.Resume15Tests.test_later_provider_ownership_conflict_blocks_second_owner)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 133, in test_later_provider_ownership_conflict_blocks_second_owner
+    self.bind();self.action.update();self.pool.append(self.actor.id);self.cleanup()
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_logging_failure_does_not_lose_handle_or_skip_cleanup (test_scenario_resume15.Resume15Tests.test_logging_failure_does_not_lose_handle_or_skip_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 138, in test_logging_failure_does_not_lose_handle_or_skip_cleanup
+    self.action.update();self.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_manager_normal_path_then_runner_cleanup_is_single (test_scenario_resume15.Resume15Tests.test_manager_normal_path_then_runner_cleanup_is_single)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 155, in test_manager_normal_path_then_runner_cleanup_is_single
+    self.bind();self.action.update();r=self.make_runner()
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_manager_timeout_blocks_further_actor_rpc (test_scenario_resume15.Resume15Tests.test_manager_timeout_blocks_further_actor_rpc)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 165, in test_manager_timeout_blocks_further_actor_rpc
+    self.bind();self.action.update();r=self.make_runner(TimeoutError('server timed out'))
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_official_spawn_registers_and_destroys_once_with_final_readback (test_scenario_resume15.Resume15Tests.test_official_spawn_registers_and_destroys_once_with_final_readback)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 72, in test_official_spawn_registers_and_destroys_once_with_final_readback
+    self.bind();self.assertEqual('SUCCESS',self.action.update());self.cleanup();self.cleanup()
+                                           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_session_world_and_wrapper_mismatch_block_registration_and_cleanup (test_scenario_resume15.Resume15Tests.test_session_world_and_wrapper_mismatch_block_registration_and_cleanup)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 122, in test_session_world_and_wrapper_mismatch_block_registration_and_cleanup
+    self.identity[:]=replacement;self.action.update()
+                                 ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_spawn_failure_and_none_do_not_register (test_scenario_resume15.Resume15Tests.test_spawn_failure_and_none_do_not_register)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 82, in test_spawn_failure_and_none_do_not_register
+    with self.assertRaisesRegex(RuntimeError,'spawn failed'):self.action.update()
+                                                             ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_successful_destroy_return_is_not_final_removal (test_scenario_resume15.Resume15Tests.test_successful_destroy_return_is_not_final_removal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 115, in test_successful_destroy_return_is_not_final_removal
+    self.bind();self.actor=self.new_actor(813,retain=True);self.action.update();self.cleanup()
+                                                           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_unbound_or_wrong_action_source_cannot_own (test_scenario_resume15.Resume15Tests.test_unbound_or_wrong_action_source_cannot_own)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 92, in test_unbound_or_wrong_action_source_cannot_own
+    self.action.update();self.cleanup();self.assertEqual(0,self.actor.destroy_count)
+    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+======================================================================
+ERROR: test_vehicle_sensor_other_owner_not_registered (test_scenario_resume15.Resume15Tests.test_vehicle_sensor_other_owner_not_registered)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_resume15.py", line 101, in test_vehicle_sensor_other_owner_not_registered
+    self.actor=self.new_actor(800+index,kind);self.action.update()
+                                              ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\dependencies\scenario_runner-v0.9.16\srunner\scenariomanager\scenarioatomics\atomic_behaviors.py", line 302, in update
+    friction_bp.set_attribute('extent_x', str(extent.x))
+                                              ^^^^^^^^
+AttributeError: 'types.SimpleNamespace' object has no attribute 'x'
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.732s
+
+FAILED (errors=15)

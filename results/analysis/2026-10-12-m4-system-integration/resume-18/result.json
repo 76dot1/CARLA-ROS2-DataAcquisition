@@ -1,0 +1,34 @@
+{
+  "scope": "OFFLINE_ONLY",
+  "status": "OFFLINE_PASS",
+  "unit_tests": {
+    "new": 24,
+    "related": 60,
+    "total": 84,
+    "pass": 84,
+    "fail": 0,
+    "error": 0,
+    "exit_code": 0,
+    "log": "test-final-02.log"
+  },
+  "official_parser": "official-parser-02/result.json",
+  "official_manager": "official-manager-03/result.json",
+  "actual_follow": "NOT_RUN",
+  "server_starts": 0,
+  "Client_RPC": 0,
+  "inference": 0,
+  "UAC": 0,
+  "commit_push": 0,
+  "preserved_resume16_raw_files": 127,
+  "first_failures_preserved": [
+    "test-01.log",
+    "test-final.log"
+  ],
+  "official_manager_01_error": "Only the test assertion used exact binary float equality: 19.400000000000002 != 19.4. Frame388 correct; changed test to abs1e-12. No timing threshold relaxation.",
+  "late_evidence_failure_targeted_recheck": {
+    "pass": 1,
+    "exit_code": 0,
+    "log": "test-late-evidence.log",
+    "unique_test_count_unchanged": 84
+  }
+}

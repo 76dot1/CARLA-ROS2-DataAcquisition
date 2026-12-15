@@ -1,0 +1,246 @@
+{
+  "run_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+  "scope": "CLEARNOON_BRAKE_ONLY",
+  "actual_only_result": "PASS",
+  "system_restore": "SEPARATE_WINDOWS_RESTORE_REQUIRED",
+  "actor_preparation": {
+    "status": "PASS",
+    "start_frame": 113324,
+    "stable_frame": 113330,
+    "ready_frame": 113350,
+    "elapsed_simulation_s": 1.3000000193715096,
+    "stable_simulation_s": 1.0000000149011612
+  },
+  "weather": {
+    "applied": "PASS",
+    "maintained_recorded_interval": "PASS",
+    "initial_restored": "PASS",
+    "readbacks_to_target": 30,
+    "official_application_count": 1
+  },
+  "brake_only": {
+    "status": "PASS",
+    "commands": 29,
+    "application_api_successes": 31,
+    "full_brake_readbacks": 29,
+    "positive_throttle": 0,
+    "normal_follow": "NOT_RUN",
+    "collision_events": 0,
+    "safety_abort_events": 0
+  },
+  "callbacks": {
+    "gnss": {
+      "count": 2,
+      "last": {
+        "sensor_id": "117",
+        "frame": 113352,
+        "timestamp_s": 264.9593723267317,
+        "source": "SENSOR",
+        "monotonic_ns": 321857123004
+      }
+    },
+    "imu": {
+      "count": 2,
+      "last": {
+        "sensor_id": "118",
+        "frame": 113352,
+        "timestamp_s": 264.9593723267317,
+        "source": "SENSOR",
+        "monotonic_ns": 321857203858
+      }
+    },
+    "rgb": {
+      "count": 2,
+      "last": {
+        "sensor_id": "119",
+        "frame": 113352,
+        "timestamp_s": 264.9593723267317,
+        "source": "SENSOR",
+        "monotonic_ns": 321867856613
+      }
+    },
+    "radar": {
+      "count": 2,
+      "last": {
+        "sensor_id": "120",
+        "frame": 113352,
+        "timestamp_s": 264.9593723267317,
+        "source": "SENSOR",
+        "monotonic_ns": 321857472252
+      }
+    }
+  },
+  "inference": {
+    "utc": "2026-10-14T04:34:42.755476+00:00",
+    "monotonic_ns": 323317418072,
+    "thread_id": 452,
+    "stage": "RESULT",
+    "state": "VALIDATED",
+    "session_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+    "request_id": 1,
+    "operation": "detect",
+    "parent_elapsed_s": 1.3842194919999997,
+    "live_sensor_readiness": "SEPARATE_SENSOR_GATE_REQUIRED"
+  },
+  "radar_frames": [
+    {
+      "frame": 113351,
+      "returns": 60
+    },
+    {
+      "frame": 113352,
+      "returns": 67
+    }
+  ],
+  "world_stages": [
+    {
+      "utc": "2026-10-14T04:34:27.309142+00:00",
+      "monotonic_ns": 307871092708,
+      "thread_id": 452,
+      "stage": "WORLD_A_INITIAL_RPC",
+      "state": "OBSERVED",
+      "world_id": 11001979865648624068,
+      "map_raw": "Carla/Maps/Town02",
+      "frame": 108462,
+      "simulation_time_s": 250.97265649959445
+    },
+    {
+      "utc": "2026-10-14T04:34:39.475650+00:00",
+      "monotonic_ns": 320037592664,
+      "thread_id": 452,
+      "stage": "WORLD_B_SR_INITIALIZED",
+      "state": "OBSERVED",
+      "world_id": 11001979865648624068,
+      "map_raw": "Carla/Maps/Town02",
+      "frame": 113319,
+      "simulation_time_s": 263.30937230214477
+    },
+    {
+      "utc": "2026-10-14T04:34:39.698632+00:00",
+      "monotonic_ns": 320260574143,
+      "thread_id": 452,
+      "stage": "WORLD_C_EGO_LEAD_CREATED",
+      "state": "OBSERVED",
+      "world_id": 11001979865648624068,
+      "map_raw": "Carla/Maps/Town02",
+      "frame": 113323,
+      "simulation_time_s": 263.509372305125
+    },
+    {
+      "utc": "2026-10-14T04:34:44.417617+00:00",
+      "monotonic_ns": 324979575724,
+      "thread_id": 452,
+      "stage": "WORLD_D_AFTER_CLEANUP",
+      "state": "OBSERVED",
+      "world_id": 11001979865648624068,
+      "map_raw": "Carla/Maps/Town02",
+      "frame": 113368,
+      "simulation_time_s": 265.12021392956376
+    },
+    {
+      "utc": "2026-10-14T04:34:44.574935+00:00",
+      "monotonic_ns": 325136887715,
+      "thread_id": 452,
+      "stage": "WORLD_E_AFTER_RESTORE",
+      "state": "OBSERVED",
+      "world_id": 11001979865648624068,
+      "map_raw": "Carla/Maps/Town02",
+      "frame": 113425,
+      "simulation_time_s": 265.2793025299907
+    }
+  ],
+  "map_api_calls": {
+    "scope": "SUPPLIED_SR_AND_PROJECT_CLIENT",
+    "attempts": [],
+    "forwarded_map_calls": 0
+  },
+  "actor_cleanup": {
+    "status": "PASS",
+    "initial_count": 111,
+    "final_count": 111,
+    "remaining_new": [],
+    "initial_identity_set_preserved": true,
+    "friction": [
+      {
+        "utc": "2026-10-14T04:34:39.817479+00:00",
+        "monotonic_ns": 320379420437,
+        "thread_id": 452,
+        "stage": "PROJECT_FRICTION",
+        "state": "REGISTERED",
+        "session_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+        "world_id": 11001979865648624068,
+        "actor_id": 116,
+        "type_id": "static.trigger.friction",
+        "callsite": {
+          "file": "[WSL_PROJECT_ROOT]/results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py",
+          "function": "update",
+          "line": 309,
+          "class": "ChangeRoadFriction"
+        }
+      },
+      {
+        "utc": "2026-10-14T04:34:44.280344+00:00",
+        "monotonic_ns": 324842285025,
+        "thread_id": 452,
+        "stage": "PROJECT_FRICTION",
+        "state": "DESTROY_STARTED",
+        "session_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+        "world_id": 11001979865648624068,
+        "actor_id": 116,
+        "type_id": "static.trigger.friction"
+      },
+      {
+        "utc": "2026-10-14T04:34:44.284180+00:00",
+        "monotonic_ns": 324846122798,
+        "thread_id": 452,
+        "stage": "PROJECT_FRICTION",
+        "state": "DESTROY_RETURNED",
+        "actor_id": 116,
+        "returned": true,
+        "final_removal": "PENDING_WORLD_READBACK"
+      }
+    ],
+    "intermediate": "PENDING_FINAL_READBACK"
+  },
+  "world_restore": {
+    "ok": true,
+    "status": "RESTORE_VERIFIED",
+    "settings": true,
+    "weather": true,
+    "map": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0
+  },
+  "worker_cleanup": {
+    "session_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+    "exit_code": 0,
+    "forced_kill": false,
+    "failure": null,
+    "errors": [],
+    "cooperative_eof_requested": true,
+    "kill_reason": null,
+    "alive": false
+  },
+  "supervisor": {
+    "server_exit_code": 0,
+    "run_id": "m4sr-20261014-town02-clearnoon-brake-only-26",
+    "normal_run_entered": false,
+    "runner_exit_code": 0,
+    "utc": "2026-10-14T04:34:48.3115928+00:00",
+    "owned_wsl_exited": true,
+    "runtime_status": "RUNTIME_COMPLETED_PENDING_EXTERNAL_CLEANUP",
+    "supervisor_exit_code": 0,
+    "server_identity_matched": true,
+    "after": {
+      "processes": [],
+      "ports": []
+    },
+    "forced_termination": false,
+    "errors": []
+  },
+  "limits": [
+    "No normal FOLLOW or normal-control WeatherGate actual claim",
+    "One stationary inference does not establish classification robustness",
+    "Past FOLLOW failure, past timeout and Unreal root cause remain unchanged"
+  ]
+}

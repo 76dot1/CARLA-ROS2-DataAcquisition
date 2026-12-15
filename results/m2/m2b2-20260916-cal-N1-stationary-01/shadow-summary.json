@@ -1,0 +1,309 @@
+{
+  "scope": "M2-B SHADOW; not sensor-controlled driving",
+  "performance_gate": "NOT_SET",
+  "row_count": 100,
+  "ready_count": 99,
+  "states": {
+    "INITIALIZING": 1,
+    "READY": 99
+  },
+  "valid_state_ratio": 0.99,
+  "initialization_time_s": 0.05000000074505806,
+  "collector": {
+    "counts": {
+      "duplicate": 0,
+      "out_of_order": 0,
+      "missing": 0,
+      "callback_error": 0
+    },
+    "callback_count": 200,
+    "unconsumed_callback_count": 0,
+    "pending_frames": []
+  },
+  "percentile_method": "linear interpolation at .95*(n-1)",
+  "callback_latency_definition": "arrival minus tick request monotonic time; includes simulation/RPC, not one-way network latency",
+  "horizontal_position_m": {
+    "count": 99,
+    "mean": 0.0028897518747254044,
+    "min": 9.489000861913836e-05,
+    "max": 0.006240059176300789,
+    "p95": 0.005030255383265176,
+    "rmse": 0.003212984651271774
+  },
+  "longitudinal_position_error_m": {
+    "count": 99,
+    "mean": 0.00035836452590441644,
+    "min": -0.005353447053470277,
+    "max": 0.005463079998573326,
+    "p95": 0.004444068254489166,
+    "rmse": 0.0023949547482646763
+  },
+  "lateral_position_error_m": {
+    "count": 99,
+    "mean": -1.4010506605858622e-05,
+    "min": -0.0038983808814098716,
+    "max": 0.005113689961324822,
+    "p95": 0.003284067438453096,
+    "rmse": 0.0021418361569159505
+  },
+  "heading_absolute_error_rad": {
+    "count": 99,
+    "mean": 1.89629927760393e-07,
+    "min": 1.89629927760393e-07,
+    "max": 1.89629927760393e-07,
+    "p95": 1.89629927760393e-07,
+    "rmse": 1.8962992776039324e-07
+  },
+  "state_age_s": {
+    "count": 99,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "state_frame_difference": {
+    "count": 99,
+    "mean": 0.0,
+    "min": 0,
+    "max": 0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "speed_baseline_3d": {
+    "mae": 0.4043439679654328,
+    "bias": 0.4043439679654328,
+    "max_abs": 1.3634492868298294,
+    "count": 99
+  },
+  "speed_comparison": {
+    "2d": {
+      "errors": {
+        "mae": 0.07925118933741027,
+        "bias": 0.07925118933741027,
+        "max_abs": 0.19626156699462027,
+        "count": 98
+      },
+      "stopped_estimate_mps": {
+        "count": 98,
+        "mean": 0.07946981411158845,
+        "min": 0.0060219484560076145,
+        "max": 0.19626156699462027,
+        "p95": 0.1429269080524138,
+        "rmse": 0.08828928932955771
+      },
+      "stopped_errors": {
+        "mae": 0.07925118933741027,
+        "bias": 0.07925118933741027,
+        "max_abs": 0.19626156699462027,
+        "count": 98
+      },
+      "lag_candidates": [],
+      "best_lag_frames": null,
+      "start_first_5s": {
+        "mae": 0.07925118933741027,
+        "bias": 0.07925118933741027,
+        "max_abs": 0.19626156699462027,
+        "count": 98
+      },
+      "after_peak": null
+    },
+    "3d": {
+      "errors": {
+        "mae": 0.40669855422304857,
+        "bias": 0.40669855422304857,
+        "max_abs": 1.3634492868298294,
+        "count": 98
+      },
+      "stopped_estimate_mps": {
+        "count": 98,
+        "mean": 0.4069171789972267,
+        "min": 0.02528875108946156,
+        "max": 1.3634492868298294,
+        "p95": 1.030479128053982,
+        "rmse": 0.5144262056069338
+      },
+      "stopped_errors": {
+        "mae": 0.40669855422304857,
+        "bias": 0.40669855422304857,
+        "max_abs": 1.3634492868298294,
+        "count": 98
+      },
+      "lag_candidates": [],
+      "best_lag_frames": null,
+      "start_first_5s": {
+        "mae": 0.40669855422304857,
+        "bias": 0.40669855422304857,
+        "max_abs": 1.3634492868298294,
+        "count": 98
+      },
+      "after_peak": null
+    },
+    "sample_count": 98,
+    "lag_resolution_s": 0.05,
+    "baseline_choice": "PROPOSAL_ONLY; M2-A estimator unchanged"
+  },
+  "spatial_checks": [
+    {
+      "frame": 1162508,
+      "progress_m": 0.0,
+      "gnss": [
+        0.0009476791314364153,
+        0.0012267262352330822,
+        0.22469145525246859
+      ],
+      "estimate": {
+        "x_m": 136.50391642361902,
+        "y_m": -105.45296030774492,
+        "z_m": 0.22469145525246859
+      },
+      "gt": {
+        "x_m": 136.50137329101562,
+        "y_m": -105.44943237304688,
+        "z_m": 0.2135542631149292
+      },
+      "horizontal_error_m": 0.004349005250868775
+    },
+    {
+      "frame": 1162508,
+      "progress_m": 0.0,
+      "gnss": [
+        0.0009476791314364153,
+        0.0012267262352330822,
+        0.22469145525246859
+      ],
+      "estimate": {
+        "x_m": 136.50391642361902,
+        "y_m": -105.45296030774492,
+        "z_m": 0.22469145525246859
+      },
+      "gt": {
+        "x_m": 136.50137329101562,
+        "y_m": -105.44943237304688,
+        "z_m": 0.2135542631149292
+      },
+      "horizontal_error_m": 0.004349005250868775
+    },
+    {
+      "frame": 1162508,
+      "progress_m": 0.0,
+      "gnss": [
+        0.0009476791314364153,
+        0.0012267262352330822,
+        0.22469145525246859
+      ],
+      "estimate": {
+        "x_m": 136.50391642361902,
+        "y_m": -105.45296030774492,
+        "z_m": 0.22469145525246859
+      },
+      "gt": {
+        "x_m": 136.50137329101562,
+        "y_m": -105.44943237304688,
+        "z_m": 0.2135542631149292
+      },
+      "horizontal_error_m": 0.004349005250868775
+    }
+  ],
+  "sensor_delivery": {
+    "gnss": {
+      "count": 100,
+      "frame_intervals": {
+        "count": 99,
+        "mean": 1.0,
+        "min": 1,
+        "max": 1,
+        "p95": 1.0,
+        "rmse": 1.0
+      },
+      "simulation_intervals_s": {
+        "count": 99,
+        "mean": 0.05000000074505806,
+        "min": 0.05000000074505806,
+        "max": 0.05000000074505806,
+        "p95": 0.05000000074505806,
+        "rmse": 0.050000000745058
+      },
+      "arrival_since_tick_request_s": {
+        "count": 100,
+        "mean": 0.0015335132199997049,
+        "min": 0.0013161969999941903,
+        "max": 0.0018617790000021728,
+        "p95": 0.0016773330499969318,
+        "rmse": 0.0015363238064340888
+      },
+      "measurement_age_s": {
+        "count": 100,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "rmse": 0.0
+      }
+    },
+    "imu": {
+      "count": 100,
+      "frame_intervals": {
+        "count": 99,
+        "mean": 1.0,
+        "min": 1,
+        "max": 1,
+        "p95": 1.0,
+        "rmse": 1.0
+      },
+      "simulation_intervals_s": {
+        "count": 99,
+        "mean": 0.05000000074505806,
+        "min": 0.05000000074505806,
+        "max": 0.05000000074505806,
+        "p95": 0.05000000074505806,
+        "rmse": 0.050000000745058
+      },
+      "arrival_since_tick_request_s": {
+        "count": 100,
+        "mean": 0.001569799019999465,
+        "min": 0.001381855999994741,
+        "max": 0.001953673999999239,
+        "p95": 0.001752323600000949,
+        "rmse": 0.001572641008533904
+      },
+      "measurement_age_s": {
+        "count": 100,
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "rmse": 0.0
+      }
+    }
+  },
+  "pair_frame_delta": {
+    "count": 100,
+    "mean": 0.0,
+    "min": 0,
+    "max": 0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "callback_first": {
+    "gnss": 69,
+    "imu": 31
+  },
+  "stationary_position_displacement_m": {
+    "count": 99,
+    "mean": 0.017653802687769737,
+    "min": 0.0,
+    "max": 0.05045808969819913,
+    "p95": 0.04342708904239185,
+    "rmse": 0.021025653521351665
+  },
+  "stationary_compass_change_rad": {
+    "count": 99,
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "p95": 0.0,
+    "rmse": 0.0
+  },
+  "contract_status": "PASS"
+}

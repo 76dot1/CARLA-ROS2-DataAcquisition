@@ -1,0 +1,35 @@
+{
+  "at": "2026-09-14T21:18:34.942319+09:00",
+  "status": "PREPARATION_BLOCKED",
+  "drive_status": "NOT_RUN",
+  "server_reused_candidate": 22860,
+  "new_server_starts": 0,
+  "server_stops_or_restarts": 0,
+  "session_invocations": 1,
+  "runner_invocations": 0,
+  "carla_api_connect_attempts": 0,
+  "exit_code": 1,
+  "error": "[Errno 8] Exec format error: 'powershell.exe'",
+  "stage": "check_server subprocess.run, before session directory/snapshot/runner",
+  "last_server_check": {
+    "pid": 22860,
+    "created_at": "2026-09-14T12:02:07.5380494Z",
+    "responding": true,
+    "owned_ports": [
+      2000,
+      2001,
+      2002
+    ]
+  },
+  "environment": {
+    "python": "3.10.12",
+    "carla_package": "0.9.16",
+    "gateway": "172.29.80.1",
+    "free_bytes": {
+      "root": 1023815413760,
+      "C": 63834923008,
+      "D": 142962667520
+    }
+  },
+  "retry": false
+}

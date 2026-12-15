@@ -1,0 +1,54 @@
+{
+  "UTC": "2026-10-13T10:32:37.3674492+00:00",
+  "WindowsWSL": [
+    {
+      "InterfaceAlias": "vEthernet (WSL (Hyper-V firewall))",
+      "IPAddress": "172.29.80.1",
+      "PrefixLength": 20
+    }
+  ],
+  "WslAddress": {
+    "ifindex": 2,
+    "ifname": "eth0",
+    "flags": [
+      "BROADCAST",
+      "MULTICAST",
+      "UP",
+      "LOWER_UP"
+    ],
+    "mtu": 1500,
+    "qdisc": "mq",
+    "operstate": "UP",
+    "group": "default",
+    "txqlen": 1000,
+    "addr_info": [
+      {
+        "family": "inet",
+        "local": "172.29.86.81",
+        "prefixlen": 20,
+        "broadcast": "172.29.95.255",
+        "scope": "global",
+        "label": "eth0",
+        "valid_life_time": 4294967295,
+        "preferred_life_time": 4294967295
+      }
+    ]
+  },
+  "WslRoutes": [
+    {
+      "dst": "default",
+      "gateway": "172.29.80.1",
+      "dev": "eth0",
+      "protocol": "kernel",
+      "flags": []
+    },
+    {
+      "dst": "172.29.80.0/20",
+      "dev": "eth0",
+      "protocol": "kernel",
+      "scope": "link",
+      "prefsrc": "172.29.86.81",
+      "flags": []
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "scope": "OFFLINE static carla.Map from installed OpenDRIVE; no server/API connection",
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "carla_version": "0.9.16",
+  "asset": "/mnt/d/CARLA/0.9.16/CarlaUE4/Content/Carla/Maps/OpenDrive/Town04.xodr",
+  "asset_sha256": "4dddd1560ab7812b0e89cd4a523d8b6f2b93947eafb496d9eeb83cc772116c85",
+  "point_count": 61,
+  "geometries": [
+    {
+      "s": 0.0,
+      "length": 282.5947387455492,
+      "kind": "arc",
+      "parameters": {
+        "curvature": "5.5630777787924858e-3"
+      }
+    },
+    {
+      "s": 282.5947387455492,
+      "length": 121.7152802922789,
+      "kind": "line",
+      "parameters": {}
+    },
+    {
+      "s": 404.310019037828,
+      "length": 181.08998096217198,
+      "kind": "arc",
+      "parameters": {
+        "curvature": "5.0282484190680658e-3"
+      }
+    }
+  ],
+  "statistics": {
+    "euclidean_xyz_m": {
+      "count": 61,
+      "mean": 0.2062319564202703,
+      "p95": 0.5125090169767585,
+      "max": 0.512542157912445
+    },
+    "abs_along_m": {
+      "count": 61,
+      "mean": 0.20623183122267866,
+      "p95": 0.5125086383970457,
+      "max": 0.5125418014752117
+    },
+    "abs_cross_m": {
+      "count": 61,
+      "mean": 0.0001759586818972552,
+      "p95": 0.0006044651275298255,
+      "max": 0.0006500834765847535
+    },
+    "abs_heading_difference_deg": {
+      "count": 61,
+      "mean": 0.054593495658186615,
+      "p95": 0.13681793212890625,
+      "max": 0.13682222366333008
+    }
+  },
+  "original_query_reproduction_max_m": 0.0,
+  "xodr_address_position_max_m": 0.0,
+  "xodr_address_yaw_max_deg": 0.0,
+  "identity_all_45_minus4": true,
+  "junction_count": 0,
+  "old_gate_failed": 34,
+  "first_failed": {
+    "index": 14,
+    "source_s": 408.0,
+    "query_s": 408.2919311523437,
+    "delta_s": 0.29193115234369316,
+    "road_id": 45,
+    "lane_id": -4,
+    "expected_road_id": 45,
+    "expected_lane_id": -4,
+    "junction": false,
+    "source_x": -193.33717346191406,
+    "source_y": 435.5121765136719,
+    "source_z": 0.0,
+    "query_x": -193.02220153808594,
+    "query_y": 435.5049743652344,
+    "query_z": 0.0,
+    "dx_m": 0.314971923828125,
+    "dy_m": -0.0072021484375,
+    "dz_m": 0.0,
+    "euclidean_xy_m": 0.31505425523567515,
+    "euclidean_xyz_m": 0.31505425523567515,
+    "along_m": 0.3150541559894582,
+    "cross_m": 0.000250071741934769,
+    "abs_along_m": 0.3150541559894582,
+    "abs_cross_m": 0.000250071741934769,
+    "route_yaw_deg": -1.2712706327438354,
+    "waypoint_yaw_deg": -1.3553751707077026,
+    "heading_difference_deg": -0.08410453796386719,
+    "abs_heading_difference_deg": 0.08410453796386719,
+    "curvature_per_m": 0.004659116134787752,
+    "reference_geometry": "arc",
+    "original_query_reproduction_error_m": 0.0,
+    "xodr_address_position_error_m": 0.0,
+    "xodr_address_yaw_error_deg": 0.0,
+    "old_gate_distance_pass": false
+  },
+  "max_distance_point": {
+    "index": 22,
+    "source_s": 424.0,
+    "query_s": 424.47491598129267,
+    "delta_s": 0.47491598129266777,
+    "road_id": 45,
+    "lane_id": -4,
+    "expected_road_id": 45,
+    "expected_lane_id": -4,
+    "junction": false,
+    "source_x": -176.1083221435547,
+    "source_y": 434.4354553222656,
+    "source_z": 0.0,
+    "query_x": -175.59854125976562,
+    "query_y": 434.38232421875,
+    "query_z": 0.0,
+    "dx_m": 0.5097808837890625,
+    "dy_m": -0.053131103515625,
+    "dz_m": 0.0,
+    "euclidean_xy_m": 0.512542157912445,
+    "euclidean_xyz_m": 0.512542157912445,
+    "along_m": 0.5125418014752117,
+    "cross_m": 0.0006044651275298255,
+    "abs_along_m": 0.5125418014752117,
+    "abs_cross_m": 0.0006044651275298255,
+    "route_yaw_deg": -5.880828857421875,
+    "waypoint_yaw_deg": -6.017651081085205,
+    "heading_difference_deg": -0.13682222366333008,
+    "abs_heading_difference_deg": 0.13682222366333008,
+    "curvature_per_m": 0.004658736960763976,
+    "reference_geometry": "arc",
+    "original_query_reproduction_error_m": 0.0,
+    "xodr_address_position_error_m": 0.0,
+    "xodr_address_yaw_error_deg": 0.0,
+    "old_gate_distance_pass": false
+  },
+  "groups": {
+    "line": {
+      "euclidean": {
+        "count": 13,
+        "mean": 0.00810618202288021,
+        "p95": 0.05211518983339686,
+        "max": 0.05212434505032879
+      },
+      "cross": {
+        "count": 13,
+        "mean": 3.529872705592833e-06,
+        "p95": 1.5720410082114654e-05,
+        "max": 2.9852024446758364e-05
+      }
+    },
+    "arc": {
+      "euclidean": {
+        "count": 48,
+        "mean": 0.25989102031956346,
+        "p95": 0.5125118370053927,
+        "max": 0.512542157912445
+      },
+      "cross": {
+        "count": 48,
+        "mean": 0.00022265815105333042,
+        "p95": 0.0006129695751572805,
+        "max": 0.0006500834765847535
+      }
+    }
+  },
+  "pearson_curvature_vs_euclidean": 0.568675854436795,
+  "chord_midpoint_error_m": {
+    "count": 60,
+    "mean": 0.0023315170338141576,
+    "p95": 0.0027335733444140004,
+    "max": 0.012547858549578201
+  },
+  "formulas": "d=query-source in CARLA xy; theta=query yaw; along=dx*cos(theta)+dy*sin(theta); cross=-dx*sin(theta)+dy*cos(theta); abs statistics; P95 linear .95*(n-1)"
+}

@@ -1,0 +1,2385 @@
+{
+  "errors": [
+    "IngressError: INVALID_RADAR_DETECTION",
+    "missing finished summary"
+  ],
+  "summary": {
+    "state": "SEALED",
+    "failure": "INVALID_RADAR_DETECTION",
+    "failure_context": {
+      "stage": "callback_conversion",
+      "frame": 14316,
+      "kind": "radar",
+      "diagnostic": {
+        "sensor_id": "140",
+        "config_reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+        "measurement_frame": 14316,
+        "simulation_timestamp_s": 25.84365549311042,
+        "detection_index": 38,
+        "failed_field": "depth_m",
+        "failure_reason": "OUT_OF_RANGE",
+        "offending_raw_value": 60.12261199951172,
+        "packet_detection_count": 40,
+        "raw_detection": {
+          "depth": 60.12261199951172,
+          "azimuth": -0.11446261405944824,
+          "altitude": -0.0115045215934515,
+          "velocity": 0.0
+        },
+        "configured_range_m": 60.0
+      }
+    },
+    "active_callbacks": 0,
+    "quiescent": true,
+    "queued_packets": 0,
+    "occupied_packets": 0,
+    "reserved_payload_bytes": 0,
+    "peak_packets": 1,
+    "peak_bytes": 3686400,
+    "final_clock": {
+      "timestamp_s": 25.84365549311042,
+      "frame": 14316
+    },
+    "sensor_stop_requested": true,
+    "collector_finished": false,
+    "counts": {
+      "received": 38,
+      "enqueued": 36,
+      "events": 38,
+      "consumed": 36,
+      "rejected": 2,
+      "INVALID_RADAR_DETECTION": 1,
+      "SESSION_FAILED": 1
+    },
+    "recent_events": [
+      {
+        "sequence": 1,
+        "kind": "radar",
+        "frame": 14298,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 2,
+        "kind": "rgb",
+        "frame": 14298,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 3,
+        "kind": "radar",
+        "frame": 14299,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 4,
+        "kind": "rgb",
+        "frame": 14299,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 5,
+        "kind": "radar",
+        "frame": 14300,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 6,
+        "kind": "rgb",
+        "frame": 14300,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 7,
+        "kind": "radar",
+        "frame": 14301,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 8,
+        "kind": "rgb",
+        "frame": 14301,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 9,
+        "kind": "radar",
+        "frame": 14302,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 10,
+        "kind": "rgb",
+        "frame": 14302,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 11,
+        "kind": "radar",
+        "frame": 14303,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 12,
+        "kind": "rgb",
+        "frame": 14303,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 13,
+        "kind": "radar",
+        "frame": 14304,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 14,
+        "kind": "rgb",
+        "frame": 14304,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 15,
+        "kind": "radar",
+        "frame": 14305,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 16,
+        "kind": "rgb",
+        "frame": 14305,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 17,
+        "kind": "radar",
+        "frame": 14306,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 18,
+        "kind": "rgb",
+        "frame": 14306,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 19,
+        "kind": "radar",
+        "frame": 14307,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 20,
+        "kind": "rgb",
+        "frame": 14307,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 21,
+        "kind": "radar",
+        "frame": 14308,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 22,
+        "kind": "rgb",
+        "frame": 14308,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 23,
+        "kind": "radar",
+        "frame": 14309,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 24,
+        "kind": "rgb",
+        "frame": 14309,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 25,
+        "kind": "radar",
+        "frame": 14310,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 26,
+        "kind": "rgb",
+        "frame": 14310,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 27,
+        "kind": "radar",
+        "frame": 14311,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 28,
+        "kind": "rgb",
+        "frame": 14311,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 29,
+        "kind": "radar",
+        "frame": 14312,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 30,
+        "kind": "rgb",
+        "frame": 14312,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 31,
+        "kind": "radar",
+        "frame": 14313,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 32,
+        "kind": "rgb",
+        "frame": 14313,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 33,
+        "kind": "radar",
+        "frame": 14314,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 34,
+        "kind": "rgb",
+        "frame": 14314,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 35,
+        "kind": "radar",
+        "frame": 14315,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 36,
+        "kind": "rgb",
+        "frame": 14315,
+        "status": "ENQUEUED",
+        "reason": null,
+        "diagnostic": null
+      },
+      {
+        "sequence": 37,
+        "kind": "radar",
+        "frame": 14316,
+        "status": "REJECTED",
+        "reason": "INVALID_RADAR_DETECTION",
+        "diagnostic": {
+          "sensor_id": "140",
+          "config_reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+          "measurement_frame": 14316,
+          "simulation_timestamp_s": 25.84365549311042,
+          "detection_index": 38,
+          "failed_field": "depth_m",
+          "failure_reason": "OUT_OF_RANGE",
+          "offending_raw_value": 60.12261199951172,
+          "packet_detection_count": 40,
+          "raw_detection": {
+            "depth": 60.12261199951172,
+            "azimuth": -0.11446261405944824,
+            "altitude": -0.0115045215934515,
+            "velocity": 0.0
+          },
+          "configured_range_m": 60.0
+        }
+      },
+      {
+        "sequence": 38,
+        "kind": "rgb",
+        "frame": 14316,
+        "status": "REJECTED",
+        "reason": "SESSION_FAILED",
+        "diagnostic": null
+      }
+    ],
+    "discarded_event_samples": 0,
+    "retained_ticks": 20,
+    "actual_carla_collection": "NOT_RUN"
+  },
+  "collector": {
+    "received": 36,
+    "unknown_packets": 0,
+    "paired_frames": 18,
+    "streams": {
+      "rgb": {
+        "received": 18,
+        "accepted": 18,
+        "rejected": 0,
+        "duplicates": 0,
+        "out_of_order_arrivals": 0,
+        "arrival_timestamp_regressions": 0,
+        "missing_frame_gaps": 0,
+        "recovered_gap_frames": 0,
+        "evicted_unpaired": 0,
+        "finalized_unpaired": 0,
+        "too_old": 0,
+        "unresolved_gap_frames": 0,
+        "pending_unpaired": 0,
+        "retained_stamp_count": 16,
+        "pending_frames": [],
+        "high_frame": 14315
+      },
+      "radar": {
+        "received": 18,
+        "accepted": 18,
+        "rejected": 0,
+        "duplicates": 0,
+        "out_of_order_arrivals": 0,
+        "arrival_timestamp_regressions": 0,
+        "missing_frame_gaps": 0,
+        "recovered_gap_frames": 0,
+        "evicted_unpaired": 0,
+        "finalized_unpaired": 0,
+        "too_old": 0,
+        "unresolved_gap_frames": 0,
+        "pending_unpaired": 0,
+        "retained_stamp_count": 16,
+        "pending_frames": [],
+        "high_frame": 14315
+      }
+    },
+    "rejections": {},
+    "closed": false,
+    "timing_samples": [
+      {
+        "kind": "radar",
+        "frame": 14298,
+        "measurement_timestamp_s": 24.943655479699373,
+        "arrival_monotonic_s": 79.515881841,
+        "collection_frame": 14298,
+        "collection_timestamp_s": 24.943655479699373,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0017288969999924575
+      },
+      {
+        "kind": "rgb",
+        "frame": 14298,
+        "measurement_timestamp_s": 24.943655479699373,
+        "arrival_monotonic_s": 79.54525994,
+        "collection_frame": 14298,
+        "collection_timestamp_s": 24.943655479699373,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.031106995999991227
+      },
+      {
+        "kind": "radar",
+        "frame": 14299,
+        "measurement_timestamp_s": 24.99365548044443,
+        "arrival_monotonic_s": 79.570669673,
+        "collection_frame": 14299,
+        "collection_timestamp_s": 24.99365548044443,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0017905879999915442
+      },
+      {
+        "kind": "rgb",
+        "frame": 14299,
+        "measurement_timestamp_s": 24.99365548044443,
+        "arrival_monotonic_s": 79.580441154,
+        "collection_frame": 14299,
+        "collection_timestamp_s": 24.99365548044443,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011562068999992903
+      },
+      {
+        "kind": "radar",
+        "frame": 14300,
+        "measurement_timestamp_s": 25.04365548118949,
+        "arrival_monotonic_s": 79.625206025,
+        "collection_frame": 14300,
+        "collection_timestamp_s": 25.04365548118949,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0019349800000014739
+      },
+      {
+        "kind": "rgb",
+        "frame": 14300,
+        "measurement_timestamp_s": 25.04365548118949,
+        "arrival_monotonic_s": 79.635651967,
+        "collection_frame": 14300,
+        "collection_timestamp_s": 25.04365548118949,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.012380922000005512
+      },
+      {
+        "kind": "radar",
+        "frame": 14301,
+        "measurement_timestamp_s": 25.093655481934547,
+        "arrival_monotonic_s": 79.67969415,
+        "collection_frame": 14301,
+        "collection_timestamp_s": 25.093655481934547,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0017723240000009355
+      },
+      {
+        "kind": "rgb",
+        "frame": 14301,
+        "measurement_timestamp_s": 25.093655481934547,
+        "arrival_monotonic_s": 79.689466686,
+        "collection_frame": 14301,
+        "collection_timestamp_s": 25.093655481934547,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011544860000000767
+      },
+      {
+        "kind": "radar",
+        "frame": 14302,
+        "measurement_timestamp_s": 25.143655482679605,
+        "arrival_monotonic_s": 79.734502463,
+        "collection_frame": 14302,
+        "collection_timestamp_s": 25.143655482679605,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.002003380000004995
+      },
+      {
+        "kind": "rgb",
+        "frame": 14302,
+        "measurement_timestamp_s": 25.143655482679605,
+        "arrival_monotonic_s": 79.744395803,
+        "collection_frame": 14302,
+        "collection_timestamp_s": 25.143655482679605,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011896720000009964
+      },
+      {
+        "kind": "radar",
+        "frame": 14303,
+        "measurement_timestamp_s": 25.193655483424664,
+        "arrival_monotonic_s": 79.788987715,
+        "collection_frame": 14303,
+        "collection_timestamp_s": 25.193655483424664,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.001978307000001678
+      },
+      {
+        "kind": "rgb",
+        "frame": 14303,
+        "measurement_timestamp_s": 25.193655483424664,
+        "arrival_monotonic_s": 79.798649541,
+        "collection_frame": 14303,
+        "collection_timestamp_s": 25.193655483424664,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011640133000000219
+      },
+      {
+        "kind": "radar",
+        "frame": 14304,
+        "measurement_timestamp_s": 25.24365548416972,
+        "arrival_monotonic_s": 79.844068895,
+        "collection_frame": 14304,
+        "collection_timestamp_s": 25.24365548416972,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0023924680000106946
+      },
+      {
+        "kind": "rgb",
+        "frame": 14304,
+        "measurement_timestamp_s": 25.24365548416972,
+        "arrival_monotonic_s": 79.854237951,
+        "collection_frame": 14304,
+        "collection_timestamp_s": 25.24365548416972,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.012561524000005875
+      },
+      {
+        "kind": "radar",
+        "frame": 14305,
+        "measurement_timestamp_s": 25.29365548491478,
+        "arrival_monotonic_s": 79.898569324,
+        "collection_frame": 14305,
+        "collection_timestamp_s": 25.29365548491478,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0017568669999974418
+      },
+      {
+        "kind": "rgb",
+        "frame": 14305,
+        "measurement_timestamp_s": 25.29365548491478,
+        "arrival_monotonic_s": 79.908037943,
+        "collection_frame": 14305,
+        "collection_timestamp_s": 25.29365548491478,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011225486000000728
+      },
+      {
+        "kind": "radar",
+        "frame": 14306,
+        "measurement_timestamp_s": 25.343655485659838,
+        "arrival_monotonic_s": 79.952746503,
+        "collection_frame": 14306,
+        "collection_timestamp_s": 25.343655485659838,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0018238100000047552
+      },
+      {
+        "kind": "rgb",
+        "frame": 14306,
+        "measurement_timestamp_s": 25.343655485659838,
+        "arrival_monotonic_s": 79.962597745,
+        "collection_frame": 14306,
+        "collection_timestamp_s": 25.343655485659838,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011675052000001074
+      },
+      {
+        "kind": "radar",
+        "frame": 14307,
+        "measurement_timestamp_s": 25.393655486404896,
+        "arrival_monotonic_s": 80.00741377,
+        "collection_frame": 14307,
+        "collection_timestamp_s": 25.393655486404896,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.001766462000006186
+      },
+      {
+        "kind": "rgb",
+        "frame": 14307,
+        "measurement_timestamp_s": 25.393655486404896,
+        "arrival_monotonic_s": 80.017039582,
+        "collection_frame": 14307,
+        "collection_timestamp_s": 25.393655486404896,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.01139227400000209
+      },
+      {
+        "kind": "radar",
+        "frame": 14308,
+        "measurement_timestamp_s": 25.443655487149954,
+        "arrival_monotonic_s": 80.062285328,
+        "collection_frame": 14308,
+        "collection_timestamp_s": 25.443655487149954,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0017410749999982045
+      },
+      {
+        "kind": "rgb",
+        "frame": 14308,
+        "measurement_timestamp_s": 25.443655487149954,
+        "arrival_monotonic_s": 80.072035101,
+        "collection_frame": 14308,
+        "collection_timestamp_s": 25.443655487149954,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011490847999994003
+      },
+      {
+        "kind": "radar",
+        "frame": 14309,
+        "measurement_timestamp_s": 25.493655487895012,
+        "arrival_monotonic_s": 80.116852751,
+        "collection_frame": 14309,
+        "collection_timestamp_s": 25.493655487895012,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.001914931999991154
+      },
+      {
+        "kind": "rgb",
+        "frame": 14309,
+        "measurement_timestamp_s": 25.493655487895012,
+        "arrival_monotonic_s": 80.128816597,
+        "collection_frame": 14309,
+        "collection_timestamp_s": 25.493655487895012,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.013878777999991598
+      },
+      {
+        "kind": "radar",
+        "frame": 14310,
+        "measurement_timestamp_s": 25.54365548864007,
+        "arrival_monotonic_s": 80.171136309,
+        "collection_frame": 14310,
+        "collection_timestamp_s": 25.54365548864007,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.001700149000001261
+      },
+      {
+        "kind": "rgb",
+        "frame": 14310,
+        "measurement_timestamp_s": 25.54365548864007,
+        "arrival_monotonic_s": 80.180909194,
+        "collection_frame": 14310,
+        "collection_timestamp_s": 25.54365548864007,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.01147303399999089
+      },
+      {
+        "kind": "radar",
+        "frame": 14311,
+        "measurement_timestamp_s": 25.593655489385128,
+        "arrival_monotonic_s": 80.225144166,
+        "collection_frame": 14311,
+        "collection_timestamp_s": 25.593655489385128,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0016760290000092937
+      },
+      {
+        "kind": "rgb",
+        "frame": 14311,
+        "measurement_timestamp_s": 25.593655489385128,
+        "arrival_monotonic_s": 80.234864435,
+        "collection_frame": 14311,
+        "collection_timestamp_s": 25.593655489385128,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011396298000008187
+      },
+      {
+        "kind": "radar",
+        "frame": 14312,
+        "measurement_timestamp_s": 25.643655490130186,
+        "arrival_monotonic_s": 80.279313622,
+        "collection_frame": 14312,
+        "collection_timestamp_s": 25.643655490130186,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.001670089000000985
+      },
+      {
+        "kind": "rgb",
+        "frame": 14312,
+        "measurement_timestamp_s": 25.643655490130186,
+        "arrival_monotonic_s": 80.288642916,
+        "collection_frame": 14312,
+        "collection_timestamp_s": 25.643655490130186,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.01099938299999792
+      },
+      {
+        "kind": "radar",
+        "frame": 14313,
+        "measurement_timestamp_s": 25.693655490875244,
+        "arrival_monotonic_s": 80.333532484,
+        "collection_frame": 14313,
+        "collection_timestamp_s": 25.693655490875244,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0017178740000076687
+      },
+      {
+        "kind": "rgb",
+        "frame": 14313,
+        "measurement_timestamp_s": 25.693655490875244,
+        "arrival_monotonic_s": 80.343460933,
+        "collection_frame": 14313,
+        "collection_timestamp_s": 25.693655490875244,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011646323000007897
+      },
+      {
+        "kind": "radar",
+        "frame": 14314,
+        "measurement_timestamp_s": 25.743655491620302,
+        "arrival_monotonic_s": 80.387270144,
+        "collection_frame": 14314,
+        "collection_timestamp_s": 25.743655491620302,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0015393460000012738
+      },
+      {
+        "kind": "rgb",
+        "frame": 14314,
+        "measurement_timestamp_s": 25.743655491620302,
+        "arrival_monotonic_s": 80.39649854,
+        "collection_frame": 14314,
+        "collection_timestamp_s": 25.743655491620302,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.010767741999998748
+      },
+      {
+        "kind": "radar",
+        "frame": 14315,
+        "measurement_timestamp_s": 25.79365549236536,
+        "arrival_monotonic_s": 80.440970672,
+        "collection_frame": 14315,
+        "collection_timestamp_s": 25.79365549236536,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.0016346510000033732
+      },
+      {
+        "kind": "rgb",
+        "frame": 14315,
+        "measurement_timestamp_s": 25.79365549236536,
+        "arrival_monotonic_s": 80.45094743,
+        "collection_frame": 14315,
+        "collection_timestamp_s": 25.79365549236536,
+        "state_age_s": 0.0,
+        "frame_lag": 0,
+        "arrival_since_measurement_tick_s": 0.011611408999996797
+      }
+    ],
+    "pair_timing_samples": [
+      [
+        14298,
+        0.0,
+        0.02937809899999877,
+        0
+      ],
+      [
+        14299,
+        0.0,
+        0.009771481000001359,
+        0
+      ],
+      [
+        14300,
+        0.0,
+        0.010445942000004038,
+        0
+      ],
+      [
+        14301,
+        0.0,
+        0.009772535999999832,
+        0
+      ],
+      [
+        14302,
+        0.0,
+        0.009893340000004969,
+        0
+      ],
+      [
+        14303,
+        0.0,
+        0.009661825999998541,
+        0
+      ],
+      [
+        14304,
+        0.0,
+        0.01016905599999518,
+        0
+      ],
+      [
+        14305,
+        0.0,
+        0.009468619000003287,
+        0
+      ],
+      [
+        14306,
+        0.0,
+        0.009851241999996319,
+        0
+      ],
+      [
+        14307,
+        0.0,
+        0.009625811999995904,
+        0
+      ],
+      [
+        14308,
+        0.0,
+        0.009749772999995798,
+        0
+      ],
+      [
+        14309,
+        0.0,
+        0.011963846000000444,
+        0
+      ],
+      [
+        14310,
+        0.0,
+        0.009772884999989628,
+        0
+      ],
+      [
+        14311,
+        0.0,
+        0.009720268999998893,
+        0
+      ],
+      [
+        14312,
+        0.0,
+        0.009329293999996935,
+        0
+      ],
+      [
+        14313,
+        0.0,
+        0.009928449000000228,
+        0
+      ],
+      [
+        14314,
+        0.0,
+        0.009228395999997474,
+        0
+      ],
+      [
+        14315,
+        0.0,
+        0.009976757999993424,
+        0
+      ]
+    ],
+    "timing_samples_discarded": 0,
+    "pair_samples_discarded": 0,
+    "history_policy": {
+      "rgb_frames": 16,
+      "radar_frames": 16,
+      "diagnostic_samples": 128,
+      "max_image_bytes": 3686400,
+      "max_radar_detections": 256
+    },
+    "sensors": [
+      {
+        "reference": "m3b2b-20260922-front-empty-diagnostic-02-rgb-139",
+        "sensor_id": "139",
+        "sensor_type": "sensor.camera.rgb",
+        "parent_ego_reference": "135",
+        "mounting": {
+          "translation_m": [
+            1.5,
+            0.0,
+            2.0
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "requested_sensor_tick_s": 0.0,
+        "spec": {
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0
+        }
+      },
+      {
+        "reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+        "sensor_id": "140",
+        "sensor_type": "sensor.other.radar",
+        "parent_ego_reference": "135",
+        "mounting": {
+          "translation_m": [
+            2.5399018287658692,
+            0.0,
+            0.8
+          ],
+          "rotation_deg": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "requested_sensor_tick_s": 0.0,
+        "spec": {
+          "horizontal_fov_deg": 30.0,
+          "vertical_fov_deg": 10.0,
+          "range_m": 60.0,
+          "points_per_second": 1500
+        }
+      }
+    ],
+    "timing_tolerance": "NOT_YET_DEFINED",
+    "actual_carla_collection": "NOT_RUN"
+  },
+  "final": null,
+  "partial": {
+    "summary_kind": "PARTIAL",
+    "successful_finalization": false,
+    "primary_failure": "INVALID_RADAR_DETECTION",
+    "failure_context": {
+      "stage": "callback_conversion",
+      "frame": 14316,
+      "kind": "radar",
+      "diagnostic": {
+        "sensor_id": "140",
+        "config_reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+        "measurement_frame": 14316,
+        "simulation_timestamp_s": 25.84365549311042,
+        "detection_index": 38,
+        "failed_field": "depth_m",
+        "failure_reason": "OUT_OF_RANGE",
+        "offending_raw_value": 60.12261199951172,
+        "packet_detection_count": 40,
+        "raw_detection": {
+          "depth": 60.12261199951172,
+          "azimuth": -0.11446261405944824,
+          "altitude": -0.0115045215934515,
+          "velocity": 0.0
+        },
+        "configured_range_m": 60.0
+      }
+    },
+    "ingress": {
+      "state": "SEALED",
+      "failure": "INVALID_RADAR_DETECTION",
+      "failure_context": {
+        "stage": "callback_conversion",
+        "frame": 14316,
+        "kind": "radar",
+        "diagnostic": {
+          "sensor_id": "140",
+          "config_reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+          "measurement_frame": 14316,
+          "simulation_timestamp_s": 25.84365549311042,
+          "detection_index": 38,
+          "failed_field": "depth_m",
+          "failure_reason": "OUT_OF_RANGE",
+          "offending_raw_value": 60.12261199951172,
+          "packet_detection_count": 40,
+          "raw_detection": {
+            "depth": 60.12261199951172,
+            "azimuth": -0.11446261405944824,
+            "altitude": -0.0115045215934515,
+            "velocity": 0.0
+          },
+          "configured_range_m": 60.0
+        }
+      },
+      "active_callbacks": 0,
+      "quiescent": true,
+      "queued_packets": 0,
+      "occupied_packets": 0,
+      "reserved_payload_bytes": 0,
+      "peak_packets": 1,
+      "peak_bytes": 3686400,
+      "final_clock": {
+        "timestamp_s": 25.84365549311042,
+        "frame": 14316
+      },
+      "sensor_stop_requested": true,
+      "collector_finished": false,
+      "counts": {
+        "received": 38,
+        "enqueued": 36,
+        "events": 38,
+        "consumed": 36,
+        "rejected": 2,
+        "INVALID_RADAR_DETECTION": 1,
+        "SESSION_FAILED": 1
+      },
+      "recent_events": [
+        {
+          "sequence": 1,
+          "kind": "radar",
+          "frame": 14298,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 2,
+          "kind": "rgb",
+          "frame": 14298,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 3,
+          "kind": "radar",
+          "frame": 14299,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 4,
+          "kind": "rgb",
+          "frame": 14299,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 5,
+          "kind": "radar",
+          "frame": 14300,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 6,
+          "kind": "rgb",
+          "frame": 14300,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 7,
+          "kind": "radar",
+          "frame": 14301,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 8,
+          "kind": "rgb",
+          "frame": 14301,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 9,
+          "kind": "radar",
+          "frame": 14302,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 10,
+          "kind": "rgb",
+          "frame": 14302,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 11,
+          "kind": "radar",
+          "frame": 14303,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 12,
+          "kind": "rgb",
+          "frame": 14303,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 13,
+          "kind": "radar",
+          "frame": 14304,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 14,
+          "kind": "rgb",
+          "frame": 14304,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 15,
+          "kind": "radar",
+          "frame": 14305,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 16,
+          "kind": "rgb",
+          "frame": 14305,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 17,
+          "kind": "radar",
+          "frame": 14306,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 18,
+          "kind": "rgb",
+          "frame": 14306,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 19,
+          "kind": "radar",
+          "frame": 14307,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 20,
+          "kind": "rgb",
+          "frame": 14307,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 21,
+          "kind": "radar",
+          "frame": 14308,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 22,
+          "kind": "rgb",
+          "frame": 14308,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 23,
+          "kind": "radar",
+          "frame": 14309,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 24,
+          "kind": "rgb",
+          "frame": 14309,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 25,
+          "kind": "radar",
+          "frame": 14310,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 26,
+          "kind": "rgb",
+          "frame": 14310,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 27,
+          "kind": "radar",
+          "frame": 14311,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 28,
+          "kind": "rgb",
+          "frame": 14311,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 29,
+          "kind": "radar",
+          "frame": 14312,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 30,
+          "kind": "rgb",
+          "frame": 14312,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 31,
+          "kind": "radar",
+          "frame": 14313,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 32,
+          "kind": "rgb",
+          "frame": 14313,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 33,
+          "kind": "radar",
+          "frame": 14314,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 34,
+          "kind": "rgb",
+          "frame": 14314,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 35,
+          "kind": "radar",
+          "frame": 14315,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 36,
+          "kind": "rgb",
+          "frame": 14315,
+          "status": "ENQUEUED",
+          "reason": null,
+          "diagnostic": null
+        },
+        {
+          "sequence": 37,
+          "kind": "radar",
+          "frame": 14316,
+          "status": "REJECTED",
+          "reason": "INVALID_RADAR_DETECTION",
+          "diagnostic": {
+            "sensor_id": "140",
+            "config_reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+            "measurement_frame": 14316,
+            "simulation_timestamp_s": 25.84365549311042,
+            "detection_index": 38,
+            "failed_field": "depth_m",
+            "failure_reason": "OUT_OF_RANGE",
+            "offending_raw_value": 60.12261199951172,
+            "packet_detection_count": 40,
+            "raw_detection": {
+              "depth": 60.12261199951172,
+              "azimuth": -0.11446261405944824,
+              "altitude": -0.0115045215934515,
+              "velocity": 0.0
+            },
+            "configured_range_m": 60.0
+          }
+        },
+        {
+          "sequence": 38,
+          "kind": "rgb",
+          "frame": 14316,
+          "status": "REJECTED",
+          "reason": "SESSION_FAILED",
+          "diagnostic": null
+        }
+      ],
+      "discarded_event_samples": 0,
+      "retained_ticks": 20,
+      "actual_carla_collection": "NOT_RUN"
+    },
+    "collector": {
+      "received": 36,
+      "unknown_packets": 0,
+      "paired_frames": 18,
+      "streams": {
+        "rgb": {
+          "received": 18,
+          "accepted": 18,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 14315
+        },
+        "radar": {
+          "received": 18,
+          "accepted": 18,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 14315
+        }
+      },
+      "rejections": {},
+      "closed": false,
+      "timing_samples": [
+        {
+          "kind": "radar",
+          "frame": 14298,
+          "measurement_timestamp_s": 24.943655479699373,
+          "arrival_monotonic_s": 79.515881841,
+          "collection_frame": 14298,
+          "collection_timestamp_s": 24.943655479699373,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0017288969999924575
+        },
+        {
+          "kind": "rgb",
+          "frame": 14298,
+          "measurement_timestamp_s": 24.943655479699373,
+          "arrival_monotonic_s": 79.54525994,
+          "collection_frame": 14298,
+          "collection_timestamp_s": 24.943655479699373,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.031106995999991227
+        },
+        {
+          "kind": "radar",
+          "frame": 14299,
+          "measurement_timestamp_s": 24.99365548044443,
+          "arrival_monotonic_s": 79.570669673,
+          "collection_frame": 14299,
+          "collection_timestamp_s": 24.99365548044443,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0017905879999915442
+        },
+        {
+          "kind": "rgb",
+          "frame": 14299,
+          "measurement_timestamp_s": 24.99365548044443,
+          "arrival_monotonic_s": 79.580441154,
+          "collection_frame": 14299,
+          "collection_timestamp_s": 24.99365548044443,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011562068999992903
+        },
+        {
+          "kind": "radar",
+          "frame": 14300,
+          "measurement_timestamp_s": 25.04365548118949,
+          "arrival_monotonic_s": 79.625206025,
+          "collection_frame": 14300,
+          "collection_timestamp_s": 25.04365548118949,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0019349800000014739
+        },
+        {
+          "kind": "rgb",
+          "frame": 14300,
+          "measurement_timestamp_s": 25.04365548118949,
+          "arrival_monotonic_s": 79.635651967,
+          "collection_frame": 14300,
+          "collection_timestamp_s": 25.04365548118949,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.012380922000005512
+        },
+        {
+          "kind": "radar",
+          "frame": 14301,
+          "measurement_timestamp_s": 25.093655481934547,
+          "arrival_monotonic_s": 79.67969415,
+          "collection_frame": 14301,
+          "collection_timestamp_s": 25.093655481934547,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0017723240000009355
+        },
+        {
+          "kind": "rgb",
+          "frame": 14301,
+          "measurement_timestamp_s": 25.093655481934547,
+          "arrival_monotonic_s": 79.689466686,
+          "collection_frame": 14301,
+          "collection_timestamp_s": 25.093655481934547,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011544860000000767
+        },
+        {
+          "kind": "radar",
+          "frame": 14302,
+          "measurement_timestamp_s": 25.143655482679605,
+          "arrival_monotonic_s": 79.734502463,
+          "collection_frame": 14302,
+          "collection_timestamp_s": 25.143655482679605,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.002003380000004995
+        },
+        {
+          "kind": "rgb",
+          "frame": 14302,
+          "measurement_timestamp_s": 25.143655482679605,
+          "arrival_monotonic_s": 79.744395803,
+          "collection_frame": 14302,
+          "collection_timestamp_s": 25.143655482679605,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011896720000009964
+        },
+        {
+          "kind": "radar",
+          "frame": 14303,
+          "measurement_timestamp_s": 25.193655483424664,
+          "arrival_monotonic_s": 79.788987715,
+          "collection_frame": 14303,
+          "collection_timestamp_s": 25.193655483424664,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.001978307000001678
+        },
+        {
+          "kind": "rgb",
+          "frame": 14303,
+          "measurement_timestamp_s": 25.193655483424664,
+          "arrival_monotonic_s": 79.798649541,
+          "collection_frame": 14303,
+          "collection_timestamp_s": 25.193655483424664,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011640133000000219
+        },
+        {
+          "kind": "radar",
+          "frame": 14304,
+          "measurement_timestamp_s": 25.24365548416972,
+          "arrival_monotonic_s": 79.844068895,
+          "collection_frame": 14304,
+          "collection_timestamp_s": 25.24365548416972,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0023924680000106946
+        },
+        {
+          "kind": "rgb",
+          "frame": 14304,
+          "measurement_timestamp_s": 25.24365548416972,
+          "arrival_monotonic_s": 79.854237951,
+          "collection_frame": 14304,
+          "collection_timestamp_s": 25.24365548416972,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.012561524000005875
+        },
+        {
+          "kind": "radar",
+          "frame": 14305,
+          "measurement_timestamp_s": 25.29365548491478,
+          "arrival_monotonic_s": 79.898569324,
+          "collection_frame": 14305,
+          "collection_timestamp_s": 25.29365548491478,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0017568669999974418
+        },
+        {
+          "kind": "rgb",
+          "frame": 14305,
+          "measurement_timestamp_s": 25.29365548491478,
+          "arrival_monotonic_s": 79.908037943,
+          "collection_frame": 14305,
+          "collection_timestamp_s": 25.29365548491478,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011225486000000728
+        },
+        {
+          "kind": "radar",
+          "frame": 14306,
+          "measurement_timestamp_s": 25.343655485659838,
+          "arrival_monotonic_s": 79.952746503,
+          "collection_frame": 14306,
+          "collection_timestamp_s": 25.343655485659838,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0018238100000047552
+        },
+        {
+          "kind": "rgb",
+          "frame": 14306,
+          "measurement_timestamp_s": 25.343655485659838,
+          "arrival_monotonic_s": 79.962597745,
+          "collection_frame": 14306,
+          "collection_timestamp_s": 25.343655485659838,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011675052000001074
+        },
+        {
+          "kind": "radar",
+          "frame": 14307,
+          "measurement_timestamp_s": 25.393655486404896,
+          "arrival_monotonic_s": 80.00741377,
+          "collection_frame": 14307,
+          "collection_timestamp_s": 25.393655486404896,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.001766462000006186
+        },
+        {
+          "kind": "rgb",
+          "frame": 14307,
+          "measurement_timestamp_s": 25.393655486404896,
+          "arrival_monotonic_s": 80.017039582,
+          "collection_frame": 14307,
+          "collection_timestamp_s": 25.393655486404896,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01139227400000209
+        },
+        {
+          "kind": "radar",
+          "frame": 14308,
+          "measurement_timestamp_s": 25.443655487149954,
+          "arrival_monotonic_s": 80.062285328,
+          "collection_frame": 14308,
+          "collection_timestamp_s": 25.443655487149954,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0017410749999982045
+        },
+        {
+          "kind": "rgb",
+          "frame": 14308,
+          "measurement_timestamp_s": 25.443655487149954,
+          "arrival_monotonic_s": 80.072035101,
+          "collection_frame": 14308,
+          "collection_timestamp_s": 25.443655487149954,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011490847999994003
+        },
+        {
+          "kind": "radar",
+          "frame": 14309,
+          "measurement_timestamp_s": 25.493655487895012,
+          "arrival_monotonic_s": 80.116852751,
+          "collection_frame": 14309,
+          "collection_timestamp_s": 25.493655487895012,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.001914931999991154
+        },
+        {
+          "kind": "rgb",
+          "frame": 14309,
+          "measurement_timestamp_s": 25.493655487895012,
+          "arrival_monotonic_s": 80.128816597,
+          "collection_frame": 14309,
+          "collection_timestamp_s": 25.493655487895012,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.013878777999991598
+        },
+        {
+          "kind": "radar",
+          "frame": 14310,
+          "measurement_timestamp_s": 25.54365548864007,
+          "arrival_monotonic_s": 80.171136309,
+          "collection_frame": 14310,
+          "collection_timestamp_s": 25.54365548864007,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.001700149000001261
+        },
+        {
+          "kind": "rgb",
+          "frame": 14310,
+          "measurement_timestamp_s": 25.54365548864007,
+          "arrival_monotonic_s": 80.180909194,
+          "collection_frame": 14310,
+          "collection_timestamp_s": 25.54365548864007,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01147303399999089
+        },
+        {
+          "kind": "radar",
+          "frame": 14311,
+          "measurement_timestamp_s": 25.593655489385128,
+          "arrival_monotonic_s": 80.225144166,
+          "collection_frame": 14311,
+          "collection_timestamp_s": 25.593655489385128,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0016760290000092937
+        },
+        {
+          "kind": "rgb",
+          "frame": 14311,
+          "measurement_timestamp_s": 25.593655489385128,
+          "arrival_monotonic_s": 80.234864435,
+          "collection_frame": 14311,
+          "collection_timestamp_s": 25.593655489385128,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011396298000008187
+        },
+        {
+          "kind": "radar",
+          "frame": 14312,
+          "measurement_timestamp_s": 25.643655490130186,
+          "arrival_monotonic_s": 80.279313622,
+          "collection_frame": 14312,
+          "collection_timestamp_s": 25.643655490130186,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.001670089000000985
+        },
+        {
+          "kind": "rgb",
+          "frame": 14312,
+          "measurement_timestamp_s": 25.643655490130186,
+          "arrival_monotonic_s": 80.288642916,
+          "collection_frame": 14312,
+          "collection_timestamp_s": 25.643655490130186,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.01099938299999792
+        },
+        {
+          "kind": "radar",
+          "frame": 14313,
+          "measurement_timestamp_s": 25.693655490875244,
+          "arrival_monotonic_s": 80.333532484,
+          "collection_frame": 14313,
+          "collection_timestamp_s": 25.693655490875244,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0017178740000076687
+        },
+        {
+          "kind": "rgb",
+          "frame": 14313,
+          "measurement_timestamp_s": 25.693655490875244,
+          "arrival_monotonic_s": 80.343460933,
+          "collection_frame": 14313,
+          "collection_timestamp_s": 25.693655490875244,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011646323000007897
+        },
+        {
+          "kind": "radar",
+          "frame": 14314,
+          "measurement_timestamp_s": 25.743655491620302,
+          "arrival_monotonic_s": 80.387270144,
+          "collection_frame": 14314,
+          "collection_timestamp_s": 25.743655491620302,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0015393460000012738
+        },
+        {
+          "kind": "rgb",
+          "frame": 14314,
+          "measurement_timestamp_s": 25.743655491620302,
+          "arrival_monotonic_s": 80.39649854,
+          "collection_frame": 14314,
+          "collection_timestamp_s": 25.743655491620302,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.010767741999998748
+        },
+        {
+          "kind": "radar",
+          "frame": 14315,
+          "measurement_timestamp_s": 25.79365549236536,
+          "arrival_monotonic_s": 80.440970672,
+          "collection_frame": 14315,
+          "collection_timestamp_s": 25.79365549236536,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.0016346510000033732
+        },
+        {
+          "kind": "rgb",
+          "frame": 14315,
+          "measurement_timestamp_s": 25.79365549236536,
+          "arrival_monotonic_s": 80.45094743,
+          "collection_frame": 14315,
+          "collection_timestamp_s": 25.79365549236536,
+          "state_age_s": 0.0,
+          "frame_lag": 0,
+          "arrival_since_measurement_tick_s": 0.011611408999996797
+        }
+      ],
+      "pair_timing_samples": [
+        [
+          14298,
+          0.0,
+          0.02937809899999877,
+          0
+        ],
+        [
+          14299,
+          0.0,
+          0.009771481000001359,
+          0
+        ],
+        [
+          14300,
+          0.0,
+          0.010445942000004038,
+          0
+        ],
+        [
+          14301,
+          0.0,
+          0.009772535999999832,
+          0
+        ],
+        [
+          14302,
+          0.0,
+          0.009893340000004969,
+          0
+        ],
+        [
+          14303,
+          0.0,
+          0.009661825999998541,
+          0
+        ],
+        [
+          14304,
+          0.0,
+          0.01016905599999518,
+          0
+        ],
+        [
+          14305,
+          0.0,
+          0.009468619000003287,
+          0
+        ],
+        [
+          14306,
+          0.0,
+          0.009851241999996319,
+          0
+        ],
+        [
+          14307,
+          0.0,
+          0.009625811999995904,
+          0
+        ],
+        [
+          14308,
+          0.0,
+          0.009749772999995798,
+          0
+        ],
+        [
+          14309,
+          0.0,
+          0.011963846000000444,
+          0
+        ],
+        [
+          14310,
+          0.0,
+          0.009772884999989628,
+          0
+        ],
+        [
+          14311,
+          0.0,
+          0.009720268999998893,
+          0
+        ],
+        [
+          14312,
+          0.0,
+          0.009329293999996935,
+          0
+        ],
+        [
+          14313,
+          0.0,
+          0.009928449000000228,
+          0
+        ],
+        [
+          14314,
+          0.0,
+          0.009228395999997474,
+          0
+        ],
+        [
+          14315,
+          0.0,
+          0.009976757999993424,
+          0
+        ]
+      ],
+      "timing_samples_discarded": 0,
+      "pair_samples_discarded": 0,
+      "history_policy": {
+        "rgb_frames": 16,
+        "radar_frames": 16,
+        "diagnostic_samples": 128,
+        "max_image_bytes": 3686400,
+        "max_radar_detections": 256
+      },
+      "sensors": [
+        {
+          "reference": "m3b2b-20260922-front-empty-diagnostic-02-rgb-139",
+          "sensor_id": "139",
+          "sensor_type": "sensor.camera.rgb",
+          "parent_ego_reference": "135",
+          "mounting": {
+            "translation_m": [
+              1.5,
+              0.0,
+              2.0
+            ],
+            "rotation_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "requested_sensor_tick_s": 0.0,
+          "spec": {
+            "width": 1280,
+            "height": 720,
+            "horizontal_fov_deg": 90.0
+          }
+        },
+        {
+          "reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+          "sensor_id": "140",
+          "sensor_type": "sensor.other.radar",
+          "parent_ego_reference": "135",
+          "mounting": {
+            "translation_m": [
+              2.5399018287658692,
+              0.0,
+              0.8
+            ],
+            "rotation_deg": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "requested_sensor_tick_s": 0.0,
+          "spec": {
+            "horizontal_fov_deg": 30.0,
+            "vertical_fov_deg": 10.0,
+            "range_m": 60.0,
+            "points_per_second": 1500
+          }
+        }
+      ],
+      "timing_tolerance": "NOT_YET_DEFINED",
+      "actual_carla_collection": "NOT_RUN"
+    },
+    "evidence": {
+      "selected_image_count": 2,
+      "selected_payload_bytes": 7372800,
+      "expected_selected_frames": 22,
+      "missing_selected_frames": 20,
+      "selection_complete": false,
+      "written_image_count": 2,
+      "written_raw_bytes": 7372800,
+      "pending_images": 0,
+      "pending_bytes": 0,
+      "rejected_by_budget": 0,
+      "rejected_by_handoff": 0,
+      "failure": null,
+      "finished": false,
+      "accounting_match": false,
+      "actual_file_integrity": "NOT_VERIFIED",
+      "encoding": "RAW_BGRA8"
+    }
+  },
+  "callbacks": {
+    "rgb": 19,
+    "radar": 19
+  },
+  "in_flight_peak": 1,
+  "prepare_complete": false,
+  "ticks": [
+    {
+      "frame": 14278,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 23.943655464798212,
+        "frame": 14278
+      },
+      "request_monotonic_ns": 79392984162
+    },
+    {
+      "frame": 14279,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 23.99365546554327,
+        "frame": 14279
+      },
+      "request_monotonic_ns": 79395061161
+    },
+    {
+      "frame": 14280,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.043655466288328,
+        "frame": 14280
+      },
+      "request_monotonic_ns": 79397970334
+    },
+    {
+      "frame": 14281,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.093655467033386,
+        "frame": 14281
+      },
+      "request_monotonic_ns": 79415540391
+    },
+    {
+      "frame": 14282,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.143655467778444,
+        "frame": 14282
+      },
+      "request_monotonic_ns": 79418004744
+    },
+    {
+      "frame": 14283,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.193655468523502,
+        "frame": 14283
+      },
+      "request_monotonic_ns": 79420326497
+    },
+    {
+      "frame": 14284,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.24365546926856,
+        "frame": 14284
+      },
+      "request_monotonic_ns": 79422909067
+    },
+    {
+      "frame": 14285,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.29365547001362,
+        "frame": 14285
+      },
+      "request_monotonic_ns": 79425559354
+    },
+    {
+      "frame": 14286,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.343655470758677,
+        "frame": 14286
+      },
+      "request_monotonic_ns": 79428348188
+    },
+    {
+      "frame": 14287,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.393655471503735,
+        "frame": 14287
+      },
+      "request_monotonic_ns": 79431921187
+    },
+    {
+      "frame": 14288,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.443655472248793,
+        "frame": 14288
+      },
+      "request_monotonic_ns": 79434803401
+    },
+    {
+      "frame": 14289,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.49365547299385,
+        "frame": 14289
+      },
+      "request_monotonic_ns": 79437436794
+    },
+    {
+      "frame": 14290,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.54365547373891,
+        "frame": 14290
+      },
+      "request_monotonic_ns": 79439936785
+    },
+    {
+      "frame": 14291,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.593655474483967,
+        "frame": 14291
+      },
+      "request_monotonic_ns": 79442897589
+    },
+    {
+      "frame": 14292,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.643655475229025,
+        "frame": 14292
+      },
+      "request_monotonic_ns": 79445415169
+    },
+    {
+      "frame": 14293,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.693655475974083,
+        "frame": 14293
+      },
+      "request_monotonic_ns": 79448681560
+    },
+    {
+      "frame": 14294,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.74365547671914,
+        "frame": 14294
+      },
+      "request_monotonic_ns": 79451156751
+    },
+    {
+      "frame": 14295,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.7936554774642,
+        "frame": 14295
+      },
+      "request_monotonic_ns": 79453492464
+    },
+    {
+      "frame": 14296,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.843655478209257,
+        "frame": 14296
+      },
+      "request_monotonic_ns": 79455651139
+    },
+    {
+      "frame": 14297,
+      "phase": "FRONT_NOT_ARMED",
+      "clock": {
+        "timestamp_s": 24.893655478954315,
+        "frame": 14297
+      },
+      "request_monotonic_ns": 79457932674
+    },
+    {
+      "frame": 14298,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 24.943655479699373,
+        "frame": 14298
+      },
+      "request_monotonic_ns": 79514152944
+    },
+    {
+      "frame": 14299,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 24.99365548044443,
+        "frame": 14299
+      },
+      "request_monotonic_ns": 79568879085
+    },
+    {
+      "frame": 14300,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.04365548118949,
+        "frame": 14300
+      },
+      "request_monotonic_ns": 79623271045
+    },
+    {
+      "frame": 14301,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.093655481934547,
+        "frame": 14301
+      },
+      "request_monotonic_ns": 79677921826
+    },
+    {
+      "frame": 14302,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.143655482679605,
+        "frame": 14302
+      },
+      "request_monotonic_ns": 79732499083
+    },
+    {
+      "frame": 14303,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.193655483424664,
+        "frame": 14303
+      },
+      "request_monotonic_ns": 79787009408
+    },
+    {
+      "frame": 14304,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.24365548416972,
+        "frame": 14304
+      },
+      "request_monotonic_ns": 79841676427
+    },
+    {
+      "frame": 14305,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.29365548491478,
+        "frame": 14305
+      },
+      "request_monotonic_ns": 79896812457
+    },
+    {
+      "frame": 14306,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.343655485659838,
+        "frame": 14306
+      },
+      "request_monotonic_ns": 79950922693
+    },
+    {
+      "frame": 14307,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.393655486404896,
+        "frame": 14307
+      },
+      "request_monotonic_ns": 80005647308
+    },
+    {
+      "frame": 14308,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.443655487149954,
+        "frame": 14308
+      },
+      "request_monotonic_ns": 80060544253
+    },
+    {
+      "frame": 14309,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.493655487895012,
+        "frame": 14309
+      },
+      "request_monotonic_ns": 80114937819
+    },
+    {
+      "frame": 14310,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.54365548864007,
+        "frame": 14310
+      },
+      "request_monotonic_ns": 80169436160
+    },
+    {
+      "frame": 14311,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.593655489385128,
+        "frame": 14311
+      },
+      "request_monotonic_ns": 80223468137
+    },
+    {
+      "frame": 14312,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.643655490130186,
+        "frame": 14312
+      },
+      "request_monotonic_ns": 80277643533
+    },
+    {
+      "frame": 14313,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.693655490875244,
+        "frame": 14313
+      },
+      "request_monotonic_ns": 80331814610
+    },
+    {
+      "frame": 14314,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.743655491620302,
+        "frame": 14314
+      },
+      "request_monotonic_ns": 80385730798
+    },
+    {
+      "frame": 14315,
+      "phase": "FRONT_ARMED_STATIC",
+      "clock": {
+        "timestamp_s": 25.79365549236536,
+        "frame": 14315
+      },
+      "request_monotonic_ns": 80439336021
+    }
+  ],
+  "remaining_callback_events": 0,
+  "callback_active": 0
+}

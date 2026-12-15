@@ -1,0 +1,1612 @@
+{
+  "setup": "straight",
+  "frame": 6017,
+  "direction": "left",
+  "identity": {
+    "coordinate_frame": "project_world_y_left",
+    "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+    "sensor_id": "143",
+    "camera_id": "142",
+    "setup": "straight",
+    "direction": "left",
+    "frame": 6017,
+    "time": 8.019655779004097,
+    "source": "derived",
+    "valid": true
+  },
+  "candidates": [
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1160.0625,
+          398.785400390625,
+          1280.0,
+          543.2412109375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.937260091304779,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 0,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": false,
+      "raw_to_output_s": 3.0873999996572365e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1232.614013671875,
+          366.7801208496094,
+          1260.3519287109375,
+          377.38519287109375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.49341827630996704,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 1,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 3.1659999990552024e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1193.246826171875,
+          362.55377197265625,
+          1230.263916015625,
+          375.5469055175781
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.32005712389945984,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 3,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 2.064000000245869e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1259.4927978515625,
+          364.41162109375,
+          1279.527587890625,
+          375.8955078125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.2327592968940735,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 4,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 2.3149999961447065e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          984.6835327148438,
+          370.4930114746094,
+          1006.4197998046875,
+          383.1612854003906
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.18075527250766754,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 7,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [
+        153
+      ],
+      "world_points": [
+        {
+          "id": 153,
+          "world": [
+            35.78100104906042,
+            -205.19532651310595,
+            0.7869364274370723
+          ],
+          "raw": {
+            "depth_m": 61.93365478515625,
+            "azimuth_rad": 0.49680060148239136,
+            "altitude_rad": -0.0036784575786441565,
+            "velocity_mps": 0.0
+          }
+        }
+      ],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [
+          {
+            "point_id": 153,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          }
+        ],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 0.0001669969999937848
+      },
+      "identical_point_set_reused": false,
+      "raw_to_output_s": 0.00019790099999994482
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1246.5626220703125,
+          365.081298828125,
+          1273.4326171875,
+          375.8609619140625
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.16507218778133392,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 9,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.1924000006047208e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          730.3028564453125,
+          371.3243713378906,
+          764.0505981445312,
+          415.55224609375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.15814590454101562,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 11,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [
+        0,
+        25,
+        43,
+        147,
+        148
+      ],
+      "world_points": [
+        {
+          "id": 0,
+          "world": [
+            75.15097704846846,
+            -202.6870783766712,
+            1.4294632046931712
+          ],
+          "raw": {
+            "depth_m": 25.066268920898438,
+            "azimuth_rad": 0.13876685500144958,
+            "altitude_rad": 0.01654517836868763,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 25,
+          "world": [
+            77.46296741719749,
+            -201.66770301122648,
+            1.1697876482170344
+          ],
+          "raw": {
+            "depth_m": 22.611083984375,
+            "azimuth_rad": 0.1131889745593071,
+            "altitude_rad": 0.006856488063931465,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 43,
+          "world": [
+            77.31556694039011,
+            -201.33576182268192,
+            0.8171091721770446
+          ],
+          "raw": {
+            "depth_m": 22.522953033447266,
+            "azimuth_rad": 0.12879905104637146,
+            "altitude_rad": -0.00877547450363636,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 147,
+          "world": [
+            74.19384252804244,
+            -202.69690197831022,
+            1.3233210265323823
+          ],
+          "raw": {
+            "depth_m": 25.841020584106445,
+            "azimuth_rad": 0.16076937317848206,
+            "altitude_rad": 0.011941174045205116,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 148,
+          "world": [
+            77.86667666498373,
+            -201.33489392678666,
+            0.7860730201435889
+          ],
+          "raw": {
+            "depth_m": 22.08861541748047,
+            "azimuth_rad": 0.1136077418923378,
+            "altitude_rad": -0.01035317499190569,
+            "velocity_mps": 0.0
+          }
+        }
+      ],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [
+          {
+            "point_id": 0,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 25,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 43,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 147,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 148,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          }
+        ],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 0.0012744559999973148
+      },
+      "identical_point_set_reused": false,
+      "raw_to_output_s": 0.0013418760000050156
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1233.783447265625,
+          367.8855285644531,
+          1255.330078125,
+          377.0227966308594
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.15613941848278046,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 12,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.3498000001277433e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1232.614013671875,
+          366.7801208496094,
+          1260.3519287109375,
+          377.38519287109375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.1503780037164688,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 14,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 3.0960000003688037e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1193.246826171875,
+          362.55377197265625,
+          1230.263916015625,
+          375.5469055175781
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.13773515820503235,
+        "raw_label": "truck",
+        "raw_class_id": 8,
+        "raw_detection_index": 16,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 2.42499999814072e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1262.1165771484375,
+          365.6502685546875,
+          1278.9598388671875,
+          375.9400939941406
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.11565764248371124,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 21,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.9039999941128372e-06
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          987.2496337890625,
+          366.87213134765625,
+          1007.283203125,
+          381.06927490234375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.11561300605535507,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 22,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [
+        153
+      ],
+      "world_points": [
+        {
+          "id": 153,
+          "world": [
+            35.78100104906042,
+            -205.19532651310595,
+            0.7869364274370723
+          ],
+          "raw": {
+            "depth_m": 61.93365478515625,
+            "azimuth_rad": 0.49680060148239136,
+            "altitude_rad": -0.0036784575786441565,
+            "velocity_mps": 0.0
+          }
+        }
+      ],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [
+          {
+            "point_id": 153,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          }
+        ],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 0.0001669969999937848
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 2.596400000243193e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1086.4720458984375,
+          363.945068359375,
+          1113.3692626953125,
+          381.89288330078125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.11427855491638184,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 23,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [
+        97
+      ],
+      "world_points": [
+        {
+          "id": 97,
+          "world": [
+            34.853464567649205,
+            -197.47646190801487,
+            0.7542608509520488
+          ],
+          "raw": {
+            "depth_m": 61.11213684082031,
+            "azimuth_rad": 0.6225453615188599,
+            "altitude_rad": -0.004262593109160662,
+            "velocity_mps": 0.0
+          }
+        }
+      ],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [
+          {
+            "point_id": 97,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          }
+        ],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 0.00018769000000418146
+      },
+      "identical_point_set_reused": false,
+      "raw_to_output_s": 0.00020199899999795434
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          1073.9815673828125,
+          364.025146484375,
+          1099.9593505859375,
+          381.7748718261719
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10719010978937149,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 25,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 1.0591999995313017e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          730.3028564453125,
+          371.3243713378906,
+          764.0505981445312,
+          415.55224609375
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10664357244968414,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 26,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [
+        0,
+        25,
+        43,
+        147,
+        148
+      ],
+      "world_points": [
+        {
+          "id": 0,
+          "world": [
+            75.15097704846846,
+            -202.6870783766712,
+            1.4294632046931712
+          ],
+          "raw": {
+            "depth_m": 25.066268920898438,
+            "azimuth_rad": 0.13876685500144958,
+            "altitude_rad": 0.01654517836868763,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 25,
+          "world": [
+            77.46296741719749,
+            -201.66770301122648,
+            1.1697876482170344
+          ],
+          "raw": {
+            "depth_m": 22.611083984375,
+            "azimuth_rad": 0.1131889745593071,
+            "altitude_rad": 0.006856488063931465,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 43,
+          "world": [
+            77.31556694039011,
+            -201.33576182268192,
+            0.8171091721770446
+          ],
+          "raw": {
+            "depth_m": 22.522953033447266,
+            "azimuth_rad": 0.12879905104637146,
+            "altitude_rad": -0.00877547450363636,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 147,
+          "world": [
+            74.19384252804244,
+            -202.69690197831022,
+            1.3233210265323823
+          ],
+          "raw": {
+            "depth_m": 25.841020584106445,
+            "azimuth_rad": 0.16076937317848206,
+            "altitude_rad": 0.011941174045205116,
+            "velocity_mps": 0.0
+          }
+        },
+        {
+          "id": 148,
+          "world": [
+            77.86667666498373,
+            -201.33489392678666,
+            0.7860730201435889
+          ],
+          "raw": {
+            "depth_m": 22.08861541748047,
+            "azimuth_rad": 0.1136077418923378,
+            "altitude_rad": -0.01035317499190569,
+            "velocity_mps": 0.0
+          }
+        }
+      ],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [
+          {
+            "point_id": 0,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 25,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 43,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 147,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          },
+          {
+            "point_id": 148,
+            "status": "OUTSIDE_ROUTE_CORRIDOR"
+          }
+        ],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 0.0012744559999973148
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 9.584400000051119e-05
+    },
+    {
+      "candidate": {
+        "bbox_xyxy_px": [
+          891.748046875,
+          367.4678649902344,
+          912.9913330078125,
+          376.743408203125
+        ],
+        "category": "VEHICLE",
+        "confidence": 0.10125842690467834,
+        "raw_label": "car",
+        "raw_class_id": 3,
+        "raw_detection_index": 29,
+        "origin": {
+          "sensor_id": "142",
+          "config_reference": "straight-left-rgb-142",
+          "stamp": {
+            "source": "sensor",
+            "timestamp_s": 8.019655779004097,
+            "frame": 6017,
+            "valid": true
+          },
+          "width": 1280,
+          "height": 720,
+          "horizontal_fov_deg": 90.0,
+          "encoding": "BGRA8",
+          "image_reference": null
+        },
+        "backend": {
+          "backend_name": "rfdetr",
+          "model_config_id": "Nano512-offline-fixed-samples",
+          "device": "cuda:0",
+          "version": "1.10.1",
+          "weights_identifier": "d8d6b9ee57d4d0ed2b1f305163624712a0532cb7bce0c747317984fc5457440d"
+        },
+        "valid": true
+      },
+      "point_ids": [],
+      "world_points": [],
+      "sensor_origin": [
+        95.16100328605697,
+        -187.5958655123748,
+        1.0147562354803086
+      ],
+      "observation": {
+        "identity": {
+          "coordinate_frame": "project_world_y_left",
+          "route_sha256": "7beb92d3d49cf670db1dd79256948fea7b29efb68f130e09af1647dc9e7e2a91",
+          "sensor_id": "143",
+          "camera_id": "142",
+          "setup": "straight",
+          "direction": "left",
+          "frame": 6017,
+          "time": 8.019655779004097,
+          "source": "derived",
+          "valid": true
+        },
+        "control_valid": false,
+        "relative_speed_mps": null,
+        "velocity_status": "UNOBSERVABLE",
+        "models": [],
+        "point_diagnostics": [],
+        "gap_m": null,
+        "status": "NO_ESTIMATE",
+        "policy": {
+          "error_m": 0.15,
+          "minimum_support": 6,
+          "minimum_face_span_m": 0.3,
+          "length_max_m": 5.5,
+          "width_max_m": 2.2,
+          "heading_bound_deg": 10.0,
+          "initializations": 6,
+          "max_nfev": 120,
+          "maximum_points": 300,
+          "note": "Uncalibrated planar surface approximation; diagnostic only"
+        },
+        "gt_input": false,
+        "reason": "SUPPORT_LT6",
+        "elapsed_s": 3.6080000000993095e-06
+      },
+      "identical_point_set_reused": true,
+      "raw_to_output_s": 6.153000001063447e-06
+    }
+  ],
+  "raw_to_output_s": 0.0019515949999941995,
+  "control_valid": false,
+  "target_identity_confirmed": false
+}

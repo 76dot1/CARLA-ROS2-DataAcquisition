@@ -1,0 +1,53 @@
+# Local environments / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+tmp/
+# Secrets and personal settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+.vscode/
+.idea/
+# Course originals remain local; never publish automatically
+docs/source/*
+!docs/source/README.md
+*.ppt
+*.pptx
+*.pdf
+# Simulator binaries, archives, datasets and recordings
+# Full 1C per-frame aggregate stays local; publish D1_1C_SUMMARY.json instead.
+docs/D1_1C_EVIDENCE.json
+CARLA*/
+Carla*/
+UnrealEngine*/
+*.exe
+*.dll
+*.whl
+*.egg
+*.zip
+*.7z
+*.msi
+*.wsl
+*.vhd
+*.vhdx
+*.tar
+*.gz
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.avi
+results/*
+!results/README.md

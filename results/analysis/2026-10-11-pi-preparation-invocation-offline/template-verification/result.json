@@ -1,0 +1,58 @@
+{
+  "id": "m3_pi_invocation.exact_frozen_template_offline",
+  "status": "PASS",
+  "exit_code": 0,
+  "scope": "OFFLINE_TEMPLATE_REPLAY",
+  "pid": 3776,
+  "actual": 0,
+  "gate": {
+    "Status": "PREPARATION_GATE_PASS",
+    "AllowRpcProbe": true,
+    "RpcStatus": "NOT_VERIFIED",
+    "Scope": "OFFLINE_SAVED_OS_REPLAY",
+    "ObserverExitCode": 0,
+    "ExitCode": 0,
+    "ResultPath": "C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\프로그래밍프로젝트-Codex\\Codex\\results\\analysis\\2026-10-11-pi-preparation-invocation-offline\\template-verification\\invocation\\preparation\\passive-ready.json",
+    "Last": {
+      "Status": "SERVER_PROCESS_READY_FOR_RPC_PROBE",
+      "PortStatus": "PORT_LISTEN_CONFIRMED",
+      "ReadyForRpcProbe": true,
+      "RpcStatus": "NOT_VERIFIED",
+      "Scope": "OFFLINE_SAVED_OS_REPLAY",
+      "OsCommandSucceeded": true,
+      "TargetPort": 2000,
+      "ApprovedServerPid": 27432,
+      "ExpectedExecutable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "ExpectedCreatedUTC": "2026-10-11T10:52:05.4508701Z",
+      "ObservedUTC": "2026-10-11T10:56:09.6899224+00:00",
+      "AgeSeconds": 244.2390523,
+      "Ports": [
+        {
+          "LocalPort": 2002,
+          "OwningProcess": 27432,
+          "RawState": 2,
+          "RawType": "System.Int64",
+          "NormalizedState": "Listen",
+          "Recognized": true
+        },
+        {
+          "LocalPort": 2001,
+          "OwningProcess": 27432,
+          "RawState": 2,
+          "RawType": "System.Int64",
+          "NormalizedState": "Listen",
+          "Recognized": true
+        },
+        {
+          "LocalPort": 2000,
+          "OwningProcess": 27432,
+          "RawState": 2,
+          "RawType": "System.Int64",
+          "NormalizedState": "Listen",
+          "Recognized": true
+        }
+      ],
+      "Reasons": []
+    }
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "scope": "READ_ONLY_SAVED_WEATHER_AND_SOURCE",
+  "run_id": "m4sr-20261013-town02-follow-19",
+  "comparison": [
+    {
+      "field": "cloudiness",
+      "m3_clear_noon_readback": 5.0,
+      "m4_initial": 10.0,
+      "m4_before_scenario_actors": 10.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 10.0
+    },
+    {
+      "field": "precipitation",
+      "m3_clear_noon_readback": 0.0,
+      "m4_initial": 0.0,
+      "m4_before_scenario_actors": 0.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.0
+    },
+    {
+      "field": "precipitation_deposits",
+      "m3_clear_noon_readback": 0.0,
+      "m4_initial": 0.0,
+      "m4_before_scenario_actors": 0.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.0
+    },
+    {
+      "field": "wind_intensity",
+      "m3_clear_noon_readback": 10.0,
+      "m4_initial": 10.0,
+      "m4_before_scenario_actors": 10.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 10.0
+    },
+    {
+      "field": "sun_azimuth_angle",
+      "m3_clear_noon_readback": -1.0,
+      "m4_initial": 250.0,
+      "m4_before_scenario_actors": 250.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 250.0
+    },
+    {
+      "field": "sun_altitude_angle",
+      "m3_clear_noon_readback": 45.0,
+      "m4_initial": 30.0,
+      "m4_before_scenario_actors": 30.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 30.0
+    },
+    {
+      "field": "fog_density",
+      "m3_clear_noon_readback": 2.0,
+      "m4_initial": 10.0,
+      "m4_before_scenario_actors": 10.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 10.0
+    },
+    {
+      "field": "fog_distance",
+      "m3_clear_noon_readback": 0.75,
+      "m4_initial": 60.0,
+      "m4_before_scenario_actors": 60.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 60.0
+    },
+    {
+      "field": "fog_falloff",
+      "m3_clear_noon_readback": 0.1,
+      "m4_initial": 0.8999999761581421,
+      "m4_before_scenario_actors": 0.8999999761581421,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.8999999761581421
+    },
+    {
+      "field": "wetness",
+      "m3_clear_noon_readback": 0.0,
+      "m4_initial": 0.0,
+      "m4_before_scenario_actors": 0.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.0
+    },
+    {
+      "field": "scattering_intensity",
+      "m3_clear_noon_readback": 1.0,
+      "m4_initial": 1.0,
+      "m4_before_scenario_actors": 1.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 1.0
+    },
+    {
+      "field": "mie_scattering_scale",
+      "m3_clear_noon_readback": 0.03,
+      "m4_initial": 0.029999999329447746,
+      "m4_before_scenario_actors": 0.029999999329447746,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.029999999329447746
+    },
+    {
+      "field": "rayleigh_scattering_scale",
+      "m3_clear_noon_readback": 0.0331,
+      "m4_initial": 0.03310000151395798,
+      "m4_before_scenario_actors": 0.03310000151395798,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.03310000151395798
+    },
+    {
+      "field": "dust_storm",
+      "m3_clear_noon_readback": 0.0,
+      "m4_initial": 0.0,
+      "m4_before_scenario_actors": 0.0,
+      "m4_during_follow": null,
+      "m4_during_follow_status": "UNKNOWN_NOT_RECORDED",
+      "m4_restored": 0.0
+    }
+  ],
+  "initial_restored_difference_from_m3": [
+    "cloudiness",
+    "sun_azimuth_angle",
+    "sun_altitude_angle",
+    "fog_density",
+    "fog_distance",
+    "fog_falloff"
+  ],
+  "snapshots": {
+    "world-before.json": {
+      "observed_at": "2026-10-13T23:53:40.728062+09:00",
+      "map": "Town02",
+      "simulation_snapshot": {
+        "id": 7627392895731390231,
+        "frame": 109293,
+        "timestamp": {
+          "elapsed_seconds": 255.78845269605517,
+          "delta_seconds": 0.002691999077796936,
+          "platform_timestamp": 16834419.1529531
+        }
+      }
+    },
+    "world-after-map-loading.json": {
+      "observed_at": "2026-10-13T23:53:53.291718+09:00",
+      "map": "Town02",
+      "simulation_snapshot": {
+        "id": 7627392895731390231,
+        "frame": 114114,
+        "timestamp": {
+          "elapsed_seconds": 268.35305589437485,
+          "delta_seconds": 0.0026931986212730408,
+          "platform_timestamp": 16834431.7175282
+        }
+      }
+    },
+    "world-after.json": {
+      "observed_at": "2026-10-13T23:54:05.579552+09:00",
+      "map": "Town02",
+      "simulation_snapshot": {
+        "id": 7627392895731390231,
+        "frame": 114286,
+        "timestamp": {
+          "elapsed_seconds": 273.6918106749654,
+          "delta_seconds": 0.0026731006801128387,
+          "platform_timestamp": 16834444.0052253
+        }
+      }
+    }
+  },
+  "xml_environment_element_counts": {
+    "config\\scenarios\\m4_town02_stationary_lead.xosc": {
+      "EnvironmentAction": 0,
+      "Environment": 0,
+      "Weather": 0,
+      "Sun": 0,
+      "TimeOfDay": 0,
+      "CatalogReference": 0
+    },
+    "results\\m4\\m4sr-20261013-town02-follow-19\\scenario.xosc": {
+      "EnvironmentAction": 0,
+      "Environment": 0,
+      "Weather": 0,
+      "Sun": 0,
+      "TimeOfDay": 0,
+      "CatalogReference": 0
+    }
+  },
+  "restoration_weather_pass": true,
+  "weather_lifecycle_events": [
+    {
+      "utc": "2026-10-13T14:54:05.547044+00:00",
+      "monotonic_ns": 37859656924,
+      "pid": 393,
+      "thread_id": 393,
+      "stage": "RESTORE_WEATHER",
+      "state": "STARTED"
+    },
+    {
+      "utc": "2026-10-13T14:54:05.550704+00:00",
+      "monotonic_ns": 37863313898,
+      "pid": 393,
+      "thread_id": 393,
+      "stage": "RESTORE_WEATHER",
+      "state": "RETURNED"
+    }
+  ],
+  "confirmed": "No explicit weather in original/runtime XOSC; startup/restored weather differs from M3 ClearNoon.",
+  "likely": "Official SR default-weather action ran during the scenario, rather than preserving initial weather.",
+  "unknown": "Per-frame actual FOLLOW weather and weather causality for car-to-suitcase classification.",
+  "scenario_weather_recipe": "Weather(carla.WeatherParameters()) with animation=False; source-derived, NOT actual readback.",
+  "inference_gate": "NOT_CONFIRMED_CLEAR_DAYLIGHT",
+  "rgb_reinference": "NOT_RUN",
+  "new_model_inference_calls": 0,
+  "carla_client_rpc_or_server_calls": 0,
+  "uac_or_system_changes": 0,
+  "source_checks": "3 relevant project files match actual manifest; local official SR commit matches and worktree clean",
+  "input_sha256": {
+    "results/m4/m4sr-20261013-town02-follow-19/world-before.json": "d7db27aaa29acc5110329d41042bd348f3f00d51a5141c7c99ff3a74dd964686",
+    "results/m4/m4sr-20261013-town02-follow-19/world-after-map-loading.json": "cba51c45778e7e8b2fc6343337f1d2e2f669136ca4cae5f947dff51caaff530b",
+    "results/m4/m4sr-20261013-town02-follow-19/world-after.json": "4daf73adc4c417a1c5550008e5777ba1ccfbed387afc36b8c5954f6bea050c50",
+    "results/m4/m4sr-20261013-town02-follow-19/world-restoration.json": "16de5c25473935b0a13320f01003db10f038892913fdfca891fbe31b30a7a27d",
+    "results/m4/m4sr-20261013-town02-follow-19/lifecycle-stages.jsonl": "a3ca0fa1057acb16df30b95316719201ebc83acf2f3fba158aa33dc803761f01",
+    "results/m4/m4sr-20261013-town02-follow-19/source-manifest.json": "82aa7b7c231ae517cf4eda6b4624f6c0c584b01bd552e1ae006e9e94ec84c902",
+    "results/m3/m3urban-20261002-ego-only-02/result.json": "fbbd32bb495014150e1ecfb2463f1551efd0a9df90c04c43713ce4c5a5f572c9",
+    "results/m3/m3d2-20260927-stopped-lead-04/run/result.json": "5cb054241a696185f40c79c102a4331670bfab2f2da975c15e076346a1e968a3",
+    "config/scenarios/m4_town02_stationary_lead.xosc": "acc828c2801d0677381cbb9284627156fd8d02c434c487fc44814e1c54542a3b",
+    "results/m4/m4sr-20261013-town02-follow-19/scenario.xosc": "c4c6cab05b93a6b5b7e50a072cbcd41a5eec06d31acd43b24c612e94cd263927",
+    "results/dependencies/scenario_runner-v0.9.16/srunner/tools/openscenario_parser.py": "7d6a99ea432593def7c69a7ecebb933ff92797edb2caefc6e3d7f77ce2ec2727",
+    "results/dependencies/scenario_runner-v0.9.16/srunner/scenarios/open_scenario.py": "acf85ccd47cc5801f35003b217c7b05e5866c0c328ce6220f5575081c08dc4c0",
+    "results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/weather_sim.py": "c736a4bd83675ab5f7aae674520da88263a47530814db8d97e9f352382ca74cf",
+    "results/dependencies/scenario_runner-v0.9.16/srunner/scenariomanager/scenarioatomics/atomic_behaviors.py": "8b56763c22007f32f64026c7009665291ddd3405b7fedb876edf72f185e89a45",
+    "src/autonomy/adapters/scenario_runtime.py": "4a3050ab34ffdd0c1abcaaead226407659457815466d3aa7bcd4b6df08862da8",
+    "src/autonomy/adapters/scenario_lifecycle.py": "9bc7569c8227cd01a4b84c61345ff71c9e4a25c8ad38be55257dddb34de12cb7",
+    "src/autonomy/adapters/m1_adapter.py": "0f807ce0405c801795eb8c46fbb4bd1849816146ddcadc198dcdda366ba266bd"
+  }
+}

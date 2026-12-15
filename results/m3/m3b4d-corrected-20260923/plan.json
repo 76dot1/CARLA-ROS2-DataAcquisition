@@ -1,0 +1,42 @@
+{
+  "run_id": "m3b4d-20260923-single-lead-gap-02",
+  "actual_limit": 1,
+  "historical_run": "m3b4d-20260923-single-lead-gap-01 remains FAIL/ABORTED",
+  "only_correction": "remove new upper-speed abort predicate and its speed-bound preflight semantics; keep gap<=12m supervisor",
+  "ego_kmh": 20,
+  "lead_kmh": 15,
+  "map": "Town02",
+  "initial_gap_m": 30,
+  "profile": "N0",
+  "seed": 2042,
+  "weather": "ClearNoon",
+  "observation_s": 8,
+  "association_confidence": 0.1,
+  "raw_confidence": 0.05,
+  "nominal_closure_m": 11.11111111111111,
+  "nominal_end_gap_min_m": 18.38888888888889,
+  "existing_gap_supervisor_m": 12,
+  "kinematic_clearance_pass": true,
+  "known_good_max_mps": {
+    "B4B": 6.109466965088839,
+    "M2_N0_3runs": 6.1227844637273074
+  },
+  "pass": [
+    "8s complete",
+    "same-frame Camera/Radar/GT",
+    "finite four candidates and GT comparison",
+    "collision0",
+    "normal stop/drain/cleanup/restoration/actor0/serverexit0"
+  ],
+  "estimator_selection": "temporary only if clear bias/MAE/RMSE/tail/temporal advantage across completed data; no production threshold",
+  "scope_excluded": [
+    "detector/association/gap estimator changes",
+    "relative speed",
+    "FOLLOW",
+    "clustering",
+    "retuning",
+    "Notion",
+    "commit/push"
+  ],
+  "at": "2026-09-23T12:28:44.658768+09:00"
+}

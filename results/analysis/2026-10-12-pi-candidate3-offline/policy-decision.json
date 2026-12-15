@@ -1,0 +1,14 @@
+{
+  "policy": "near_target_approach_rise",
+  "decision": "IMPLEMENT_ONE_MINIMAL_CANDIDATE",
+  "formula": "q=clip(1-e/delta,0,1); g=q*q*(3-2*q); w3=g*w2",
+  "parameters": {
+    "approach_width_mps": 0.5,
+    "prediction_time_s": 0.2,
+    "rise_filter_time_s": 0.1,
+    "integral_decay_time_s": 0.75
+  },
+  "reason": "Reuse delta=.5m/s as hard far boundary with smooth first derivative at both ends; no new tuned parameter. Frozen C2 input remove_far restores .152517 effort*s in first5, .210757 before reach; not causal delay fraction. Near-target decay remains separate limitation.",
+  "actual": "NOT_RUN",
+  "scope": "OFFLINE_ONLY"
+}

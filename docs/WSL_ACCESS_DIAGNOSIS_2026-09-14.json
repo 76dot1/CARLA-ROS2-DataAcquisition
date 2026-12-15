@@ -1,0 +1,26 @@
+{
+  "scope": "read-only WSL enumeration comparison; no distro launch",
+  "service_before": {
+    "Name": "WslService",
+    "Status": "Running",
+    "StartType": "Automatic"
+  },
+  "command": "wsl.exe --list --verbose",
+  "restricted": {
+    "returncode": 4294967295,
+    "stdout": "액세스가 거부되었습니다.\n오류 코드: Wsl/EnumerateDistros/Service/E_ACCESSDENIED",
+    "stderr": ""
+  },
+  "outside_sandbox": {
+    "returncode": 0,
+    "distribution": "Ubuntu-22.04",
+    "state": "Stopped",
+    "version": 2,
+    "stderr": ""
+  },
+  "finding": "Enumeration failure depends on tool execution permission context; exact Windows access check not identified",
+  "wsl_start": false,
+  "carla_start_or_connect": false,
+  "n1_retry": false,
+  "settings_changed": false
+}

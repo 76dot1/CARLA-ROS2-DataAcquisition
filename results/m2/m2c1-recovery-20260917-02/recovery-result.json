@@ -1,0 +1,38 @@
+{
+  "status": "INCOMPLETE_SUPPLEMENTAL_PROBE",
+  "failed_five": {
+    "collected": 5,
+    "passed": 5,
+    "exit_code": 0
+  },
+  "recovery": {
+    "collected": 8,
+    "passed": 8,
+    "exit_code": 0
+  },
+  "windows": {
+    "collected": 290,
+    "executed": 290,
+    "passed": 290,
+    "exit_code": 0
+  },
+  "wsl": {
+    "collected": 290,
+    "executed": 290,
+    "passed": 290,
+    "exit_code": 0
+  },
+  "baseline_raw_replay": "PASS",
+  "supplemental_probe": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "stage": "in-memory vs JSON sensor progress equality",
+    "cause": "target.reasons tuple/list",
+    "later_capture_and_persistence_assertions": "NOT_RUN"
+  },
+  "actual_carla_connections": 0,
+  "actual_retry": "NOT_RUN",
+  "production_changed": false,
+  "original_manifest_count": 472,
+  "original_hash_mismatches": 0
+}

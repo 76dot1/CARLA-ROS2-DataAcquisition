@@ -1,0 +1,70 @@
+{
+  "scope": "Town02 preparation offline verification only",
+  "changed_files": [
+    "src/autonomy/adapters/m1_session_adapter.py",
+    "scripts/run_m1_session.py",
+    "tests/test_m1_session.py"
+  ],
+  "unchanged_code_files": 37,
+  "windows_tests": {
+    "count": 119,
+    "exit_code": 0,
+    "seconds": 3.422
+  },
+  "wsl_tests": {
+    "count": 119,
+    "exit_code": 0,
+    "seconds": 13.05,
+    "python": "3.10.12"
+  },
+  "powershell_assertions": {
+    "exit_code": 0,
+    "windows_session": 120,
+    "launcher": 23
+  },
+  "new_tests": 9,
+  "carla_executed": false,
+  "n1": "NOT_RUN",
+  "new_baseline_sha256": {
+    "scripts/run_m1_session.py": "38e06690daf1ca36d062f76a0f5f31c252672e025683baaa50f26059dc9de0b2",
+    "scripts/start_m1_town02.ps1": "5a62fe31cb4a0a4d30d4362821d8504808ac1949a2c137c280f879e49e62a032",
+    "tests/test_m1_windows_session.ps1": "146899010a4c1eacc455193a4fe1821d81c6190c90f5ad9a852f408fa5227585",
+    "src/autonomy/__init__.py": "415a6e4efcfb32656eed0e3687eda93c5d5778f7a65ae12882a89267e76217ea",
+    "config/m1_route.json": "dcec9ac5084b65726de91851fa648e6c70096749e1ca9b805bdf53646cb76171",
+    "src/autonomy/runner.py": "6fd2307013824a76d833ff4b5a8a15deeadbbbde9a150a2396655b63bdebf43a",
+    "src/autonomy/adapters/__init__.py": "a1d065f3bda01369f4f066be590aee3484416c99ad9b340fadb471b9bd8af417",
+    "scripts/check_config.py": "f5dcb5c7baa9d3a939047465e57a1dc767c857f639c5e5834c896c979a2e35e8",
+    "tests/test_config_adapter.py": "7e4b40f11a7552da509cc8b1b9d41e569f06ee9564d479a20953cdbcee2ea7f6",
+    "config/scenarios/lead_vehicle.json": "34ba4dcb1e6997ade44326ee25872d4612cfb729c594acde958cf8192169285e",
+    "tests/test_m1.py": "1f75972797080f5e0e55a0cb756a2b991cd874b664cb950d43e1d45fba8b2fbf",
+    "scripts/install_1b_windows.ps1": "f6f2adcda10a9d602d86d59bf9b5ca45edee4d1974cbd7976f0d778def0403e1",
+    "src/autonomy/config.py": "7781f3b03a2f63233f369a7c1979bf850ee509e831cab96325bb32b76fdfa148",
+    "tests/test_metrics.py": "8b16c54c280cc3499e115b0476ca69e92f5c5ac957ab8ec0318210ffa61c82b8",
+    "scripts/carla_connection_probe.py": "d2dee6bb63874d81a66bfa926e33c8642234c683d019fe94088b327de426bbd8",
+    "tests/test_m1_session.py": "bd7f50ca8c52ca03b3cbbbbe1f9b4590c3b6ecbfb66872803b31295f2dd09e58",
+    "src/autonomy/evaluation.py": "33c5445a849c82213922795619687ec5dce64b8e3778ace4a67b9dcc2c7f9485",
+    "config/scenarios/red_light.json": "fcdb6165cb2a187fc8311181615d2e44cbdac5b8166ee7edb2fe799c155a107e",
+    "src/autonomy/adapters/base.py": "465592e9cdaa0077a3e7c39950140004bb41007070760ba564537f488d107c6e",
+    "src/autonomy/route.py": "8ecae4ea92bd71caad56b76cfd4ef72a9670209e083f0c694dbfab5dcf0fd597",
+    "src/autonomy/adapters/carla_adapter.py": "789811f7be1ff36f4676bec5af1c1477672d8201865945b6c70602177507aa1c",
+    "scripts/carla_wsl_probe.py": "f06fadacc5c7665d0b16eade2161eb76f4f2b44bc6db7555e6d196fde73a072a",
+    "tests/test_m1_cli.py": "4445b7ed6079bc117400a15d3bc4e6e3f13d469e008cc7956448e3ab8695fc2f",
+    "scripts/run_tests.py": "8ea112421d4a853c6b988225b90c1d973a09164a2359898b65840b35897f99ef",
+    "scripts/run_m1_windows_session.ps1": "22d739ef49b8da85c8203d01c40539ccc6651b5d135b69761ad0a7021219d176",
+    "src/autonomy/controller.py": "148088d98dee71aad031e774f219e488bb5f9b23481bd05ac1253c08f375c5d1",
+    "config/scenarios/normal.json": "cb2a94d3653b8092c1c93b367614f3ff2c89e2a90685c95aeb2e79bf056614ff",
+    "tests/test_m1_runner.py": "ca85770fe838ab78520608a6382660ac4a9d10f26ce1f9bd9710505eadb38369",
+    "scripts/check_m1_collision.py": "2e8064d9ffe9475ea005a972445596e0af181d116e2994db43fe93c89c1a6588",
+    "config/project.json": "001d535b3ce0c22be656527c124bcb8c3b626dbaa635adffa8af23fb8594883f",
+    "src/autonomy/types.py": "c4081cb9c6f5d23c4ae58ff5bfdcefaba3ff0b49413cc5b848fc7121b5cd17be",
+    "src/autonomy/metrics.py": "01d58b204624228793f0e34a0c43106a6ab9cf972cf27d9cc2973eaba697f004",
+    "tests/test_behavior.py": "fe70865c8e9e1402ae7fd39d59d689c6b620f48fa1512a6abd1b65856f78142e",
+    "scripts/run_m1.py": "3cd4dbf3543c4c64c7bdf5b7685df7a1e8fd7c85db6de0bcee4551c7917c267c",
+    "tests/test_m1_launcher.ps1": "cd0161584bf415e489eb8d5ff8d060647c740043a482345d37945c1b12dec001",
+    "scripts/doctor.py": "b8fc67beae46c87e7739ad6a1e90d706f90be2ca840d7ec2863b809576092715",
+    "scripts/inspect_m1_route.py": "e113cabf43dcb58802ea4e30bfb8c10ca400468797c17c4685d687daa2135dcd",
+    "src/autonomy/behavior.py": "e91b9bb3f9745f64d601ba3ea8126820822fa4bd06daf1e19c1cd20c089f537e",
+    "src/autonomy/adapters/m1_session_adapter.py": "8653fe44e0c05a3cb9ab208fae78675453b45dda1908f7d93733bb6f42d5d780",
+    "src/autonomy/adapters/m1_adapter.py": "8007317b4afd9f4f8b3c997a49924786341630160ee61b85780bebe6d8ba0023"
+  }
+}

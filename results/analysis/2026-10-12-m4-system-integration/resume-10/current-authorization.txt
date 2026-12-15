@@ -1,0 +1,278 @@
+# M4 재개10 — 초기 Town02·동일 World 유지·무가속 정리 및 복원 실제 검증
+
+## 1. 이번 작업의 목표와 새로운 실행 승인
+
+최신 재개09 결과를 기준으로 작업합니다.
+
+현재 확인된 상태:
+- M4Town02 전용 초기 지도 실행 구조 구현
+- 실행별 Engine INI 사본 사용, 기존 Launcher 기본값 유지
+- 초기 지도·World ID 엄격 검사 추가
+- 동일 World 내 settings/weather/view 복원 경로 준비
+- Python 17 PASS, PowerShell 신규 13 PASS, Legacy 26 PASS
+- 실제 적용과 서버 충돌 회피 효과는 NOT_VERIFIED
+- 정상 FOLLOW 주행은 NOT_RUN
+
+**이번 지시로 M4Town02 프로필의 무가속 실제 진단 1회를 새롭게 승인합니다.**
+
+목표는 다음 다섯 가지를 실측하는 것입니다.
+
+1. 서버가 처음부터 실제 Town02로 시작하는가?
+2. ScenarioRunner 초기화·시나리오·정리 전후에 동일 World가 유지되는가?
+3. 기존 ActorPreparation과 실제 센서 준비가 정상 작동하는가?
+4. 최종 Actor 잔존 0과 초기 World 설정 복원이 확인되는가?
+5. CARLA 서버 및 Windows 설정이 정상적으로 종료·원복되는가?
+
+**이번 실행은 정상 FOLLOW 주행시험이 아닙니다. 양의 throttle 적용은 금지합니다.**
+
+사용자에게 실행 준비 여부나 화면 관찰 여부를 다시 질문하지 마세요. 시작 전 짧게 알리고 정식 Windows 권한 절차에 따라 진행하세요.
+
+이 지시는 이번 단일 진단에 한정되며, 과거 Run ID·승인 영수증·실행 예산을 재사용하지 않습니다.
+
+## 2. 사전 확인 — 기존 구현 재사용
+
+다음 자료부터 확인합니다.
+
+- AGENTS.md
+- 최신 CHATGPT_HANDOFF_V2.md
+- docs/M4_SYSTEM_INTEGRATION_2026-10-12.md
+- 재개09 M4Town02 구현과 오프라인 검사
+- 재개08 실제 센서·정리 로그
+- 현재 Launcher, ScenarioRunner 지도 처리, scenario_runtime 및 scenario_lifecycle
+
+기존 핵심 검사와 재개08/09 결과를 재사용합니다.
+
+전체 회귀검사, 저장 RGB 재추론, 반복적인 덤프 분석은 수행하지 마세요.
+
+재개09 구현에서 명백한 누락이 발견된 경우에만 실행 경계의 최소 수정 및 해당 검사로 확인합니다.
+
+공식 ScenarioRunner v0.9.16과 기존 자율주행 코어·센서·안전 기준은 유지하세요.
+
+## 3. 실제 초기 Town02 검증
+
+이번에는 M4Town02 전용 프로필만 사용합니다.
+
+- 기존 CARLA Launcher 기본 동작 유지
+- CARLA 설치 파일 및 전역 Engine.ini 변경 금지
+- 실행별 격리된 Engine INI 사본 사용
+- 재개09에서 구현한 공식 지원 인자 전달 방식 재사용
+- 실행 인자와 실제 서버 프로세스 명령줄 보존
+
+서버 RPC 연결 직후 실제 World 상태를 조회하여 다음을 기록합니다.
+
+- client/server 버전
+- 실제 초기 지도 원문
+- 프로젝트가 정의한 World 식별값
+- frame과 simulation time
+- 초기 Actor 목록
+- 초기 World settings
+- 초기 날씨 및 spectator/view 상태
+- 서버 PID·실행 파일·생성시각
+
+초기 지도가 Town02와 일치하지 않으면 시나리오를 실행하지 마세요.
+
+기존 Town10HD_Opt에서 Town02를 로딩하는 Legacy 방식으로 자동 전환하지 않습니다.
+
+초기 지도가 올바르더라도 World ID가 누락되거나 유효하지 않으면 성공으로 처리하지 마세요.
+
+Python 객체의 메모리 주소만으로 CARLA World의 동일성을 입증하지 않습니다. 재개09에서 정의한 식별 계약과 실제 지도 로딩 호출 기록을 함께 사용하세요.
+
+## 4. ScenarioRunner의 동일 World 유지 확인
+
+이번 작업의 가장 중요한 검증입니다.
+
+정상적인 기대 흐름:
+
+초기 Town02 World
+→ 공식 ScenarioRunner 연결
+→ 같은 World에서 Ego·lead 생성
+→ ActorPreparation
+→ 센서 준비 및 BRAKE_ONLY
+→ Actor·센서 정리
+→ 같은 World에 초기 settings/weather/view 복원
+→ 최종 읽기 검증
+→ 서버 종료
+
+다음 경계에서 World 식별값과 지도 이름을 비교합니다.
+
+A. 서버 최초 RPC 접속 직후
+B. ScenarioRunner 시나리오 초기화 직후
+C. Ego·lead 생성 이후
+D. Actor·센서 정리 이후
+E. 초기 설정 복원 이후
+
+공식 ScenarioRunner가 같은 Town02에 대해서도 `load_world` 또는 `reload_world`를 호출하여 새로운 World를 생성하는지 실제 실행 경로로 확인하세요.
+
+초기 Town02라는 사실만으로 World가 유지됐다고 판단하지 않습니다.
+
+**동일 World 계약을 위반하면 가속 없이 정리하고 중단하세요.**
+
+숨겨진 지도 재로딩이 확인됐다면 그 사실을 기록하되, 이번 실행 중 공식 ScenarioRunner를 대규모 수정하거나 보호 검사를 끄지 마세요.
+
+지도 변경을 막을 수 없는 구조라면 새 서버 반복 실행 없이 해당 차단 지점에서 종료합니다.
+
+## 5. 무가속 Actor 및 센서 준비
+
+재개08에서 성공한 ActorPreparation 계약을 그대로 사용합니다.
+
+- Ego·lead 각각 3D 속도 0.2m/s 이하
+- 연속 1초 이상 안정
+- 준비 제한 2초
+- 위치·도로 범위·수평 이동·충돌 검사 유지
+- ScenarioRunner 단일 tick 소유
+- 추가 tick·임의 sleep·teleport 금지
+
+준비 중 full brake를 유지하고 정상 제어 코어를 가속 가능 상태로 열지 마세요.
+
+안정화 성공 후 기존 센서 준비 흐름을 짧게 실행하여 GNSS/IMU/RGB/Radar 실제 callback, frame·timestamp·source, 기존 4-origin 계약을 확인합니다.
+
+RF-DETR 실제 RGB 추론은 기존 경로에서 정상적으로 실행된다면 결과를 기록하되, 이번 작업의 주목적은 추론 성능 재평가가 아닙니다.
+
+BRAKE_ONLY를 최종 명령 적용 경계까지 강제합니다.
+
+- 실제 양의 throttle 적용 0회
+- 준비·안전 제동 명령 반환 기록
+- 다른 Controller의 가속 명령 적용 금지
+
+센서 준비가 완료되면 불필요하게 오래 관측하지 않고 정리 단계로 이동합니다.
+
+안정화나 센서 준비가 실패해도 추가 시험으로 확장하지 마세요.
+
+## 6. Actor 정리 — 중간 경고와 최종 상태 분리
+
+재개08에서는 ScenarioRunner cleanup 직후 Ego 잔존 경고가 있었지만, 약 56ms 뒤 최종 Actor 목록은 0이었습니다.
+
+재개09에서 구현한 PENDING과 최종 잔존 판정 분리를 유지하세요.
+
+정리 소유권:
+
+- 프로젝트: 프로젝트 소유 센서 및 인지 워커
+- ScenarioRunner: 자신이 소유한 Ego·lead 및 시나리오 Actor
+- 상위 Runtime: World 최종 설정 복원
+
+각 단계의 START/RETURN/FAIL, Actor ID, frame, World ID 및 readback 결과를 기록합니다.
+
+중간 Actor 잔존을 곧바로 영구 누수로 판정하지 않습니다.
+
+반대로 최종 Actor가 남아 있다면 초기 경고였다는 이유로 무시해서도 안 됩니다.
+
+추가 destroy나 tick으로 결과를 강제로 만들지 마세요.
+
+최종 vehicle/walker/sensor 잔존 0을 실제 RPC readback으로 확인해야 합니다.
+
+## 7. 동일 World 내 설정 복원
+
+이번에는 초기 지도가 Town02이므로 초기 지도 복원을 위해 `load_world`를 호출해서는 안 됩니다.
+
+다만 지도 로딩을 생략하는 것이 World 복원 전체를 생략한다는 뜻은 아닙니다.
+
+초기에 보존한 다음 상태를 기존 소유권 계약에 따라 복원합니다.
+
+- World settings
+- synchronous mode와 fixed_delta_seconds
+- 날씨
+- spectator/view
+- 그 외 이번 세션에서 실제 변경한 설정
+
+복원 전후 다음을 검증하세요.
+
+1. 실제 지도가 여전히 Town02인가?
+2. 초기 World와 최종 World 식별값이 일치하는가?
+3. 설정값이 초기 백업과 일치하는가?
+4. 최종 Actor 잔존이 0인가?
+5. 정상적인 RPC 응답이 유지되는가?
+6. 지도 로딩 API가 불필요하게 다시 호출되지 않았는가?
+
+모든 비교는 CARLA 서버를 종료하기 전에 완료해야 합니다.
+
+복원 명령 호출 성공만으로 PASS 처리하지 마세요.
+
+World 동일성·설정 원복·Actor 최종 잔존을 각각 독립 평가합니다.
+
+서버 응답을 잃으면 `NOT_VERIFIED`로 처리하며, 프로세스 및 포트 해제를 World 복원 성공의 근거로 사용하지 않습니다.
+
+## 8. 서버 충돌 감시와 Windows 설정 원복
+
+Windows 준비는 재개08에서 성공한 범위만 재사용합니다.
+
+- 기존 CARLA 방화벽 규칙 2개
+- EdgeTraversalPolicy 임시 Block
+- 기존 승인된 주소·포트 제한
+- CARLA 전용 WER
+- 종료 후 주소·포트·DeferToUser·WER 원복
+- 독립 readback 확인
+
+운영체제 보안 설정을 우회하거나 방화벽 전체를 해제하지 마세요.
+
+재개06·08의 Unreal ACCESS_VIOLATION 근본 원인은 여전히 OPEN입니다.
+
+이번 실행에서도 충돌이 발생하면:
+
+- crash PID·TID·시각·예외코드 기록
+- 원본 Unreal 미니덤프 및 CrashContext 보존
+- 마지막으로 성공한 Runtime/World 단계 기록
+- 기존 덤프와 구분
+- 재시작 없이 종료
+- 가능한 Windows 설정 원복 수행
+
+이번에 서버가 정상 종료되더라도 Unreal 크래시의 근본 원인이 해결됐다고 선언하지 마세요.
+
+이번 구조에서 해당 충돌이 관측되지 않았다는 제한된 사실만 기록합니다.
+
+## 9. 실행 예산
+
+이번 승인 범위는 다음과 같습니다.
+
+- CARLA 서버 시작 최대 1회
+- 실제 정상 주행 시도 0회
+- 양의 throttle 적용 0회
+- 서버 자동 재시작 0회
+- 조건 변경 후 재시험 0회
+- PI 튜닝 0회
+
+새로운 문제가 발생해도 예산을 늘리지 않습니다.
+
+서버 크래시, World 불일치, 정리 소유권 충돌, 안전조건 실패 시 원본을 보존하고 종료합니다.
+
+이번에는 Legacy 두 번의 지도 전환 경로로 돌아가서 비교시험하지 않습니다.
+
+## 10. 최종 보고
+
+최종 결과의 첫 문장에 다음 질문에 답하세요.
+
+**“실제 초기 Town02에서 ScenarioRunner가 동일 World를 유지했고, 무가속 센서 준비·Actor 정리·설정 복원·서버 종료까지 성공했는가?”**
+
+이후 다음을 간결하게 보고하세요.
+
+1. 초기 실제 지도 및 World ID
+2. ScenarioRunner 초기화·정리·복원 단계별 World ID
+3. 실제 지도 로딩·재로딩 발생 횟수
+4. ActorPreparation 및 센서 준비 결과
+5. 양의 throttle 0회 확인
+6. 중간 Actor 잔존 경고 및 최종 Actor 수
+7. 초기 settings/weather/view 복원 비교
+8. CARLA 서버 정상 종료 여부
+9. Windows 방화벽·WER 원복 결과
+10. 다음 정상 FOLLOW 시험의 준비 가능 여부
+
+중요한 판정 구분:
+
+- 동일 World 유지 PASS
+- Actor 준비·센서 준비 PASS
+- Actor 정리 PASS
+- World 설정 복원 PASS
+- 서버 종료 PASS
+
+위 항목은 반드시 독립적으로 판정하세요.
+
+전체 단일 진단 PASS여도 정상 FOLLOW 성능 PASS는 아닙니다.
+
+정상 FOLLOW 주행을 자동 실행하지 마세요.
+
+기존 재개06/08 NOT_PASSED와 Unreal 충돌 원인 OPEN은 그대로 유지합니다.
+
+HANDOFF V2와 보고서에 새 결과를 추가하되, V1 원문·과거 실제 원본·충돌 덤프·기존 미커밋 작업은 보존하세요.
+
+Git commit/push, Notion 수정, ROS2 통합 확대, 환경 B 시험 및 속도제어 튜닝은 이번 작업에 포함하지 않습니다.
+
+**이번에는 M4Town02 실행 구조의 실제 검증 1회만 수행하고, 결과를 보고한 뒤 종료하세요.**

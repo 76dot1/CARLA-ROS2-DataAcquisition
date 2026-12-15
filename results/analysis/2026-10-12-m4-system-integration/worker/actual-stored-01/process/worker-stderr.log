@@ -1,0 +1,7 @@
+[2026-10-12 19:41:40] [INFO] rf-detr - File /home/taeho/.cache/m3-perception-rfdetr/rf-detr-nano.pth already exists with correct MD5 hash.
+[2026-10-12 19:41:40] [WARNING] rf-detr - Using a different number of positional encodings than DINOv2, which means we're not loading DINOv2 backbone weights. This is not a problem if finetuning a pretrained RF-DETR model.
+[2026-10-12 19:41:40] [WARNING] rf-detr - Using patch size 16 instead of 14, which means we're not loading DINOv2 backbone weights. This is not a problem if finetuning a pretrained RF-DETR model.
+[2026-10-12 19:41:41] [INFO] rf-detr - File /home/taeho/.cache/m3-perception-rfdetr/rf-detr-nano.pth already exists with correct MD5 hash.
+/home/taeho/.venvs/m3-perception-rfdetr/lib/python3.10/site-packages/supervision/annotators/core.py:12: UserWarning: OpenCV (`opencv-python`) is not installed; supervision is using its pure NumPy fallback backend instead. Some operations may be slower or behave slightly differently. Install `opencv-python` for full performance and compatibility.
+  from supervision import _cv2 as cv2
+[2026-10-12 19:41:42] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. For full GPU throughput (e.g. ~8x on T4 via FP16 Tensor Cores), call model.inference(dtype=torch.float16).

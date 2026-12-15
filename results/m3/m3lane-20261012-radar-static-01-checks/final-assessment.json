@@ -1,0 +1,82 @@
+{
+  "run_id": "m3lane-20261012-radar-static-01",
+  "status": "BLOCKED_PRECHECK_INFRASTRUCTURE_FAILURE",
+  "server_starts": 1,
+  "runner_calls": 0,
+  "our_client_rpc_calls": 0,
+  "spawn_calls": 0,
+  "driving_calls": 0,
+  "lane_changes": 0,
+  "retries": 0,
+  "preparation": {
+    "Status": "BLOCKED_PRECHECK",
+    "Scope": "LIVE_OS_OBSERVATION_ONLY",
+    "ExitCode": 1,
+    "RpcStatus": "NOT_VERIFIED",
+    "Reason": "UNEXPECTED_RELATED_PROCESS",
+    "ObservationCount": 6,
+    "PrimaryError": {
+      "Message": "UNEXPECTED_RELATED_PROCESS",
+      "ErrorId": "UNEXPECTED_RELATED_PROCESS",
+      "Stack": "at Invoke-M3PreparationObservation, C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\observe_m3_pi_preparation.ps1: line 129\r\nat <ScriptBlock>, C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\scripts\\observe_m3_pi_preparation.ps1: line 199"
+    }
+  },
+  "server_pid": 12884,
+  "server_created_utc": "2026-10-12T07:49:58.6759566Z",
+  "server_exit_code": -1073740791,
+  "server_exit_hex": "0xC0000409",
+  "normal_server_exit": false,
+  "owned_actors_cleanup": "NOT_EXERCISED_NO_SPAWN",
+  "world_restoration": "NOT_EXERCISED",
+  "town06": "NOT_PREPARED",
+  "screen_show": "NOT_REACHED",
+  "observations": {
+    "A_EMPTY": {
+      "status": "NOT_RUN",
+      "radar_callback_frames": 0,
+      "classification": "NOT_EVALUATED"
+    },
+    "B_FRONT": {
+      "status": "NOT_RUN",
+      "radar_callback_frames": 0,
+      "classification": "NOT_EVALUATED"
+    },
+    "C_SIDE": {
+      "status": "NOT_RUN",
+      "radar_callback_frames": 0,
+      "classification": "NOT_EVALUATED"
+    },
+    "D_REAR": {
+      "status": "NOT_RUN",
+      "radar_callback_frames": 0,
+      "classification": "NOT_EVALUATED"
+    }
+  },
+  "radar_reception_rate": null,
+  "remaining_processes": [],
+  "remaining_ports": [],
+  "ports_released": true,
+  "unexpected_processes": [
+    {
+      "Executable": null,
+      "CreatedUTC": "2026-10-12T07:51:41.0823480Z",
+      "Pid": 12804,
+      "ParentPid": 12884,
+      "Name": "CarlaUE4-Win64-Shipping.exe"
+    }
+  ],
+  "nonlocal_established_connections": [
+    {
+      "LocalAddress": "218.150.138.222",
+      "LocalPort": 2000,
+      "RemoteAddress": "156.225.1.109",
+      "RemotePort": 44446,
+      "State": 5,
+      "OwningProcess": 12884
+    }
+  ],
+  "cause": "UNCONFIRMED; additional related process observed, then server nonzero exit. Connection/cause relationship unconfirmed.",
+  "source_hash_changes": [],
+  "existing_policies": "Baseline retained; C1-C3 performance FAIL; C4 actual NOT_VERIFIED; overshoot OPEN; speed-control PAUSED",
+  "actual_lane_change_ready": false
+}

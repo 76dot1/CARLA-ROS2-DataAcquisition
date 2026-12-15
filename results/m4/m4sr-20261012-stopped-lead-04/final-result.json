@@ -1,0 +1,28 @@
+{
+  "run_id": "m4sr-20261012-stopped-lead-04",
+  "status": "NOT_PASSED",
+  "checks": {
+    "complete_evaluation": false,
+    "worker_exited_normally": true,
+    "runner_exit_ok": false,
+    "server_exit_ok": false,
+    "ports_released": true,
+    "supervisor_no_errors": false,
+    "normal_run_exercised": false
+  },
+  "evaluation_errors": [],
+  "runtime_errors": [
+    "ValueError:Session version/map mismatch"
+  ],
+  "supervisor_errors": [
+    "SUPERVISOR:Exception calling \"Open\" with \"4\" argument(s): \"The file 'C:\\Users\\thk0631\\OneDrive\\Desktop\\2026-2-2\\\ud504\ub85c\uadf8\ub798\ubc0d\ud504\ub85c\uc81d\ud2b8-Codex\\Codex\\results\\m4\\m4sr-20261012-stopped-lead-04-checks\\supervisor-exit.json' already exists.\"",
+    "SERVER_OR_SUPERVISOR_EXIT_NOT_ZERO",
+    "RUNTIME_EXIT_1"
+  ],
+  "ros2_in_control_path": false,
+  "scope": "ONE stopped-lead sensor-control trial only; not M4 completion or speed performance",
+  "evidence_sha256": {
+    "results\\m4\\m4sr-20261012-stopped-lead-04\\result.json": "fe9cb85bca3e82b0a51535512c3276dfe7c2690f4d3e38619a39b3d8c0f82a40",
+    "results\\m4\\m4sr-20261012-stopped-lead-04-checks\\supervisor-result.json": "e1e2bda898058879789e5a2fbacefcd4847fd5797d3988cf4d5558a3189320ee"
+  }
+}

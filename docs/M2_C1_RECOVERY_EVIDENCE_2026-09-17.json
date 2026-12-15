@@ -1,0 +1,49 @@
+{
+  "status": "RECOVERY_INCOMPLETE; Windows regression failed; actual retry NOT_RUN",
+  "windows": {
+    "collected": 290,
+    "executed": 290,
+    "passed": 285,
+    "failed": 5,
+    "exit_code": 1,
+    "seconds": 6.461,
+    "failures": [
+      "test_multisegment_sensor_finish_and_separate_gt_hint (test_m2_recovery.RecoveryGeometryTests.test_multisegment_sensor_finish_and_separate_gt_hint)",
+      "test_evidence_budget_error_stays_fail (test_m2_recovery.RecoveryPersistenceTests.test_evidence_budget_error_stays_fail)",
+      "test_evidence_interrupt_keeps_top_result (test_m2_recovery.RecoveryPersistenceTests.test_evidence_interrupt_keeps_top_result)",
+      "test_metrics_interrupt_keeps_top_result (test_m2_recovery.RecoveryPersistenceTests.test_metrics_interrupt_keeps_top_result)",
+      "test_restoration_interrupt_keeps_top_result (test_m2_recovery.RecoveryPersistenceTests.test_restoration_interrupt_keeps_top_result)"
+    ]
+  },
+  "wsl": {
+    "status": "NOT_RUN",
+    "reason": "Stopped after new Windows regression failures as requested"
+  },
+  "offline_replay": {
+    "status": "NOT_RUN",
+    "reason": "Stopped before replay; script prepared but not run"
+  },
+  "actual_carla_retries": 0,
+  "tests_retried": 0,
+  "code_modified_after_test_failure": false,
+  "original_preservation": {
+    "count": 472,
+    "changed_files": [],
+    "pass_check": true,
+    "original_status": "FAIL",
+    "json_parsed": 7,
+    "jsonl_counts": {
+      "run\\control-cycles.jsonl": 881,
+      "run\\samples.jsonl": 880,
+      "sensors\\raw-sensors.jsonl": 1762,
+      "sensors\\shadow.jsonl": 881
+    },
+    "png_count": 450,
+    "inventory_count": 450,
+    "inventory_unique": true,
+    "inventory_matches": true,
+    "outer_result_json": "originally absent; not fabricated"
+  },
+  "protected_original_report": "docs/M2_C1_FIRST_RUN_2026-09-17.md unchanged",
+  "next_action": "현재 recovery 실패/미검증 지점부터 재개한다. 실제 C1 retry는 아직 수행하지 않는다."
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "m3d2-20260923-stopped-lead-02",
+  "checkpoint": "bf15cfd96d95edb4cf0e5dcc0127e2b40d9bc5c3",
+  "time_kst": "2026-09-23T21:25:46.251044+09:00",
+  "actual_run_limit": 1,
+  "scenario": "same original D2: Town02 N0 seed2042 ClearNoon initial gap10m ego20 lead15 km/h, decel at7s 1m/s2 to0, window18s",
+  "freshness": "inclusive .25s; numeric representation allowance only; real stale ABORT",
+  "changes": "diagnostic produced/assembled/consumed monotonic timestamps only; no scheduler/control/scenario tuning",
+  "pre_server": {
+    "windows_carla_python_clients": [],
+    "ports_2000_2002": [],
+    "wsl_project_clients": [],
+    "wsl_system_python": [
+      "networkd-dispatcher",
+      "unattended-upgrades"
+    ]
+  },
+  "pass_requirements": [
+    "lead actual stop",
+    "normal sensor-only FOLLOW ego stop before forced finalization",
+    "positive GT gap",
+    "collision0",
+    "freshness invalid0",
+    "GT decision input0",
+    "stop hold/drain/cleanup/restoration/server exit"
+  ]
+}

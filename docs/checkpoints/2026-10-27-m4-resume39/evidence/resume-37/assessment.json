@@ -1,0 +1,71 @@
+{
+  "status": "PARTIAL",
+  "blocker": "B_NOT_READY_INGRESS_DEADLINE_RACE",
+  "categories": {
+    "ORIGINAL_TIMING_RECONSTRUCTION": "PASS",
+    "B_REPLAY_OFFLINE": "PASS_EXPLICIT_DOUBLES_ONLY",
+    "STREAM_TIMEOUT_INGRESS_GUARD": "FAIL",
+    "WATCHDOG_RACE_TEST": "FAIL",
+    "EXISTING_A_REGRESSION": "PASS",
+    "PHASE2_EXECUTION_READY": "NOT_READY",
+    "ACTUAL_B_DDS": "NOT_RUN",
+    "ACTUAL_CARLA_INTEGRATION": "NOT_RUN"
+  },
+  "safety_requirement_tests": {
+    "pass_count": 0,
+    "fail_count": 2,
+    "exit_code": 1
+  },
+  "other_unique_tests": {
+    "pass_count": 63,
+    "fail_count": 0
+  },
+  "timing": {
+    "status": "PASS",
+    "normal_inputs": 163,
+    "intervals": 162,
+    "over_02": 9,
+    "first_over": {
+      "gap_ordinal": 56,
+      "from_index": 55,
+      "to_index": 56,
+      "from_frame": 112782,
+      "to_frame": 112783,
+      "from_simulation_s": 267.91983126848936,
+      "to_simulation_s": 267.9698312692344,
+      "interval_s": 0.20250145500000372,
+      "command_lines": [
+        85,
+        86
+      ],
+      "front_lines": [
+        56,
+        58
+      ]
+    },
+    "first_from_offset_s": 7.074334211999997,
+    "first_to_offset_s": 7.276835667,
+    "sum_s": 21.33561221299999,
+    "max_s": 0.23459675100002642,
+    "sum_within_40": true,
+    "sum_exceeds_existing_core_active20": true,
+    "schedule_sha256": "1f0ae6967f0043915bedd9a7866cea9ea9fb5f1f39abe3aa5754c51dd49b76b4",
+    "source_sha256": {
+      "results/m4/m4sr-20261014-town02-clearnoon-follow-28/sensors/commands.jsonl": "37b258884b8def12b2958d7ef7459940d44f15ddf30d26365ed3d295214a096a",
+      "results/m4/m4sr-20261014-town02-clearnoon-follow-28/sensors/front-observations.jsonl": "345325d5439f5485a5b0e40050df1d00f554fd17281982760a6d09ff3b0b5986"
+    },
+    "no_timing_imputation": true,
+    "actual_B": "NOT_RUN",
+    "prediction": "First >.2 gap is NOT unconditional actual timeout: anchors renew at valid consume/core completion. Existing active20 budget also remains."
+  },
+  "guard_issue": "request valid at ingress but decode can cross deadline before Controller.step; post-step check blocks reply",
+  "existing_controller_sources_changed": false,
+  "existing_A_actual": "PRESERVED_PASS",
+  "actual_B": "NOT_RUN",
+  "actual_C": "NOT_RUN",
+  "actual_CARLA": "NOT_RUN",
+  "phase2_approval_requested": false,
+  "operating_guard_fix_implemented": false,
+  "preservation": "PASS",
+  "next": "Separate authorization for offline final deadline admission check; no actual B approval while blocked"
+}

@@ -1,0 +1,231 @@
+{
+  "at": "2026-09-22T23:04:30.967816+09:00",
+  "status": "M3-B2D Radar startup velocity validity offline foundation PASS",
+  "checks": {
+    "unrelated": {
+      "count": 53,
+      "mismatch": []
+    },
+    "original_source": {
+      "count": 111,
+      "mismatch": []
+    },
+    "previous_654_tested_source": {
+      "count": 109,
+      "mismatch": []
+    },
+    "first_blocked": {
+      "count": 16,
+      "mismatch": []
+    },
+    "diagnostic_blocked": {
+      "count": 16,
+      "mismatch": []
+    },
+    "actual_success": {
+      "count": 42,
+      "mismatch": []
+    }
+  },
+  "source": [
+    {
+      "path": "src/autonomy/m3_radar_startup.py",
+      "sha256": "179dc6fd1de6300d8d6b9d8960ac86a53848dacf27b65e2f63bab443a3ba32ae"
+    },
+    {
+      "path": "tests/test_m3_radar_startup.py",
+      "sha256": "6ab7ff1e8a8e2d57dc41398bd288112ba92444c9d95d86c6e8409de00f5d73b4"
+    },
+    {
+      "path": "tests/fixtures/m3_b2b_startup_radar.json",
+      "sha256": "73bb38c501b17c0efbd41cc826d6d82a72de31a719bbdeb6513616611bbc5d68"
+    }
+  ],
+  "parsed_json": [
+    "before.json",
+    "related-tests.json",
+    "replay-summary.json",
+    "windows-tests.json",
+    "wsl-environment.json",
+    "wsl-tests.json"
+  ],
+  "windows": [
+    {
+      "module": "all",
+      "collected": 693,
+      "executed": 693,
+      "seconds": 5.752,
+      "exit_code": 0,
+      "log": "windows-tests.log"
+    }
+  ],
+  "wsl": [
+    {
+      "module": "all",
+      "collected": 693,
+      "executed": 693,
+      "seconds": 39.548,
+      "exit_code": 0,
+      "log": "wsl-tests.log"
+    }
+  ],
+  "related": [
+    {
+      "module": "test_m3_radar_geometry",
+      "collected": 23,
+      "executed": 23,
+      "seconds": 0.001,
+      "exit_code": 0,
+      "log": "test_m3_radar_geometry.log"
+    },
+    {
+      "module": "test_m3_b2b_recovery",
+      "collected": 33,
+      "executed": 33,
+      "seconds": 0.099,
+      "exit_code": 0,
+      "log": "test_m3_b2b_recovery.log"
+    },
+    {
+      "module": "test_m3_front_bringup",
+      "collected": 23,
+      "executed": 23,
+      "seconds": 0.05,
+      "exit_code": 0,
+      "log": "test_m3_front_bringup.log"
+    },
+    {
+      "module": "test_m3_shadow_ingress",
+      "collected": 66,
+      "executed": 66,
+      "seconds": 0.04,
+      "exit_code": 0,
+      "log": "test_m3_shadow_ingress.log"
+    },
+    {
+      "module": "test_m3_shadow_collector",
+      "collected": 61,
+      "executed": 61,
+      "seconds": 0.022,
+      "exit_code": 0,
+      "log": "test_m3_shadow_collector.log"
+    },
+    {
+      "module": "test_m3_world",
+      "collected": 50,
+      "executed": 50,
+      "seconds": 0.012,
+      "exit_code": 0,
+      "log": "test_m3_world.log"
+    },
+    {
+      "module": "test_final_capture",
+      "collected": 15,
+      "executed": 15,
+      "seconds": 0.299,
+      "exit_code": 0,
+      "log": "test_final_capture.log"
+    },
+    {
+      "module": "test_m2_coordinates",
+      "collected": 12,
+      "executed": 12,
+      "seconds": 0.001,
+      "exit_code": 0,
+      "log": "test_m2_coordinates.log"
+    },
+    {
+      "module": "test_m2_localization",
+      "collected": 27,
+      "executed": 27,
+      "seconds": 0.006,
+      "exit_code": 0,
+      "log": "test_m2_localization.log"
+    },
+    {
+      "module": "test_m2_shadow",
+      "collected": 20,
+      "executed": 20,
+      "seconds": 0.133,
+      "exit_code": 0,
+      "log": "test_m2_shadow.log"
+    }
+  ],
+  "replay": {
+    "status": "PASS",
+    "scope": "OFFLINE STARTUP POLICY; not new actual validation",
+    "actual_runs": 0,
+    "raw_packets": 914,
+    "radar_packets": 457,
+    "detections": 19606,
+    "reasons": {
+      "STARTUP_NO_PREDECESSOR": 1,
+      "STARTUP_ELIGIBLE": 456
+    },
+    "pair_reasons": {
+      "STARTUP_NO_PREDECESSOR": 1,
+      "STARTUP_ELIGIBLE": 456
+    },
+    "raw_status_same": true,
+    "raw_values_unchanged": true,
+    "first": {
+      "frame": 13461,
+      "generation": {
+        "session_reference": "m3b2b-20260922-front-empty-geometry-03",
+        "sensor_id": "140",
+        "config_reference": "m3b2b-20260922-front-empty-geometry-03-radar-140"
+      },
+      "stamp": {
+        "source": "sensor",
+        "timestamp_s": 18.691299077123404,
+        "frame": 13461,
+        "valid": true
+      },
+      "raw_packet_valid": true,
+      "raw_velocity_field_valid": true,
+      "geometry_usable": true,
+      "startup_eligible": false,
+      "reason": "STARTUP_NO_PREDECESSOR",
+      "predecessor": null,
+      "raw_rejection_reason": null
+    },
+    "second": {
+      "frame": 13462,
+      "generation": {
+        "session_reference": "m3b2b-20260922-front-empty-geometry-03",
+        "sensor_id": "140",
+        "config_reference": "m3b2b-20260922-front-empty-geometry-03-radar-140"
+      },
+      "stamp": {
+        "source": "sensor",
+        "timestamp_s": 18.74129907786846,
+        "frame": 13462,
+        "valid": true
+      },
+      "raw_packet_valid": true,
+      "raw_velocity_field_valid": true,
+      "geometry_usable": true,
+      "startup_eligible": true,
+      "reason": "STARTUP_ELIGIBLE",
+      "predecessor": {
+        "source": "sensor",
+        "timestamp_s": 18.691299077123404,
+        "frame": 13461,
+        "valid": true
+      },
+      "raw_rejection_reason": null
+    },
+    "maximum_pending_decisions": 1,
+    "remaining": 0,
+    "fixture_values_match": true,
+    "historical_runtime_status": "RUNTIME_PASS_PENDING_SERVER_EXIT"
+  },
+  "windows_python_verified_after_tests": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "actual_carla_runs": 0,
+  "actual_api_calls": 0,
+  "git": {
+    "head": "b961e3ab20c5e5eeb4d5316db317415afc82e3f1",
+    "branch": "main",
+    "staged": ""
+  }
+}

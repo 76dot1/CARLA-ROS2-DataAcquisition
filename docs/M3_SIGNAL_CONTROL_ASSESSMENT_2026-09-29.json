@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "run_id": "m3signal-20260929-control-01",
+  "actual_runs": 1,
+  "runner_exit": 0,
+  "server_exit": 0,
+  "phase_transitions": [
+    {
+      "phase": "WAIT_CYCLE",
+      "cycle": 0,
+      "frame": 18241,
+      "time": 28.869642343372107,
+      "current_distance_m": 19.563261664965914,
+      "progress_m": 2.072101600823575e-08
+    },
+    {
+      "phase": "APPROACH",
+      "cycle": 618,
+      "frame": 18859,
+      "time": 59.76964280381799,
+      "current_distance_m": 19.563261664965914,
+      "progress_m": 2.072101600823575e-08
+    },
+    {
+      "phase": "RED_HOLD",
+      "cycle": 855,
+      "frame": 19096,
+      "time": 71.61964298039675,
+      "current_distance_m": 1.9975880287005807,
+      "progress_m": 17.565671238185914
+    },
+    {
+      "phase": "RESTART",
+      "cycle": 1264,
+      "frame": 19505,
+      "time": 92.0696432851255,
+      "current_distance_m": 1.9975116882944286,
+      "progress_m": 17.565747532129254
+    },
+    {
+      "phase": "ENDPOINT",
+      "cycle": 1292,
+      "frame": 19533,
+      "time": 93.46964330598712,
+      "current_distance_m": 0.9955416613664201,
+      "progress_m": 18.56771551597973
+    }
+  ],
+  "phase_counts": {
+    "WAIT_CYCLE": 618,
+    "APPROACH": 237,
+    "RED_HOLD": 409,
+    "RESTART": 28,
+    "ENDPOINT": 34
+  },
+  "behavior_counts": {
+    "EMERGENCY_STOP": 619,
+    "CRUISE": 258,
+    "STOP_SIGNAL": 449
+  },
+  "control_frames": [
+    18241,
+    19566
+  ],
+  "elapsed_s": 66.30000098794699,
+  "red_stop_time": 71.61964298039675,
+  "red_stop_gap": 1.9975879727182844,
+  "red_stop_sensor_speed": 0.0009155273295391455,
+  "red_stop_gt_speed": 0.0002513021528090742,
+  "red_hold_duration_s": 20.40000030398369,
+  "red_hold_gap_range": [
+    1.9975116788433707,
+    1.9975879727182844
+  ],
+  "red_hold_gt_speed_max": 0.0002513021528090742,
+  "red_hold_gt_speed_min": 0.0,
+  "green_release": 19505,
+  "restart_m": 1.2518612705556684,
+  "minimum_final_gap": 0.7456491984864201,
+  "final_sensor_speed": 0.0,
+  "final_gt_speed": 0.0,
+  "speed_max_sensor": 1.9671670572030069,
+  "speed_max_gt": 1.968425971266142,
+  "age_max": 0.05000000074505806,
+  "invalid": 0,
+  "aborts": 0,
+  "control_unknown": 0,
+  "frames": 1356,
+  "roi_counts": {
+    "NO_SAME_FRAME_SENSOR_POSE": 1,
+    "IN_BOUNDS": 1355
+  },
+  "predicted_counts": {
+    "unknown": 1,
+    "red": 1030,
+    "green": 264,
+    "yellow": 61
+  },
+  "callbacks": {
+    "rgb": 1356,
+    "radar": 1356
+  },
+  "frame_gaps": 0,
+  "timing": {
+    "count": 1375,
+    "minimum": 0.062,
+    "mean": 0.06250036363636363,
+    "maximum": 0.063,
+    "under50ms": 0
+  },
+  "collision": 0,
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_140": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": true,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": true,
+    "partial_diagnostics_preserved": false,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": true
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "post_actors": {
+    "vehicle.*": [],
+    "walker.*": [],
+    "sensor.*": []
+  },
+  "first_image": {
+    "frame": 18211,
+    "timestamp_s": 27.369642321020365,
+    "file": "00018211.bgra",
+    "width": 1280,
+    "height": 720,
+    "encoding": "BGRA8",
+    "bytes": 3686400,
+    "sha256": "760ae74931954cd2cac9da1b4ed3026ee24ff0fc3bbb21d5a29a1baad3680121"
+  },
+  "source_manifest_files": 194,
+  "source_changed_after_freeze": [],
+  "ports": [],
+  "inventory_files_checked": 32,
+  "inventory_bad": [],
+  "evidence_bytes": 141400580,
+  "final_os": {
+    "Process": [],
+    "Ports": [],
+    "New": []
+  },
+  "pipeline": {
+    "state": "FINISHED",
+    "quiescent": true,
+    "active": 0,
+    "queued": 0,
+    "counts": {
+      "received": 2712,
+      "enqueued": 2712,
+      "events": 2712,
+      "consumed": 2712
+    },
+    "error": null
+  }
+}

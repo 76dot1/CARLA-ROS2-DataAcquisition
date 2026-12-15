@@ -1,0 +1,147 @@
+{
+  "run_id": "m3b3b4-20260923-single-lead-01",
+  "reaudited_at": "2026-09-22T16:59:00.197878+00:00",
+  "original_overall_verdict": "FAIL",
+  "original_cleanup_check": "FAIL",
+  "original_lead_absent": false,
+  "original_runtime_state": "COMPLETED_WINDOW",
+  "corrected_cleanup_reaudit": "PASS",
+  "corrected_infrastructure_verdict": "PASS",
+  "checks": {
+    "original_identity": true,
+    "original_failure_only_cleanup": true,
+    "original_no_runtime_errors": true,
+    "executed_source_verified": true,
+    "cleanup": true,
+    "entry": true,
+    "sensor_control": true,
+    "no_invalid": true,
+    "no_gt_fallback_or_stale": true,
+    "visible_positive_79": true,
+    "same_frame": true,
+    "detector_counts": true,
+    "detector_drain": true,
+    "sensor_drain": true,
+    "raw_evidence": true,
+    "collision": true,
+    "intentional_stop": true,
+    "base_cleanup": true,
+    "restoration": true,
+    "post_baseline": true,
+    "post_actor_zero": true,
+    "server_exit": true,
+    "observation_before_server_exit": true,
+    "hashes_unchanged": true,
+    "hashes_unchanged_after": true
+  },
+  "cleanup_evidence": {
+    "owned_actor_ids": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "requested_destroy_ids": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "destroy_call_results": [
+      {
+        "actor_id": 135,
+        "result": true,
+        "evidence": "ORIGINAL_EXPLICIT_RETURN"
+      },
+      {
+        "actor_id": 136,
+        "result": true,
+        "evidence": "ORIGINAL_EXPLICIT_RETURN"
+      },
+      {
+        "actor_id": 137,
+        "result": true,
+        "evidence": "ORIGINAL_EXPLICIT_RETURN"
+      },
+      {
+        "actor_id": 138,
+        "result": true,
+        "evidence": "ORIGINAL_EXPLICIT_RETURN"
+      },
+      {
+        "actor_id": 139,
+        "result": true,
+        "evidence": "SOURCE_AND_ERROR_LOG_INFERENCE",
+        "raw_destroy_return": "NOT_RECORDED"
+      },
+      {
+        "actor_id": 140,
+        "result": true,
+        "evidence": "SOURCE_AND_ERROR_LOG_INFERENCE",
+        "raw_destroy_return": "NOT_RECORDED"
+      },
+      {
+        "actor_id": 141,
+        "result": true,
+        "evidence": "ORIGINAL_EXPLICIT_RETURN"
+      },
+      {
+        "actor_id": 142,
+        "result": true,
+        "evidence": "ORIGINAL_EXPLICIT_RETURN"
+      }
+    ],
+    "action_verdict": "PASS",
+    "post_world_actor_ids": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "enumeration_scope": [
+      "vehicle.*",
+      "walker.*",
+      "sensor.*"
+    ],
+    "owned_actor_ids_remaining": [],
+    "unexpected_actor_ids_remaining": [],
+    "all_dynamic_actors_absent": true,
+    "verification_error": null,
+    "absence_verdict": "PASS",
+    "handle_level_diagnostics": {
+      "original_lead_absent": false,
+      "original_cleanup_ok": false
+    },
+    "cleanup_verdict": "PASS",
+    "historical_inference_used": true,
+    "live_new_verification": "NOT_RUN"
+  },
+  "preservation": {
+    "passed": true,
+    "expected_count": 55,
+    "actual_count": 55,
+    "mismatches": [],
+    "extra": [],
+    "missing": []
+  },
+  "positive_frames": 79,
+  "candidate_count": 4795,
+  "production_detector_accuracy": "NOT_VERIFIED",
+  "new_live_cleanup_verification": "NOT_RUN",
+  "actual_reruns": 0,
+  "server_pid": 25676,
+  "post_observed_at": "2026-09-23T01:35:25.996453+09:00",
+  "sources": {
+    "results\\m3\\m3b3b4-20260923-single-lead-01-audit\\run-original-manifest.json": "4db3bd5a68af31cfc31f134b96a03277321a0a5c393cae2bbfc984e5ac87ed31",
+    "results\\m3\\m3b3b4-cleanup-reaudit-20260923\\original-adapter.py.txt": "0d1b98fbe4e40da0486cde3f511f1b042e4b0a780e88db41f9ff83f4fbcb09dd",
+    "results\\m3\\m3b3b4-20260923-single-lead-01-server\\server-observation.json": "c5c8d061356a170c2dcc872304703c62ebfbe40a323a720aa50196cf7365c539"
+  },
+  "limitation": "Lead and child destroy returns inferred from reviewed executed source/error log, not newly measured. Independent post enumerates exact IDs."
+}

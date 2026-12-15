@@ -1,0 +1,50 @@
+{
+  "official_manager_run_stop_cleanup_on_doubles": "PASS",
+  "termination": {
+    "reason": "TIME_WINDOW_EXPIRED",
+    "clock": {
+      "timestamp_s": 19.400000000000002,
+      "frame": 388
+    },
+    "follow_active_start": {
+      "timestamp_s": 1.4,
+      "frame": 28
+    },
+    "elapsed_follow_s": 18.000000000000004,
+    "brake_confirmed": true,
+    "error": null,
+    "status": "NOT_PASSED",
+    "follow": "EXERCISED"
+  },
+  "final_events": [
+    [
+      "SR_WORLD_TICK_DOUBLE",
+      388
+    ],
+    [
+      "PROJECT_STOP",
+      389
+    ],
+    [
+      "WATCHDOG_STOP",
+      389
+    ],
+    [
+      "SCENARIO_TERMINATE",
+      389
+    ],
+    [
+      "PROVIDER_CLEANUP",
+      389
+    ]
+  ],
+  "sole_SR_tick_calls": 360,
+  "project_extra_ticks": 0,
+  "schema": "PASS",
+  "full_runtime_configuration_and_actual_CARLA": "NOT_RUN",
+  "case": "manager",
+  "Client_calls": 0,
+  "actual_inference": "NOT_RUN",
+  "actual_driving": "NOT_RUN",
+  "scope": "OFFLINE official classes with synthetic snapshots and explicit IO doubles"
+}

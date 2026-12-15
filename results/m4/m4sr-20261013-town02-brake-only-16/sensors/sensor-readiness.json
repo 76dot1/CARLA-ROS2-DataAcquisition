@@ -1,0 +1,161 @@
+{
+  "status": "PASS",
+  "clock": {
+    "timestamp_s": 270.22054412588477,
+    "frame": 118146
+  },
+  "ego_estimate": {
+    "status": "READY",
+    "ego": {
+      "position": {
+        "x_m": 136.50137329008368,
+        "y_m": -105.44943237304688,
+        "z_m": 0.2151060849428177
+      },
+      "speed_mps": 0.0,
+      "yaw_rad": 3.140912671877315,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 270.22054412588477,
+        "frame": 118146,
+        "valid": true
+      }
+    },
+    "origins": [
+      {
+        "sensor_id": "117",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 270.1705441251397,
+          "frame": 118145,
+          "valid": true
+        }
+      },
+      {
+        "sensor_id": "118",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 270.1705441251397,
+          "frame": 118145,
+          "valid": true
+        }
+      },
+      {
+        "sensor_id": "117",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 270.22054412588477,
+          "frame": 118146,
+          "valid": true
+        }
+      },
+      {
+        "sensor_id": "118",
+        "stamp": {
+          "source": "sensor",
+          "timestamp_s": 270.22054412588477,
+          "frame": 118146,
+          "valid": true
+        }
+      }
+    ]
+  },
+  "sensors": {
+    "localization": {
+      "gnss": {
+        "kind": "gnss",
+        "sensor_id": 117,
+        "sensor_frame": 118146,
+        "sensor_timestamp_s": 270.22054412588477,
+        "latitude": 0.0009476474267779612,
+        "longitude": 0.0012267033807325679,
+        "altitude": 0.2151060849428177,
+        "arrival_sequence": 4,
+        "arrival_monotonic_s": 25.88472153,
+        "collection_frame": 118146,
+        "collection_simulation_time_s": 270.22054412588477,
+        "arrival_since_tick_request_s": -0.003887179999999546
+      },
+      "imu": {
+        "kind": "imu",
+        "sensor_id": 118,
+        "sensor_frame": 118146,
+        "sensor_timestamp_s": 270.22054412588477,
+        "compass": 4.713068962097168,
+        "accelerometer": [
+          54629.23046875,
+          42142.63671875,
+          -76.17662811279297
+        ],
+        "gyroscope": [
+          6.940800290067273e-08,
+          8.358147596254639e-08,
+          2.7498151325411335e-12
+        ],
+        "arrival_sequence": 3,
+        "arrival_monotonic_s": 25.884663792,
+        "collection_frame": 118146,
+        "collection_simulation_time_s": 270.22054412588477,
+        "arrival_since_tick_request_s": -0.00394491799999841
+      },
+      "collector_violation": false,
+      "collector_counts": {
+        "duplicate": 0,
+        "out_of_order": 0,
+        "missing": 0,
+        "callback_error": 0
+      }
+    },
+    "front_status": "PRODUCED",
+    "callbacks": {
+      "gnss": {
+        "count": 2,
+        "last": {
+          "sensor_id": "117",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25884714435
+        }
+      },
+      "imu": {
+        "count": 2,
+        "last": {
+          "sensor_id": "118",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25884647627
+        }
+      },
+      "rgb": {
+        "count": 2,
+        "last": {
+          "sensor_id": "119",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25896322387
+        }
+      },
+      "radar": {
+        "count": 2,
+        "last": {
+          "sensor_id": "120",
+          "frame": 118146,
+          "timestamp_s": 270.22054412588477,
+          "source": "SENSOR",
+          "monotonic_ns": 25884834909
+        }
+      }
+    },
+    "live_inference": {
+      "status": "SUCCESS",
+      "frame": 118146,
+      "timestamp_s": 270.22054412588477,
+      "input_kind": "CURRENT_CARLA_RGB",
+      "rgb_raw_file": "rgb/000118146.bgra.zlib"
+    }
+  },
+  "normal_follow": "NOT_RUN"
+}

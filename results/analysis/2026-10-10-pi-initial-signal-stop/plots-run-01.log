@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\analysis\2026-10-10-pi-initial-signal-stop\plots.py", line 56, in <module>
+    plot(d,[('RGB at SOURCE time',[(r['time']-start,colorcode[r['observation']['state']]) for r in frames if r['signal_id']=='467'],BLUE,'points'),
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\analysis\2026-10-10-pi-initial-signal-stop\plots.py", line 37, in plot
+    mark=makeMarker('Circle');mark.size=2.5;mark.fillColor=color;mark.strokeColor=color;p.lines[i].symbol=mark;p.lines[i].joinedLines=0
+                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\reportlab\graphics\widgetbase.py", line 49, in __setattr__
+    validateSetattr(self,name,value)
+  File "C:\Users\thk0631\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\site-packages\reportlab\lib\attrmap.py", line 128, in validateSetattr
+    raise AttributeError("Illegal attribute '%s' in class %s" % (name, obj.__class__.__name__))
+AttributeError: Illegal attribute 'joinedLines' in class WKlass

@@ -1,0 +1,420 @@
+[
+  {
+    "target": {
+      "target": {
+        "x_m": 189.68093872070312,
+        "y_m": -166.43785095214844,
+        "z_m": 0.0
+      },
+      "speed_mps": 0.0,
+      "stop_required": true,
+      "behavior": "STOP_SIGNAL",
+      "reasons": [
+        "cruise_limit",
+        "signal_stop_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 91.96964328363538,
+        "frame": 19503,
+        "valid": true
+      }
+    },
+    "pre_endpoint_target": {
+      "target": {
+        "x_m": 189.68093872070312,
+        "y_m": -166.43785095214844,
+        "z_m": 0.0
+      },
+      "speed_mps": 0.0,
+      "stop_required": true,
+      "behavior": "STOP_SIGNAL",
+      "reasons": [
+        "cruise_limit",
+        "signal_stop_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 91.96964328363538,
+        "frame": 19503,
+        "valid": true
+      }
+    },
+    "signal": {
+      "relevant": true,
+      "state": "red",
+      "stop_line_distance_m": 1.9975116882944286,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 91.91964328289032,
+        "frame": 19502,
+        "valid": true
+      }
+    },
+    "roi": [
+      786,
+      287,
+      812,
+      367
+    ],
+    "color_support": {
+      "RED": 174,
+      "YELLOW": 0,
+      "GREEN": 5
+    },
+    "pose_stamp": {
+      "source": "derived",
+      "timestamp_s": 91.91964328289032,
+      "frame": 19502,
+      "valid": true
+    },
+    "current_distance_m": 1.9975116882944286,
+    "current_distance_stamp": {
+      "source": "derived",
+      "timestamp_s": 91.96964328363538,
+      "frame": 19503,
+      "valid": true
+    },
+    "image_distance_m": 1.9975116882944286,
+    "source_age_s": 0.05000000074505806,
+    "produced_monotonic": 53078.218,
+    "consumed_monotonic": 53078.218,
+    "green_distinct_frames": 0,
+    "abort": null,
+    "input_error": null,
+    "lead_mode": "DISABLED_BY_SCENARIO; no sensor absence supplied",
+    "progress_m": 17.565747532129254,
+    "endpoint_remaining_m": 1.5006875631381007,
+    "command": {
+      "steer": 0.0,
+      "throttle": 0.0,
+      "brake": 1.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 91.96964328363538,
+        "frame": 19503,
+        "valid": true
+      }
+    },
+    "cycle": 1262,
+    "frame": 19503,
+    "time": 91.96964328363538,
+    "phase": "RED_HOLD",
+    "ego": {
+      "position": {
+        "x_m": 189.67675781357417,
+        "y_m": -164.93716430664065,
+        "z_m": 0.21533893048763275
+      },
+      "speed_mps": 0.0,
+      "yaw_rad": -1.5727798183772226,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 91.96964328363538,
+        "frame": 19503,
+        "valid": true
+      }
+    },
+    "evaluator_only": {
+      "ego": {
+        "position": {
+          "x_m": 189.6767578125,
+          "y_m": -164.93716430664062,
+          "z_m": 0.21533893048763275
+        },
+        "speed_mps": 0.0,
+        "yaw_rad": -1.572773590746226,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 91.96964328363538,
+          "frame": 19503,
+          "valid": true
+        }
+      },
+      "gap": 1.9975116788433707,
+      "signal": {
+        "label": "GREEN",
+        "label_frame": 19503,
+        "after_label_snapshot": 19503,
+        "label_scope": "client_cached_state_snapshot_bracketed; server_exact_not_independently_proven"
+      }
+    },
+    "normal_red_stop": true,
+    "green_restart": false
+  },
+  {
+    "target": {
+      "target": null,
+      "speed_mps": 0.0,
+      "stop_required": true,
+      "behavior": "EMERGENCY_STOP",
+      "reasons": [
+        "unknown_or_invalid_signal"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.01964328438044,
+        "frame": 19504,
+        "valid": true
+      }
+    },
+    "pre_endpoint_target": {
+      "target": null,
+      "speed_mps": 0.0,
+      "stop_required": true,
+      "behavior": "EMERGENCY_STOP",
+      "reasons": [
+        "unknown_or_invalid_signal"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.01964328438044,
+        "frame": 19504,
+        "valid": true
+      }
+    },
+    "signal": {
+      "relevant": true,
+      "state": "green",
+      "stop_line_distance_m": 1.9975116882944286,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 91.96964328363538,
+        "frame": 19503,
+        "valid": true
+      }
+    },
+    "roi": [
+      786,
+      287,
+      812,
+      367
+    ],
+    "color_support": {
+      "RED": 0,
+      "YELLOW": 0,
+      "GREEN": 164
+    },
+    "pose_stamp": {
+      "source": "derived",
+      "timestamp_s": 91.96964328363538,
+      "frame": 19503,
+      "valid": true
+    },
+    "current_distance_m": 1.9975116882944286,
+    "current_distance_stamp": {
+      "source": "derived",
+      "timestamp_s": 92.01964328438044,
+      "frame": 19504,
+      "valid": true
+    },
+    "image_distance_m": 1.9975116882944286,
+    "source_age_s": 0.05000000074505806,
+    "produced_monotonic": 53078.281,
+    "consumed_monotonic": 53078.281,
+    "green_distinct_frames": 1,
+    "abort": null,
+    "input_error": null,
+    "lead_mode": "DISABLED_BY_SCENARIO; no sensor absence supplied",
+    "progress_m": 17.565747532129254,
+    "endpoint_remaining_m": 1.5006875631381007,
+    "command": {
+      "steer": 0.0,
+      "throttle": 0.0,
+      "brake": 1.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.01964328438044,
+        "frame": 19504,
+        "valid": true
+      }
+    },
+    "cycle": 1263,
+    "frame": 19504,
+    "time": 92.01964328438044,
+    "phase": "RED_HOLD",
+    "ego": {
+      "position": {
+        "x_m": 189.67675781357417,
+        "y_m": -164.93716430664065,
+        "z_m": 0.21533893048763275
+      },
+      "speed_mps": 0.0,
+      "yaw_rad": -1.5727798183772226,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.01964328438044,
+        "frame": 19504,
+        "valid": true
+      }
+    },
+    "evaluator_only": {
+      "ego": {
+        "position": {
+          "x_m": 189.6767578125,
+          "y_m": -164.93716430664062,
+          "z_m": 0.21533893048763275
+        },
+        "speed_mps": 0.0,
+        "yaw_rad": -1.572773590746226,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 92.01964328438044,
+          "frame": 19504,
+          "valid": true
+        }
+      },
+      "gap": 1.9975116788433707,
+      "signal": {
+        "label": "GREEN",
+        "label_frame": 19504,
+        "after_label_snapshot": 19504,
+        "label_scope": "client_cached_state_snapshot_bracketed; server_exact_not_independently_proven"
+      }
+    },
+    "normal_red_stop": true,
+    "green_restart": false
+  },
+  {
+    "target": {
+      "target": {
+        "x_m": 189.68093872070312,
+        "y_m": -166.43785095214844,
+        "z_m": 0.0
+      },
+      "speed_mps": 1.9370241840034683,
+      "stop_required": false,
+      "behavior": "CRUISE",
+      "reasons": [
+        "cruise_limit",
+        "endpoint_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.0696432851255,
+        "frame": 19505,
+        "valid": true
+      }
+    },
+    "pre_endpoint_target": {
+      "target": {
+        "x_m": 189.68093872070312,
+        "y_m": -166.43785095214844,
+        "z_m": 0.0
+      },
+      "speed_mps": 2.0,
+      "stop_required": false,
+      "behavior": "CRUISE",
+      "reasons": [
+        "cruise_limit"
+      ],
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.0696432851255,
+        "frame": 19505,
+        "valid": true
+      }
+    },
+    "signal": {
+      "relevant": true,
+      "state": "green",
+      "stop_line_distance_m": 1.9975116882944286,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.01964328438044,
+        "frame": 19504,
+        "valid": true
+      }
+    },
+    "roi": [
+      786,
+      287,
+      812,
+      367
+    ],
+    "color_support": {
+      "RED": 0,
+      "YELLOW": 0,
+      "GREEN": 165
+    },
+    "pose_stamp": {
+      "source": "derived",
+      "timestamp_s": 92.01964328438044,
+      "frame": 19504,
+      "valid": true
+    },
+    "current_distance_m": 1.9975116882944286,
+    "current_distance_stamp": {
+      "source": "derived",
+      "timestamp_s": 92.0696432851255,
+      "frame": 19505,
+      "valid": true
+    },
+    "image_distance_m": 1.9975116882944286,
+    "source_age_s": 0.05000000074505806,
+    "produced_monotonic": 53078.343,
+    "consumed_monotonic": 53078.343,
+    "green_distinct_frames": 2,
+    "abort": null,
+    "input_error": null,
+    "lead_mode": "DISABLED_BY_SCENARIO; no sensor absence supplied",
+    "progress_m": 17.565747532129254,
+    "endpoint_remaining_m": 1.5006875631381007,
+    "command": {
+      "steer": 2.02215981332246e-05,
+      "throttle": 1.0,
+      "brake": 0.0,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.0696432851255,
+        "frame": 19505,
+        "valid": true
+      }
+    },
+    "cycle": 1264,
+    "frame": 19505,
+    "time": 92.0696432851255,
+    "phase": "RESTART",
+    "ego": {
+      "position": {
+        "x_m": 189.67675781357417,
+        "y_m": -164.93716430664065,
+        "z_m": 0.21533893048763275
+      },
+      "speed_mps": 0.0,
+      "yaw_rad": -1.5727798183772226,
+      "stamp": {
+        "source": "derived",
+        "timestamp_s": 92.0696432851255,
+        "frame": 19505,
+        "valid": true
+      }
+    },
+    "evaluator_only": {
+      "ego": {
+        "position": {
+          "x_m": 189.6767578125,
+          "y_m": -164.93716430664062,
+          "z_m": 0.21533893048763275
+        },
+        "speed_mps": 0.0,
+        "yaw_rad": -1.572773590746226,
+        "stamp": {
+          "source": "ground_truth",
+          "timestamp_s": 92.0696432851255,
+          "frame": 19505,
+          "valid": true
+        }
+      },
+      "gap": 1.9975116788433707,
+      "signal": {
+        "label": "GREEN",
+        "label_frame": 19505,
+        "after_label_snapshot": 19505,
+        "label_scope": "client_cached_state_snapshot_bracketed; server_exact_not_independently_proven"
+      }
+    },
+    "normal_red_stop": true,
+    "green_restart": false
+  }
+]

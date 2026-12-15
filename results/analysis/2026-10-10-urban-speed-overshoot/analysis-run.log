@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\analysis\2026-10-10-urban-speed-overshoot\analyze.py", line 118, in <module>
+    recorded=ego(tickmap[frame]['ego']);assert estimate.status=='READY'
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\results\analysis\2026-10-10-urban-speed-overshoot\analyze.py", line 27, in ego
+    def ego(x):return EgoState(Point(**x['position']),x['speed_mps'],x['yaw_rad'],stamp(x['stamp']))
+                                       ~^^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

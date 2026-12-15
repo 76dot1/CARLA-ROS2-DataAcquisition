@@ -1,0 +1,17 @@
+{
+  "contract": "OFFLINE_SINGLE_ROUTE_BODY_ENVELOPE_V1",
+  "coordinate_frame": "project_world_y_left",
+  "minimum_support": 6,
+  "corridor_half_width_m": 2.0,
+  "body_length_min_m": 4.0,
+  "body_length_max_m": 5.5,
+  "body_width_max_m": 2.2,
+  "center_lateral_bound_m": 0.25,
+  "heading_error_deg": 10.0,
+  "point_pose_error_bound_m": 0.15,
+  "center_cell_step_m": 0.25,
+  "max_interval_width_m": 5.5,
+  "ego_front_m": 2.4399,
+  "maximum_points": 300,
+  "note": "Fixed before GT-error replay. Sedan-sized route-tangent body prior, not calibrated measurement guarantees. Cell envelopes are necessary compatibility tests, not proof of common reflector identity. No live FOLLOW connection."
+}

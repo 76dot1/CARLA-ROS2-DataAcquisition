@@ -1,0 +1,48 @@
+{
+  "run_id": "m4sr-20261013-town02-follow-19",
+  "status": "NOT_PASSED",
+  "checks": {
+    "criteria_approved": true,
+    "approached": true,
+    "moving": true,
+    "stop_hold": false,
+    "no_errors": false,
+    "has_samples": true,
+    "owned_sensors_clean": true,
+    "scenario_actors_clean": true,
+    "world_restored": true,
+    "runner_exit_ok": false,
+    "server_exit_ok": true,
+    "ports_released": true,
+    "no_gt_safety_intervention": true,
+    "normal_commands_confirmed": true,
+    "no_readback_errors": true,
+    "final_brake_confirmed": true,
+    "no_abort": false,
+    "no_application_errors": true,
+    "initial_gap_confirmed": true,
+    "collision_sensors_clean": true,
+    "final_gap_within_confirmed_range": false,
+    "complete_evaluation": true,
+    "all_new_actors_removed": true,
+    "worker_exited_normally": true,
+    "supervisor_no_errors": false,
+    "normal_run_exercised": true,
+    "single_normal_termination": false
+  },
+  "evaluation_errors": [
+    "ABORT_OR_SUPERVISOR_INTERVENTION"
+  ],
+  "runtime_errors": [
+    "FOLLOW_TERMINATION_NOT_NORMAL"
+  ],
+  "supervisor_errors": [
+    "RUNTIME_EXIT_1"
+  ],
+  "ros2_in_control_path": false,
+  "scope": "ONE stopped-lead sensor-control trial only; not M4 completion or speed performance",
+  "evidence_sha256": {
+    "results\\m4\\m4sr-20261013-town02-follow-19\\result.json": "1537dacafd0a5d24b7eaae0b2ba50aa1710139e69826428e3f52402ebc6f5ad4",
+    "results\\m4\\m4sr-20261013-town02-follow-19-checks\\supervisor-result.json": "05fda83137e92598dae689ccf443deb76bce8caf4ca94d3e927b5889d3fb41cb"
+  }
+}

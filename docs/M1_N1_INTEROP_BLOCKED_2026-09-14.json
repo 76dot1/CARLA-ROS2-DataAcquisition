@@ -1,0 +1,28 @@
+{
+  "at": "2026-09-14T20:57:19.761349+09:00",
+  "status": "PREPARATION_BLOCKED",
+  "N1": "NOT_RUN",
+  "server_start_attempts": 0,
+  "drive_attempts": 0,
+  "wsl_started": true,
+  "initial_existing_carla_processes": 0,
+  "initial_port_count": 0,
+  "code_files_checked": 38,
+  "code_differences": [],
+  "ubuntu": "22.04.5",
+  "python": "3.10.12",
+  "carla_package": "0.9.16",
+  "gateway": "172.29.80.1",
+  "free_bytes": {
+    "wsl_root": 1023933652992,
+    "mnt_c": 63909404672,
+    "mnt_d": 143067525120
+  },
+  "shell_command_v_powershell": "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0//powershell.exe",
+  "failed_command": "wsl.exe -d Ubuntu-22.04 -u taeho --exec powershell.exe -NoProfile -NonInteractive -Command \"Get-Date -Format o\"",
+  "exit_code": 1,
+  "error": "WSL (296 - Relay) ERROR: CreateProcessCommon:818: execvpe(powershell.exe) failed: No such file or directory",
+  "retry": false,
+  "code_changed": false,
+  "install_or_settings_changed": false
+}

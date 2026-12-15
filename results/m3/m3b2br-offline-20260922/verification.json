@@ -1,0 +1,221 @@
+{
+  "protected_expected_changes": [],
+  "wsl": 631,
+  "actual_api_calls_this_task": 0,
+  "windows": 631,
+  "protected_unexpected_changes": [],
+  "before_copy_changed": [],
+  "files": [
+    {
+      "sha256": "FB546EB0AEACC9F09BA121CCFE685780D52F0B5D7A424336D623732838B83279",
+      "path": "src/autonomy/m3_raw.py"
+    },
+    {
+      "sha256": "DBFD317AD8315D27B451DA7E8017D1D0D96965C724FAEB79CB13F611269EAD63",
+      "path": "src/autonomy/m3_sensor_bridge.py"
+    },
+    {
+      "sha256": "C37DCF3DAA846901B22D6159CB38F026FBA8891E7E0449B7B80E232EDFA9DC9D",
+      "path": "src/autonomy/m3_shadow_ingress.py"
+    },
+    {
+      "sha256": "14E593E04B41C9B2F987A679ED52755956EBE80FDFACFE9CD4BBD273F337B03C",
+      "path": "src/autonomy/adapters/m3_front_adapter.py"
+    },
+    {
+      "sha256": "40720BE2570E8CAF905F5E3A5B88197E87C8C799CC46F3E52F7A9EFB53B00587",
+      "path": "scripts/run_m3_front_shadow.py"
+    },
+    {
+      "sha256": "DDDD79EEE4F42914A443BBDD08262199F7E4AD90F7C35864A0EEF1FD6268CD27",
+      "path": "tests/test_m3_b2b_recovery.py"
+    }
+  ],
+  "exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "original_files": 16,
+  "at": "2026-09-22T13:57:45.2041585+09:00",
+  "logs": [
+    {
+      "summary": [
+        "Ran 31 tests in 0.062s",
+        "FAILED (errors=1)"
+      ],
+      "path": "new-tests-01.log",
+      "sha256": "FBE508E9333328335382ADBE60A294EEDBA88DA4F22E8D067CB0A5E138F75143"
+    },
+    {
+      "summary": [
+        "Ran 33 tests in 0.103s",
+        "OK"
+      ],
+      "path": "new-tests-02.log",
+      "sha256": "3D1C23B94B8ED631260BB664E552BE9829A6A7D107EEED8643278A8B24BFCD4D"
+    },
+    {
+      "summary": [
+        "Ran 15 tests in 0.290s",
+        "OK"
+      ],
+      "path": "test_final_capture.log",
+      "sha256": "DD861D34B386AEA76496FB08EDB26B4A4445FCDF8327B7236FEA730F098DA31B"
+    },
+    {
+      "summary": [
+        "Ran 12 tests in 0.001s",
+        "OK"
+      ],
+      "path": "test_m2_coordinates.log",
+      "sha256": "A7D8956C7DE752D44C58E2402C59BBA93469708BECD1A0A98D1D0033A1FB8022"
+    },
+    {
+      "summary": [
+        "Ran 27 tests in 0.005s",
+        "OK"
+      ],
+      "path": "test_m2_localization.log",
+      "sha256": "DE29F3E2987E6C430016264F822446C18F72B914B6953024774809EEEAF0B830"
+    },
+    {
+      "summary": [
+        "Ran 20 tests in 0.118s",
+        "OK"
+      ],
+      "path": "test_m2_shadow.log",
+      "sha256": "72A01B41B6D32F87D9194C05CCD8A6342D038FEB96E1A726CCB4E60A21F4025C"
+    },
+    {
+      "summary": [
+        "Ran 23 tests in 0.054s",
+        "OK"
+      ],
+      "path": "test_m3_front_bringup.log",
+      "sha256": "ACFB9D0CFE33E351DB686E8815D03B4083FE34FBF0BF7C1B4749D3E22DB8B074"
+    },
+    {
+      "summary": [
+        "Ran 61 tests in 0.026s",
+        "OK"
+      ],
+      "path": "test_m3_shadow_collector.log",
+      "sha256": "16325B244976A9411DF715229D939C3F8481D157DDA03504E5E5E0FEB32989DD"
+    },
+    {
+      "summary": [
+        "Ran 66 tests in 0.056s",
+        "OK"
+      ],
+      "path": "test_m3_shadow_ingress.log",
+      "sha256": "97D34DB614E93D58AD7AE8B12088EFA73E0958803B6EA3B05B9C0704A0049E20"
+    },
+    {
+      "summary": [
+        "Ran 50 tests in 0.012s",
+        "OK"
+      ],
+      "path": "test_m3_world.log",
+      "sha256": "2330768D4356A95FCFA9C0DD963C9954CAE14D235B4C789D1BFC8E916A020D53"
+    },
+    {
+      "summary": [
+        "ok",
+        "Ran 631 tests in 6.638s",
+        "OK"
+      ],
+      "path": "windows-tests.log",
+      "sha256": "E4E444C33B194F1E2FEE8CA2A88ED161C06A149D399B06FF476A59BE9E1C7E4D"
+    },
+    {
+      "summary": [
+        "ok",
+        "Ran 631 tests in 39.296s",
+        "OK"
+      ],
+      "path": "wsl-tests.log",
+      "sha256": "BA672A7001BC4337C00DB4B538720B52ED371307193810E8B28A8A3F6049F706"
+    }
+  ],
+  "original_changed": [],
+  "git": {
+    "untracked": [
+      "docs/DAILY_PROGRESS_2026-09-14.md",
+      "docs/DAILY_PROGRESS_2026-09-16.md",
+      "docs/DAILY_PROGRESS_2026-09-17.md",
+      "docs/DAILY_PROGRESS_2026-09-21.md",
+      "docs/M1_C_2026-09-14_RESULT.md",
+      "docs/M1_C_2026-09-14_SUMMARY.json",
+      "docs/M1_DEVELOPMENT_RECONSTRUCTION_2026-09-14.md",
+      "docs/M1_HISTORY_EVIDENCE_2026-09-14.json",
+      "docs/M1_MAP_RESTORE_ANALYSIS.md",
+      "docs/M1_N1_APPROVAL_SCOPE.md",
+      "docs/M1_N1_EXEC_FORMAT_BLOCKED_2026-09-14.md",
+      "docs/M1_N1_EXISTING_SERVER_RESUME_SCOPE.md",
+      "docs/M1_N1_INTEROP_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_INTEROP_BLOCKED_2026-09-14.md",
+      "docs/M1_N1_MODE_PREFLIGHT_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_PREPARATION_BLOCKED_2026-09-14.md",
+      "docs/M1_N1_REOPEN_RESULT_2026-09-14.md",
+      "docs/M1_N1_SERVER_ABSENT_2026-09-14.json",
+      "docs/M1_N1_SITE_PREFLIGHT_BLOCKED_2026-09-14.json",
+      "docs/M1_N1_TIMESTAMP_BLOCKED_2026-09-14.md",
+      "docs/M1_PRE_C_FIX_PLAN.md",
+      "docs/M1_PRE_C_FIX_RESULT.md",
+      "docs/M1_PRE_C_TEST_EVIDENCE.json",
+      "docs/M1_RESUME_A_RESULT.md",
+      "docs/M1_RESUME_SCOPE.md",
+      "docs/M1_TIMESTAMP_FIX_EVIDENCE.json",
+      "docs/M1_TIMESTAMP_FIX_PLAN.md",
+      "docs/M1_TIMESTAMP_FIX_RESULT.md",
+      "docs/M1_TOWN02_API_PREP_EVIDENCE.json",
+      "docs/M1_TOWN02_API_PREP_RESULT.md",
+      "docs/M1_TOWN02_OPERATION_PLAN.md",
+      "docs/M1_TOWN02_PREFLIGHT_PLAN.md",
+      "docs/M1_TOWN02_PREFLIGHT_RESULT.md",
+      "docs/M1_TOWN02_PREFLIGHT_TEST_EVIDENCE.json",
+      "docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.json",
+      "docs/M1_WINDOWS_CALL_PREFLIGHT_2026-09-14.md",
+      "docs/M1_WINDOWS_SERVER_IDENTITY_2026-09-14.json",
+      "docs/M2_C1_EVIDENCE_2026-09-17.json",
+      "docs/M2_C1_FIRST_RUN_2026-09-17.md",
+      "docs/M2_C1_RECOVERY_EVIDENCE_2026-09-17.json",
+      "docs/M2_C1_RETRY01_2026-09-17.md",
+      "docs/M2_C1_RETRY02_2026-09-17.md",
+      "docs/M3_B2B_RAW_BRINGUP_2026-09-22.md",
+      "docs/M3_B2B_RAW_BRINGUP_PLAN_2026-09-22.md",
+      "docs/M3_B2B_RECOVERY_2026-09-22.md",
+      "docs/NOTION_DAILY_UPDATE_PENDING_2026-09-17.md",
+      "docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.json",
+      "docs/WSL_ACCESS_DIAGNOSIS_2026-09-14.md",
+      "docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.json",
+      "docs/WSL_INTEROP_REGISTRATION_DIAGNOSIS_2026-09-14.md",
+      "docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.json",
+      "docs/WSL_POWERSHELL_PATH_DIAGNOSIS_2026-09-14.md",
+      "scripts/run_m1_windows_session.ps1",
+      "scripts/run_m3_front_shadow.py",
+      "src/autonomy/adapters/m3_front_adapter.py",
+      "src/autonomy/m3_raw_writer.py",
+      "tests/test_m1_windows_session.ps1",
+      "tests/test_m3_b2b_recovery.py",
+      "tests/test_m3_front_bringup.py"
+    ],
+    "origin_main": "1dfd2d2450abe8f9628e49c39357b19db72729a9",
+    "staged": [],
+    "modified": [
+      "NEXT_ACTIONS.md",
+      "STATUS.md",
+      "docs/DAILY_PROGRESS_2026-09-15.md",
+      "docs/DECISIONS.md",
+      "docs/DEVELOPMENT_LOG.md",
+      "src/autonomy/m3_raw.py",
+      "src/autonomy/m3_sensor_bridge.py",
+      "src/autonomy/m3_shadow_ingress.py"
+    ],
+    "head": "1dfd2d2450abe8f9628e49c39357b19db72729a9"
+  },
+  "actual_carla_run_count_this_task": 0,
+  "new_tests": 33
+}

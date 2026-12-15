@@ -1,0 +1,236 @@
+{
+  "verdict": "BLOCKED",
+  "run_id": "m3b2b-20260922-front-empty-diagnostic-02",
+  "primary_failure": {
+    "reason": "INVALID_RADAR_DETECTION",
+    "stage": "callback_conversion",
+    "frame": 14316,
+    "diagnostic": {
+      "sensor_id": "140",
+      "config_reference": "m3b2b-20260922-front-empty-diagnostic-02-radar-140",
+      "measurement_frame": 14316,
+      "simulation_timestamp_s": 25.84365549311042,
+      "detection_index": 38,
+      "failed_field": "depth_m",
+      "failure_reason": "OUT_OF_RANGE",
+      "offending_raw_value": 60.12261199951172,
+      "packet_detection_count": 40,
+      "raw_detection": {
+        "depth": 60.12261199951172,
+        "azimuth": -0.11446261405944824,
+        "altitude": -0.0115045215934515,
+        "velocity": 0.0
+      },
+      "configured_range_m": 60.0
+    }
+  },
+  "secondary_failures": [
+    {
+      "stage": "sensor_finalization",
+      "message": "IngressError: INVALID_RADAR_DETECTION"
+    },
+    {
+      "stage": "sensor_finalization",
+      "message": "missing finished summary"
+    }
+  ],
+  "depth_analysis": {
+    "configured_range_m": 60.0,
+    "raw_depth_m": 60.12261199951172,
+    "excess_m": 0.12261199951171875,
+    "azimuth_rad": -0.11446261405944824,
+    "altitude_rad": -0.0115045215934515,
+    "velocity_mps": 0.0,
+    "radial_projection_on_forward_axis_m": 59.72523525630811,
+    "offending_packet_depth_max": "NOT_RECORDED",
+    "offending_packet_depth_p95": "NOT_RECORDED"
+  },
+  "comparison": {
+    "first": {
+      "failure_frame": 17892,
+      "callbacks": {
+        "rgb": 19,
+        "radar": 19
+      },
+      "accepted": {
+        "rgb": 18,
+        "radar": 18
+      },
+      "pairs": 18,
+      "streams": {
+        "rgb": {
+          "received": 18,
+          "accepted": 18,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 17891
+        },
+        "radar": {
+          "received": 18,
+          "accepted": 18,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 17891
+        }
+      },
+      "radar_detections": 710,
+      "callback_log_rows": 37,
+      "remaining_callback_events": 1,
+      "final_summary": false,
+      "partial_summary": false,
+      "evidence_bytes": 7586481
+    },
+    "diagnostic_rerun": {
+      "failure_frame": 14316,
+      "callbacks": {
+        "rgb": 19,
+        "radar": 19
+      },
+      "accepted": {
+        "rgb": 18,
+        "radar": 18
+      },
+      "pairs": 18,
+      "streams": {
+        "rgb": {
+          "received": 18,
+          "accepted": 18,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 14315
+        },
+        "radar": {
+          "received": 18,
+          "accepted": 18,
+          "rejected": 0,
+          "duplicates": 0,
+          "out_of_order_arrivals": 0,
+          "arrival_timestamp_regressions": 0,
+          "missing_frame_gaps": 0,
+          "recovered_gap_frames": 0,
+          "evicted_unpaired": 0,
+          "finalized_unpaired": 0,
+          "too_old": 0,
+          "unresolved_gap_frames": 0,
+          "pending_unpaired": 0,
+          "retained_stamp_count": 16,
+          "pending_frames": [],
+          "high_frame": 14315
+        }
+      },
+      "radar_detections": 710,
+      "callback_log_rows": 38,
+      "remaining_callback_events": 0,
+      "final_summary": false,
+      "partial_summary": true,
+      "evidence_bytes": 7651440
+    }
+  },
+  "config_unchanged": true,
+  "raw_inventory_match": true,
+  "live_partial_written_bytes": 7372800,
+  "inventory_bytes": 7372800,
+  "source_stamp_preserved": true,
+  "callback_accounting": true,
+  "quiescent": true,
+  "pending_zero": true,
+  "cleanup": {
+    "errors": [],
+    "collision_query_ok": true,
+    "destroy_140": true,
+    "destroy_139": true,
+    "destroy_138": true,
+    "destroy_137": true,
+    "destroy_136": true,
+    "destroy_135": true,
+    "actors_absent": true,
+    "settings_restored": true,
+    "weather_restored": true,
+    "view_position_error_m": 0.0,
+    "view_angle_error_deg": 0.0,
+    "view_restored": true,
+    "map_unchanged": true,
+    "collisions": [],
+    "ok": false,
+    "carla_cleanup_ok": true,
+    "sensor_pipeline_finalization_ok": false,
+    "partial_diagnostics_preserved": true,
+    "world_restoration_ok": true,
+    "front_shutdown_ok": false
+  },
+  "restoration": {
+    "settings": true,
+    "weather": true,
+    "position_error_m": 0.0,
+    "angle_error_deg": 0.0,
+    "map": true,
+    "ok": true
+  },
+  "server": {
+    "State": "EXIT_OBSERVED",
+    "Plan": {
+      "Executable": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "WorkingDirectory": "D:\\CARLA\\0.9.16",
+      "MapEvidence": "D:\\CARLA\\0.9.16\\CarlaUE4\\Content\\Carla\\Maps\\Town02.umap",
+      "Arguments": [
+        "/Game/Carla/Maps/Town02",
+        "-windowed",
+        "-ResX=1280",
+        "-ResY=720",
+        "-quality-level=Low",
+        "-nosound",
+        "-carla-rpc-port=2000",
+        "-NoSplash"
+      ],
+      "Blockers": [],
+      "CanStart": true,
+      "EngineLogCandidate": "C:\\Users\\thk0631\\AppData\\Local\\CarlaUE4\\Saved\\Logs",
+      "DirectMapStart": "NOT_RUN",
+      "Environment": {
+        "ProcessCount": 0,
+        "CFree": 78223986688,
+        "PortCount": 0,
+        "DFree": 144605085696
+      }
+    },
+    "ObservedAt": "2026-09-22T14:07:29.5678960+09:00",
+    "ExitCode": 0,
+    "ServerPid": 15944,
+    "CreatedAt": "2026-09-22T05:05:32.7286225Z"
+  },
+  "original_hash_mismatch": [],
+  "tested_hash_mismatch": []
+}

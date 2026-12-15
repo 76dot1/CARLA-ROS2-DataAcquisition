@@ -1,0 +1,70 @@
+{
+  "offline_adapter": "READY",
+  "dds_test_plan": "READY",
+  "actual_dds": "NOT_RUN",
+  "actual_carla_integration": "BLOCKED_NOT_RUN",
+  "direct_default_preserved": true,
+  "first_integrated_checks": {
+    "attempt": 1,
+    "tests": 106,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "selected": [
+      "test_scenario_dds",
+      "test_scenario_backend",
+      "test_ros2_scenario_contract",
+      "test_ros2_thin",
+      "test_scenario_resume08.BrakeOnlyTests.test_actual_callback_path_double_stops_sr_without_starting_core",
+      "test_scenario_resume08.BrakeOnlyTests.test_no_live_inference_never_marks_sensor_ready",
+      "test_scenario_bridge.ScenarioBridgeTests.test_existing_core_commands_and_world_unchanged",
+      "test_scenario_bridge.ScenarioBridgeTests.test_invalid_and_gt_inputs_stop",
+      "test_scenario_bridge.ScenarioBridgeTests.test_duplicate_skipped_and_wrong_time_ticks",
+      "test_scenario_resume18.Resume18Tests.test_real_project_loop_timeout_then_verified_brake_single_stop",
+      "test_scenario_resume18.Resume18Tests.test_sensor_failure_latches_brake_and_completes_not_passed",
+      "test_scenario_resume18.Resume18Tests.test_readback_mismatch_reaches_project_stop_without_next_acceleration",
+      "test_scenario_resume22.WeatherTests.test_external_weather_change_blocks_next_command",
+      "test_scenario_resume22.WeatherTests.test_unverified_blocks_sensor_factory_and_follow_boundary",
+      "test_scenario_resume22.WeatherTests.test_real_proposal_loop_weather_loss_brakes_then_confirms_and_cleans"
+    ],
+    "scope": "Pure Python + explicit in-memory ROS doubles from existing tests; no DDS or CARLA"
+  },
+  "final_new_checks": {
+    "attempt": 2,
+    "tests": 24,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "selected": [
+      "test_scenario_dds"
+    ],
+    "scope": "Pure Python + explicit in-memory ROS doubles from existing tests; no DDS or CARLA"
+  },
+  "distinct_related_checks": 109,
+  "saved_inputs_recomputed": 163,
+  "each_core_step": 1,
+  "each_reply_consumption": 1,
+  "v1_samples_byte_identical": 329,
+  "active_source": [
+    "src/autonomy/adapters/scenario_session.py",
+    "src/autonomy/adapters/scenario_dds.py",
+    "src/autonomy/adapters/scenario_ros2_node.py",
+    "tests/test_scenario_dds.py"
+  ],
+  "actual_execution_count": 0,
+  "pending": [
+    "Live WSL/rclpy/SR venv import preflight",
+    "Bounded A/B/C owned-process test driver assembly",
+    "Actual DDS/steady scheduling and cleanup",
+    "Stream timing conflict disposition before any CARLA"
+  ],
+  "proposed_next_budget": {
+    "sessions": 15,
+    "dds_children_total": 30,
+    "concurrent_dds_children": 2,
+    "retries": 0,
+    "carla": 0
+  }
+}

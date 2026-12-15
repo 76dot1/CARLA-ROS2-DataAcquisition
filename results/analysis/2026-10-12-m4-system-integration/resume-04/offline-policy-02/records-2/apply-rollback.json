@@ -1,0 +1,100 @@
+{
+  "DumpFolderPreserved": true,
+  "ActiveRules": [
+    {
+      "Name": "TCP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "DeferToUser",
+      "Protocol": "TCP",
+      "LocalAddress": [
+        "Any"
+      ],
+      "RemoteAddress": [
+        "Any"
+      ],
+      "LocalPort": [
+        "Any"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    },
+    {
+      "Name": "UDP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "DeferToUser",
+      "Protocol": "UDP",
+      "LocalAddress": [
+        "Any"
+      ],
+      "RemoteAddress": [
+        "Any"
+      ],
+      "LocalPort": [
+        "Any"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    }
+  ],
+  "Status": "RESTORED_ORIGINAL_STATE",
+  "UTC": "2026-10-12T13:31:09.6007150+00:00",
+  "Rules": [
+    {
+      "Name": "TCP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "DeferToUser",
+      "Protocol": "TCP",
+      "LocalAddress": [
+        "Any"
+      ],
+      "RemoteAddress": [
+        "Any"
+      ],
+      "LocalPort": [
+        "Any"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    },
+    {
+      "Name": "UDP TEST",
+      "Enabled": "True",
+      "Direction": "Inbound",
+      "Action": "Allow",
+      "Profile": "Public",
+      "Program": "TEST-EXE",
+      "EdgeTraversalPolicy": "DeferToUser",
+      "Protocol": "UDP",
+      "LocalAddress": [
+        "Any"
+      ],
+      "RemoteAddress": [
+        "Any"
+      ],
+      "LocalPort": [
+        "Any"
+      ],
+      "RemotePort": [
+        "Any"
+      ]
+    }
+  ],
+  "ApprovalId": "EXPLICIT_DOUBLE",
+  "AppKeyPresent": false,
+  "TaskId": "m4sr-offline"
+}

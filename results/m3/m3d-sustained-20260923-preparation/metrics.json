@@ -1,0 +1,262 @@
+{
+  "counts": {
+    "EMERGENCY_STOP": 3,
+    "FOLLOW": 115,
+    "CRUISE": 82
+  },
+  "blocks": [
+    {
+      "state": "EMERGENCY_STOP",
+      "start": 5.858595158904791,
+      "end": 5.958595160394907,
+      "first_frame": 5783,
+      "last_frame": 5785,
+      "cycles": 3,
+      "duration_s": 0.10000000149011612
+    },
+    {
+      "state": "FOLLOW",
+      "start": 6.008595161139965,
+      "end": 6.258595164865255,
+      "first_frame": 5786,
+      "last_frame": 5791,
+      "cycles": 6,
+      "duration_s": 0.2500000037252903
+    },
+    {
+      "state": "CRUISE",
+      "start": 6.308595165610313,
+      "end": 10.358595225960016,
+      "first_frame": 5792,
+      "last_frame": 5873,
+      "cycles": 82,
+      "duration_s": 4.050000060349703
+    },
+    {
+      "state": "FOLLOW",
+      "start": 10.408595226705074,
+      "end": 15.808595307171345,
+      "first_frame": 5874,
+      "last_frame": 5982,
+      "cycles": 109,
+      "duration_s": 5.4000000804662704
+    }
+  ],
+  "control_observation_status": {
+    "WAITING": 3,
+    "VALID_LEAD": 197
+  },
+  "age_range_s": [
+    0.05000000074505806,
+    0.15000000223517418
+  ],
+  "estimated_gap_range_m": [
+    9.643769515665552,
+    14.050519394447786
+  ],
+  "estimated_relative_range_mps": [
+    -1.5247663259506226,
+    4.165555715560913
+  ],
+  "gt_gap_observation_range_m": [
+    9.615986237146297,
+    13.99972869184366
+  ],
+  "gt_gap_all_range_m": [
+    9.586025889728111,
+    13.99972869184366
+  ],
+  "target_nonwaiting_range_mps": [
+    4.429179677110368,
+    5.555555555555555
+  ],
+  "target_follow_range_mps": [
+    4.429179677110368,
+    5.500182969979843
+  ],
+  "ego_speed_window_range_mps": [
+    0.0,
+    5.7220816425276535
+  ],
+  "lead_speed_window_range_mps": [
+    0.0,
+    4.16750272411319
+  ],
+  "ego_follow_speed_range_mps": [
+    0.0,
+    5.7220816425276535
+  ],
+  "ego_follow_target_error_range_mps": [
+    -5.452214685048848,
+    0.38514181749332543
+  ],
+  "follow_entry": {
+    "timestamp_s": 6.008595161139965,
+    "frame": 5786
+  },
+  "follow_last": {
+    "timestamp_s": 15.808595307171345,
+    "frame": 5982
+  },
+  "gt_final_speed_mps": 0.0,
+  "gt_final_gap_m": 9.588026338823175,
+  "runtime_checks": {
+    "environment": true,
+    "sensor_control": true,
+    "no_invalid": true,
+    "intentional_stop": true,
+    "observation_duration": true,
+    "collision": true,
+    "raw_front": true,
+    "warmup": true,
+    "detector": true,
+    "bounded_full_diagnostics": true,
+    "detector_drain": true,
+    "same_frame_gt": true,
+    "overlays": true,
+    "cleanup": true,
+    "restoration": true,
+    "association_same_frame": true,
+    "association_point_observed": true,
+    "gap_relative_speed_same_frame": true,
+    "sensor_lead_complete": true,
+    "sensor_follow_entered": true,
+    "sustained_follow": true,
+    "perception_control_no_abort": true,
+    "budget": true
+  },
+  "observation_duration_s": 10.000000149011612,
+  "gt_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 22,
+    "first_timestamp": 16.40859531611204,
+    "last_timestamp": 17.45859533175826,
+    "duration_s": 1.0500000156462193,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 22,
+    "stop_start_timestamp_s": 16.40859531611204,
+    "stop_end_timestamp_s": 17.45859533175826,
+    "stop_hold_duration_s": 1.0500000156462193,
+    "time_tolerance_s": 7.549516567451064e-15
+  },
+  "sensor_stop": {
+    "criterion": "elapsed_time_v1",
+    "required_s": 1.0,
+    "samples": 21,
+    "first_timestamp": 16.4585953168571,
+    "last_timestamp": 17.45859533175826,
+    "duration_s": 1.0000000149011612,
+    "sample_count_20_pass": true,
+    "elapsed_time_pass": true,
+    "status": "PASS",
+    "consecutive_stop_samples": 21,
+    "stop_start_timestamp_s": 16.4585953168571,
+    "stop_end_timestamp_s": 17.45859533175826,
+    "stop_hold_duration_s": 1.0000000149011612,
+    "time_tolerance_s": 7.549516567451064e-15
+  },
+  "sustained_ego_speed_range_mps": [
+    3.583429233401837,
+    5.7220816425276535
+  ],
+  "sustained_ego_minus_target_range_mps": [
+    -1.4092380452403894,
+    0.38514181749332543
+  ],
+  "behavior_transitions_excluding_startup": 2,
+  "sustained_behavior_transitions": 0,
+  "source_hashes_checked": 108,
+  "source_mismatches": [],
+  "protected_evidence": {
+    "m3d-20260923-follow-01": {
+      "count": 63,
+      "mismatches": []
+    },
+    "m3b4g-20260923-sensor-only-lead-01": {
+      "count": 63,
+      "mismatches": []
+    },
+    "m3b4g-20260923-sensor-only-lead-02": {
+      "count": 63,
+      "mismatches": []
+    }
+  },
+  "sensor_lead_metrics": {
+    "frames": 99,
+    "valid_lead_frames": 99,
+    "valid_absence_frames": 0,
+    "invalid_frames": 0,
+    "failure_reasons": {},
+    "gt_visible_frames": 99,
+    "selected_gt_overlap_frames": 99,
+    "selected_gt_iou": {
+      "count": 99,
+      "mean": 0.8402479629660231,
+      "min": 0.3621608263932623,
+      "max": 0.9200004233787742,
+      "p95": 0.8905750172808781,
+      "rmse": 0.8437502442756557
+    },
+    "frame_local_index_changes": 24,
+    "index_semantics": "frame-local detection index, NOT tracked object identity; inspect IoU/errors for hopping",
+    "gap": {
+      "valid_frames": 99,
+      "bias": 0.01935656920693077,
+      "mae": 0.01935656920693077,
+      "rmse": 0.020700628456949397,
+      "p95_absolute_error": 0.03234608146606454,
+      "max_absolute_error": 0.050790702604125215,
+      "max_adjacent_change": 0.4246903102371
+    },
+    "relative_speed": {
+      "valid_frames": 99,
+      "bias": 0.009819101715251162,
+      "mae": 0.028050989104821098,
+      "rmse": 0.05196062605209612,
+      "p95_absolute_error": 0.12046745998326377,
+      "max_absolute_error": 0.2185429777704584,
+      "max_adjacent_change": 1.346647024154663
+    },
+    "supporting_points": {
+      "count": 99,
+      "mean": 33.09090909090909,
+      "min": 14,
+      "max": 46,
+      "p95": 43.099999999999994,
+      "rmse": 33.66681668133394
+    },
+    "ambiguity_frames": 99,
+    "measurement_age_s": {
+      "count": 99,
+      "mean": 0.05555555638339785,
+      "min": 0.05000000074505806,
+      "max": 0.10000000149011612,
+      "p95": 0.10000000149011612,
+      "rmse": 0.057735027779281425
+    },
+    "gt_role": "evaluation only after sensor selection persisted; no feedback",
+    "production_estimators": "NOT_VERIFIED",
+    "follow_control": "NOT_IMPLEMENTED / NOT_RUN"
+  },
+  "front_raw_audit": {
+    "checks": {
+      "inventory_matches_ledger": true,
+      "files_match": true,
+      "byte_totals": true,
+      "hashes_match": true,
+      "count_match": true,
+      "final_frame_boundary": true,
+      "budget": true
+    },
+    "passed": true,
+    "live_final_bytes": 81100800,
+    "live_final_count": 22,
+    "inventory_bytes": 81100800,
+    "actual_bytes": 81100800
+  },
+  "server_exit_code": 0,
+  "server_pid": 24656
+}

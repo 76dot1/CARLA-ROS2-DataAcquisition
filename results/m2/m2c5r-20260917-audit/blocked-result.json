@@ -1,0 +1,218 @@
+{
+  "status": "BLOCKED",
+  "reason": "fresh-server baseline unexpected: map mismatch",
+  "run_id": "m2c5-20260917-N1-R2",
+  "seed": 3042,
+  "checkpoint": "8fa8e16386cee97e45bb53fe7e31e215806c4328",
+  "actual_drive_attempts": 0,
+  "server_start_attempts": 1,
+  "retries": 0,
+  "R3": "NOT_RUN",
+  "R2": "NOT_RUN",
+  "server_identity": {
+    "ObservedAt": "2026-09-17T19:55:59.9439113+09:00",
+    "Server": {
+      "ProcessId": 11004,
+      "ParentProcessId": 26500,
+      "CreationDate": "2026-09-17T19:55:30.056947+09:00",
+      "ExecutablePath": "D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe",
+      "CommandLine": "\"D:\\CARLA\\0.9.16\\CarlaUE4\\Binaries\\Win64\\CarlaUE4-Win64-Shipping.exe\" /Game/Carla/Maps/Town02 -windowed -ResX=1280 -ResY=720 -quality-level=Low -nosound -carla-rpc-port=2000 -NoSplash"
+    },
+    "Ports": [
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 2002,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 2001,
+        "OwningProcess": 11004
+      },
+      {
+        "LocalAddress": "0.0.0.0",
+        "LocalPort": 2000,
+        "OwningProcess": 11004
+      }
+    ]
+  },
+  "fresh_snapshot": {
+    "observed_at": "2026-09-17T19:56:22.581858+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town10HD_Opt",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 20.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 300.0,
+      "sun_altitude_angle": 45.0,
+      "fog_density": 2.0,
+      "fog_distance": 0.75,
+      "fog_falloff": 0.10000000149011612,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": -172.1965789794922,
+        "y": 183.85911560058594,
+        "z": 27.638051986694336
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -45.59214782714844,
+        "roll": 0.0
+      }
+    },
+    "server_pid": 11004,
+    "observation_events": [
+      {
+        "stage": "client",
+        "started_at": "2026-09-17T19:56:22.458924+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.460497+09:00",
+        "elapsed_s": 0.0015934070000014344
+      },
+      {
+        "stage": "client_version",
+        "started_at": "2026-09-17T19:56:22.460517+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.460530+09:00",
+        "elapsed_s": 1.7986000003133995e-05
+      },
+      {
+        "stage": "server_version",
+        "started_at": "2026-09-17T19:56:22.460536+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.461051+09:00",
+        "elapsed_s": 0.0005287349999889557
+      },
+      {
+        "stage": "world",
+        "started_at": "2026-09-17T19:56:22.461067+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.493544+09:00",
+        "elapsed_s": 0.03251566800000205
+      },
+      {
+        "stage": "map",
+        "started_at": "2026-09-17T19:56:22.493588+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.561662+09:00",
+        "elapsed_s": 0.06810995499999706,
+        "map_name": "Carla/Maps/Town10HD_Opt"
+      },
+      {
+        "stage": "actors",
+        "started_at": "2026-09-17T19:56:22.561708+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.566936+09:00",
+        "elapsed_s": 0.00527764999999647
+      },
+      {
+        "stage": "settings",
+        "started_at": "2026-09-17T19:56:22.567174+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.571372+09:00",
+        "elapsed_s": 0.00422382499999685
+      },
+      {
+        "stage": "weather",
+        "started_at": "2026-09-17T19:56:22.571400+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.577538+09:00",
+        "elapsed_s": 0.006172096000000238
+      },
+      {
+        "stage": "spectator",
+        "started_at": "2026-09-17T19:56:22.577592+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.581782+09:00",
+        "elapsed_s": 0.0042191779999996015
+      },
+      {
+        "stage": "view",
+        "started_at": "2026-09-17T19:56:22.581816+09:00",
+        "ok": true,
+        "finished_at": "2026-09-17T19:56:22.581832+09:00",
+        "elapsed_s": 1.980999999773303e-05
+      }
+    ]
+  },
+  "checks": {
+    "server_version": true,
+    "asynchronous": true,
+    "fixed_delta_null": true,
+    "rendered": true,
+    "actors_zero": true,
+    "map_Town02": false
+  },
+  "last_success": "Canonical server started once; process and port identity recorded; independent fresh snapshot saved",
+  "failed_stage": "fresh snapshot baseline validation",
+  "exception": "ValueError: Session version/map mismatch",
+  "exit_code": 1,
+  "provenance": [
+    {
+      "stage": "fresh_server",
+      "status": "OBSERVED",
+      "snapshot": "fresh-world.json"
+    },
+    {
+      "stage": "R2_preflight",
+      "status": "NOT_RUN"
+    },
+    {
+      "stage": "adapter_prepare",
+      "status": "NOT_RUN"
+    },
+    {
+      "stage": "run_end_before_cleanup",
+      "status": "NOT_RUN"
+    },
+    {
+      "stage": "adapter_close_requery",
+      "status": "NOT_RUN"
+    },
+    {
+      "stage": "independent_post_run",
+      "status": "NOT_RUN"
+    }
+  ],
+  "actual_api_changes": {
+    "apply_settings": 0,
+    "load_world": 0,
+    "restart": 0,
+    "vehicle_sensor_spawn": 0
+  },
+  "measurements": "R2 localization/driving/control/stop/evidence metrics NOT_MEASURED; no R1/R2 performance comparison possible",
+  "cleanup_restoration": "NOT_RUN: no client-owned actors or changed settings; server intentionally left running",
+  "git_files_unchanged": true,
+  "git_status_unchanged": true,
+  "staged": [],
+  "commit_push": false,
+  "notion": false,
+  "next_action": "Review whether to allow the existing explicit Town02 preparation once on this verified server, followed by independent async/rendered recheck before R2. No automatic action."
+}

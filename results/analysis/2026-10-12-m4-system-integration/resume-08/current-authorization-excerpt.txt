@@ -1,0 +1,9 @@
+M4 재개 08 — 무가속 Actor 안정화·센서 수신·World 복원 실제 진단
+이번 지시로 위 범위의 CARLA 실제 진단 1회를 승인합니다.
+단, 정상 FOLLOW 주행은 승인하지 않습니다. Ego에 양의 throttle을 적용해서는 안 됩니다.
+사용자에게 실행 준비 여부나 화면 관찰 여부를 다시 묻지 마세요. 시작 전 짧은 알림만 남기고 정식 OS 권한 절차에 따라 진행하세요.
+기존 CARLA TCP/UDP 방화벽 규칙 2개만 임시 변경, EdgeTraversalPolicy 임시 Block, 승인된 주소·포트 제한, CARLA 전용 WER, 종료 후 모든 변경 원복 및 독립 readback.
+CARLA 서버 시작 최대 1회, 정상 주행 시도 0회, 양의 throttle 적용 0회, 자동 재시도 0회.
+ActorPreparation: Ego·lead 각각 3D 속도 0.2m/s 이하, 연속1초, 준비제한2초, 기존 위치·도로·수평이동·충돌 검사 유지.
+실제 GNSS/IMU/RGB/Radar와 실제 RGB RF-DETR 추론 확인 후 정리·World복원.
+이번 단일 진단 결과를 확보한 후 추가 실행 없이 종료하세요.

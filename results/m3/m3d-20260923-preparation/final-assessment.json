@@ -1,0 +1,254 @@
+{
+  "verdict": "M3-D FIRST SENSOR-BASED FOLLOW CLOSED-LOOP PASS",
+  "runtime": "RUNTIME_PASS_PENDING_SERVER_EXIT",
+  "metrics": {
+    "states": {
+      "EMERGENCY_STOP": 3,
+      "CRUISE": 120,
+      "FOLLOW": 37
+    },
+    "validity": {
+      "WAITING": 3,
+      "VALID_LEAD": 157
+    },
+    "transitions": [
+      {
+        "frame": 6032,
+        "simulation_time": 6.189898177981377,
+        "elapsed": 0.15000000223517418,
+        "from_state": "EMERGENCY_STOP",
+        "to_state": "CRUISE"
+      },
+      {
+        "frame": 6152,
+        "simulation_time": 12.189898267388344,
+        "elapsed": 6.150000091642141,
+        "from_state": "CRUISE",
+        "to_state": "FOLLOW"
+      }
+    ],
+    "age": {
+      "min": 0.05000000074505806,
+      "mean": 0.08694267645478249,
+      "max": 0.15000000223517418,
+      "first": 0.05000000074505806,
+      "last": 0.05000000074505806
+    },
+    "gap": {
+      "min": 10.371567622742063,
+      "mean": 13.237015334449303,
+      "max": 16.057390408532182,
+      "first": 12.345873014166242,
+      "last": 10.371567622742063
+    },
+    "relative_speed": {
+      "min": -1.8773272633552551,
+      "mean": -0.2095242455649148,
+      "max": 4.165681838989258,
+      "first": 2.8178484439849854,
+      "last": -0.26443079113960266
+    },
+    "gtgap": {
+      "min": 10.343771925104415,
+      "mean": 13.168202039013766,
+      "max": 15.999595718605477,
+      "first": 11.997271363330105,
+      "last": 10.343771925104415
+    },
+    "target": {
+      "min": 4.914378415161376,
+      "mean": 5.450909636553186,
+      "max": 5.555555555555555,
+      "first": 5.555555555555555,
+      "last": 4.914378415161376
+    },
+    "gt_speed": {
+      "min": 0.0,
+      "mean": 4.346399490998013,
+      "max": 6.0479899685336225,
+      "first": 0.0,
+      "last": 4.419795547249314
+    },
+    "follow_gt_speed": {
+      "min": 3.565289299351014,
+      "mean": 4.676913702994192,
+      "max": 5.745458930058099,
+      "first": 5.160780656266336,
+      "last": 4.419795547249314
+    },
+    "follow_target": {
+      "min": 4.914378415161376,
+      "mean": 5.111517466815773,
+      "max": 5.549949943236284,
+      "first": 5.549949943236284,
+      "last": 4.914378415161376
+    },
+    "follow_gt_gap": {
+      "min": 10.343771925104415,
+      "mean": 10.607174358314438,
+      "max": 11.256751649870752,
+      "first": 11.256751649870752,
+      "last": 10.343771925104415
+    },
+    "stop": {
+      "sensor": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 21,
+        "first_timestamp": 14.639898303896189,
+        "last_timestamp": 15.63989831879735,
+        "duration_s": 1.0000000149011612,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 21,
+        "stop_start_timestamp_s": 14.639898303896189,
+        "stop_end_timestamp_s": 15.63989831879735,
+        "stop_hold_duration_s": 1.0000000149011612,
+        "time_tolerance_s": 3.9968028886505635e-15
+      },
+      "gt": {
+        "criterion": "elapsed_time_v1",
+        "required_s": 1.0,
+        "samples": 21,
+        "first_timestamp": 14.639898303896189,
+        "last_timestamp": 15.63989831879735,
+        "duration_s": 1.0000000149011612,
+        "sample_count_20_pass": true,
+        "elapsed_time_pass": true,
+        "status": "PASS",
+        "consecutive_stop_samples": 21,
+        "stop_start_timestamp_s": 14.639898303896189,
+        "stop_end_timestamp_s": 15.63989831879735,
+        "stop_hold_duration_s": 1.0000000149011612,
+        "time_tolerance_s": 3.9968028886505635e-15
+      }
+    },
+    "runtime_checks": {
+      "environment": true,
+      "sensor_control": true,
+      "no_invalid": true,
+      "intentional_stop": true,
+      "eight_seconds": true,
+      "collision": true,
+      "raw_front": true,
+      "warmup": true,
+      "detector": true,
+      "bounded_full_diagnostics": true,
+      "detector_drain": true,
+      "same_frame_gt": true,
+      "overlays": true,
+      "cleanup": true,
+      "restoration": true,
+      "association_same_frame": true,
+      "association_point_observed": true,
+      "gap_relative_speed_same_frame": true,
+      "sensor_lead_complete": true,
+      "sensor_follow_entered": true,
+      "perception_control_no_abort": true,
+      "budget": true
+    },
+    "states_readiness": {
+      "INITIALIZING": 1,
+      "READY": 193
+    }
+  },
+  "observation_s": 8.00000011920929,
+  "minimum_gt_gap_including_stop_m": 10.209498705517534,
+  "final_gt_gap_m": 10.212362479497774,
+  "final_gt_speed_mps": 0.0,
+  "server_exit": 0,
+  "post": {
+    "observed_at": "2026-09-23T15:09:21.869340+09:00",
+    "client_version": "0.9.16",
+    "server_version": "0.9.16",
+    "map": "Town02",
+    "actors": {
+      "vehicle.*": [],
+      "walker.*": [],
+      "sensor.*": []
+    },
+    "settings": {
+      "synchronous_mode": false,
+      "no_rendering_mode": false,
+      "fixed_delta_seconds": null,
+      "substepping": true,
+      "max_substep_delta_time": 0.01,
+      "max_substeps": 10,
+      "max_culling_distance": 0.0,
+      "deterministic_ragdolls": true,
+      "tile_stream_distance": 3000.0,
+      "actor_active_distance": 2000.0,
+      "spectator_as_ego": true
+    },
+    "weather": {
+      "cloudiness": 10.0,
+      "precipitation": 0.0,
+      "precipitation_deposits": 0.0,
+      "wind_intensity": 10.0,
+      "sun_azimuth_angle": 250.0,
+      "sun_altitude_angle": 30.0,
+      "fog_density": 10.0,
+      "fog_distance": 60.0,
+      "fog_falloff": 0.8999999761581421,
+      "wetness": 0.0,
+      "scattering_intensity": 1.0,
+      "mie_scattering_scale": 0.029999999329447746,
+      "rayleigh_scattering_scale": 0.03310000151395798,
+      "dust_storm": 0.0
+    },
+    "view": {
+      "location": {
+        "x": 108.27999877929688,
+        "y": 307.8599548339844,
+        "z": 4.309999942779541
+      },
+      "rotation": {
+        "pitch": 0.0,
+        "yaw": -5.801944255828857,
+        "roll": 0.0
+      }
+    },
+    "simulation_snapshot": {
+      "id": 2323123742791563377,
+      "frame": 6267,
+      "timestamp": {
+        "elapsed_seconds": 15.911978021264076,
+        "delta_seconds": 0.0024317987263202667,
+        "platform_timestamp": 16802960.4335192
+      }
+    }
+  },
+  "raw_audit": {
+    "checks": {
+      "inventory_matches_ledger": true,
+      "files_match": true,
+      "byte_totals": true,
+      "hashes_match": true,
+      "count_match": true,
+      "final_frame_boundary": true,
+      "budget": true
+    },
+    "passed": true,
+    "live_final_bytes": 81100800,
+    "live_final_count": 22,
+    "inventory_bytes": 81100800,
+    "actual_bytes": 81100800
+  },
+  "preserved": [
+    {
+      "run": "results/m3/m3b4g-20260923-sensor-only-lead-01",
+      "count": 63,
+      "changed": []
+    },
+    {
+      "run": "results/m3/m3b4g-20260923-sensor-only-lead-02",
+      "count": 63,
+      "changed": []
+    }
+  ],
+  "source_changed": [],
+  "scope": "first integration only; FOLLOW37 control cycles; not production car-following",
+  "stale_invalid": "actual0; safe behavior verified offline only",
+  "metadata_caveat": "sensor-lead-summary.json contains legacy evaluator static follow_control NOT_IMPLEMENTED/NOT_RUN label; preserved unchanged. Actual mode in result.condition.follow_control=true and per-cycle applied Behavior/target/commands is canonical for this run."
+}

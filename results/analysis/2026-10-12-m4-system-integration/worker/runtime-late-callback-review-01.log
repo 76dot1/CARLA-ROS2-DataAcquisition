@@ -1,0 +1,21 @@
+test_localization_callback_after_close_is_discarded (test_scenario_runtime.RuntimeTests.test_localization_callback_after_close_is_discarded) ... FAIL
+
+======================================================================
+FAIL: test_localization_callback_after_close_is_discarded (test_scenario_runtime.RuntimeTests.test_localization_callback_after_close_is_discarded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\thk0631\OneDrive\Desktop\2026-2-2\프로그래밍프로젝트-Codex\Codex\tests\test_scenario_runtime.py", line 279, in test_localization_callback_after_close_is_discarded
+    self.assertEqual(before,(lease.tap.sequence,lease.tap.queue.qsize()))
+AssertionError: Tuples differ: (0, 0) != (2, 2)
+
+First differing element 0:
+0
+2
+
+- (0, 0)
++ (2, 2)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.011s
+
+FAILED (failures=1)

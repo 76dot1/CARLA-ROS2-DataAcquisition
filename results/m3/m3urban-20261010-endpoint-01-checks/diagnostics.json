@@ -1,0 +1,17 @@
+{
+  "ordinary_environment_query": "Access denied for process/port query; no false PASS inferred. Authorized elevated read confirmed no prior CARLA/ports/clients.",
+  "first_server_map_check": {
+    "exit_code": 1,
+    "error": "ValueError: Session version/map mismatch",
+    "actual_map": "Town10HD_Opt",
+    "resolution": "Verified empty owned new server; existing SessionObserver prepare_town02 once; read-only check passed before runner"
+  },
+  "first_analysis": {
+    "exit_code": 1,
+    "error": "TypeError: list indices must be integers or slices, not str",
+    "cause": "Analysis script assumed body_assumption was a mapping; it is a list",
+    "resolution": "Analysis only used actual stored bounding_box_corners; rerun analysis exit0. Existing derived events verified identical; no raw overwrite, no actual rerun"
+  },
+  "functional_changes": 0,
+  "actual_runs": 1
+}

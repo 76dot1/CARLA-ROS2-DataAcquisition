@@ -1,0 +1,47 @@
+{
+  "run_id": "m3b4d-20260923-single-lead-gap-01",
+  "actual_attempt_limit": 1,
+  "ego_kmh": 20,
+  "lead_kmh": 15,
+  "initial_gap_m": 30,
+  "map": "Town02",
+  "N0_seed": 2042,
+  "observation_s": 8,
+  "same_frame_gt": "snapshot ego/lead pose and bbox support planes; never estimator input",
+  "analysis_candidate_selection": "GT-best bbox evaluation only; not production lead selection",
+  "estimators": [
+    "minimum",
+    "P10",
+    "P25",
+    "median"
+  ],
+  "association_threshold": 0.1,
+  "raw_threshold": 0.05,
+  "safety": {
+    "nominal_closure_m": 11.11111111111111,
+    "conservative_post_braking_reserve_m": 5.533333333333336,
+    "ego_speed_bound_mps": 6,
+    "assumed_min_braking_mps2": 2,
+    "runtime_gt_supervisor_gap_m": 12,
+    "note": "GT independent safety stop only; no FOLLOW or gap input to cruise"
+  },
+  "pass": [
+    "same-frame GT for all processed Camera frames, around 79 expected",
+    "association healthy",
+    "finite four candidates where bbox support exists",
+    "GT errors computable",
+    "collision0",
+    "drain/cleanup/restoration/postactor0/serverexit0"
+  ],
+  "selection": "Do not impose post-hoc accuracy pass threshold. Choose temporary only for clear joint MAE/RMSE/tail/temporal advantage; otherwise INSUFFICIENT_EVIDENCE. No production conclusion.",
+  "scope_excluded": [
+    "relative speed",
+    "TTC",
+    "FOLLOW",
+    "LeadVehicleObservation",
+    "new confidence",
+    "clustering",
+    "rerun"
+  ],
+  "at": "2026-09-23T12:02:16.700767+09:00"
+}

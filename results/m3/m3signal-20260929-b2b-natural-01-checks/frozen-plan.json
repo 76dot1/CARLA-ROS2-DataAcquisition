@@ -1,0 +1,50 @@
+{
+  "run_id": "m3signal-20260929-b2b-natural-01",
+  "target_path": "results\\m3\\m3signal-20260929-road15-rgb-02-checks\\offline\\corrected-target.json",
+  "target_sha256": "ba464ef9f7b83a1002f403e23e9614b33d9984456fbbaf6e8dbb9cc4678159b3",
+  "startup_ticks": 30,
+  "observation_ticks": 1200,
+  "nominal_seconds": 60,
+  "stationary": true,
+  "signal_mutations": 0,
+  "full_sample_period_ticks": 120,
+  "max_periodic": 10,
+  "color_representatives": "first sixth labeled frame in an observation color segment, at most one per color",
+  "crop_bytes_cap": 4096,
+  "planned_evidence_bytes": 196468736,
+  "total_budget": 209715200,
+  "split": "each consecutive same-label observation segment: exclude first 5 ticks, remaining first floor(n/2) calibration, remainder holdout; unlabeled excluded",
+  "hsv_candidates": {
+    "hue_bands": {
+      "RED": [
+        330,
+        30
+      ],
+      "YELLOW": [
+        30.001,
+        65
+      ],
+      "GREEN": [
+        65.001,
+        170
+      ]
+    },
+    "saturation": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "value": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "minimum_pixels": 1,
+    "minimum_fraction": 0.01
+  },
+  "policy_choice": "best balanced calibration accuracy; deterministic listed order ties; holdout exactly once, no retuning; >=10 cal+hold per color required for all-color claim",
+  "label_scope": "read-only client cached state bracketed by same snapshot frame; exact server timing NOT_INDEPENDENTLY_PROVEN",
+  "rhi": "RECORD_ONLY",
+  "constructor": "PASS local no Client",
+  "route_points": 9
+}
