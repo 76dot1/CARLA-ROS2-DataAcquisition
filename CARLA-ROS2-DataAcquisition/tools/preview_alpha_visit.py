@@ -252,7 +252,7 @@ def main():
         if args.click or args.scenario:
             hazards = Hazards(world,town,route,headings,actors,ground_z,args.lidar)
             if args.scenario:
-                hazards.scenario(can_pull,visits,tour)
+                hazards.scenario(can_pull,visits,tour,labels)
         lifetime = len(route)*.4/3+120
         draw_ground_cover(world.debug,lifetime)
         draw_layout(world.debug,layout,lifetime,keyed=True)
@@ -275,6 +275,7 @@ def main():
         pull = 'LANE'
         last_large = -10.
         hold_since = 0.
+        no_room_said = False
         lidar_was = False
         seen_l = None
         def fix(g):
@@ -352,19 +353,26 @@ def main():
                     lidar_cap = math.sqrt(4.*max(0., seen_l['stop']-3.5))
                 if seen_l['large_near'] or seen_l['oncoming'] is not None:
                     last_large = t
+                # measured shift of the car from the lane centre (+ = right)
+                shift = float(np.dot(pos-route[index], normal))
                 if pull == 'LANE' and seen_l['oncoming'] is not None:
                     if can_pull[index] and not on_apron:
                         pull, offset_target = 'PULL', PULL_OFFSET
                         print('LiDAR oncoming JET', round(seen_l['oncoming'],1), 'm -> PULL OVER', round(t,1), flush=True)
                     else:
                         lidar_cap = min(lidar_cap, 2.)
-                if pull == 'PULL' and offset > PULL_OFFSET-.15:
+                        if not no_room_said:
+                            print('Oncoming JET but no room to pull over here',
+                                  'apron' if on_apron else 'lane', round(t,1), flush=True)
+                            no_room_said = True
+                # HOLD only once the car itself is at the edge, not the command
+                if pull == 'PULL' and offset > PULL_OFFSET-.15 and shift > PULL_OFFSET-.5:
                     pull, hold_since = 'HOLD', t
-                    print('HOLD at the edge, hazards on', round(t,1), flush=True)
+                    print('HOLD at the edge, hazards on, shift', round(shift,1), 'm', round(t,1), flush=True)
                 if pull == 'HOLD' and t-hold_since > 1.5 and (t-last_large > 2. or t-hold_since > 25.):
                     pull, offset_target = 'RETURN', 0.
                     print('Jet passed -> RETURN', round(t,1), flush=True)
-                if pull == 'RETURN' and offset < .15:
+                if pull == 'RETURN' and offset < .15 and abs(shift) < .4:
                     pull = 'LANE'
                     print('Back in lane', round(t,1), flush=True)
                 if (lidar_stop or lidar_brake) and not lidar_was:

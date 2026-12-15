@@ -276,7 +276,7 @@ class LidarPerception:
             if c['cls'] == 'JET' and c.get('age', 0) >= 3 and speed > 1.5 and -12 < cx < 40 and abs(cy) < 20:
                 large_near = True
             closing = float(c.get('vel_world', np.zeros(2)) @ forward)
-            if (c['cls'] == 'JET' and c.get('age', 0) >= 4 and closing < -1.2
+            if (c['cls'] == 'JET' and c.get('age', 0) >= 3 and closing < -1.0
                     and 3 < cx < 60 and -14 < cy < .5):
                 if oncoming is None or cx < oncoming:
                     oncoming = float(cx)
@@ -542,7 +542,7 @@ class Hazards:
     # Jets stay on the taxi routes the background traffic uses: the hub
     # centre line x=203 and the y=-21 taxiway (same points as Traffic tracks).
     HUB_ONCOMING = [(203., 62.), (203., -21.), (52., -21.)]     # leaves like a departure
-    HUB_ARRIVAL = [(140., -21.), (203., -21.), (203., 60.)]     # arrives like a landing
+    HUB_ARRIVAL = [(185., -21.), (203., -21.)]                   # + hub and hangar, as Traffic
 
     def _road_walker(self, i):
         """Pedestrian crossing the whole paved width at route sample i."""
@@ -566,7 +566,7 @@ class Hazards:
         print('Placed', key, 'at', np.round(c, 1), flush=True)
         return True
 
-    def scenario(self, can_pull, visits, tour=False, step=.4):
+    def scenario(self, can_pull, visits, tour=False, labels=None, step=.4):
         """Scripted encounters on normal routes.
 
         Alpha tour: a jet taxis south on the hub centre line while the car
@@ -588,14 +588,24 @@ class Hazards:
             # starts when the car has crossed the y=-21 taxiway northbound, so
             # the meeting happens on the straight hub road, not in the junction
             self.jets.append(ClickJet(f'jet{self.count}', rounded_path(self.HUB_ONCOMING),
-                                      (198., -15.), 6., 4.5, 'oncoming'))
+                                      (198., -35.), 6., 4.5, 'oncoming'))
             print('Placed oncoming', f'jet{self.count}', 'on the hub centre line', flush=True)
+            # Alpha 3 coming home: the same points Traffic uses for an alpha
+            # arrival ((203,-21) -> (203, home y) -> home), starting just west
+            # of the hub. It starts when the car has left the alpha 4 apron.
+            home = (labels or {}).get('알파 3')
+            pts = list(self.HUB_ARRIVAL)
+            if home is not None and home[1] > 10:
+                if home[0] < 180:
+                    pts.append((203., float(home[1])))
+                pts.append((float(home[0]), float(home[1])))
+                where = f'to alpha 3 at {np.round(home, 1)}'
+            else:
+                pts += [(203., 75.), (150., 75.)]
+                where = f'(alpha 3 at {None if home is None else np.round(home, 1)} is not north; leaves the hub west at y=75)'
             self.count += 1
-            # starts while the car is stopped at alpha 4; it turns up the hub
-            # and meets the car heading home on the straight
-            self.jets.append(ClickJet(f'jet{self.count}', rounded_path(self.HUB_ARRIVAL),
-                                      (203., 92.), 8., 5., 'arrival'))
-            print('Placed arriving', f'jet{self.count}', 'on the y=-21 taxiway', flush=True)
+            self.jets.append(ClickJet(f'jet{self.count}', rounded_path(pts), (208., 64.), 6., 5., 'arrival'))
+            print('Placed arriving', f'jet{self.count}', 'on the y=-21 taxiway', where, flush=True)
             busy = [np.array([203., -21.]), np.array([203., 0.])]
         else:
             done = False
