@@ -276,7 +276,8 @@ class LidarPerception:
             if c['cls'] == 'JET' and c.get('age', 0) >= 3 and speed > 1.5 and -12 < cx < 40 and abs(cy) < 20:
                 large_near = True
             closing = float(c.get('vel_world', np.zeros(2)) @ forward)
-            if (c['cls'] == 'JET' and c.get('age', 0) >= 3 and closing < -1.0
+            # Static clusters jitter by ~1.3 m/s between scans: demand clear motion.
+            if (c['cls'] == 'JET' and c.get('age', 0) >= 4 and speed > 2.2 and closing < -2.0
                     and 3 < cx < 60 and -14 < cy < .5):
                 if oncoming is None or cx < oncoming:
                     oncoming = float(cx)
@@ -542,7 +543,7 @@ class Hazards:
     # Jets stay on the taxi routes the background traffic uses: the hub
     # centre line x=203 and the y=-21 taxiway (same points as Traffic tracks).
     HUB_ONCOMING = [(203., 62.), (203., -21.), (52., -21.)]     # leaves like a departure
-    HUB_ARRIVAL = [(185., -21.), (203., -21.)]                   # + hub and hangar, as Traffic
+    HUB_ARRIVAL = [(115., -21.), (203., -21.)]                   # + hub and hangar, as Traffic
 
     def _road_walker(self, i):
         """Pedestrian crossing the whole paved width at route sample i."""
@@ -604,7 +605,9 @@ class Hazards:
                 pts += [(203., 75.), (150., 75.)]
                 where = f'(alpha 3 at {None if home is None else np.round(home, 1)} is not north; leaves the hub west at y=75)'
             self.count += 1
-            self.jets.append(ClickJet(f'jet{self.count}', rounded_path(pts), (208., 64.), 6., 5., 'arrival'))
+            # waits out of the car's way on the taxiway and starts while the
+            # car is stopped at alpha 4
+            self.jets.append(ClickJet(f'jet{self.count}', rounded_path(pts), (203., 92.), 9., 6., 'arrival'))
             print('Placed arriving', f'jet{self.count}', 'on the y=-21 taxiway', where, flush=True)
             busy = [np.array([203., -21.]), np.array([203., 0.])]
         else:
@@ -705,10 +708,19 @@ def lane_survey(town, route, verbose=True):
     return road, two_way, wide, free_right
 
 
-def can_pull_over(town, route):
-    """Route samples on a wide lane whose right side is free to pull into."""
+def can_pull_over(town, route, step=.4):
+    """Route samples on a straight, wide lane whose right side is free: the
+    4 m shift is only made where the road runs straight for 25 m either way."""
     _, _, wide, free_right = lane_survey(town, route)
-    return wide & free_right
+    heads = np.unwrap(np.arctan2(*np.gradient(route, axis=0).T[::-1]))
+    k = int(25/step)
+    idx = np.arange(len(route))
+    turn = np.maximum(np.abs(heads[np.minimum(idx + k, len(route) - 1)] - heads),
+                      np.abs(heads - heads[np.maximum(idx - k, 0)]))
+    straight = turn < .12
+    ok = wide & free_right & straight
+    print(f'Pull-over allowed on {ok.mean():.0%} of the route (straight and wide)', flush=True)
+    return ok
 
 
 def night_weather(world):
