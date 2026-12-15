@@ -1,0 +1,76 @@
+$ python3 tools/preview_alpha_visit.py --mode station --alpha-tour --seed 2655757914 --scenario
+2
+Loaded sketch_town_wide.xodr on Carla/Maps/OpenDriveMap
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.3)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+seed 2655757914 shared crossing window ends 26.2
+Lane survey: road 56%, two-way 56%, pull-over 17% of the route; samples 455, rejected/narrow {'junction': 131, 'offset': 71, 'narrow': 175, 'right lane': 0}
+Placed oncoming jet1 on the hub centre line
+Placed arriving jet2 on the y=-21 taxiway
+Placed person3 at [303.5 -43.9]
+0 [377.7 -85.7] WAIT 0.0 km/h hazards False
+10 [342.7 -79.9] APPROACH 20.7 km/h hazards False
+person3 starts crossing
+LiDAR STOP PERSON 17.1 m 16.5
+Hazards True 16.5
+20 [309.8 -59.3] LIDAR STOP PERSON 0.0 km/h hazards True
+Hazards False 20.6
+30 [287.  -29.4] DRIVE 20.8 km/h hazards False
+40 [231.8 -23.6] DRIVE 20.8 km/h hazards False
+50 [208.  -54.1] DRIVE 20.7 km/h hazards False
+알파 3 D 57.2
+델타 3 D 58.2
+60 [ 208.1 -109.4] DRIVE 14.4 km/h hazards False
+델타 1 D 63.1
+델타 2 D 65.5
+70 [ 204.7 -133.1] DRIVE 6.6 km/h hazards False
+델타 4 D 70.9
+STOP 0 [ 203.3 -133.3] 71.4 events {'알파 1': 0.0, '알파 4': 0.0, '알파 2': 0.0}
+Hazards True 71.4
+Hazards False 74.4
+80 [ 195.7 -127. ] DRIVE 9.8 km/h hazards False
+90 [190.7 -96.9] DRIVE 14.6 km/h hazards False
+100 [162.8 -96. ] DRIVE 10.2 km/h hazards False
+STOP 1 [160.7 -91.5] 102.9 events {'알파 1': 0.0, '알파 4': 0.0, '알파 2': 0.0}
+Hazards True 102.9
+Hazards False 105.9
+110 [163.1 -85.5] DRIVE 9.7 km/h hazards False
+120 [192.2 -84. ] DRIVE 14.6 km/h hazards False
+130 [198. -35.] DRIVE 20.6 km/h hazards False
+jet1 oncoming starts moving 132.6
+LiDAR oncoming JET 39.2 m -> PULL OVER 136.6
+Hazards True 136.6
+HOLD at the edge, hazards on 139.2
+140 [196.6   7.4] YIELD AT EDGE / HAZARDS 0.0 km/h hazards True
+Jet passed -> RETURN 150.1
+150 [196.6   7.4] RETURN TO LANE 0.0 km/h hazards True
+Back in lane 152.7
+Hazards False 152.7
+160 [198.   44.2] DRIVE 20.3 km/h hazards False
+170 [195.6  83.8] DRIVE 9.8 km/h hazards False
+jet2 arrival starts moving 171.4
+STOP 2 [202.8  91.3] 175.2 events {'알파 1': 0.0, '알파 4': 0.0, '알파 2': 0.0}
+Hazards True 175.2
+Hazards False 178.2
+180 [203.6  91.3] DRIVE 5.3 km/h hazards False
+190 [208.2  67.6] DRIVE 12.7 km/h hazards False
+RGB sighting 194.2
+Hazards True 194.2
+LiDAR STOP JET 17.5 m 194.2
+Hazards False 199.0
+200 [208.   56.3] DRIVE 1.1 km/h hazards False
+LiDAR STOP JET -2.5 m 200.6
+Hazards True 200.6
+Hazards False 200.8
+LiDAR STOP JET -2.5 m 203.6
+Hazards True 203.6
+Hazards False 203.7
+210 [208.   31.7] DRIVE 21.2 km/h hazards False
+220 [216.4 -15.7] DRIVE 14.6 km/h hazards False
+230 [269.7 -17.4] DRIVE 20.8 km/h hazards False
+240 [311. -55.] DRIVE 20.8 km/h hazards False
+250 [359.2 -79.1] DRIVE 19.1 km/h hazards False
+STOP 3 [377.8 -82.2] 256.2 events {'알파 1': 0.0, '알파 4': 0.0, '알파 2': 0.0}
+260 [377.8 -82.2] VISITED 0.0 km/h hazards False
+Model contacts set() physical contacts 0
+Clicked hazard contacts {'jet2', 'jet1'}

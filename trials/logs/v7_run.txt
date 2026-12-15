@@ -1,0 +1,32 @@
+$ python3 tools/preview_alpha_visit.py --mode station --alpha-tour --seed 2655757914 --scenario
+3
+Loaded sketch_town_wide.xodr on Carla/Maps/OpenDriveMap
+pygame 2.6.1 (SDL 2.28.4, Python 3.12.3)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+seed 2655757914 shared crossing window ends 26.2
+Lane survey: road 56%, two-way 56%, pull-over 17% of the route; samples 455, rejected/narrow {'junction': 131, 'offset': 71, 'narrow': 175, 'right lane': 0}
+Placed oncoming jet1 on the hub centre line
+Placed arriving jet2 on the y=-21 taxiway to alpha 3 at [123.  49.]
+Placed person3 at [303.5 -43.9]
+0 [377.7 -85.7] WAIT 0.0 km/h hazards False
+10 [342.8 -79.9] APPROACH 20.5 km/h hazards False
+person3 starts crossing
+LiDAR STOP PERSON 17.5 m 16.5
+Hazards True 16.5
+Hazards False 16.6
+LiDAR STOP PERSON 14.3 m 17.0
+Hazards True 17.0
+20 [308.6 -57.6] LIDAR STOP PERSON 0.0 km/h hazards True
+Hazards False 20.6
+30 [285.5 -28.1] DRIVE 20.4 km/h hazards False
+Oncoming JET but no room to pull over here lane 39.8
+40 [230.1 -23.8] DRIVE 20.6 km/h hazards False
+LiDAR oncoming JET 36.5 m -> PULL OVER 40.6
+Hazards True 40.6
+LiDAR STOP JET 9.9 m 44.5
+Traceback (most recent call last):
+  File "/home/a/Programming-Project/CARLA-ROS2-DataAcquisition/tools/preview_alpha_visit.py", line 484, in <module>
+    main()
+  File "/home/a/Programming-Project/CARLA-ROS2-DataAcquisition/tools/preview_alpha_visit.py", line 395, in main
+    raise RuntimeError((pos,error,[(h.other_actor.type_id,h.normal_impulse) for h in hits]))
+RuntimeError: (array([220.07362362, -27.5952072 ]), 1.2638283599752829, [('static.unknown', <carla.libcarla.Vector3D object at 0x7567f678b5a0>)])
