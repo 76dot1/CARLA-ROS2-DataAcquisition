@@ -252,7 +252,7 @@ def main():
         if args.click or args.scenario:
             hazards = Hazards(world,town,route,headings,actors,ground_z,args.lidar)
             if args.scenario:
-                hazards.scenario(can_pull,visits)
+                hazards.scenario(can_pull,visits,tour)
         lifetime = len(route)*.4/3+120
         draw_ground_cover(world.debug,lifetime)
         draw_layout(world.debug,layout,lifetime,keyed=True)
@@ -337,7 +337,10 @@ def main():
                 ahead = np.arange(index, min(len(route), index+int(40/.4)))
                 normals = np.column_stack([-np.sin(headings[ahead]), np.cos(headings[ahead])])
                 drawn = list(traffic.poses.values()) + (hazards.jet_poses() if hazards is not None else [])
-                seen_l = lidar.update(pos, yaw, route[ahead]+offset*normals,
+                # While shifting, check the corridor at the target offset: the
+                # car keeps creeping to the edge as long as the edge is clear.
+                lane_offset = offset_target if pull in ('PULL', 'RETURN') else offset
+                seen_l = lidar.update(pos, yaw, route[ahead]+lane_offset*normals,
                                       arc_length[ahead]-arc_length[index], max(0., min(38., gap+1.)),
                                       jets=drawn)
                 if on_apron:
@@ -373,8 +376,10 @@ def main():
                     decision = f"STOP {seen_l['stop_cls']} {max(0., seen_l['stop']):.1f}m"
                 elif seen_l['stop'] < 30:
                     decision = f"SLOW {seen_l['stop_cls']} {seen_l['stop']:.1f}m"
-            offset += float(np.clip(offset_target-offset, -.07, .07))
+            offset += float(np.clip(offset_target-offset, -.12, .12))
             rgb_block = t<blocked_until
+            if lidar is not None and seen_l is not None and seen_l['stop'] > 25:
+                rgb_block = False   # camera sighting not confirmed in the LiDAR corridor
             if lidar is not None and pull in ('PULL','RETURN') and not lidar_brake:
                 rgb_block = False   # the LiDAR shows the shifted path is clear
             blocked = stale or rgb_block or lidar_brake

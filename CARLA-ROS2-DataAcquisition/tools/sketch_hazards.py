@@ -24,7 +24,7 @@ import numpy as np
 import pygame
 
 from collision_avoidance_system.sketch_exhibit import draw_exhibit
-from sketch_traffic import overlaps
+from sketch_traffic import overlaps, rounded_path
 
 
 LIDAR_Z = 2.4            # sensor height above the ego origin (ground)
@@ -538,11 +538,43 @@ class Hazards:
                 start = None
         return runs
 
-    def scenario(self, can_pull, visits, step=.4):
-        """Scripted hazards after the first stop, kept 40 m away from every
-        stop: an oncoming jet on the longest wide two-way stretch (where the
-        car can pull over), then a crossing jet and a crossing pedestrian
-        further along."""
+    # ---- scripted demo ------------------------------------------------------
+    # Jets stay on the taxi routes the background traffic uses: the hub
+    # centre line x=203 and the y=-21 taxiway (same points as Traffic tracks).
+    HUB_ONCOMING = [(203., 62.), (203., -21.), (52., -21.)]     # leaves like a departure
+    HUB_ARRIVAL = [(140., -21.), (203., -21.), (203., 60.)]     # arrives like a landing
+
+    def _road_walker(self, i):
+        """Pedestrian crossing the whole paved width at route sample i."""
+        c = np.asarray(self.route[i], float)
+        wp = self.town.get_waypoint(carla.Location(float(c[0]), float(c[1]), 0.),
+                                    project_to_road=True, lane_type=carla.LaneType.Driving)
+        if wp is None:
+            return False
+        right = np.array([-math.sin(self.headings[i]), math.cos(self.headings[i])])
+        def width(w):
+            return w.lane_width if w is not None and w.lane_type != carla.LaneType.NONE else 0.
+        rs = wp.get_right_lane()
+        opp = wp.get_left_lane()
+        ls = opp.get_right_lane() if opp is not None else None     # shoulder beyond the oncoming lane
+        near = wp.lane_width/2 + .6*width(rs if rs is not None and rs.lane_type == carla.LaneType.Shoulder else None)
+        far = wp.lane_width/2 + width(opp) + .6*width(ls if ls is not None and ls.lane_type == carla.LaneType.Shoulder else None)
+        self.count += 1
+        key = f'person{self.count}'
+        self.walkers.append(ClickWalker(self.world, self.actors, key, c + near*right,
+                                        c - far*right, self.ground_z, c, 30.))
+        print('Placed', key, 'at', np.round(c, 1), flush=True)
+        return True
+
+    def scenario(self, can_pull, visits, tour=False, step=.4):
+        """Scripted encounters on normal routes.
+
+        Alpha tour: a jet taxis south on the hub centre line while the car
+        drives north to alpha 4 (pull over and yield), a second jet arrives
+        along the y=-21 taxiway and turns up the hub while the car heads home
+        (wait / yield), and a pedestrian crosses the access road home.
+        Other courses: an oncoming jet on the opposite lane of the longest
+        wide two-way stretch, and the pedestrian."""
         road, two_way, wide, _ = lane_survey(self.town, self.route, verbose=False)
         n = len(self.route)
         usable = np.zeros(n, bool)
@@ -550,53 +582,45 @@ class Hazards:
         for v in visits:
             usable[max(0, v - int(40/step)):v + int(40/step)] = False
         usable[-int(40/step):] = False
-
-        def place_at(i):
-            c = np.asarray(self.route[i], float)
-            wp = self.town.get_waypoint(carla.Location(float(c[0]), float(c[1]), 0.),
-                                        project_to_road=True, lane_type=carla.LaneType.Driving)
-            right = np.array([-math.sin(self.headings[i]), math.cos(self.headings[i])])
-            return wp, c, right
-
-        # 1. oncoming jet
-        on_i = None
-        for mask in (usable & two_way & wide & can_pull, usable & two_way & wide):
-            for a, b in sorted(self._stretches(mask, 0, n, int(50/step)), key=lambda r: r[0] - r[1]):
-                i = a + min(max(int(40/step), (b - a)//2), b - a - int(10/step))
-                wp, c, _ = place_at(i)
-                self.count += 1
-                if wp is not None and self._oncoming(wp, c, self.headings[i], need_opposite=True):
-                    on_i = i
+        busy = []
+        if tour:
+            self.count += 1
+            # starts when the car has crossed the y=-21 taxiway northbound, so
+            # the meeting happens on the straight hub road, not in the junction
+            self.jets.append(ClickJet(f'jet{self.count}', rounded_path(self.HUB_ONCOMING),
+                                      (198., -15.), 6., 4.5, 'oncoming'))
+            print('Placed oncoming', f'jet{self.count}', 'on the hub centre line', flush=True)
+            self.count += 1
+            # starts while the car is stopped at alpha 4; it turns up the hub
+            # and meets the car heading home on the straight
+            self.jets.append(ClickJet(f'jet{self.count}', rounded_path(self.HUB_ARRIVAL),
+                                      (203., 92.), 8., 5., 'arrival'))
+            print('Placed arriving', f'jet{self.count}', 'on the y=-21 taxiway', flush=True)
+            busy = [np.array([203., -21.]), np.array([203., 0.])]
+        else:
+            done = False
+            for mask in (usable & two_way & wide & can_pull, usable & two_way & wide):
+                for a, b in sorted(self._stretches(mask, 0, n, int(50/step)), key=lambda r: r[0] - r[1]):
+                    i = a + min(max(int(40/step), (b - a)//2), b - a - int(10/step))
+                    c = np.asarray(self.route[i], float)
+                    wp = self.town.get_waypoint(carla.Location(float(c[0]), float(c[1]), 0.),
+                                                project_to_road=True, lane_type=carla.LaneType.Driving)
+                    self.count += 1
+                    if wp is not None and self._oncoming(wp, c, self.headings[i], need_opposite=True):
+                        busy.append(c)
+                        done = True
+                        break
+                if done:
                     break
-            if on_i is not None:
-                break
-        if on_i is None:
-            print('Scenario: no wide two-way road for the oncoming jet', flush=True)
-        # 2. crossing jet, 3. pedestrian: road spots every 20 m
-        spots = [k for k in range(0, n, int(20/step)) if (usable & road)[k]]
-        if on_i is not None:
-            spots = [k for k in spots if abs(k - on_i)*step >= 100]
-        if not spots:
-            print('Scenario: no free road for the crossing jet', flush=True)
-            return
-        after = [k for k in spots if on_i is None or k > on_i]
-        i = (after or spots)[0]
-        _, c, right = place_at(i)
-        self.count += 1
-        self._crossing(c, right)
+            if not done:
+                print('Scenario: no wide two-way road for an oncoming jet on this course', flush=True)
         if not self.allow_people:
             return
-        rest = [k for k in spots if abs(k - i)*step >= 70]
-        later = [k for k in rest if k > i]
-        if rest:
-            j = (later or rest)[0]
-            _, c, right = place_at(j)
-            self.count += 1
-            key = f'person{self.count}'
-            self.walkers.append(ClickWalker(self.world, self.actors, key, c + 6.5*right,
-                                            c - 6.5*right, self.ground_z, c, 32.))
-            print('Placed', key, 'at', np.round(c, 1), flush=True)
-        else:
+        spots = [k for k in range(0, n, int(10/step)) if (usable & road)[k]
+                 and all(np.linalg.norm(self.route[k] - b) >= 60 for b in busy)]
+        last_leg = [k for k in spots if k > visits[-2]]
+        pick = last_leg or spots
+        if not pick or not self._road_walker(pick[len(pick)//2]):
             print('Scenario: no free road for the pedestrian', flush=True)
 
     def update(self, debug, now, pos, yaw):
