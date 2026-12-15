@@ -45,7 +45,7 @@ def vehicle_network(town):
     return roads, edges
 
 
-def itinerary(town, second=4, mixed=False):
+def itinerary(town, second=4, mixed=False, tour=False):
     roads, edges = vehicle_network(town)
     def lane(name, side, start, end):
         road = int(roads[name].get('id'))
@@ -99,7 +99,14 @@ def itinerary(town, second=4, mixed=False):
         path += connecting_path('A_access','I','G_in')
     else:
         path += [(208,-111)] + arc(203,-126,8,0,-math.pi)
-        if second == 2:
+        if tour:
+            # Alpha 1 -> alpha 2 -> north on the hub road -> alpha 4 -> home
+            path += [(198,-111)] + arc(183,-109.5,15,0,math.pi/2) + [(179,-94.5)]
+            path += arc(168,-91,8,-math.pi/2,-1.5*math.pi)
+            path += [(179,-87.5)] + arc(183,-72.5,15,-math.pi/2,0)
+            path += [(198,69)] + arc(203,84,8,math.pi,0)
+            path += [(208,69)] + arc(223,-2.5,15,math.pi,1.5*math.pi)
+        elif second == 2:
             path += [(198,-111)] + arc(183,-109.5,15,0,math.pi/2) + [(179,-94.5)]
             path += arc(168,-91,8,-math.pi/2,-1.5*math.pi)
             path += [(179,-87.5)] + arc(183,-72.5,15,-math.pi/2,0)
@@ -145,24 +152,27 @@ def main():
                         help="Do not wait for the reserved crossing window at the shared junction")
     parser.add_argument("--scenario", action="store_true",
                         help="Scripted hazards (oncoming jet, crossing jet, pedestrian); implies --lidar")
+    parser.add_argument("--alpha-tour", action="store_true",
+                        help="Visit alpha 1, alpha 2 and alpha 4 on the hub roads")
     args = parser.parse_args()
     if args.scenario:
         args.lidar = True
     mixed = args.alpha2_delta3
-    if mixed and args.second:
-        parser.error("Choose either --alpha2-delta3 or --second")
+    tour = args.alpha_tour
+    if sum(map(bool, (mixed, args.second, tour))) > 1:
+        parser.error("Choose one of --alpha2-delta3, --second, --alpha-tour")
     second = args.second or (2 if args.mode=="station" else 4)
     station = args.mode=="station"
-    codes = ('A2', 'D3') if mixed else ('A1', f'A{second}')
-    title = f'{args.mode.upper()}   G > {codes[0]} > {codes[1]} > G'
+    codes = ('A1', 'A2', 'A4') if tour else ('A2', 'D3') if mixed else ('A1', f'A{second}')
+    title = f'{args.mode.upper()}   G > ' + ' > '.join(codes) + ' > G'
     client = carla.Client('localhost',2000)
     client.set_timeout(10.)
     world = client.get_world()
     town = world.get_map()
-    route, inbound, outbound, private = itinerary(town,second,mixed)
+    route, inbound, outbound, private = itinerary(town,second,mixed,tour)
     layout = tuple(placements(town))
     labels = dict(named_hangars(layout)) if station else parking_stops(layout)
-    destinations = ('알파 2','델타 3') if mixed else ('알파 1',f'알파 {second}')
+    destinations = ('알파 1','알파 2','알파 4') if tour else ('알파 2','델타 3') if mixed else ('알파 1',f'알파 {second}')
     traffic = Traffic(labels,args.seed,args.mode,destinations)
     plaza = Plaza(town)
     markings = SketchMarkings(town)
@@ -173,6 +183,10 @@ def main():
     if mixed:
         visits = [nearest((160,-91)),nearest((-270,-10.75)),len(route)-1]
         gates = [nearest((181,-94.5)),nearest((-245,-25))]
+    if tour:
+        visits = [nearest((203,-134)),nearest((160,-91)),nearest((203,92)),len(route)-1]
+        gates = [nearest((208,-116)),nearest((181,-94.5)),nearest((198,74))]
+    stops = len(destinations)
     # Round the tangent changes at the apron entrances without moving the
     # access-road endpoints. Blend into the original route over eight metres.
     for visit in visits[:-1]:
@@ -291,10 +305,10 @@ def main():
             parked = traffic.update(world.debug,t,pos,yaw)
             if hazards is not None:
                 hazards.update(world.debug,t,pos,yaw)
-            if hold is not None and t-hold>=3 and stage<2:
+            if hold is not None and t-hold>=3 and stage<stops:
                 stage += 1
                 hold = None
-            ready = stage==2 or destinations[stage] in parked
+            ready = stage==stops or destinations[stage] in parked
             goal = visits[stage] if ready else gates[stage]
             shared = inbound <= index < outbound and not any(a <= index < b for a,b in private)
             # On a confirmed parking approach the route turns across the apron.
@@ -333,7 +347,7 @@ def main():
                     # Wait well back from anything moving across the path.
                     lidar_stop = seen_l['stop'] < 4. or (seen_l['stop_moving'] and seen_l['stop'] < 20.)
                     lidar_cap = math.sqrt(4.*max(0., seen_l['stop']-3.5))
-                if seen_l['large_near']:
+                if seen_l['large_near'] or seen_l['oncoming'] is not None:
                     last_large = t
                 if pull == 'LANE' and seen_l['oncoming'] is not None:
                     if can_pull[index] and not on_apron:
@@ -344,7 +358,7 @@ def main():
                 if pull == 'PULL' and offset > PULL_OFFSET-.15:
                     pull, hold_since = 'HOLD', t
                     print('HOLD at the edge, hazards on', round(t,1), flush=True)
-                if pull == 'HOLD' and (t-last_large > 2. or t-hold_since > 25.):
+                if pull == 'HOLD' and t-hold_since > 1.5 and (t-last_large > 2. or t-hold_since > 25.):
                     pull, offset_target = 'RETURN', 0.
                     print('Jet passed -> RETURN', round(t,1), flush=True)
                 if pull == 'RETURN' and offset < .15:
@@ -384,7 +398,7 @@ def main():
             stop = stop or lidar_stop or pull == 'HOLD'
             if stop:
                 cruise = 0.
-            boarding = hold is not None and stage < 2
+            boarding = hold is not None and stage < stops
             requested_hazard = boarding or (shared and blocked)
             requested_hazard = requested_hazard or (lidar is not None and (lidar_stop or lidar_brake or pull != 'LANE'))
             requested_hazard = requested_hazard or (hazards is not None and blocked)
@@ -423,7 +437,7 @@ def main():
                 screen.blit(pygame.image.frombuffer(bev.tobytes(),(180,180),'RGB'),(10,262))
             name = (*codes,'G')[stage]
             status = 'VISITED' if hold else 'RGB HOLD' if blocked else 'WAIT' if stop else 'APPROACH' if approach else 'DRIVE'
-            if hold is not None and stage<2:
+            if hold is not None and stage<stops:
                 status = 'DROP OFF / HAZARDS' if station else 'PICK UP / HAZARDS'
             elif pull != 'LANE':
                 status = {'PULL':'PULL OVER / HAZARDS','HOLD':'YIELD AT EDGE / HAZARDS','RETURN':'RETURN TO LANE'}[pull]
@@ -434,13 +448,13 @@ def main():
             arrivals = sorted((at,k) for k,at in parked.items() if k in destinations)
             summary = 'Arrivals   ' + '   '.join(f'{codes[destinations.index(k)]} {at:.1f}s' for at,k in arrivals)
             if station:
-                summary = f'{codes[0]} + {codes[1]} parked   |   At D: {len(traffic.events)}/6'
+                summary = ' + '.join(codes) + f' parked   |   At D: {len(traffic.events)}/{len(labels)-stops}'
             screen.blit(font.render(summary,True,'white','#16242c'),(10,448))
             pygame.display.flip()
             if int(t/10)!=last:
                 last=int(t/10)
                 print(round(t),pos.round(1),status,round(speed*3.6,1),'km/h hazards',hazard,flush=True)
-            if stage==2 and hold is not None and t-hold>12:
+            if stage==stops and hold is not None and t-hold>12:
                 break
         print('Model contacts',traffic.contacts,'physical contacts',len(hits),flush=True)
         if hazards is not None:

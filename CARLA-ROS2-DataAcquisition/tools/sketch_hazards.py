@@ -273,7 +273,7 @@ class LidarPerception:
             # Only moving large bodies keep the ego waiting; parked jets beside
             # a hangar must not hold it at the edge forever.
             speed = float(np.linalg.norm(c.get('vel_world', np.zeros(2))))
-            if c['cls'] == 'JET' and c.get('age', 0) >= 3 and speed > 1.5 and -10 < cx < 40 and abs(cy) < 14:
+            if c['cls'] == 'JET' and c.get('age', 0) >= 3 and speed > 1.5 and -12 < cx < 40 and abs(cy) < 20:
                 large_near = True
             closing = float(c.get('vel_world', np.zeros(2)) @ forward)
             if (c['cls'] == 'JET' and c.get('age', 0) >= 4 and closing < -1.2
@@ -539,56 +539,65 @@ class Hazards:
         return runs
 
     def scenario(self, can_pull, visits, step=.4):
-        """Oncoming jet on the leg after the first stop; a crossing jet and a
-        pedestrian on the leg after the second stop. Uses the longest runs of
-        wide two-way lane (not the pull-over mask, so it never comes up empty
-        while the car is on a main road)."""
-        wide, two_way, _ = lane_survey(self.town, self.route, verbose=False)
+        """Scripted hazards after the first stop, kept 40 m away from every
+        stop: an oncoming jet on the longest wide two-way stretch (where the
+        car can pull over), then a crossing jet and a crossing pedestrian
+        further along."""
+        road, two_way, wide, _ = lane_survey(self.town, self.route, verbose=False)
+        n = len(self.route)
+        usable = np.zeros(n, bool)
+        usable[visits[0]:] = True
+        for v in visits:
+            usable[max(0, v - int(40/step)):v + int(40/step)] = False
+        usable[-int(40/step):] = False
+
         def place_at(i):
             c = np.asarray(self.route[i], float)
             wp = self.town.get_waypoint(carla.Location(float(c[0]), float(c[1]), 0.),
                                         project_to_road=True, lane_type=carla.LaneType.Driving)
             right = np.array([-math.sin(self.headings[i]), math.cos(self.headings[i])])
             return wp, c, right
-        def runs(mask, lo, hi, min_m):
-            found = self._stretches(mask, lo, hi, int(min_m/step))
-            return sorted(found, key=lambda r: r[0] - r[1])    # longest first
-        end = visits[2] if len(visits) > 2 else len(self.route)
-        legs = [(visits[0] + int(60/step), visits[1] - int(60/step)),
-                (visits[1] + int(60/step), end - int(60/step))]
-        # 1. oncoming jet: 40 % into the longest two-way run of leg 1
-        placed = False
-        for a, b in runs(two_way & can_pull, *legs[0], 160) + runs(two_way, *legs[0], 160):
-            i = a + max(int(90/step), int(.4*(b - a)))
-            if i >= b:
-                continue
-            wp, c, _ = place_at(i)
-            self.count += 1
-            if wp is not None and self._oncoming(wp, c, self.headings[i], need_opposite=True):
-                placed = True
+
+        # 1. oncoming jet
+        on_i = None
+        for mask in (usable & two_way & wide & can_pull, usable & two_way & wide):
+            for a, b in sorted(self._stretches(mask, 0, n, int(50/step)), key=lambda r: r[0] - r[1]):
+                i = a + min(max(int(40/step), (b - a)//2), b - a - int(10/step))
+                wp, c, _ = place_at(i)
+                self.count += 1
+                if wp is not None and self._oncoming(wp, c, self.headings[i], need_opposite=True):
+                    on_i = i
+                    break
+            if on_i is not None:
                 break
-        if not placed:
-            print('Scenario: no two-way road for the oncoming jet on leg 1', flush=True)
-        # 2. crossing jet and 3. pedestrian on leg 2, 180 m+ apart
-        spots = [k for a, b in runs(wide, *legs[1], 80)
-                 for k in range(a + int(40/step), b - int(40/step) + 1, int(40/step))]
-        spots.sort()
+        if on_i is None:
+            print('Scenario: no wide two-way road for the oncoming jet', flush=True)
+        # 2. crossing jet, 3. pedestrian: road spots every 20 m
+        spots = [k for k in range(0, n, int(20/step)) if (usable & road)[k]]
+        if on_i is not None:
+            spots = [k for k in spots if abs(k - on_i)*step >= 100]
         if not spots:
-            print('Scenario: no wide road on leg 2', flush=True)
+            print('Scenario: no free road for the crossing jet', flush=True)
             return
-        i = spots[0]
+        after = [k for k in spots if on_i is None or k > on_i]
+        i = (after or spots)[0]
         _, c, right = place_at(i)
         self.count += 1
         self._crossing(c, right)
-        later = [m for m in spots if (m - i)*step >= 180]
-        if later and self.allow_people:
-            j = later[len(later)//2]
+        if not self.allow_people:
+            return
+        rest = [k for k in spots if abs(k - i)*step >= 70]
+        later = [k for k in rest if k > i]
+        if rest:
+            j = (later or rest)[0]
             _, c, right = place_at(j)
             self.count += 1
             key = f'person{self.count}'
             self.walkers.append(ClickWalker(self.world, self.actors, key, c + 6.5*right,
                                             c - 6.5*right, self.ground_z, c, 32.))
             print('Placed', key, 'at', np.round(c, 1), flush=True)
+        else:
+            print('Scenario: no free road for the pedestrian', flush=True)
 
     def update(self, debug, now, pos, yaw):
         for jet in self.jets:
@@ -622,49 +631,49 @@ class Hazards:
 
 
 def lane_survey(town, route, verbose=True):
-    """Per route sample: on a wide (6.5 m+) non-junction lane that has an
-    oncoming lane beside it, and whether its right side is free to pull into."""
-    wide = np.zeros(len(route), bool)
-    two_way = np.zeros(len(route), bool)
-    free_right = np.zeros(len(route), bool)
-    why = {'junction': 0, 'narrow': 0, 'offset': 0, 'right lane': 0}
+    """Per route sample (every 2 m, spread over 5 samples):
+    road      on a lane centre outside junctions
+    two_way   ... with an oncoming driving lane beside it
+    wide      ... on a lane of 6.5 m or more (room to shift 4 m right)
+    free_right... with no driving lane on the right"""
+    n = len(route)
+    road, two_way, wide, free_right = (np.zeros(n, bool) for _ in range(4))
+    why = {'junction': 0, 'offset': 0, 'narrow': 0, 'right lane': 0}
     heads = np.unwrap(np.arctan2(*np.gradient(route, axis=0).T[::-1]))
-    for i in range(0, len(route), 5):
+    for i in range(0, n, 5):
         wp = town.get_waypoint(carla.Location(float(route[i][0]), float(route[i][1]), 0.),
                                project_to_road=True, lane_type=carla.LaneType.Driving)
         if wp is None or wp.is_junction:
             why['junction'] += 1
             continue
-        if wp.lane_width < 6.5:
-            why['narrow'] += 1
-            continue
         loc = wp.transform.location
         if math.hypot(loc.x - route[i][0], loc.y - route[i][1]) > 1.5:
             why['offset'] += 1
             continue
-        wide[i:i + 5] = True
+        road[i:i + 5] = True
         for cand in (wp.get_left_lane(), wp.get_right_lane()):
             if cand is not None and cand.lane_type == carla.LaneType.Driving and \
                     math.cos(math.radians(cand.transform.rotation.yaw) - heads[i]) < -.3:
                 two_way[i:i + 5] = True
+        if wp.lane_width >= 6.5:
+            wide[i:i + 5] = True
+        else:
+            why['narrow'] += 1
         right = wp.get_right_lane()
-        # A shoulder, or nothing drivable: the 4 m shift stays on paved shoulder
-        # on every 7 m Sketch Town road (all of them carry 4 m shoulders).
         if right is None or right.lane_type != carla.LaneType.Driving:
             free_right[i:i + 5] = True
         else:
             why['right lane'] += 1
     if verbose:
-        n = len(range(0, len(route), 5))
-        print(f'Lane survey: wide {wide.mean():.0%}, two-way {two_way.mean():.0%}, '
+        print(f'Lane survey: road {road.mean():.0%}, two-way {two_way.mean():.0%}, '
               f'pull-over {(wide & free_right).mean():.0%} of the route; '
-              f'rejected samples of {n}: {why}', flush=True)
-    return wide, two_way, free_right
+              f'samples {len(range(0, n, 5))}, rejected/narrow {why}', flush=True)
+    return road, two_way, wide, free_right
 
 
 def can_pull_over(town, route):
     """Route samples on a wide lane whose right side is free to pull into."""
-    wide, _, free_right = lane_survey(town, route)
+    _, _, wide, free_right = lane_survey(town, route)
     return wide & free_right
 
 
